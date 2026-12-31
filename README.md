@@ -5,7 +5,7 @@ Full snapshot containing everything needed to install and run **Graple Engine** 
 ## Install Anywhere
 
 ```bash
-git clone https://github.com/<your-user>/kotn.git
+git clone https://github.com/mrphatom/kotn.git
 cd kotn
 chmod +x install.sh
 ./install.sh
