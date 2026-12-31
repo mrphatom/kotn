@@ -1,0 +1,92 @@
+[
+  {
+    "id": "flush-bottom-rounded-top-footer",
+    "rule": "When using rounded bordered parent section boxes on a light canvas, make the dark footer full-width edge-to-edge with only top corners rounded (rounded-t-[44px]) merging flush (0px bottom gap) with the bottom of the viewport.",
+    "categories": [
+      "web3",
+      "ai",
+      "climate",
+      "saas",
+      "editorial"
+    ],
+    "area": "footer",
+    "whenToApply": "Light-canvas landing pages using framed rounded parent section cards that end in a dark anchor footer.",
+    "avoidWhen": "Full-bleed dark monochrome sites or minimal transparent footers.",
+    "sourceExample": "solar-eco-fund & Anchr flush-bottom rounded-top dark footer.",
+    "confidence": "confirmed",
+    "timesApplied": 0,
+    "createdAt": "2026-12-06T22:07:23.738Z",
+    "updatedAt": "2026-12-06T22:07:23.738Z"
+  },
+  {
+    "id": "compact-morphing-cli-playground",
+    "rule": "For embedded CLI or deploy playgrounds on landing pages, show a compact single-line input capsule + Run trigger first, then animate the live terminal overlay directly over the input stage rather than rendering a tall static split terminal.",
+    "categories": [
+      "web3",
+      "devtools",
+      "ai",
+      "saas"
+    ],
+    "area": "interactive",
+    "whenToApply": "Interactive CLI/command demos inside a marketing landing page where vertical space should stay tight.",
+    "avoidWhen": "Full-page IDE/docs playgrounds or non-technical websites.",
+    "sourceExample": "Anchr Live Deploy Playground morphing dark CLI overlay over the single-line input capsule.",
+    "confidence": "confirmed",
+    "timesApplied": 0,
+    "createdAt": "2026-12-06T22:07:23.737Z",
+    "updatedAt": "2026-12-06T22:07:23.737Z"
+  },
+  {
+    "id": "topbar-compact-github-cli-pill",
+    "rule": "In floating pill navbars for CLI or open-source developer products, use a crisp GitHub mark icon paired with short \"CLI\" text rather than verbose \"GitHub CLI\" text.",
+    "categories": [
+      "web3",
+      "devtools",
+      "ai"
+    ],
+    "area": "navbar",
+    "whenToApply": "Open-source protocol or CLI landing pages with a floating pill top bar.",
+    "avoidWhen": "Non-developer consumer, hospitality, food, or e-commerce sites.",
+    "sourceExample": "Anchr topbar right pill: GitHub SVG mark + CLI.",
+    "confidence": "confirmed",
+    "timesApplied": 0,
+    "createdAt": "2026-12-06T22:07:23.737Z",
+    "updatedAt": "2026-12-06T22:07:23.737Z"
+  },
+  {
+    "id": "hero-true-black-canvas",
+    "rule": "For dark-mode futuristic or technical hero sections with WebGL/ambient animations, use pure true black (#000000) as the background canvas floor rather than washed-out dark grey, while keeping all animations active.",
+    "categories": [
+      "web3",
+      "ai",
+      "devtools",
+      "gaming"
+    ],
+    "area": "colors",
+    "whenToApply": "Dark-mode heroes featuring WebGL shaders, halftone rings, or glowing accents.",
+    "avoidWhen": "Light-mode, warm-editorial, hospitality, or food brands.",
+    "sourceExample": "Anchr hero upgraded to #000000 WebGL clearColor + clean density floor.",
+    "confidence": "confirmed",
+    "timesApplied": 0,
+    "createdAt": "2026-12-06T22:07:23.736Z",
+    "updatedAt": "2026-12-06T22:07:23.736Z"
+  },
+  {
+    "id": "hero-secondary-cta-dashed-link",
+    "rule": "When a hero has a primary + secondary CTA, use a single rounded primary CTA pill with a top-right corner arrow badge (ArrowUpRight) and place the secondary link as smaller mono text with a subtle dashed underline directly beneath the main button — rather than two side-by-side pill buttons.",
+    "categories": [
+      "web3",
+      "ai",
+      "devtools",
+      "saas"
+    ],
+    "area": "buttons",
+    "whenToApply": "Centered hero with one dominant primary action and an optional secondary jump link (e.g. Explore Protocol / Docs).",
+    "avoidWhen": "Split heroes, e-commerce product pages, or booking sites where two equal-weight conversion buttons are required.",
+    "sourceExample": "Anchr landing hero: Try anchr deploy [↗] pill with smaller dashed-underlined Explore Protocol link centered right beneath it.",
+    "confidence": "confirmed",
+    "timesApplied": 0,
+    "createdAt": "2026-12-06T22:07:23.721Z",
+    "updatedAt": "2026-12-06T22:07:23.721Z"
+  }
+]

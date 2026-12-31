@@ -1,0 +1,631 @@
+{
+  "derivedFromSites": 51,
+  "compiledAt": "2026-12-31T02:47:43.047Z",
+  "colorSystem": {
+    "modeSplit": {
+      "light": 37,
+      "dark": 13,
+      "unknown": 1
+    },
+    "contrastStats": {
+      "min": 6.21,
+      "median": 16.71,
+      "max": 21,
+      "wcagAaPassRate": 1
+    },
+    "avgAccentCount": 3.63,
+    "sampleVerifiedPairs": [
+      {
+        "slug": "aardvarkbookclub.com",
+        "category": "ecommerce",
+        "bg": "#FFFFFF",
+        "fg": "#000000",
+        "contrast": 21
+      },
+      {
+        "slug": "acctual.com",
+        "category": "fintech",
+        "bg": "#F7FAFC",
+        "fg": "#000000",
+        "contrast": 20.03
+      },
+      {
+        "slug": "agrumeafarm.it--en",
+        "category": "food",
+        "bg": "#FDF3EB",
+        "fg": "#762530",
+        "contrast": 9.24
+      },
+      {
+        "slug": "app.phatom.dev",
+        "category": "studio",
+        "bg": "#F4F1E8",
+        "fg": "#000000",
+        "contrast": 18.59
+      },
+      {
+        "slug": "aqryl.app",
+        "category": "fintech",
+        "bg": "#FFFFFF",
+        "fg": "#000000",
+        "contrast": 21
+      },
+      {
+        "slug": "atlascard.com",
+        "category": "fintech",
+        "bg": "#000000",
+        "fg": "#F8F8F8",
+        "contrast": 19.77
+      }
+    ]
+  },
+  "typographySystem": {
+    "pairedFontRate": 0.52,
+    "singleFamilyRate": 0.48,
+    "h1ToBodyScaleRatio": {
+      "p25": 2.4,
+      "median": 3.51,
+      "p75": 5.7
+    },
+    "topPairings": [
+      {
+        "pair": "Inter / Inter",
+        "count": 3
+      },
+      {
+        "pair": "Geist / Geist",
+        "count": 2
+      },
+      {
+        "pair": "Restart Soft / Restart Soft",
+        "count": 2
+      },
+      {
+        "pair": "Inter Tight / Inter Tight",
+        "count": 2
+      },
+      {
+        "pair": "Champ / Degular",
+        "count": 1
+      },
+      {
+        "pair": "Open Runde / Inter",
+        "count": 1
+      },
+      {
+        "pair": "ivystyle-sans / ivymode",
+        "count": 1
+      },
+      {
+        "pair": "Bricolage Grotesque / Figtree",
+        "count": 1
+      }
+    ],
+    "sampleLetterSpacings": [
+      {
+        "slug": "aardvarkbookclub.com",
+        "displayFont": "Champ",
+        "h1LetterSpacing": "-1.2px"
+      },
+      {
+        "slug": "acctual.com",
+        "displayFont": "Open Runde",
+        "h1LetterSpacing": "-1.92px"
+      },
+      {
+        "slug": "agrumeafarm.it--en",
+        "displayFont": "ivystyle-sans",
+        "h1LetterSpacing": "normal"
+      },
+      {
+        "slug": "app.phatom.dev",
+        "displayFont": "Bricolage Grotesque",
+        "h1LetterSpacing": "-2.52px"
+      },
+      {
+        "slug": "aqryl.app",
+        "displayFont": "Helvetica",
+        "h1LetterSpacing": "-0.9px"
+      },
+      {
+        "slug": "becketts-hotel",
+        "displayFont": "Titan One",
+        "h1LetterSpacing": "-1.44px"
+      },
+      {
+        "slug": "bitgpt.xyz",
+        "displayFont": "Geist",
+        "h1LetterSpacing": "-2.88px"
+      },
+      {
+        "slug": "catskills-showcase.pages.dev",
+        "displayFont": "Instrument Serif",
+        "h1LetterSpacing": "-4.2496px"
+      }
+    ]
+  },
+  "gridAndSpacingSystem": {
+    "sectionHeightPx": {
+      "min": 80,
+      "p25": 598,
+      "median": 892,
+      "p75": 1160,
+      "max": 5769
+    },
+    "radiusDistribution": {
+      "soft-pill-organic": 30,
+      "tactile-rounded": 14,
+      "sharp-editorial": 7
+    },
+    "topSpacingTokens": [
+      {
+        "value": "12px",
+        "count": 36
+      },
+      {
+        "value": "16px",
+        "count": 35
+      },
+      {
+        "value": "20px",
+        "count": 35
+      },
+      {
+        "value": "8px",
+        "count": 32
+      },
+      {
+        "value": "24px",
+        "count": 31
+      },
+      {
+        "value": "10px",
+        "count": 28
+      },
+      {
+        "value": "6px",
+        "count": 24
+      },
+      {
+        "value": "4px",
+        "count": 22
+      },
+      {
+        "value": "32px",
+        "count": 21
+      },
+      {
+        "value": "14px",
+        "count": 18
+      }
+    ],
+    "displayModes": [
+      {
+        "value": "block",
+        "count": 223
+      },
+      {
+        "value": "flex",
+        "count": 50
+      },
+      {
+        "value": "none",
+        "count": 9
+      },
+      {
+        "value": "grid",
+        "count": 3
+      }
+    ],
+    "topTokenPrefixes": [
+      {
+        "prefix": "--color",
+        "count": 139
+      },
+      {
+        "prefix": "--font",
+        "count": 52
+      },
+      {
+        "prefix": "--rpv",
+        "count": 50
+      },
+      {
+        "prefix": "--wp",
+        "count": 47
+      },
+      {
+        "prefix": "--size",
+        "count": 41
+      },
+      {
+        "prefix": "--rgb",
+        "count": 40
+      },
+      {
+        "prefix": "--space",
+        "count": 34
+      },
+      {
+        "prefix": "--ease",
+        "count": 32
+      },
+      {
+        "prefix": "--fl",
+        "count": 30
+      },
+      {
+        "prefix": "--text",
+        "count": 25
+      },
+      {
+        "prefix": "--radius",
+        "count": 21
+      },
+      {
+        "prefix": "--primary",
+        "count": 21
+      }
+    ]
+  },
+  "microInteractions": {
+    "transitionsAnalyzed": 368,
+    "medianHoverDurationSec": 0.2,
+    "topCubicBeziers": [
+      {
+        "value": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "count": 390
+      },
+      {
+        "value": "cubic-bezier(0.23, 1, 0.32, 1)",
+        "count": 19
+      },
+      {
+        "value": "cubic-bezier(0.8, 0.05, 0.2, 0.95)",
+        "count": 15
+      },
+      {
+        "value": "cubic-bezier(0.165, 0.84, 0.44, 1)",
+        "count": 10
+      },
+      {
+        "value": "cubic-bezier(0.22, 0.31, 0, 1)",
+        "count": 5
+      },
+      {
+        "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "count": 5
+      }
+    ],
+    "topTransitions": [
+      {
+        "property": "all",
+        "durationSec": null,
+        "easing": null,
+        "count": 179
+      },
+      {
+        "property": "color",
+        "durationSec": 0.15,
+        "easing": null,
+        "count": 25
+      },
+      {
+        "property": "background",
+        "durationSec": 0.2,
+        "easing": null,
+        "count": 14
+      },
+      {
+        "property": "color",
+        "durationSec": 0.25,
+        "easing": null,
+        "count": 13
+      },
+      {
+        "property": "color",
+        "durationSec": 0.2,
+        "easing": null,
+        "count": 13
+      },
+      {
+        "property": "opacity",
+        "durationSec": 0.2,
+        "easing": null,
+        "count": 10
+      }
+    ]
+  },
+  "scrollAndMotionPhysics": {
+    "scrollTriggersAnalyzed": 77,
+    "triggerKindCounts": {
+      "parallax-scrub": 6,
+      "pinned-track": 1,
+      "scroll-progress": 41,
+      "reveal-once": 26,
+      "reveal-reversible": 3
+    },
+    "topStartAnchors": [
+      {
+        "value": "top bottom",
+        "count": 17
+      },
+      {
+        "value": "top top",
+        "count": 13
+      },
+      {
+        "value": "top 85%",
+        "count": 6
+      },
+      {
+        "value": "top 95%",
+        "count": 5
+      },
+      {
+        "value": "top center",
+        "count": 5
+      },
+      {
+        "value": "top 80%",
+        "count": 3
+      }
+    ],
+    "topEndAnchors": [
+      {
+        "value": "bottom top",
+        "count": 13
+      },
+      {
+        "value": "bottom bottom",
+        "count": 9
+      },
+      {
+        "value": "top top",
+        "count": 4
+      },
+      {
+        "value": "top bottom",
+        "count": 4
+      },
+      {
+        "value": "center center",
+        "count": 3
+      },
+      {
+        "value": "bottom center",
+        "count": 2
+      }
+    ],
+    "topToggleActions": [
+      {
+        "value": "play none none none",
+        "count": 11
+      },
+      {
+        "value": "play none none reverse",
+        "count": 3
+      }
+    ],
+    "lenisLerpRange": {
+      "min": 0.09,
+      "median": 0.09,
+      "max": 0.09
+    },
+    "topGsapPlugins": [
+      {
+        "value": "ScrollTrigger",
+        "count": 22
+      },
+      {
+        "value": "ScrollSmoother",
+        "count": 18
+      },
+      {
+        "value": "CustomEase",
+        "count": 10
+      },
+      {
+        "value": "SplitText",
+        "count": 10
+      },
+      {
+        "value": "MotionPathPlugin",
+        "count": 2
+      },
+      {
+        "value": "Draggable",
+        "count": 1
+      },
+      {
+        "value": "Observer",
+        "count": 1
+      }
+    ],
+    "topGsapEasings": [
+      {
+        "value": "none",
+        "count": 18
+      },
+      {
+        "value": "power2.out",
+        "count": 15
+      },
+      {
+        "value": "expo",
+        "count": 13
+      },
+      {
+        "value": "power4",
+        "count": 13
+      },
+      {
+        "value": "power2.in",
+        "count": 10
+      },
+      {
+        "value": "power2.inOut",
+        "count": 10
+      },
+      {
+        "value": "power3.out",
+        "count": 10
+      },
+      {
+        "value": "power1.inOut",
+        "count": 7
+      }
+    ],
+    "medianDurationSec": 1.23,
+    "pluginCooccurrences": [
+      {
+        "pair": "ScrollSmoother + ScrollTrigger",
+        "count": 18
+      },
+      {
+        "pair": "CustomEase + ScrollSmoother",
+        "count": 10
+      },
+      {
+        "pair": "CustomEase + ScrollTrigger",
+        "count": 10
+      },
+      {
+        "pair": "ScrollTrigger + SplitText",
+        "count": 9
+      },
+      {
+        "pair": "ScrollSmoother + SplitText",
+        "count": 8
+      },
+      {
+        "pair": "CustomEase + SplitText",
+        "count": 5
+      },
+      {
+        "pair": "CustomEase + MotionPathPlugin",
+        "count": 2
+      },
+      {
+        "pair": "MotionPathPlugin + ScrollSmoother",
+        "count": 2
+      }
+    ]
+  },
+  "webglAnd3dDiscipline": {
+    "webglAdoptionRate": 0.53,
+    "customShadersTotal": 888,
+    "topUniforms": [
+      {
+        "value": "uTime",
+        "count": 4
+      },
+      {
+        "value": "uResolution",
+        "count": 3
+      },
+      {
+        "value": "uRes",
+        "count": 2
+      },
+      {
+        "value": "uBorderRadius",
+        "count": 2
+      },
+      {
+        "value": "uColor",
+        "count": 2
+      },
+      {
+        "value": "uDistortion",
+        "count": 2
+      },
+      {
+        "value": "uAlignEarly",
+        "count": 1
+      },
+      {
+        "value": "uAlpha",
+        "count": 1
+      },
+      {
+        "value": "uCenter",
+        "count": 1
+      },
+      {
+        "value": "uClip",
+        "count": 1
+      }
+    ],
+    "topPostProcessing": [
+      {
+        "value": "RenderPass / ShaderPass",
+        "count": 8
+      },
+      {
+        "value": "EffectComposer",
+        "count": 2
+      }
+    ],
+    "topEngines": [
+      {
+        "value": "Three.js",
+        "count": 14
+      },
+      {
+        "value": "Raw WebGL / Custom Renderer",
+        "count": 9
+      }
+    ]
+  },
+  "antiSlopSelfCheck": {
+    "activeRules": 39,
+    "stagingRules": 2,
+    "demotedRules": 2,
+    "effectsLibrary": 61,
+    "craftPrinciples": 19,
+    "measuredCouplingHint": "scrollCouplingCurves are now persisted in VaultEntry.motion on new SiteCraft captures."
+  },
+  "perSiteStudies": [
+    {
+      "slug": "aardvarkbookclub.com",
+      "category": "ecommerce",
+      "study": "light ecommerce canvas · #FFFFFF/#000000 (21:1) · Champ display at 6.67x scale · webgl-kinetic-display hero (soft-pill-organic) · Lenis + GSAP [CustomEase/ScrollSmoother/ScrollTrigger]"
+    },
+    {
+      "slug": "acctual.com",
+      "category": "fintech",
+      "study": "light fintech canvas · #F7FAFC/#000000 (20.03:1) · Open Runde display at 4.57x scale · webgl-kinetic-display hero (soft-pill-organic) · GSAP + WebGL"
+    },
+    {
+      "slug": "agrumeafarm.it--en",
+      "category": "food",
+      "study": "light food canvas · #FDF3EB/#762530 (9.24:1) · ivystyle-sans display at 2.46x scale · webgl-interactive-hero hero (tactile-rounded) · Lenis + GSAP [CustomEase/ScrollSmoother/ScrollTrigger] + WebGL (1 custom shaders)"
+    },
+    {
+      "slug": "app.phatom.dev",
+      "category": "studio",
+      "study": "light studio canvas · #F4F1E8/#000000 (18.59:1) · Bricolage Grotesque display at 3.43x scale · oversized-editorial-type hero (soft-pill-organic) · GSAP [ScrollTrigger]"
+    },
+    {
+      "slug": "aqryl.app",
+      "category": "fintech",
+      "study": "light fintech canvas · #FFFFFF/#000000 (21:1) · Helvetica display at 2.57x scale · structured-product-hero hero (tactile-rounded) · GSAP"
+    },
+    {
+      "slug": "becketts-hotel",
+      "category": "hospitality",
+      "study": "light hospitality canvas · #F0F0F0/#111111 (16.57:1) · Titan One display at 3x scale · webgl-kinetic-display hero (tactile-rounded) · Lenis + WebGL (4 custom shaders)"
+    },
+    {
+      "slug": "bitgpt.xyz",
+      "category": "ai",
+      "study": "light ai canvas · #FFFFFF/#000000 (21:1) · Geist display at 5.14x scale · full-bleed-video-hero hero (soft-pill-organic) · Lenis + GSAP"
+    },
+    {
+      "slug": "catskills-showcase.pages.dev",
+      "category": "ecommerce",
+      "study": "light ecommerce canvas · #EAEFD1/#223A28 (10.43:1) · Instrument Serif display at 5.9x scale · webgl-kinetic-display hero (soft-pill-organic) · GSAP [ScrollSmoother/ScrollTrigger/SplitText]"
+    }
+  ]
+}

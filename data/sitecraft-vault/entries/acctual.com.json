@@ -1,0 +1,753 @@
+{
+  "slug": "acctual.com",
+  "url": "https://www.acctual.com",
+  "hostname": "www.acctual.com",
+  "title": "Acctual: Free Small Business Invoicing Software",
+  "description": "Send professional invoices for your small business and get paid same day. $0/month, no subscription. 2.7% on cards, 1% on bank transfers. Get started today.",
+  "capturedAt": "2026-12-07T15:12:35.988Z",
+  "updatedAt": "2026-12-07T15:14:22.963Z",
+  "captureDirs": [
+    "/tmp/sitecraft-www.acctual.com-1796656304905"
+  ],
+  "thumbnails": {
+    "desktop": "/home/boxd/.sitecraft/vault/thumbs/acctual.com-desktop.png",
+    "mobile": "/home/boxd/.sitecraft/vault/thumbs/acctual.com-mobile.png"
+  },
+  "category": "fintech",
+  "subcategories": [
+    "saas"
+  ],
+  "rating": 5,
+  "favorite": true,
+  "mode": "light",
+  "tags": [
+    "css-motion-transforms",
+    "fintech",
+    "framer",
+    "framer-motion",
+    "invoicing",
+    "light",
+    "micro-interactions",
+    "pill-buttons",
+    "raw-webgl-custom-renderer",
+    "rounded-grotesk",
+    "smb-payments",
+    "spring-reveals",
+    "webgl",
+    "webgl-kinetic-display"
+  ],
+  "vibe": "Crisp, friendly SMB invoicing aesthetic in Framer with Open Runde 600 typography, airy #FAFAFA/#FFFFFF surfaces, #0D111B obsidian pills, #0098F2/#6C55FC accents, and spring-overshoot scroll reveals",
+  "strengths": [
+    "Raw WebGL / Custom Renderer 3D scene (0 custom shaders)",
+    "9 measured hover/transition states"
+  ],
+  "notes": [
+    "Framer + Framer Motion invoicing site with spring-overshoot scroll reveals (scale 0.75 + y:50 -> slight overshoot -> settle) across 13+ tracked nodes",
+    "Open Runde 600 display scale (64px H1, 48px/40px section headers, -1.92px tight tracking) paired with Inter body copy",
+    "Ultra-clean #FFFFFF/#FAFAFA surfaces with #0D111B obsidian pill CTAs, #0098F2 sky blue and #6C55FC violet accents, and /altitude route transition"
+  ],
+  "stack": {
+    "libraries": [
+      "Framer Motion",
+      "CSS / Motion Transforms",
+      "Raw WebGL / Custom Renderer"
+    ],
+    "frameworkPayloads": [
+      "Framer"
+    ],
+    "scrollHeight": 12147,
+    "wordCount": 1919,
+    "canvasCount": 0,
+    "svgCount": 49,
+    "videoCount": 0
+  },
+  "design": {
+    "pageBackground": "#F7FAFC",
+    "pageText": "#000000",
+    "cssVariables": {},
+    "colors": [
+      {
+        "hex": "#000000",
+        "oklch": "oklch(0 0 0)",
+        "roles": [
+          "text",
+          "background"
+        ],
+        "count": 979
+      },
+      {
+        "hex": "#8D8D8D",
+        "oklch": "oklch(0.6434 0 0)",
+        "roles": [
+          "text"
+        ],
+        "count": 96
+      },
+      {
+        "hex": "#0000EE",
+        "oklch": "oklch(0.429 0.2973 264.1)",
+        "roles": [
+          "text"
+        ],
+        "count": 92
+      },
+      {
+        "hex": "#1E1E1E",
+        "oklch": "oklch(0.235 0 0)",
+        "roles": [
+          "text"
+        ],
+        "count": 81
+      },
+      {
+        "hex": "#FFFFFF",
+        "oklch": "oklch(1 0 0)",
+        "roles": [
+          "text",
+          "background"
+        ],
+        "count": 53
+      },
+      {
+        "hex": "#666666",
+        "oklch": "oklch(0.5103 0 0)",
+        "roles": [
+          "background",
+          "text"
+        ],
+        "count": 36
+      },
+      {
+        "hex": "#0F0F0F",
+        "oklch": "oklch(0.1684 0 0)",
+        "roles": [
+          "text",
+          "background"
+        ],
+        "count": 20
+      },
+      {
+        "hex": "#FAFAFA",
+        "oklch": "oklch(0.9851 0 0)",
+        "roles": [
+          "background"
+        ],
+        "count": 16
+      },
+      {
+        "hex": "#0098F2",
+        "oklch": "oklch(0.659 0.1696 246)",
+        "roles": [
+          "text",
+          "background"
+        ],
+        "count": 14
+      },
+      {
+        "hex": "#999999",
+        "oklch": "oklch(0.683 0 0)",
+        "roles": [
+          "text"
+        ],
+        "count": 9
+      },
+      {
+        "hex": "#0D111B",
+        "oklch": "oklch(0.1786 0.0217 267.4)",
+        "roles": [
+          "background"
+        ],
+        "count": 5
+      },
+      {
+        "hex": "#8B8B8B",
+        "oklch": "oklch(0.6368 0 0)",
+        "roles": [
+          "text"
+        ],
+        "count": 4
+      },
+      {
+        "hex": "#F7FAFC",
+        "oklch": "oklch(0.9834 0.0042 236.5)",
+        "roles": [
+          "background"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#6C55FC",
+        "oklch": "oklch(0.5735 0.2362 282.2)",
+        "roles": [
+          "background"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#F5F5F5",
+        "oklch": "oklch(0.9702 0 0)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#5D9C06",
+        "oklch": "oklch(0.6255 0.173 132.4)",
+        "roles": [
+          "text"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#F200CA",
+        "oklch": "oklch(0.6525 0.286 338.1)",
+        "roles": [
+          "text"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#F200C9",
+        "oklch": "oklch(0.652 0.2854 338.3)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#6C56FC",
+        "oklch": "oklch(0.575 0.2351 282.1)",
+        "roles": [
+          "text"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#1AB4D7",
+        "oklch": "oklch(0.7127 0.1249 219.1)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      }
+    ],
+    "gradients": [],
+    "radii": [
+      {
+        "value": "100px",
+        "count": 32
+      },
+      {
+        "value": "16px",
+        "count": 23
+      },
+      {
+        "value": "32px",
+        "count": 17
+      },
+      {
+        "value": "888px",
+        "count": 12
+      },
+      {
+        "value": "1250px",
+        "count": 10
+      },
+      {
+        "value": "20px",
+        "count": 4
+      },
+      {
+        "value": "999px",
+        "count": 2
+      },
+      {
+        "value": "12px",
+        "count": 2
+      },
+      {
+        "value": "10px",
+        "count": 2
+      },
+      {
+        "value": "0px 0px 20px 20px",
+        "count": 1
+      },
+      {
+        "value": "0px 0px 24px 24px",
+        "count": 1
+      },
+      {
+        "value": "10px 0px 0px 10px",
+        "count": 1
+      }
+    ],
+    "shadows": [
+      {
+        "value": "rgba(0, 0, 0, 0.06) 0px 2.5px 2.5px 0px",
+        "count": 10
+      },
+      {
+        "value": "rgba(10, 13, 20, 0.03) 0px 1px 2px 0px",
+        "count": 6
+      },
+      {
+        "value": "rgb(36, 38, 40) 0px 0px 0px 1px, rgba(27, 28, 29, 0.48) 0px 1px 2px 0px",
+        "count": 5
+      },
+      {
+        "value": "rgba(0, 0, 0, 0.05) 0px 1.77778px 8px 0px, rgba(0, 0, 0, 0.04) 0px 0.888889px 2.66667px 0px",
+        "count": 4
+      },
+      {
+        "value": "rgba(0, 0, 0, 0.06) 0px 2px 3px -1px",
+        "count": 4
+      },
+      {
+        "value": "rgba(0, 0, 0, 0.1) 0px 1px 2px 0px",
+        "count": 1
+      }
+    ],
+    "spacingScale": [
+      {
+        "value": "24px",
+        "count": 61
+      },
+      {
+        "value": "12px",
+        "count": 54
+      },
+      {
+        "value": "10px",
+        "count": 41
+      },
+      {
+        "value": "4px",
+        "count": 36
+      },
+      {
+        "value": "8px",
+        "count": 36
+      },
+      {
+        "value": "28px",
+        "count": 29
+      },
+      {
+        "value": "16px",
+        "count": 28
+      },
+      {
+        "value": "12.5px",
+        "count": 20
+      },
+      {
+        "value": "14px",
+        "count": 17
+      },
+      {
+        "value": "48px",
+        "count": 17
+      },
+      {
+        "value": "6px",
+        "count": 14
+      },
+      {
+        "value": "18px",
+        "count": 14
+      },
+      {
+        "value": "64px",
+        "count": 8
+      },
+      {
+        "value": "20px",
+        "count": 6
+      },
+      {
+        "value": "9px",
+        "count": 6
+      },
+      {
+        "value": "80px",
+        "count": 4
+      }
+    ],
+    "breakpointsDetected": [
+      799,
+      800,
+      1099,
+      1100
+    ],
+    "easingsAndDurations": {
+      "easings": [],
+      "durations": []
+    }
+  },
+  "typography": {
+    "displayFont": "Open Runde",
+    "bodyFont": "Inter",
+    "monoFont": "Fragment Mono",
+    "loadedFontsCount": 50,
+    "licensedHostWarnings": [],
+    "scale": [
+      {
+        "tag": "h1",
+        "fontFamily": "\"Open Runde\", \"Open Runde Placeholder\", sans-serif",
+        "fontSize": "64px",
+        "fontWeight": "600",
+        "lineHeight": "72px",
+        "letterSpacing": "-1.92px",
+        "sample": "Small business invoices: Get paid on time"
+      },
+      {
+        "tag": "h1",
+        "fontFamily": "\"Open Runde\", \"Open Runde Placeholder\", sans-serif",
+        "fontSize": "40px",
+        "fontWeight": "600",
+        "lineHeight": "48px",
+        "letterSpacing": "-1.2px",
+        "sample": "We designed an invoice that works harder for your business"
+      },
+      {
+        "tag": "h1",
+        "fontFamily": "\"Open Runde\", \"Open Runde Placeholder\", sans-serif",
+        "fontSize": "48px",
+        "fontWeight": "600",
+        "lineHeight": "56px",
+        "letterSpacing": "-1.44px",
+        "sample": "Send an invoice that gets you paid faster"
+      },
+      {
+        "tag": "h4",
+        "fontFamily": "\"Open Runde\", \"Open Runde Placeholder\", sans-serif",
+        "fontSize": "32px",
+        "fontWeight": "600",
+        "lineHeight": "40px",
+        "letterSpacing": "-0.96px",
+        "sample": "\"Acctual makes invoices so easy. One click and 30 minutes la"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Inter, \"Inter Placeholder\", sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "lineHeight": "24px",
+        "letterSpacing": "-0.28px",
+        "sample": "Acctual is joining Altitude"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Open Runde\", \"Open Runde Placeholder\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "19.36px",
+        "letterSpacing": "-0.32px",
+        "sample": "Freelancer"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Open Runde\", \"Open Runde Placeholder\", sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "lineHeight": "20px",
+        "letterSpacing": "-0.28px",
+        "sample": "Used by 5,000+ businesses worldwide"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "sans-serif",
+        "fontSize": "12px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "sample": "Acctual is joining Altitude"
+      }
+    ]
+  },
+  "layout": {
+    "heroPattern": "webgl-kinetic-display",
+    "sectionCount": 0,
+    "sections": [],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Small business invoices: Get paid on time"
+      },
+      {
+        "level": 4,
+        "text": "\"Acctual makes invoices so easy. One click and 30 minutes later we get paid!”"
+      },
+      {
+        "level": 1,
+        "text": "We designed an invoice that works harder for your business"
+      },
+      {
+        "level": 6,
+        "text": "Freelancers"
+      },
+      {
+        "level": 6,
+        "text": "Agencies"
+      },
+      {
+        "level": 6,
+        "text": "Consultants"
+      },
+      {
+        "level": 6,
+        "text": "Contractors"
+      },
+      {
+        "level": 6,
+        "text": "eCommerce"
+      },
+      {
+        "level": 6,
+        "text": "Cross border"
+      },
+      {
+        "level": 1,
+        "text": "Accounting platforms are a slow, expensive way to invoice clients"
+      },
+      {
+        "level": 1,
+        "text": "Same day payments. No subscription."
+      },
+      {
+        "level": 1,
+        "text": "We designed a faster invoice experience with lower fees"
+      },
+      {
+        "level": 5,
+        "text": "Create a beautiful invoice without hiring a professional designer"
+      },
+      {
+        "level": 5,
+        "text": "Send one payment link that offers every method and lowers your fees"
+      },
+      {
+        "level": 5,
+        "text": "Get same day payouts, sent directly to your bank account or wallet."
+      },
+      {
+        "level": 5,
+        "text": "Chase your payments with automatic nudges, not awkward emails"
+      },
+      {
+        "level": 4,
+        "text": "Automatically sync and reconcile each transaction with QuickBooks and Xero"
+      },
+      {
+        "level": 6,
+        "text": "PCI standards"
+      },
+      {
+        "level": 6,
+        "text": "SSL encryption & tokenization"
+      },
+      {
+        "level": 1,
+        "text": "Send an invoice that gets you paid faster"
+      }
+    ],
+    "landmarks": [],
+    "inlineSvgCount": 40
+  },
+  "motion": {
+    "lenisDetected": false,
+    "lenisOptions": null,
+    "pinSpacerCount": 0,
+    "gsapPlugins": [],
+    "gsapEasings": [],
+    "gsapDurations": [
+      1
+    ],
+    "scrollTriggerConfigs": [],
+    "gsapCallsCount": 0,
+    "keyframes": [
+      {
+        "name": "__framer-editorbar-spinner-spin",
+        "body": "@keyframes __framer-editorbar-spinner-spin { \n  100% { transform: rotate(360deg); }\n}"
+      }
+    ],
+    "scrollMotionHighlights": [
+      {
+        "scrollPct": 25,
+        "changedCount": 13,
+        "samples": [
+          {
+            "selector": "div.framer-8wqwz1",
+            "transformBefore": "matrix(0.75, 0, 0, 0.75, 0, 50)",
+            "transformAfter": "none",
+            "opacityBefore": "0",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.framer-wp641",
+            "transformBefore": "matrix(0.75, 0, 0, 0.75, 0, 50)",
+            "transformAfter": "none",
+            "opacityBefore": "0",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.framer-1ybe8w8",
+            "transformBefore": "matrix(0.75, 0, 0, 0.75, 0, 50)",
+            "transformAfter": "matrix(1.00058, 0, 0, 1.00058, 0, -0.115233)",
+            "opacityBefore": "0",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.framer-18hsmhj",
+            "transformBefore": "matrix(0.75, 0, 0, 0.75, 0, 50)",
+            "transformAfter": "none",
+            "opacityBefore": "0",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 38,
+        "changedCount": 7,
+        "samples": [
+          {
+            "selector": "div.framer-1ybe8w8",
+            "transformBefore": "matrix(1.00058, 0, 0, 1.00058, 0, -0.115233)",
+            "transformAfter": "none",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.framer-ghcapf",
+            "transformBefore": "matrix(1.00055, 0, 0, 1.00055, 0, -0.110847)",
+            "transformAfter": "none",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.framer-1fbfx3d",
+            "transformBefore": "matrix(1.0024, 0, 0, 1.0024, 0, -0.479916)",
+            "transformAfter": "none",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.framer-gn2r9m",
+            "transformBefore": "matrix(1.00356, 0, 0, 1.00356, 0, -0.712527)",
+            "transformAfter": "none",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      }
+    ],
+    "rafSampleCount": 1,
+    "interactions": [
+      {
+        "selector": "a.framer-r1UWv.framer-w2wy95",
+        "tag": "a",
+        "text": "Acctual is joining Altitude",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.framer-Cq8mm.framer-1hugv89",
+        "tag": "a",
+        "text": "",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.framer-GZ0tw.framer-ymsmdp",
+        "tag": "a",
+        "text": "Freelancer",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.framer-GZ0tw.framer-ymsmdp",
+        "tag": "a",
+        "text": "Agency",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.framer-GZ0tw.framer-ymsmdp",
+        "tag": "a",
+        "text": "Pricing",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.framer-GZ0tw.framer-ymsmdp",
+        "tag": "a",
+        "text": "Blog",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.framer-Ygbcr.framer-z7gpue",
+        "tag": "a",
+        "text": "Log in",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.framer-Ygbcr.framer-z7gpue",
+        "tag": "a",
+        "text": "Sign up for free",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {
+          "backgroundColor": {
+            "before": "rgb(13, 17, 27)",
+            "after": "rgba(0, 0, 0, 0.88)"
+          }
+        }
+      },
+      {
+        "selector": "a.framer-Ygbcr.framer-z7gpue",
+        "tag": "a",
+        "text": "Send my first invoice",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {
+          "backgroundColor": {
+            "before": "rgb(13, 17, 27)",
+            "after": "rgba(0, 0, 0, 0.88)"
+          }
+        }
+      }
+    ]
+  },
+  "webgl": {
+    "enginesDetected": [
+      "Raw WebGL / Custom Renderer"
+    ],
+    "contextsCount": 1,
+    "totalDrawCalls": 0,
+    "customShaderCount": 0,
+    "activeShaderCount": 0,
+    "postProcessingPasses": [],
+    "threeMaterials": [],
+    "shaderUniformNames": [],
+    "sampleUniforms": [],
+    "sceneSummary": [],
+    "gpuStats": {
+      "totalFboPasses": 0,
+      "totalInstancedDraws": 0,
+      "maxInstanceCount": 0,
+      "totalUploadedBufferKb": 0,
+      "gpuTexturesCount": 0
+    }
+  }
+}

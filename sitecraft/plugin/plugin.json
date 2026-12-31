@@ -1,0 +1,9 @@
+{
+  "name": "sitecraft",
+  "version": "4.2.0",
+  "description": "Local zero-credit 68-tool Playwright + CDP + WebGL2/Three.js/glTF/GSAP/Lenis website reverse-engineering, local Design-Engineering (OKLCH, CSS Color 4 spacing/WCAG 2.2 geometry, comprehension, first-visit walks, 12 AA kits, batch SVG/icon review, icons, assets), Persistent Structural Reference Vault (sitecraft-vault), and secondary Figma pre-build iteration MCP server, CLI, and workflow skills.",
+  "author": {
+    "name": "Phatom Labs",
+    "url": "https://labs.phatom.dev/"
+  }
+}

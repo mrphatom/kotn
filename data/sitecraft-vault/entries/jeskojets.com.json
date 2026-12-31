@@ -1,0 +1,973 @@
+{
+  "slug": "jeskojets.com",
+  "url": "https://jeskojets.com/",
+  "hostname": "jeskojets.com",
+  "title": "Jesko Jets",
+  "description": "Our aircraft are among the first to deliver clients to the most iconic international events. Among DS Jets’ clients are some of the world’s leading companies in the nuclear industry, as well as in the oil and banking sectors.",
+  "capturedAt": "2026-12-26T16:21:13.719Z",
+  "updatedAt": "2026-12-26T16:36:08.009Z",
+  "captureDirs": [
+    "/tmp/sitecraft-jeskojets.com-1798302064337",
+    "/tmp/sitecraft-jeskojets.com-1798302924825"
+  ],
+  "thumbnails": {
+    "desktop": "/home/boxd/.sitecraft/vault/thumbs/jeskojets.com-desktop.png",
+    "mobile": "/home/boxd/.sitecraft/vault/thumbs/jeskojets.com-mobile.png"
+  },
+  "category": "hospitality",
+  "subcategories": [
+    "studio",
+    "real-estate"
+  ],
+  "rating": 5,
+  "favorite": true,
+  "mode": "light",
+  "tags": [
+    "css-motion-transforms",
+    "custom-shaders",
+    "gradients",
+    "gsap",
+    "lenis",
+    "lenis-smooth-scroll",
+    "light",
+    "micro-interactions",
+    "post-processing",
+    "scroll-choreography",
+    "scrolltrigger",
+    "structured-product-hero",
+    "three-js",
+    "webgl",
+    "webgl-kinetic-display",
+    "webgl-three-js"
+  ],
+  "vibe": "",
+  "strengths": [
+    "Three.js 3D scene (2 custom shaders)",
+    "GSAP choreography (CustomEase, ScrollSmoother, ScrollTrigger, SplitText)",
+    "Lenis smooth-scroll inertia",
+    "8 layered CSS gradient(s)",
+    "8 measured hover/transition states",
+    "Post-processing: EffectComposer, RenderPass / ShaderPass"
+  ],
+  "notes": [
+    "Luxury private jet charter benchmark: Three.js scene + 2 custom GLSL shaders + GSAP ScrollTrigger + Lenis"
+  ],
+  "stack": {
+    "libraries": [
+      "GSAP",
+      "ScrollTrigger",
+      "Lenis",
+      "WebGL / Three.js",
+      "CSS / Motion Transforms",
+      "Three.js"
+    ],
+    "frameworkPayloads": [],
+    "scrollHeight": 10896,
+    "wordCount": 700,
+    "canvasCount": 1,
+    "svgCount": 32,
+    "videoCount": 0
+  },
+  "design": {
+    "pageBackground": "#FFF8ED",
+    "pageText": "#312726",
+    "cssVariables": {
+      "--_colors---base-100--100": "#fff8ed",
+      "--_fonts---font-body": "\"GT America Extended\",Arial,sans-serif",
+      "--_colors---base-1000--100": "#312726",
+      "--_fonts---font-display": "\"GT America Expanded\",Arial,sans-serif",
+      "--_fonts---h1--size": "7.222em",
+      "--_fonts---h1--line-height": "84.615%",
+      "--_fonts---h1--letter-spacing": "-.08em",
+      "--_fonts---h2--size": "5em",
+      "--_fonts---h2--line-height": "88.889%",
+      "--_fonts---h2--letter-spacing": "-.08em",
+      "--_fonts---h3--size": "3.333em",
+      "--_fonts---h3--line-height": "100%",
+      "--_fonts---h3--letter-spacing": "-.08em",
+      "--_fonts---h4--size": "2.222em",
+      "--_fonts---h4--line-height": "112.5%",
+      "--_fonts---h4--letter-spacing": "-.072em",
+      "--_fonts---h5--size": "1.667em",
+      "--_fonts---h5--line-height": "100%",
+      "--_fonts---h5--letter-spacing": "-.064em",
+      "--_fonts---h6--size": "1.111em",
+      "--_fonts---h6--line-height": "100%",
+      "--_fonts---h6--letter-spacing": "-.032em",
+      "--_fonts---p7--size": ".833em",
+      "--_fonts---p7--line-height": "133.333%",
+      "--_fonts---p7--letter-spacing": "-.032em",
+      "--_margins---m-0": "var(--0px)",
+      "--_margins---m-96": "var(--96px)",
+      "--_margins---m-36": "var(--36px)",
+      "--_margins---m-12": "var(--12px)",
+      "--_margins---m-4": "var(--4px)",
+      "--_margins---m-6": "var(--6px)",
+      "--_margins---m-24": "var(--24px)",
+      "--_margins---m-60": "var(--60px)",
+      "--_margins---m-156": "var(--156px)",
+      "--_colors---base-0--100": "white",
+      "--_colors---base-1000--30": "#3127264d",
+      "--_colors---additional--success": "#1ba64b",
+      "--_colors---additional--alert": "#ffa800",
+      "--_colors---additional--error": "#e23d3d",
+      "--_fonts---l1--size": ".694em",
+      "--_fonts---l1--line-height": "120%",
+      "--_fonts---l1--letter-spacing": "-.032em",
+      "--_fonts---p2--size": "4.444em",
+      "--_fonts---p2--line-height": "100%",
+      "--_fonts---p2--letter-spacing": "-.08em",
+      "--_fonts---t6--size": "1.111em",
+      "--_fonts---t6--line-height": "100%",
+      "--_fonts---t6--letter-spacing": "-.032em",
+      "--_fonts---t7--size": ".833em",
+      "--_fonts---t7--line-height": "133.333%",
+      "--_fonts---t7--letter-spacing": "-.032em",
+      "--_colors---base-1000--10": "#3127261a",
+      "--_colors---base-500--100": "#7a716e",
+      "--_special-units---100vh": "100vh",
+      "--_negative-units---36px": "calc(var(--36px)*-1)",
+      "--_special-units---1-cell": "var(--48px)",
+      "--12px": ".833em",
+      "--32px": "2.222em",
+      "--_margins---m-216": "var(--216px)",
+      "--_negative-units---96px": "calc(var(--96px)*-1)",
+      "--_special-units---480px": "33.333em",
+      "--_negative-units---28px": "calc(var(--28px)*-1)",
+      "--108px": "7.5em",
+      "--28px": "1.944em",
+      "--20px": "1.388em",
+      "--4px": ".277em",
+      "--_special-units---768px": "53.333em",
+      "--_negative-units---12px": "calc(var(--12px)*-1)",
+      "--_colors---base-0--25": "#ffffff40",
+      "--_colors---base-0--0": "#0000",
+      "--_colors---base-0--15": "#ffffff26",
+      "--_special-units---360px": "25em",
+      "--_negative-units---256px": "calc(var(--256px)*-1)",
+      "--_negative-units---0px": "0em",
+      "--8px": ".555em",
+      "--24px": "1.666em",
+      "--_special-units---36px-vw": "2.5vw",
+      "--_special-units---20px-vw": "1.388vw",
+      "--_special-units---12px-vw": ".833vw",
+      "--_special-units---60px-vw": "4.167vw"
+    },
+    "colors": [
+      {
+        "hex": "#312726",
+        "oklch": "oklch(0.2838 0.0152 24.8)",
+        "roles": [
+          "text",
+          "background"
+        ],
+        "count": 990
+      },
+      {
+        "hex": "#FFFFFF",
+        "oklch": "oklch(1 0 0)",
+        "roles": [
+          "text",
+          "background",
+          "border"
+        ],
+        "count": 480
+      },
+      {
+        "hex": "#FFF8ED",
+        "oklch": "oklch(0.9816 0.0163 79.4)",
+        "roles": [
+          "background"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#7A716E",
+        "oklch": "oklch(0.5559 0.0122 39.4)",
+        "roles": [
+          "text"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#DBDBDB",
+        "oklch": "oklch(0.8914 0 0)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#000000",
+        "oklch": "oklch(0 0 0)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      }
+    ],
+    "gradients": [
+      {
+        "value": "radial-gradient(circle, rgba(0, 0, 0, 0) 25%, rgba(0, 0, 0, 0.4))",
+        "count": 1
+      },
+      {
+        "value": "radial-gradient(50% 50%, rgba(255, 255, 255, 0) 0%, rgba(0, 0, 0, 0.2) 80%, rgba(0, 0, 0, 0.35) 100%)",
+        "count": 1
+      },
+      {
+        "value": "linear-gradient(rgba(1, 90, 169, 0) 0%, rgba(1, 90, 169, 0.01) 11.79%, rgba(1, 90, 169, 0.03) 21.38%, rgba(1, 90, 169, 0.07) 29.12%, rgba(1, 90, 169, 0.12) 35.34%, rgba(1, 90, 169, 0.18) 40.37%, rgba(1, 90, 169, 0.25) 44",
+        "count": 1
+      },
+      {
+        "value": "linear-gradient(rgb(1, 90, 169) 0%, rgb(143, 194, 215) 50%, rgb(255, 248, 237) 100%)",
+        "count": 1
+      },
+      {
+        "value": "linear-gradient(rgb(122, 113, 110) 0%, rgb(255, 248, 237) 100%)",
+        "count": 1
+      },
+      {
+        "value": "linear-gradient(270deg, rgba(255, 255, 255, 0.25), rgba(0, 0, 0, 0) 100%, rgba(255, 255, 255, 0))",
+        "count": 1
+      },
+      {
+        "value": "linear-gradient(90deg, rgba(255, 255, 255, 0.25), rgba(0, 0, 0, 0) 100%, rgba(255, 255, 255, 0))",
+        "count": 1
+      },
+      {
+        "value": "linear-gradient(rgb(49, 39, 38) 0%, rgb(45, 36, 35) 11.79%, rgb(41, 33, 32) 21.38%, rgb(37, 30, 29) 29.12%, rgb(33, 26, 26) 35.34%, rgb(29, 23, 22) 40.37%, rgb(24, 19, 19) 44.56%, rgb(20, 16, 16) 48.24%, rgb(16, 13, 12) ",
+        "count": 1
+      }
+    ],
+    "radii": [
+      {
+        "value": "7.992px",
+        "count": 7
+      },
+      {
+        "value": "5.9904px",
+        "count": 6
+      },
+      {
+        "value": "50%",
+        "count": 2
+      }
+    ],
+    "shadows": [],
+    "spacingScale": [
+      {
+        "value": "11.9952px",
+        "count": 57
+      },
+      {
+        "value": "5.9904px",
+        "count": 31
+      },
+      {
+        "value": "95.9904px",
+        "count": 8
+      },
+      {
+        "value": "7.992px",
+        "count": 8
+      },
+      {
+        "value": "3.9888px",
+        "count": 7
+      },
+      {
+        "value": "19.9872px",
+        "count": 5
+      },
+      {
+        "value": "23.9904px 11.9952px",
+        "count": 4
+      },
+      {
+        "value": "16px",
+        "count": 4
+      },
+      {
+        "value": "60.0048px 11.9952px",
+        "count": 1
+      },
+      {
+        "value": "36px",
+        "count": 1
+      }
+    ],
+    "breakpointsDetected": [
+      479,
+      767,
+      768,
+      991
+    ],
+    "easingsAndDurations": {
+      "easings": [
+        {
+          "value": "cubic-bezier(0.77, 0, 0.175, 1)",
+          "count": 32
+        },
+        {
+          "value": "cubic-bezier(0.23, 1, 0.32, 1)",
+          "count": 4
+        }
+      ],
+      "durations": [
+        {
+          "value": "0.2s",
+          "count": 31
+        },
+        {
+          "value": "1s",
+          "count": 5
+        }
+      ]
+    }
+  },
+  "typography": {
+    "displayFont": "GT America Expanded",
+    "bodyFont": "GT America Extended",
+    "monoFont": null,
+    "loadedFontsCount": 4,
+    "licensedHostWarnings": [],
+    "scale": [
+      {
+        "tag": "h1",
+        "fontFamily": "\"GT America Expanded\", Arial, sans-serif",
+        "fontSize": "72px",
+        "fontWeight": "500",
+        "lineHeight": "64.0001px",
+        "letterSpacing": "-5.76px",
+        "sample": "We are movement"
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "\"GT America Expanded\", Arial, sans-serif",
+        "fontSize": "72px",
+        "fontWeight": "500",
+        "lineHeight": "64.0001px",
+        "letterSpacing": "-5.76px",
+        "sample": "We are distinction"
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "\"GT America Extended\", Arial, sans-serif",
+        "fontSize": "24.0048px",
+        "fontWeight": "500",
+        "lineHeight": "24.0048px",
+        "letterSpacing": "-1.53631px",
+        "sample": "Your freedom to enjoy life"
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "\"GT America Extended\", Arial, sans-serif",
+        "fontSize": "63.9936px",
+        "fontWeight": "500",
+        "lineHeight": "63.9936px",
+        "letterSpacing": "-5.11949px",
+        "sample": "Jesko Jets® is a private aviation operator with over 5,000 m"
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "\"GT America Extended\", Arial, sans-serif",
+        "fontSize": "9.9936px",
+        "fontWeight": "700",
+        "lineHeight": "11.9923px",
+        "letterSpacing": "-0.319795px",
+        "sample": "A Better Way to Fly"
+      },
+      {
+        "tag": "h3",
+        "fontFamily": "\"GT America Extended\", Arial, sans-serif",
+        "fontSize": "24.0048px",
+        "fontWeight": "500",
+        "lineHeight": "24.0048px",
+        "letterSpacing": "-1.53631px",
+        "sample": "Direct Access to Private Travel"
+      },
+      {
+        "tag": "h3",
+        "fontFamily": "\"GT America Extended\", Arial, sans-serif",
+        "fontSize": "9.9936px",
+        "fontWeight": "700",
+        "lineHeight": "11.9923px",
+        "letterSpacing": "-0.319795px",
+        "sample": "Direct Access to Private Travel"
+      },
+      {
+        "tag": "h4",
+        "fontFamily": "\"GT America Extended\", Arial, sans-serif",
+        "fontSize": "9.9936px",
+        "fontWeight": "700",
+        "lineHeight": "11.9923px",
+        "letterSpacing": "-0.319795px",
+        "sample": "Successfully arranged"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"GT America Extended\", Arial, sans-serif",
+        "fontSize": "11.9952px",
+        "fontWeight": "500",
+        "lineHeight": "15.9936px",
+        "letterSpacing": "-0.383846px",
+        "sample": "Every flight is designed around your comfort, time, and ambi"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "\"GT America Extended\", Arial, sans-serif",
+        "fontSize": "14.4px",
+        "fontWeight": "500",
+        "lineHeight": "14.4px",
+        "letterSpacing": "normal",
+        "sample": "AboutAbout"
+      }
+    ]
+  },
+  "layout": {
+    "heroPattern": "webgl-kinetic-display",
+    "sectionCount": 0,
+    "sections": [],
+    "headings": [
+      {
+        "level": 1,
+        "text": "We are movement"
+      },
+      {
+        "level": 2,
+        "text": "We are distinction"
+      },
+      {
+        "level": 2,
+        "text": "Your freedom to enjoy life"
+      },
+      {
+        "level": 2,
+        "text": "Jesko Jets® is a private aviation operator with over 5,000 missions completed across 150+ countries. From international executives to global"
+      },
+      {
+        "level": 3,
+        "text": "Direct Access to Private Travel"
+      },
+      {
+        "level": 3,
+        "text": "Your Freedom to Enjoy Life"
+      },
+      {
+        "level": 3,
+        "text": "Precision and Excellence"
+      },
+      {
+        "level": 3,
+        "text": "Global Reach, Personal Touch"
+      },
+      {
+        "level": 2,
+        "text": "Fly the Legacy"
+      },
+      {
+        "level": 3,
+        "text": "Luxury that moves with you"
+      },
+      {
+        "level": 2,
+        "text": "Ultra-long-range Aircraft"
+      },
+      {
+        "level": 3,
+        "text": "Direct Access to Private Travel"
+      },
+      {
+        "level": 2,
+        "text": "Ultra-long-range Aircraft"
+      },
+      {
+        "level": 3,
+        "text": "Direct Access to Private Travel"
+      },
+      {
+        "level": 2,
+        "text": "A Better Way to Fly"
+      },
+      {
+        "level": 3,
+        "text": "Pets"
+      },
+      {
+        "level": 3,
+        "text": "24/7 availability"
+      },
+      {
+        "level": 3,
+        "text": "Onboard services"
+      },
+      {
+        "level": 3,
+        "text": "Efficient"
+      },
+      {
+        "level": 2,
+        "text": "Fly anywhere"
+      }
+    ],
+    "landmarks": [],
+    "inlineSvgCount": 32
+  },
+  "motion": {
+    "lenisDetected": true,
+    "lenisOptions": null,
+    "pinSpacerCount": 0,
+    "gsapPlugins": [
+      "CustomEase",
+      "ScrollSmoother",
+      "ScrollTrigger",
+      "SplitText"
+    ],
+    "gsapEasings": [
+      "elastic.out(1, 0.3)",
+      "expo",
+      "none",
+      "power4",
+      "power4.out"
+    ],
+    "gsapDurations": [
+      1,
+      1.2,
+      1.6,
+      2,
+      2.4
+    ],
+    "scrollTriggerConfigs": [
+      "scrollTrigger:{trigger:t,start:\"top bottom\",end:\"bottom top\",scrub:.5}",
+      "scrollTrigger:{trigger:\".hero_scroll-area\",start:\"top top\",end:\"bottom bottom\",scrub:!0}",
+      "scrollTrigger:{trigger:\".globe-bot-w\",start:\"top bottom\",end:\"bottom bottom\",scrub:!0}",
+      "scrollTrigger:{trigger:\".about-w\",start:\"top bottom\",end:\"bottom top\",scrub:!0}",
+      "scrollTrigger:{trigger:\".jet_scroll-area\",start:\"top top\",end:\"center center\",scrub:!0}",
+      "scrollTrigger:{trigger:\".jet_scroll-area\",start:\"50% center\",end:\"85% bottom\",scrub:1.2}",
+      "scrollTrigger:{trigger:\".jet_scroll-area\",start:\"25% center\",end:\"85% bottom\",scrub:1.2}",
+      "scrollTrigger:{trigger:\".jet_scroll-area\",start:\"85% bottom\",end:\"bottom bottom\",scrub:!0}",
+      "scrollTrigger:{trigger:\".city-mask-trigger\",start:\"top bottom\",end:\"top top\",scrub:!0}",
+      "scrollTrigger:{trigger:\".city-mask-trigger\",start:\"top top\",end:\"bottom top\",scrub:!0}",
+      "scrollTrigger:{trigger:\".globe_scroll-area\",start:\"top top\",end:\"bottom bottom\",scrub:!0}",
+      "scrollTrigger:{trigger:e,start:\"top bottom\",end:\"top bottom\",toggleActions:\"play none none none\"}"
+    ],
+    "gsapCallsCount": 84,
+    "keyframes": [
+      {
+        "name": "spin",
+        "body": "@keyframes spin { \n  0% { transform: rotate(0deg); }\n  100% { transform: rotate(360deg); }\n}"
+      },
+      {
+        "name": "marquee",
+        "body": "@keyframes marquee { \n  0% { transform: translateX(-50%); }\n  100% { transform: translateX(0%); }\n}"
+      }
+    ],
+    "scrollMotionHighlights": [
+      {
+        "scrollPct": 17,
+        "changedCount": 8,
+        "samples": [
+          {
+            "selector": "a.link-logo.w-inline-block",
+            "transformBefore": "matrix3d(1.0426, 0, 0, 0, 0, 1.0426, 0, 0, 0, 0, 1, 0, 0, 67.5198, 10, 1)",
+            "transformAfter": "matrix3d(1.0416, 0, 0, 0, 0, 1.0416, 0, 0, 0, 0, 1, 0, 0, 65.9673, 10, 1)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.hero-s",
+            "transformBefore": "matrix(4.7022, 0, 0, 4.7022, 0, 0)",
+            "transformAfter": "matrix(4.7333, 0, 0, 4.7333, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div#w-node-_56a9c997-003c-f73c-85f6-4b080b85aa36-9b251e8a.hero-s_title-l",
+            "transformBefore": "matrix(1, 0, 0, 1, -380.799, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, -384, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div#w-node-b5bc0e69-6d9b-6b76-42c5-655f89025957-9b251e8a.hero-s_title-r",
+            "transformBefore": "matrix(1, 0, 0, 1, 380.799, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, 384, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 33,
+        "changedCount": 163,
+        "samples": [
+          {
+            "selector": "a.link-logo.w-inline-block",
+            "transformBefore": "matrix3d(1.0416, 0, 0, 0, 0, 1.0416, 0, 0, 0, 0, 1, 0, 0, 65.9673, 10, 1)",
+            "transformAfter": "matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 10, 1)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.hero-s",
+            "transformBefore": "matrix(4.7333, 0, 0, 4.7333, 0, 0)",
+            "transformAfter": "matrix(8, 0, 0, 8, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div#w-node-_56a9c997-003c-f73c-85f6-4b080b85aa36-9b251e8a.hero-s_title-l",
+            "transformBefore": "matrix(1, 0, 0, 1, -384, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, -720, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div#w-node-b5bc0e69-6d9b-6b76-42c5-655f89025957-9b251e8a.hero-s_title-r",
+            "transformBefore": "matrix(1, 0, 0, 1, 384, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, 720, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 50,
+        "changedCount": 1,
+        "samples": [
+          {
+            "selector": "div#learn-more.about-s",
+            "transformBefore": "matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, -1460.85, 10, 1)",
+            "transformAfter": "matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, -1800, 10, 1)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      }
+    ],
+    "rafSampleCount": 16,
+    "interactions": [
+      {
+        "selector": "a.nav-item.w-inline-block",
+        "tag": "a",
+        "text": "AboutAbout",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.nav-item.w-inline-block",
+        "tag": "a",
+        "text": "Our FleetOur Fleet",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.nav-item.w-inline-block",
+        "tag": "a",
+        "text": "AdvantagesAdvantages",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.nav-item.w-inline-block",
+        "tag": "a",
+        "text": "GlobalGlobal",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.nav-item.w-inline-block",
+        "tag": "a",
+        "text": "+971 54 432 5050+971 54 432 5050",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.nav-item.w-inline-block",
+        "tag": "a",
+        "text": "info@jeskojets.cominfo@jeskojets.com",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.link.w-inline-block",
+        "tag": "a",
+        "text": "Scroll downScroll down",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.btn-cta.w-inline-block",
+        "tag": "a",
+        "text": "Book the FlightBook the Flight",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      }
+    ]
+  },
+  "webgl": {
+    "enginesDetected": [
+      "Three.js"
+    ],
+    "contextsCount": 1,
+    "totalDrawCalls": 18259,
+    "customShaderCount": 2,
+    "activeShaderCount": 6,
+    "postProcessingPasses": [
+      "EffectComposer",
+      "RenderPass / ShaderPass"
+    ],
+    "threeMaterials": [
+      "MeshMatcapMaterial",
+      "MeshPhysicalMaterial",
+      "MeshStandardMaterial",
+      "PointsMaterial",
+      "RawShaderMaterial",
+      "ShaderMaterial",
+      "onBeforeCompile"
+    ],
+    "shaderUniformNames": [],
+    "sampleUniforms": [
+      {
+        "name": "projectionMatrix",
+        "setter": "uniformMatrix4fv",
+        "sampleValue": [
+          false,
+          {
+            "0": 0.5336464643478394,
+            "1": -5.1784659558314585e-17,
+            "2": 0.8457076549530029,
+            "3": 0,
+            "4": -6.162975822039155e-33,
+            "5": 1,
+            "6": 6.123234262925839e-17,
+            "7": 0,
+            "8": -0.8457076549530029,
+            "9": -3.267642014014767e-17,
+            "10": 0.5336464643478394,
+            "11": 0,
+            "12": 0,
+            "13": 0,
+            "14": -350,
+            "15": 1
+          }
+        ]
+      },
+      {
+        "name": "isOrthographic",
+        "setter": "uniform1i",
+        "sampleValue": false
+      },
+      {
+        "name": "directionalLights[0].direction",
+        "setter": "uniform3f",
+        "sampleValue": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "name": "directionalLights[0].color",
+        "setter": "uniform3f",
+        "sampleValue": [
+          1.885,
+          1.885,
+          1.885
+        ]
+      },
+      {
+        "name": "diffuse",
+        "setter": "uniform3f",
+        "sampleValue": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "emissive",
+        "setter": "uniform3f",
+        "sampleValue": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "specular",
+        "setter": "uniform3f",
+        "sampleValue": [
+          0.006,
+          0.006,
+          0.006
+        ]
+      },
+      {
+        "name": "shininess",
+        "setter": "uniform1f",
+        "sampleValue": 0
+      },
+      {
+        "name": "opacity",
+        "setter": "uniform1f",
+        "sampleValue": 1
+      },
+      {
+        "name": "ambientLightColor",
+        "setter": "uniform3fv",
+        "sampleValue": [
+          1.897,
+          1.897,
+          1.897
+        ]
+      },
+      {
+        "name": "map",
+        "setter": "uniform1i",
+        "sampleValue": 0
+      },
+      {
+        "name": "modelViewMatrix",
+        "setter": "uniformMatrix4fv",
+        "sampleValue": [
+          false,
+          {
+            "0": 0.5336464643478394,
+            "1": -5.1784659558314585e-17,
+            "2": 0.8457076549530029,
+            "3": 0,
+            "4": -6.162975822039155e-33,
+            "5": 1,
+            "6": 6.123234262925839e-17,
+            "7": 0,
+            "8": -0.8457076549530029,
+            "9": -3.267642014014767e-17,
+            "10": 0.5336464643478394,
+            "11": 0,
+            "12": 0,
+            "13": 0,
+            "14": -350,
+            "15": 1
+          }
+        ]
+      },
+      {
+        "name": "projectionMatrix",
+        "setter": "uniformMatrix4fv",
+        "sampleValue": [
+          false,
+          {
+            "0": 0.5336464643478394,
+            "1": -5.1784659558314585e-17,
+            "2": 0.8457076549530029,
+            "3": 0,
+            "4": -6.162975822039155e-33,
+            "5": 1,
+            "6": 6.123234262925839e-17,
+            "7": 0,
+            "8": -0.8457076549530029,
+            "9": -3.267642014014767e-17,
+            "10": 0.5336464643478394,
+            "11": 0,
+            "12": 0,
+            "13": 0,
+            "14": -350,
+            "15": 1
+          }
+        ]
+      },
+      {
+        "name": "isOrthographic",
+        "setter": "uniform1i",
+        "sampleValue": false
+      },
+      {
+        "name": "directionalLights[0].direction",
+        "setter": "uniform3f",
+        "sampleValue": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "name": "directionalLights[0].color",
+        "setter": "uniform3f",
+        "sampleValue": [
+          1.885,
+          1.885,
+          1.885
+        ]
+      },
+      {
+        "name": "diffuse",
+        "setter": "uniform3f",
+        "sampleValue": [
+          0.195,
+          0.165,
+          0.156
+        ]
+      },
+      {
+        "name": "emissive",
+        "setter": "uniform3f",
+        "sampleValue": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "opacity",
+        "setter": "uniform1f",
+        "sampleValue": 1
+      },
+      {
+        "name": "ambientLightColor",
+        "setter": "uniform3fv",
+        "sampleValue": [
+          1.897,
+          1.897,
+          1.897
+        ]
+      }
+    ],
+    "sceneSummary": [
+      {
+        "canvasSize": "unknown",
+        "totalMeshes": 34,
+        "totalTriangles": 57160,
+        "lightsCount": 2,
+        "camera": {
+          "type": "PerspectiveCamera",
+          "fov": 50,
+          "near": 0.05,
+          "far": 125000,
+          "position": [
+            296,
+            0,
+            186.78
+          ]
+        }
+      }
+    ],
+    "gpuStats": {
+      "totalFboPasses": 0,
+      "totalInstancedDraws": 0,
+      "maxInstanceCount": 0,
+      "totalUploadedBufferKb": 455.1,
+      "gpuTexturesCount": 0
+    },
+    "gltfPath": "/tmp/sitecraft-jeskojets.com-1798302924825/models/scene/scene.gltf"
+  }
+}

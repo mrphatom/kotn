@@ -1,0 +1,556 @@
+{
+  "slug": "unanim.studio--en",
+  "url": "https://unanim.studio/en",
+  "hostname": "unanim.studio",
+  "title": "Purpose-Driven Digital: web, apps, branding, Brussels | unanim.studio",
+  "description": "Dedicated to Purpose-Driven Digital. We build websites, platforms, mobile apps and brands in Braine-l’Alleud, Belgium: Silversquare, Crédal, Befimmo.",
+  "capturedAt": "2026-12-07T18:46:46.347Z",
+  "updatedAt": "2026-12-07T18:52:36.339Z",
+  "captureDirs": [
+    "/tmp/sitecraft-unanim.studio-1796669176961"
+  ],
+  "thumbnails": {
+    "desktop": "/home/boxd/.sitecraft/vault/thumbs/unanim.studio--en-desktop.png"
+  },
+  "category": "studio",
+  "subcategories": [],
+  "rating": 5,
+  "favorite": true,
+  "mode": "light",
+  "tags": [
+    "agency",
+    "css-motion-transforms",
+    "editorial-minimal",
+    "gsap",
+    "light",
+    "micro-interactions",
+    "monochrome",
+    "nuxt",
+    "raw-webgl-custom-renderer",
+    "saans",
+    "scrolltrigger",
+    "studio",
+    "video-showcase",
+    "webgl",
+    "webgl-interactive-hero",
+    "webgl-three-js"
+  ],
+  "vibe": "High-contrast Brussels digital studio in Nuxt + GSAP pairing stark black/white monochrome, Saans typography (up to 710px monumental wordmark), 6 showcase videos, and crisp 120ms tactile interactions",
+  "strengths": [
+    "Raw WebGL / Custom Renderer 3D scene (0 custom shaders)",
+    "GSAP choreography (ScrollSmoother, ScrollTrigger)",
+    "5 measured hover/transition states"
+  ],
+  "notes": [
+    "Nuxt + GSAP ScrollSmoother/ScrollTrigger Brussels studio with stark #FFFFFF/#000000 monochrome polarity, 6 showcase videos, and monumental 710px 'US.' footer display type",
+    "Saans typography throughout (45.7px editorial statements, 13px hairline nav, tactile 0.12s pressable menu & booking CTA with live slot scarcity)",
+    "Clean CSS motion tokens (--ease-out, --duration-press/hover/reveal) and /en/works/peter-lindbergh case-study route transition"
+  ],
+  "stack": {
+    "libraries": [
+      "WebGL / Three.js",
+      "CSS / Motion Transforms",
+      "GSAP",
+      "Raw WebGL / Custom Renderer"
+    ],
+    "frameworkPayloads": [
+      "Nuxt (__NUXT__)"
+    ],
+    "scrollHeight": 6402,
+    "wordCount": 188,
+    "canvasCount": 1,
+    "svgCount": 7,
+    "videoCount": 6
+  },
+  "design": {
+    "pageBackground": "#FFFFFF",
+    "pageText": "#000000",
+    "cssVariables": {
+      "--margin": "1.625rem",
+      "--ease-out": "cubic-bezier(.23, 1, .32, 1)",
+      "--ease-in-out": "cubic-bezier(.77, 0, .175, 1)",
+      "--duration-press": ".12s",
+      "--duration-hover": ".2s",
+      "--duration-close": ".2s",
+      "--duration-open": ".3s",
+      "--duration-reveal": ".6s",
+      "--duration-footer-fade": "1s",
+      "--stroke": "1px solid #ffffff3d",
+      "--stroke-color": "#ffffff3d",
+      "--vw-rem": "1.0582vw",
+      "--gutter": "1.25rem",
+      "--font-title": "\"Saans\"",
+      "--font-text": "\"Saans\""
+    },
+    "colors": [
+      {
+        "hex": "#FFFFFF",
+        "oklch": "oklch(1 0 0)",
+        "roles": [
+          "background",
+          "text",
+          "border"
+        ],
+        "count": 125
+      },
+      {
+        "hex": "#000000",
+        "oklch": "oklch(0 0 0)",
+        "roles": [
+          "text",
+          "background"
+        ],
+        "count": 119
+      },
+      {
+        "hex": "#1E1E1E",
+        "oklch": "oklch(0.235 0 0)",
+        "roles": [
+          "background"
+        ],
+        "count": 3
+      }
+    ],
+    "gradients": [],
+    "radii": [
+      {
+        "value": "7.61904px",
+        "count": 2
+      },
+      {
+        "value": "9.5238px",
+        "count": 2
+      },
+      {
+        "value": "33.3333px",
+        "count": 2
+      },
+      {
+        "value": "9999px",
+        "count": 1
+      },
+      {
+        "value": "52.3809px",
+        "count": 1
+      }
+    ],
+    "shadows": [],
+    "spacingScale": [
+      {
+        "value": "19.0476px",
+        "count": 10
+      },
+      {
+        "value": "4.7619px",
+        "count": 7
+      },
+      {
+        "value": "11.4286px",
+        "count": 2
+      },
+      {
+        "value": "9.33332px",
+        "count": 2
+      },
+      {
+        "value": "20px",
+        "count": 1
+      },
+      {
+        "value": "1.90476px",
+        "count": 1
+      },
+      {
+        "value": "24.7619px",
+        "count": 1
+      },
+      {
+        "value": "3.80952px",
+        "count": 1
+      }
+    ],
+    "breakpointsDetected": [
+      390,
+      768,
+      1024,
+      1440
+    ],
+    "easingsAndDurations": {
+      "easings": [
+        {
+          "value": "cubic-bezier(0.23, 1, 0.32, 1)",
+          "count": 26
+        },
+        {
+          "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+          "count": 15
+        },
+        {
+          "value": "ease",
+          "count": 8
+        },
+        {
+          "value": "cubic-bezier(0.45, 0, 0.55, 1)",
+          "count": 8
+        },
+        {
+          "value": "cubic-bezier(0.4, 0, 0.2, 1)",
+          "count": 6
+        },
+        {
+          "value": "ease, cubic-bezier(0.16, 1, 0.3, 1)",
+          "count": 5
+        },
+        {
+          "value": "cubic-bezier(0.16, 1, 0.3, 1), ease",
+          "count": 3
+        },
+        {
+          "value": "cubic-bezier(0.65, 0, 0.35, 1)",
+          "count": 2
+        },
+        {
+          "value": "cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.65, 0, 0.35, 1)",
+          "count": 1
+        }
+      ],
+      "durations": [
+        {
+          "value": "0.6s",
+          "count": 15
+        },
+        {
+          "value": "0.5s",
+          "count": 14
+        },
+        {
+          "value": "0.2s",
+          "count": 10
+        },
+        {
+          "value": "1s",
+          "count": 8
+        },
+        {
+          "value": "0.3s",
+          "count": 7
+        },
+        {
+          "value": "0.12s",
+          "count": 7
+        },
+        {
+          "value": "0.3s, 0.5s",
+          "count": 5
+        },
+        {
+          "value": "0.5s, 0.2s",
+          "count": 3
+        },
+        {
+          "value": "0.4s",
+          "count": 2
+        },
+        {
+          "value": "0.52s",
+          "count": 2
+        }
+      ]
+    }
+  },
+  "typography": {
+    "displayFont": "Saans",
+    "bodyFont": "Saans",
+    "monoFont": null,
+    "loadedFontsCount": 2,
+    "licensedHostWarnings": [],
+    "scale": [
+      {
+        "tag": "h1",
+        "fontFamily": "Saans, sans-serif",
+        "fontSize": "45.7142px",
+        "fontWeight": "400",
+        "lineHeight": "46.6666px",
+        "letterSpacing": "-0.950856px",
+        "sample": "Guided by our unique vision of the digital, we aim to assist"
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "Saans, sans-serif",
+        "fontSize": "45.7142px",
+        "fontWeight": "400",
+        "lineHeight": "49.5238px",
+        "letterSpacing": "-0.950856px",
+        "sample": "Attention is easy to buy and hard to keep. We combine creati"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Saans, sans-serif",
+        "fontSize": "13px",
+        "fontWeight": "500",
+        "lineHeight": "17.1428px",
+        "letterSpacing": "-0.0897px",
+        "sample": "Dedicated toPurpose—drivenDigital"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Saans, sans-serif",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "lineHeight": "15px",
+        "letterSpacing": "-0.0897px",
+        "sample": "InstagramIg, LinkedInIn"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Saans, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "21.6px",
+        "letterSpacing": "normal",
+        "sample": "Our studio is home to passionate and free-minded entrepreneu"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Saans, sans-serif",
+        "fontSize": "710.89px",
+        "fontWeight": "400",
+        "lineHeight": "725.677px",
+        "letterSpacing": "-9.09939px",
+        "sample": "US."
+      },
+      {
+        "tag": "a",
+        "fontFamily": "Saans, sans-serif",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "lineHeight": "15px",
+        "letterSpacing": "-0.0897px",
+        "sample": "InstagramIg"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "Saans, sans-serif",
+        "fontSize": "15.2381px",
+        "fontWeight": "400",
+        "lineHeight": "22.8571px",
+        "letterSpacing": "normal",
+        "sample": "ViewPeter LindberghWebsite, Ticketing2023"
+      },
+      {
+        "tag": "button",
+        "fontFamily": "Saans, sans-serif",
+        "fontSize": "15.2381px",
+        "fontWeight": "400",
+        "lineHeight": "22.8571px",
+        "letterSpacing": "normal",
+        "sample": "Book a call1 slot left for Nov."
+      },
+      {
+        "tag": "nav",
+        "fontFamily": "Saans, sans-serif",
+        "fontSize": "15.2381px",
+        "fontWeight": "400",
+        "lineHeight": "22.8571px",
+        "letterSpacing": "normal",
+        "sample": "HomepageWorksServicesAbout"
+      }
+    ]
+  },
+  "layout": {
+    "heroPattern": "webgl-interactive-hero",
+    "sectionCount": 2,
+    "sections": [
+      {
+        "index": 0,
+        "tag": "div",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 5690
+        },
+        "display": "block",
+        "position": "static",
+        "heading": "Guided by our unique vision of the digital, we aim to assist companies in standi"
+      },
+      {
+        "index": 1,
+        "tag": "footer",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 5690,
+          "width": 1440,
+          "height": 712
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": ""
+      }
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Guided by our unique vision of the digital, we aim to assist companies in standing out and elevate their businesses."
+      },
+      {
+        "level": 2,
+        "text": "Attention is easy to buy and hard to keep. We combine creativity, technology and AI to turn attention into lasting relationships and real re"
+      }
+    ],
+    "landmarks": [
+      {
+        "tag": "main",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "footer",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "nav",
+        "role": "",
+        "ariaLabel": "Pages"
+      },
+      {
+        "tag": "nav",
+        "role": "",
+        "ariaLabel": "Contact"
+      }
+    ],
+    "inlineSvgCount": 7
+  },
+  "motion": {
+    "lenisDetected": false,
+    "lenisOptions": null,
+    "pinSpacerCount": 0,
+    "gsapPlugins": [
+      "ScrollSmoother",
+      "ScrollTrigger"
+    ],
+    "gsapEasings": [],
+    "gsapDurations": [],
+    "scrollTriggerConfigs": [],
+    "gsapCallsCount": 0,
+    "keyframes": [
+      {
+        "name": "reveal-fade",
+        "body": "@keyframes reveal-fade { \n  0% { opacity: 0; filter: blur(4px); }\n}"
+      },
+      {
+        "name": "reveal-rise",
+        "body": "@keyframes reveal-rise { \n  0% { transform: translateY(0.25em); }\n}"
+      },
+      {
+        "name": "pixel-hold",
+        "body": "@keyframes pixel-hold { \n  0%, 100% { opacity: 1; }\n}"
+      },
+      {
+        "name": "hover-underline-swap",
+        "body": "@keyframes hover-underline-swap { \n  0% { transform-origin: 100% center; transform: scaleX(1); }\n  45% { transform-origin: 100% center; transform: scaleX(0); }\n  46% { transform-origin: 0px center; transform: scaleX(0); }\n  100% { transform-origin: 0px center; transform: scaleX(1); }\n}"
+      },
+      {
+        "name": "show-background-in",
+        "body": "@keyframes show-background-in { \n  0% { opacity: 0; }\n  100% { opacity: 1; }\n}"
+      },
+      {
+        "name": "show-background-out",
+        "body": "@keyframes show-background-out { \n  0% { opacity: 1; }\n  100% { opacity: 0; }\n}"
+      },
+      {
+        "name": "shimmer",
+        "body": "@keyframes shimmer { \n  100% { transform: translate(100%); }\n}"
+      }
+    ],
+    "scrollMotionHighlights": [
+      {
+        "scrollPct": 25,
+        "changedCount": 2,
+        "samples": [
+          {
+            "selector": "button.the-header__pitchdeck.pointer-events-auto",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, -0.0201006)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 602.875)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.home-hero__shade.pointer-events-none",
+            "transformBefore": "none",
+            "transformAfter": "none",
+            "opacityBefore": "0",
+            "opacityAfter": "0.8"
+          }
+        ]
+      }
+    ],
+    "rafSampleCount": 2,
+    "interactions": [
+      {
+        "selector": "button.the-header__booking.has-arrow",
+        "tag": "button",
+        "text": "Book a call1 slot left for Nov.",
+        "transition": "transform 0.12s cubic-bezier(0.23, 1, 0.32, 1), scale 0.52s cubic-bezier(0.65, 0, 0.35, 1)",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.hover-underline.pointer-events-auto",
+        "tag": "a",
+        "text": "InstagramIg",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.hover-underline.pointer-events-auto",
+        "tag": "a",
+        "text": "LinkedInIn",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button.the-header__pitchdeck.pointer-events-auto",
+        "tag": "button",
+        "text": "PitchdeckAsk for download",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button.the-menu__bar.pressable",
+        "tag": "button",
+        "text": "MenuHomepageClose",
+        "transition": "transform 0.12s cubic-bezier(0.23, 1, 0.32, 1)",
+        "cursor": "pointer",
+        "changes": {}
+      }
+    ]
+  },
+  "webgl": {
+    "enginesDetected": [
+      "Raw WebGL / Custom Renderer"
+    ],
+    "contextsCount": 1,
+    "totalDrawCalls": 0,
+    "customShaderCount": 0,
+    "activeShaderCount": 0,
+    "postProcessingPasses": [],
+    "threeMaterials": [],
+    "shaderUniformNames": [],
+    "sampleUniforms": [],
+    "sceneSummary": [],
+    "gpuStats": {
+      "totalFboPasses": 0,
+      "totalInstancedDraws": 0,
+      "maxInstanceCount": 0,
+      "totalUploadedBufferKb": 0,
+      "gpuTexturesCount": 0
+    }
+  }
+}

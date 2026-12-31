@@ -1,0 +1,895 @@
+{
+  "slug": "app.phatom.dev",
+  "url": "https://app.phatom.dev/",
+  "hostname": "app.phatom.dev",
+  "title": "Phatom | Missed-Call SMS, Google Ads & Web Systems",
+  "description": "Phatom is a founder-led growth and communications studio connecting websites, Google Ads, business calling, SMS, customer care, and custom software.",
+  "capturedAt": "2026-12-06T19:37:33.104Z",
+  "updatedAt": "2026-12-06T22:04:40.913Z",
+  "captureDirs": [
+    "/tmp/sitecraft-app.phatom.dev-1796585844609",
+    "/tmp/sitecraft-app.phatom.dev-1796587716261"
+  ],
+  "thumbnails": {
+    "desktop": "/home/boxd/.sitecraft/vault/thumbs/app.phatom.dev-desktop.png"
+  },
+  "category": "studio",
+  "rating": 5,
+  "favorite": true,
+  "mode": "light",
+  "tags": [
+    "conversion",
+    "gsap",
+    "light",
+    "micro-interactions",
+    "oversized-editorial-type",
+    "service-studio",
+    "warm-craft",
+    "warm-cream"
+  ],
+  "vibe": "Warm cream & deep forest founder-led product studio",
+  "strengths": [
+    "GSAP choreography (ScrollTrigger)",
+    "12 measured hover/transition states"
+  ],
+  "notes": [],
+  "stack": {
+    "libraries": [
+      "GSAP"
+    ],
+    "frameworkPayloads": [],
+    "scrollHeight": 4495,
+    "wordCount": 633,
+    "canvasCount": 0,
+    "svgCount": 24,
+    "videoCount": 0
+  },
+  "design": {
+    "pageBackground": "#F4F1E8",
+    "pageText": "#000000",
+    "cssVariables": {
+      "--cream": "#f4f1e8",
+      "--sand": "#e7e2d3",
+      "--line": "#dcd6c6",
+      "--line-dark": "#cfc8b6",
+      "--ink": "#14201a",
+      "--muted": "#3f4b44",
+      "--soft": "#56625b",
+      "--forest": "#0f1f18",
+      "--forest2": "#1a2e24",
+      "--forest3": "#1e3429",
+      "--forest-line": "#2a4034",
+      "--sage": "#a9bbb0",
+      "--sage-light": "#c4d1c8",
+      "--green": "#0e6b45",
+      "--green-d": "#0a4f33",
+      "--lime": "#c6f36b",
+      "--err": "#a12a1c"
+    },
+    "colors": [
+      {
+        "hex": "#14201A",
+        "oklch": "oklch(0.2299 0.0206 162.5)",
+        "roles": [
+          "text",
+          "background",
+          "border"
+        ],
+        "count": 145
+      },
+      {
+        "hex": "#F4F1E8",
+        "oklch": "oklch(0.958 0.0124 91.5)",
+        "roles": [
+          "background",
+          "text"
+        ],
+        "count": 63
+      },
+      {
+        "hex": "#C6F36B",
+        "oklch": "oklch(0.9053 0.1705 125)",
+        "roles": [
+          "background",
+          "text"
+        ],
+        "count": 59
+      },
+      {
+        "hex": "#FFFFFF",
+        "oklch": "oklch(1 0 0)",
+        "roles": [
+          "text",
+          "background"
+        ],
+        "count": 19
+      },
+      {
+        "hex": "#0F1F18",
+        "oklch": "oklch(0.2223 0.0259 164.6)",
+        "roles": [
+          "background",
+          "text"
+        ],
+        "count": 18
+      },
+      {
+        "hex": "#0E6B45",
+        "oklch": "oklch(0.4676 0.1021 159.3)",
+        "roles": [
+          "background",
+          "text",
+          "border"
+        ],
+        "count": 16
+      },
+      {
+        "hex": "#3F4B44",
+        "oklch": "oklch(0.3998 0.0193 159.8)",
+        "roles": [
+          "text"
+        ],
+        "count": 16
+      },
+      {
+        "hex": "#CFC8B6",
+        "oklch": "oklch(0.8335 0.0257 89.2)",
+        "roles": [
+          "border"
+        ],
+        "count": 12
+      },
+      {
+        "hex": "#A9BBB0",
+        "oklch": "oklch(0.775 0.0251 159)",
+        "roles": [
+          "text"
+        ],
+        "count": 10
+      },
+      {
+        "hex": "#0000EE",
+        "oklch": "oklch(0.429 0.2973 264.1)",
+        "roles": [
+          "text"
+        ],
+        "count": 6
+      },
+      {
+        "hex": "#1A2E24",
+        "oklch": "oklch(0.2805 0.0321 161.6)",
+        "roles": [
+          "background"
+        ],
+        "count": 4
+      },
+      {
+        "hex": "#56625B",
+        "oklch": "oklch(0.4836 0.0185 160.1)",
+        "roles": [
+          "text"
+        ],
+        "count": 3
+      },
+      {
+        "hex": "#000000",
+        "oklch": "oklch(0 0 0)",
+        "roles": [
+          "text"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#E7E2D3",
+        "oklch": "oklch(0.9126 0.0208 91.6)",
+        "roles": [
+          "background"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#1E3429",
+        "oklch": "oklch(0.3027 0.0346 161.6)",
+        "roles": [
+          "background"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#DCD6C6",
+        "oklch": "oklch(0.8765 0.0226 89.8)",
+        "roles": [
+          "border"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#C4D1C8",
+        "oklch": "oklch(0.8482 0.0187 155.8)",
+        "roles": [
+          "text"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#767676",
+        "oklch": "oklch(0.5658 0 0)",
+        "roles": [
+          "border"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#2A4034",
+        "oklch": "oklch(0.349 0.0348 160)",
+        "roles": [
+          "border"
+        ],
+        "count": 1
+      }
+    ],
+    "gradients": [],
+    "radii": [
+      {
+        "value": "999px",
+        "count": 13
+      },
+      {
+        "value": "14px",
+        "count": 12
+      },
+      {
+        "value": "22px",
+        "count": 11
+      },
+      {
+        "value": "12px",
+        "count": 7
+      },
+      {
+        "value": "10px",
+        "count": 1
+      },
+      {
+        "value": "50%",
+        "count": 1
+      },
+      {
+        "value": "28px",
+        "count": 1
+      },
+      {
+        "value": "18px",
+        "count": 1
+      },
+      {
+        "value": "14px 14px 14px 4px",
+        "count": 1
+      },
+      {
+        "value": "14px 14px 4px",
+        "count": 1
+      },
+      {
+        "value": "36px",
+        "count": 1
+      },
+      {
+        "value": "26px",
+        "count": 1
+      }
+    ],
+    "shadows": [],
+    "spacingScale": [
+      {
+        "value": "10px",
+        "count": 27
+      },
+      {
+        "value": "14px",
+        "count": 27
+      },
+      {
+        "value": "28px",
+        "count": 26
+      },
+      {
+        "value": "24px",
+        "count": 15
+      },
+      {
+        "value": "8px",
+        "count": 14
+      },
+      {
+        "value": "2px",
+        "count": 12
+      },
+      {
+        "value": "20px",
+        "count": 10
+      },
+      {
+        "value": "13px",
+        "count": 10
+      },
+      {
+        "value": "12px",
+        "count": 7
+      },
+      {
+        "value": "7px",
+        "count": 7
+      },
+      {
+        "value": "6px",
+        "count": 6
+      },
+      {
+        "value": "18px",
+        "count": 5
+      },
+      {
+        "value": "26px",
+        "count": 4
+      },
+      {
+        "value": "16px",
+        "count": 4
+      },
+      {
+        "value": "36px",
+        "count": 3
+      },
+      {
+        "value": "64px",
+        "count": 3
+      }
+    ],
+    "breakpointsDetected": [
+      760,
+      1024
+    ],
+    "easingsAndDurations": {
+      "easings": [
+        {
+          "value": "ease",
+          "count": 10
+        },
+        {
+          "value": "ease, ease, ease",
+          "count": 8
+        },
+        {
+          "value": "ease, ease",
+          "count": 3
+        }
+      ],
+      "durations": [
+        {
+          "value": "0.15s, 0.15s, 0.15s",
+          "count": 8
+        },
+        {
+          "value": "0.2s",
+          "count": 6
+        },
+        {
+          "value": "0.15s",
+          "count": 4
+        },
+        {
+          "value": "0.15s, 0.15s",
+          "count": 3
+        }
+      ]
+    }
+  },
+  "typography": {
+    "displayFont": "Bricolage Grotesque",
+    "bodyFont": "Figtree",
+    "monoFont": null,
+    "loadedFontsCount": 12,
+    "licensedHostWarnings": [],
+    "scale": [
+      {
+        "tag": "h1",
+        "fontFamily": "\"Bricolage Grotesque\", system-ui, sans-serif",
+        "fontSize": "72px",
+        "fontWeight": "800",
+        "lineHeight": "70.56px",
+        "letterSpacing": "-2.52px",
+        "sample": "Turn attention into answered conversations & booked work."
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "\"Bricolage Grotesque\", system-ui, sans-serif",
+        "fontSize": "60px",
+        "fontWeight": "800",
+        "lineHeight": "61.2px",
+        "letterSpacing": "-1.8px",
+        "sample": "Six systems. One path. Zero leaks."
+      },
+      {
+        "tag": "h3",
+        "fontFamily": "\"Bricolage Grotesque\", system-ui, sans-serif",
+        "fontSize": "24px",
+        "fontWeight": "700",
+        "lineHeight": "36px",
+        "letterSpacing": "-0.48px",
+        "sample": "Google Ads"
+      },
+      {
+        "tag": "h3",
+        "fontFamily": "\"Bricolage Grotesque\", system-ui, sans-serif",
+        "fontSize": "28px",
+        "fontWeight": "800",
+        "lineHeight": "30.8px",
+        "letterSpacing": "-0.56px",
+        "sample": "Stop losing leads between tools. Connect the path."
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Figtree, system-ui, -apple-system, sans-serif",
+        "fontSize": "21px",
+        "fontWeight": "400",
+        "lineHeight": "31.5px",
+        "letterSpacing": "normal",
+        "sample": "Built for North Carolina roofers, US local trades, and growi"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Bricolage Grotesque\", sans-serif",
+        "fontSize": "20px",
+        "fontWeight": "700",
+        "lineHeight": "30px",
+        "letterSpacing": "-0.2px",
+        "sample": "Turn missed calls into callbacks. Enquiries into booked jobs"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Figtree, system-ui, -apple-system, sans-serif",
+        "fontSize": "19px",
+        "fontWeight": "400",
+        "lineHeight": "28.5px",
+        "letterSpacing": "normal",
+        "sample": "Missed calls in voicemail, ad clicks without tracking, quote"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Figtree, system-ui, -apple-system, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "sample": "Search campaigns, account cleanup, negative keywords, and tr"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "Figtree, system-ui, -apple-system, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "700",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "sample": "Skip to content"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "\"Bricolage Grotesque\", sans-serif",
+        "fontSize": "22px",
+        "fontWeight": "800",
+        "lineHeight": "33px",
+        "letterSpacing": "-0.44px",
+        "sample": "Phatom"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "Figtree, system-ui, -apple-system, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "600",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "sample": "Systems"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "Figtree, system-ui, -apple-system, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "700",
+        "lineHeight": "25.5px",
+        "letterSpacing": "normal",
+        "sample": "Book a fit call"
+      },
+      {
+        "tag": "button",
+        "fontFamily": "Figtree, system-ui, -apple-system, sans-serif",
+        "fontSize": "13px",
+        "fontWeight": "600",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "sample": "NC Roofing"
+      },
+      {
+        "tag": "button",
+        "fontFamily": "Figtree, system-ui, -apple-system, sans-serif",
+        "fontSize": "18px",
+        "fontWeight": "700",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "sample": "Send my request"
+      },
+      {
+        "tag": "nav",
+        "fontFamily": "Figtree, system-ui, -apple-system, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "600",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "sample": "Systems Process FAQ What did you miss? Book a fit call"
+      }
+    ]
+  },
+  "layout": {
+    "heroPattern": "oversized-editorial-type",
+    "sectionCount": 6,
+    "sections": [
+      {
+        "index": 0,
+        "tag": "header",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 77
+        },
+        "display": "block",
+        "position": "sticky",
+        "heading": ""
+      },
+      {
+        "index": 1,
+        "tag": "section",
+        "id": "top",
+        "rect": {
+          "x": 0,
+          "y": 77,
+          "width": 1440,
+          "height": 841
+        },
+        "display": "block",
+        "position": "static",
+        "heading": "Turn attention into answered conversations & booked work."
+      },
+      {
+        "index": 2,
+        "tag": "section",
+        "id": "systems",
+        "rect": {
+          "x": 0,
+          "y": 918,
+          "width": 1440,
+          "height": 1227
+        },
+        "display": "block",
+        "position": "static",
+        "heading": "Six systems. One path. Zero leaks."
+      },
+      {
+        "index": 3,
+        "tag": "section",
+        "id": "contact",
+        "rect": {
+          "x": 0,
+          "y": 2145,
+          "width": 1440,
+          "height": 1090
+        },
+        "display": "block",
+        "position": "static",
+        "heading": "Ready to stop missed calls? Let's map it."
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "id": "faq",
+        "rect": {
+          "x": 0,
+          "y": 3235,
+          "width": 1440,
+          "height": 871
+        },
+        "display": "block",
+        "position": "static",
+        "heading": "Questions?Answered."
+      },
+      {
+        "index": 5,
+        "tag": "footer",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 4105,
+          "width": 1440,
+          "height": 390
+        },
+        "display": "block",
+        "position": "static",
+        "heading": ""
+      }
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Turn attention into answered conversations & booked work."
+      },
+      {
+        "level": 2,
+        "text": "Six systems. One path. Zero leaks."
+      },
+      {
+        "level": 3,
+        "text": "Google Ads"
+      },
+      {
+        "level": 3,
+        "text": "Websites"
+      },
+      {
+        "level": 3,
+        "text": "Voice & SMS"
+      },
+      {
+        "level": 3,
+        "text": "AI Customer Care"
+      },
+      {
+        "level": 3,
+        "text": "Lead Workflows"
+      },
+      {
+        "level": 3,
+        "text": "Custom Software"
+      },
+      {
+        "level": 3,
+        "text": "Verified Work"
+      },
+      {
+        "level": 3,
+        "text": "Stop losing leads between tools. Connect the path."
+      },
+      {
+        "level": 2,
+        "text": "Ready to stop missed calls? Let's map it."
+      },
+      {
+        "level": 2,
+        "text": "Questions?Answered."
+      }
+    ],
+    "landmarks": [
+      {
+        "tag": "header",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "nav",
+        "role": "",
+        "ariaLabel": "Primary"
+      },
+      {
+        "tag": "main",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "footer",
+        "role": "",
+        "ariaLabel": ""
+      }
+    ],
+    "inlineSvgCount": 24
+  },
+  "motion": {
+    "lenisDetected": false,
+    "lenisOptions": null,
+    "pinSpacerCount": 0,
+    "gsapPlugins": [
+      "ScrollTrigger"
+    ],
+    "gsapEasings": [
+      "none",
+      "power2.out"
+    ],
+    "gsapDurations": [],
+    "scrollTriggerConfigs": [],
+    "gsapCallsCount": 0,
+    "keyframes": [],
+    "scrollMotionHighlights": [],
+    "rafSampleCount": 0,
+    "interactions": [
+      {
+        "selector": "a.skip-link",
+        "tag": "a",
+        "text": "Skip to content",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.bos-logo",
+        "tag": "a",
+        "text": "Phatom",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a",
+        "tag": "a",
+        "text": "Systems",
+        "transition": "color 0.15s",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(20, 32, 26)",
+            "after": "rgb(14, 107, 69)"
+          },
+          "borderColor": {
+            "before": "rgb(20, 32, 26)",
+            "after": "rgb(14, 107, 69)"
+          }
+        }
+      },
+      {
+        "selector": "a",
+        "tag": "a",
+        "text": "Process",
+        "transition": "color 0.15s",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(20, 32, 26)",
+            "after": "rgb(14, 107, 69)"
+          },
+          "borderColor": {
+            "before": "rgb(20, 32, 26)",
+            "after": "rgb(14, 107, 69)"
+          }
+        }
+      },
+      {
+        "selector": "a",
+        "tag": "a",
+        "text": "FAQ",
+        "transition": "color 0.15s",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(20, 32, 26)",
+            "after": "rgb(14, 107, 69)"
+          },
+          "borderColor": {
+            "before": "rgb(20, 32, 26)",
+            "after": "rgb(14, 107, 69)"
+          }
+        }
+      },
+      {
+        "selector": "a",
+        "tag": "a",
+        "text": "What did you miss?",
+        "transition": "color 0.15s",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(20, 32, 26)",
+            "after": "rgb(14, 107, 69)"
+          },
+          "borderColor": {
+            "before": "rgb(20, 32, 26)",
+            "after": "rgb(14, 107, 69)"
+          }
+        }
+      },
+      {
+        "selector": "a.bos-btn.bos-btn-ink",
+        "tag": "a",
+        "text": "Book a fit call",
+        "transition": "background-color 0.15s, color 0.15s, transform 0.15s",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(244, 241, 232)",
+            "after": "rgb(255, 255, 255)"
+          },
+          "backgroundColor": {
+            "before": "rgb(20, 32, 26)",
+            "after": "rgb(14, 107, 69)"
+          }
+        }
+      },
+      {
+        "selector": "a.bos-btn.bos-btn-green",
+        "tag": "a",
+        "text": "Book a fit call",
+        "transition": "background-color 0.15s, color 0.15s, transform 0.15s",
+        "cursor": "pointer",
+        "changes": {
+          "backgroundColor": {
+            "before": "rgb(14, 107, 69)",
+            "after": "rgb(10, 79, 51)"
+          }
+        }
+      },
+      {
+        "selector": "a.bos-btn.bos-btn-ghost",
+        "tag": "a",
+        "text": "See what's inside",
+        "transition": "background-color 0.15s, color 0.15s, transform 0.15s",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(20, 32, 26)",
+            "after": "rgb(244, 241, 232)"
+          },
+          "backgroundColor": {
+            "before": "rgba(0, 0, 0, 0)",
+            "after": "rgb(20, 32, 26)"
+          }
+        }
+      },
+      {
+        "selector": "button#btab-roofing.bos-chip.on",
+        "tag": "button",
+        "text": "NC Roofing",
+        "transition": "background-color 0.15s, color 0.15s",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button#btab-logistics.bos-chip",
+        "tag": "button",
+        "text": "US Logistics",
+        "transition": "background-color 0.15s, color 0.15s",
+        "cursor": "pointer",
+        "changes": {
+          "backgroundColor": {
+            "before": "rgb(30, 52, 41)",
+            "after": "rgb(39, 66, 53)"
+          }
+        }
+      },
+      {
+        "selector": "button#btab-ecommerce.bos-chip",
+        "tag": "button",
+        "text": "AI Care",
+        "transition": "background-color 0.15s, color 0.15s",
+        "cursor": "pointer",
+        "changes": {
+          "backgroundColor": {
+            "before": "rgb(30, 52, 41)",
+            "after": "rgb(39, 66, 53)"
+          }
+        }
+      }
+    ]
+  },
+  "webgl": {
+    "enginesDetected": [],
+    "contextsCount": 0,
+    "totalDrawCalls": 0,
+    "customShaderCount": 0,
+    "activeShaderCount": 0,
+    "postProcessingPasses": [],
+    "threeMaterials": [],
+    "shaderUniformNames": [],
+    "sampleUniforms": [],
+    "sceneSummary": []
+  },
+  "subcategories": [
+    "saas"
+  ]
+}

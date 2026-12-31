@@ -1,0 +1,890 @@
+{
+  "slug": "pawww.shop",
+  "url": "https://www.pawww.shop",
+  "hostname": "www.pawww.shop",
+  "title": "Pawww",
+  "description": "PAWWW - An interactive 3D pet game experience with food shopping and contact features. Explore our experimental UI/UX concept.",
+  "capturedAt": "2026-12-07T18:35:33.843Z",
+  "updatedAt": "2026-12-07T18:40:31.575Z",
+  "captureDirs": [
+    "/tmp/sitecraft-www.pawww.shop-1796668264981",
+    "/tmp/sitecraft-www.pawww.shop-1796668541029"
+  ],
+  "thumbnails": {
+    "desktop": "/home/boxd/.sitecraft/vault/thumbs/pawww.shop-desktop.png",
+    "mobile": "/home/boxd/.sitecraft/vault/thumbs/pawww.shop-mobile.png"
+  },
+  "category": "ecommerce",
+  "subcategories": [
+    "gaming",
+    "studio"
+  ],
+  "rating": 5,
+  "favorite": true,
+  "mode": "light",
+  "tags": [
+    "3d-storefront",
+    "css-motion-transforms",
+    "custom-shaders",
+    "ecommerce",
+    "gltf-3d",
+    "gsap",
+    "light",
+    "micro-interactions",
+    "pet-store",
+    "playable-world",
+    "react",
+    "three-js",
+    "threejs",
+    "webgl",
+    "webgl-interactive-hero",
+    "webgl-three-js"
+  ],
+  "vibe": "Awwwards-grade playable 3D pet-store world in React + Three.js with 60 meshes (~188k tris), 18 custom active shaders, WASD navigation, GSAP SplitText/ScrollTrigger, and crisp Oswald/Ranch HUD chrome",
+  "strengths": [
+    "Three.js 3D scene (18 custom shaders)",
+    "GSAP choreography (ScrollTrigger, SplitText)",
+    "7 measured hover/transition states"
+  ],
+  "notes": [
+    "Playable 3D WebGL2 pet store built in React + Three.js: 64,329 draw calls, 19 active programs, 38 active shaders (18 custom), 278 FBO passes, 60 meshes (~187,951 tris), live scene.gltf exported",
+    "Interactive WASD/Arrow-key 3D world with GSAP ScrollTrigger + SplitText (back.out(1.7)), audio toggle (Sound On), and Oswald/Ranch bold display HUD",
+    "Clean high-contrast HUD overlay (#000 / #FFF / #F3F4F6) keeping product categories (Food, Shoes, Clothes, Contact) crisp over the full-viewport 3D canvas"
+  ],
+  "stack": {
+    "libraries": [
+      "WebGL / Three.js",
+      "CSS / Motion Transforms",
+      "GSAP",
+      "Three.js"
+    ],
+    "frameworkPayloads": [
+      "React (Fiber root)"
+    ],
+    "scrollHeight": 900,
+    "wordCount": 27,
+    "canvasCount": 1,
+    "svgCount": 3,
+    "videoCount": 0
+  },
+  "design": {
+    "pageBackground": "#F3F4F6",
+    "pageText": "#000000",
+    "cssVariables": {},
+    "colors": [
+      {
+        "hex": "#000000",
+        "oklch": "oklch(0 0 0)",
+        "roles": [
+          "text",
+          "background"
+        ],
+        "count": 95
+      },
+      {
+        "hex": "#FFFFFF",
+        "oklch": "oklch(1 0 0)",
+        "roles": [
+          "background",
+          "text"
+        ],
+        "count": 26
+      },
+      {
+        "hex": "#F3F4F6",
+        "oklch": "oklch(0.967 0.0029 264.5)",
+        "roles": [
+          "background"
+        ],
+        "count": 4
+      },
+      {
+        "hex": "#4A5565",
+        "oklch": "oklch(0.4461 0.0298 257.7)",
+        "roles": [
+          "text"
+        ],
+        "count": 3
+      },
+      {
+        "hex": "#E5E7EB",
+        "oklch": "oklch(0.9276 0.0058 264.5)",
+        "roles": [
+          "border"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#6A7282",
+        "oklch": "oklch(0.551 0.0267 264.3)",
+        "roles": [
+          "text"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#FFE2E2",
+        "oklch": "oklch(0.9365 0.032 17.7)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#DBEAFE",
+        "oklch": "oklch(0.9319 0.0316 255.6)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#DBFCE7",
+        "oklch": "oklch(0.9617 0.0442 157.6)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      }
+    ],
+    "gradients": [],
+    "radii": [
+      {
+        "value": "6px",
+        "count": 10
+      },
+      {
+        "value": "3.35544e+07px",
+        "count": 4
+      },
+      {
+        "value": "12px",
+        "count": 4
+      },
+      {
+        "value": "8px",
+        "count": 4
+      },
+      {
+        "value": "4px",
+        "count": 3
+      }
+    ],
+    "shadows": [
+      {
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.25) 0px 25px 50px -12px",
+        "count": 4
+      },
+      {
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.1) 0px 2px 4px -2px",
+        "count": 4
+      }
+    ],
+    "spacingScale": [
+      {
+        "value": "8px",
+        "count": 16
+      },
+      {
+        "value": "12px",
+        "count": 14
+      },
+      {
+        "value": "16px",
+        "count": 7
+      },
+      {
+        "value": "20px",
+        "count": 4
+      },
+      {
+        "value": "32px",
+        "count": 3
+      },
+      {
+        "value": "24px",
+        "count": 3
+      }
+    ],
+    "breakpointsDetected": [
+      390,
+      768,
+      1024,
+      1440
+    ],
+    "easingsAndDurations": {
+      "easings": [
+        {
+          "value": "cubic-bezier(0.4, 0, 0.2, 1)",
+          "count": 17
+        },
+        {
+          "value": "cubic-bezier(0, 0, 0.2, 1)",
+          "count": 1
+        }
+      ],
+      "durations": [
+        {
+          "value": "0.15s",
+          "count": 11
+        },
+        {
+          "value": "0.3s",
+          "count": 5
+        },
+        {
+          "value": "0.5s",
+          "count": 1
+        },
+        {
+          "value": "0.7s",
+          "count": 1
+        }
+      ]
+    }
+  },
+  "typography": {
+    "displayFont": "Oswald",
+    "bodyFont": "Oswald",
+    "monoFont": null,
+    "loadedFontsCount": 2,
+    "licensedHostWarnings": [],
+    "scale": [
+      {
+        "tag": "h2",
+        "fontFamily": "Oswald",
+        "fontSize": "36px",
+        "fontWeight": "700",
+        "lineHeight": "40px",
+        "letterSpacing": "normal",
+        "sample": "GAME CONTROLS"
+      },
+      {
+        "tag": "h3",
+        "fontFamily": "Oswald",
+        "fontSize": "20px",
+        "fontWeight": "400",
+        "lineHeight": "28px",
+        "letterSpacing": "normal",
+        "sample": "Pet Food Store"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Oswald",
+        "fontSize": "36px",
+        "fontWeight": "700",
+        "lineHeight": "40px",
+        "letterSpacing": "normal",
+        "sample": "99%"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "sample": "WASD or Arrow Keys - Move"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "sample": "Click or press any key to continue"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "sample": "He sido nominado como submission.awardCategory.nameHonors en"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "Ranch",
+        "fontSize": "24px",
+        "fontWeight": "700",
+        "lineHeight": "32px",
+        "letterSpacing": "normal",
+        "sample": "PAWWW"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "Oswald",
+        "fontSize": "20px",
+        "fontWeight": "500",
+        "lineHeight": "28px",
+        "letterSpacing": "normal",
+        "sample": "Food"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "Oswald",
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "sample": "Food"
+      },
+      {
+        "tag": "button",
+        "fontFamily": "Oswald",
+        "fontSize": "20px",
+        "fontWeight": "500",
+        "lineHeight": "28px",
+        "letterSpacing": "normal",
+        "sample": "Sound On"
+      },
+      {
+        "tag": "nav",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "sample": "PAWWWSound OnFoodShoesClothesContactFoodShoesClothesContact"
+      }
+    ]
+  },
+  "layout": {
+    "heroPattern": "webgl-interactive-hero",
+    "sectionCount": 0,
+    "sections": [],
+    "headings": [
+      {
+        "level": 2,
+        "text": "GAME CONTROLS"
+      },
+      {
+        "level": 3,
+        "text": "Pet Food Store"
+      },
+      {
+        "level": 3,
+        "text": "Pet Shoes"
+      },
+      {
+        "level": 3,
+        "text": "Pet Clothing"
+      }
+    ],
+    "landmarks": [
+      {
+        "tag": "nav",
+        "role": "",
+        "ariaLabel": ""
+      }
+    ],
+    "inlineSvgCount": 3
+  },
+  "motion": {
+    "lenisDetected": false,
+    "lenisOptions": null,
+    "pinSpacerCount": 0,
+    "gsapPlugins": [
+      "ScrollTrigger",
+      "SplitText"
+    ],
+    "gsapEasings": [
+      "back.out(1.7)",
+      "none",
+      "power1.inOut",
+      "power1.out",
+      "power2.in",
+      "power2.inOut",
+      "power2.out"
+    ],
+    "gsapDurations": [
+      2.5
+    ],
+    "scrollTriggerConfigs": [],
+    "gsapCallsCount": 0,
+    "keyframes": [
+      {
+        "name": "go2264125279",
+        "body": "@keyframes go2264125279 { \n  0% { transform: scale(0) rotate(45deg); opacity: 0; }\n  100% { transform: scale(1) rotate(45deg); opacity: 1; }\n}"
+      },
+      {
+        "name": "go3020080000",
+        "body": "@keyframes go3020080000 { \n  0% { transform: scale(0); opacity: 0; }\n  100% { transform: scale(1); opacity: 1; }\n}"
+      },
+      {
+        "name": "go463499852",
+        "body": "@keyframes go463499852 { \n  0% { transform: scale(0) rotate(90deg); opacity: 0; }\n  100% { transform: scale(1) rotate(90deg); opacity: 1; }\n}"
+      },
+      {
+        "name": "go1268368563",
+        "body": "@keyframes go1268368563 { \n  0% { transform: rotate(0deg); }\n  100% { transform: rotate(360deg); }\n}"
+      },
+      {
+        "name": "go1310225428",
+        "body": "@keyframes go1310225428 { \n  0% { transform: scale(0) rotate(45deg); opacity: 0; }\n  100% { transform: scale(1) rotate(45deg); opacity: 1; }\n}"
+      },
+      {
+        "name": "go651618207",
+        "body": "@keyframes go651618207 { \n  0% { height: 0px; width: 0px; opacity: 0; }\n  40% { height: 0px; width: 6px; opacity: 1; }\n  100% { opacity: 1; height: 10px; }\n}"
+      },
+      {
+        "name": "go901347462",
+        "body": "@keyframes go901347462 { \n  0% { transform: scale(0.6); opacity: 0.4; }\n  100% { transform: scale(1); opacity: 1; }\n}"
+      }
+    ],
+    "scrollMotionHighlights": [
+      {
+        "scrollPct": 25,
+        "changedCount": 3,
+        "samples": [
+          {
+            "selector": "div.bg-gray-100.rounded-lg",
+            "transformBefore": "matrix(0.9948, 0, 0, 0.9948, 0, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.bg-gray-100.rounded-lg",
+            "transformBefore": "matrix(0.9789, 0, 0, 0.9789, 0, 0)",
+            "transformAfter": "matrix(0.9975, 0, 0, 0.9975, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.bg-gray-100.rounded-lg",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 0)",
+            "transformAfter": "matrix(0.986741, 0, 0, 0.986741, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 50,
+        "changedCount": 2,
+        "samples": [
+          {
+            "selector": "div.bg-gray-100.rounded-lg",
+            "transformBefore": "matrix(0.9975, 0, 0, 0.9975, 0, 0)",
+            "transformAfter": "matrix(0.9856, 0, 0, 0.9856, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.bg-gray-100.rounded-lg",
+            "transformBefore": "matrix(0.986741, 0, 0, 0.986741, 0, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 75,
+        "changedCount": 1,
+        "samples": [
+          {
+            "selector": "div.bg-gray-100.rounded-lg",
+            "transformBefore": "matrix(0.9856, 0, 0, 0.9856, 0, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 100,
+        "changedCount": 1,
+        "samples": [
+          {
+            "selector": "div.bg-gray-100.rounded-lg",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 0)",
+            "transformAfter": "matrix(0.9829, 0, 0, 0.9829, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      }
+    ],
+    "rafSampleCount": 2,
+    "interactions": [
+      {
+        "selector": "a.font-bold.text-2xl",
+        "tag": "a",
+        "text": "PAWWW",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button.text-black.text-xl",
+        "tag": "button",
+        "text": "Sound On",
+        "transition": "0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "default",
+        "changes": {}
+      },
+      {
+        "selector": "a.text-black.text-xl",
+        "tag": "a",
+        "text": "Food",
+        "transition": "0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.text-black.text-xl",
+        "tag": "a",
+        "text": "Shoes",
+        "transition": "0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.text-black.text-xl",
+        "tag": "a",
+        "text": "Clothes",
+        "transition": "0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.text-black.text-xl",
+        "tag": "a",
+        "text": "Contact",
+        "transition": "0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a",
+        "tag": "a",
+        "text": "",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      }
+    ]
+  },
+  "webgl": {
+    "enginesDetected": [
+      "Three.js"
+    ],
+    "contextsCount": 1,
+    "totalDrawCalls": 64329,
+    "customShaderCount": 18,
+    "activeShaderCount": 38,
+    "postProcessingPasses": [],
+    "threeMaterials": [
+      "MeshMatcapMaterial",
+      "MeshPhysicalMaterial",
+      "MeshStandardMaterial",
+      "PointsMaterial",
+      "RawShaderMaterial",
+      "ShaderMaterial",
+      "onBeforeCompile"
+    ],
+    "shaderUniformNames": [],
+    "sampleUniforms": [
+      {
+        "name": "projectionMatrix",
+        "setter": "uniformMatrix4fv",
+        "sampleValue": [
+          false,
+          {
+            "0": -1,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0.9946910738945007,
+            "6": 0.1029062271118164,
+            "7": 0,
+            "8": 0,
+            "9": 0.1029062271118164,
+            "10": -0.9946910738945007,
+            "11": 0,
+            "12": 0.19572463631629944,
+            "13": -1.3409185409545898,
+            "14": -6.699056625366211,
+            "15": 1
+          }
+        ]
+      },
+      {
+        "name": "bindMatrix",
+        "setter": "uniformMatrix4fv",
+        "sampleValue": [
+          false,
+          {
+            "0": -1,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0.9946910738945007,
+            "6": 0.1029062271118164,
+            "7": 0,
+            "8": 0,
+            "9": 0.1029062271118164,
+            "10": -0.9946910738945007,
+            "11": 0,
+            "12": 0.19572463631629944,
+            "13": -1.3409185409545898,
+            "14": -6.699056625366211,
+            "15": 1
+          }
+        ]
+      },
+      {
+        "name": "bindMatrixInverse",
+        "setter": "uniformMatrix4fv",
+        "sampleValue": [
+          false,
+          {
+            "0": -1,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0.9946910738945007,
+            "6": 0.1029062271118164,
+            "7": 0,
+            "8": 0,
+            "9": 0.1029062271118164,
+            "10": -0.9946910738945007,
+            "11": 0,
+            "12": 0.19572463631629944,
+            "13": -1.3409185409545898,
+            "14": -6.699056625366211,
+            "15": 1
+          }
+        ]
+      },
+      {
+        "name": "boneTexture",
+        "setter": "uniform1i",
+        "sampleValue": 0
+      },
+      {
+        "name": "map",
+        "setter": "uniform1i",
+        "sampleValue": 1
+      },
+      {
+        "name": "modelViewMatrix",
+        "setter": "uniformMatrix4fv",
+        "sampleValue": [
+          false,
+          {
+            "0": -1,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0.9946910738945007,
+            "6": 0.1029062271118164,
+            "7": 0,
+            "8": 0,
+            "9": 0.1029062271118164,
+            "10": -0.9946910738945007,
+            "11": 0,
+            "12": 0.19572463631629944,
+            "13": -1.3409185409545898,
+            "14": -6.699056625366211,
+            "15": 1
+          }
+        ]
+      },
+      {
+        "name": "projectionMatrix",
+        "setter": "uniformMatrix4fv",
+        "sampleValue": [
+          false,
+          {
+            "0": -1,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0.9946910738945007,
+            "6": 0.1029062271118164,
+            "7": 0,
+            "8": 0,
+            "9": 0.1029062271118164,
+            "10": -0.9946910738945007,
+            "11": 0,
+            "12": 0.19572463631629944,
+            "13": -1.3409185409545898,
+            "14": -6.699056625366211,
+            "15": 1
+          }
+        ]
+      },
+      {
+        "name": "modelViewMatrix",
+        "setter": "uniformMatrix4fv",
+        "sampleValue": [
+          false,
+          {
+            "0": -1,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0.9946910738945007,
+            "6": 0.1029062271118164,
+            "7": 0,
+            "8": 0,
+            "9": 0.1029062271118164,
+            "10": -0.9946910738945007,
+            "11": 0,
+            "12": 0.19572463631629944,
+            "13": -1.3409185409545898,
+            "14": -6.699056625366211,
+            "15": 1
+          }
+        ]
+      },
+      {
+        "name": "envMap",
+        "setter": "uniform1i",
+        "sampleValue": 0
+      },
+      {
+        "name": "samples",
+        "setter": "uniform1i",
+        "sampleValue": 8
+      },
+      {
+        "name": "latitudinal",
+        "setter": "uniform1i",
+        "sampleValue": false
+      },
+      {
+        "name": "dTheta",
+        "setter": "uniform1f",
+        "sampleValue": 0.105
+      },
+      {
+        "name": "mipInt",
+        "setter": "uniform1f",
+        "sampleValue": -2
+      },
+      {
+        "name": "poleAxis",
+        "setter": "uniform3f",
+        "sampleValue": [
+          -1.618,
+          0.618,
+          0
+        ]
+      },
+      {
+        "name": "weights[0]",
+        "setter": "uniform1fv",
+        "sampleValue": [
+          0.168,
+          0.154,
+          0.118,
+          0.076
+        ]
+      },
+      {
+        "name": "envMap",
+        "setter": "uniform1i",
+        "sampleValue": 0
+      },
+      {
+        "name": "projectionMatrix",
+        "setter": "uniformMatrix4fv",
+        "sampleValue": [
+          false,
+          {
+            "0": -1,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0.9946910738945007,
+            "6": 0.1029062271118164,
+            "7": 0,
+            "8": 0,
+            "9": 0.1029062271118164,
+            "10": -0.9946910738945007,
+            "11": 0,
+            "12": 0.19572463631629944,
+            "13": -1.3409185409545898,
+            "14": -6.699056625366211,
+            "15": 1
+          }
+        ]
+      },
+      {
+        "name": "viewMatrix",
+        "setter": "uniformMatrix4fv",
+        "sampleValue": [
+          false,
+          {
+            "0": -1,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0.9946910738945007,
+            "6": 0.1029062271118164,
+            "7": 0,
+            "8": 0,
+            "9": 0.1029062271118164,
+            "10": -0.9946910738945007,
+            "11": 0,
+            "12": 0.19572463631629944,
+            "13": -1.3409185409545898,
+            "14": -6.699056625366211,
+            "15": 1
+          }
+        ]
+      },
+      {
+        "name": "isOrthographic",
+        "setter": "uniform1i",
+        "sampleValue": false
+      },
+      {
+        "name": "receiveShadow",
+        "setter": "uniform1i",
+        "sampleValue": true
+      }
+    ],
+    "sceneSummary": [
+      {
+        "canvasSize": "1440x900",
+        "totalMeshes": 60,
+        "totalTriangles": 187951,
+        "lightsCount": 1,
+        "camera": {
+          "type": "PerspectiveCamera",
+          "fov": 40,
+          "near": 0.1,
+          "far": 10000,
+          "position": [
+            0.2,
+            2.02,
+            -6.53
+          ]
+        }
+      }
+    ],
+    "gpuStats": {
+      "totalFboPasses": 278,
+      "totalInstancedDraws": 0,
+      "maxInstanceCount": 0,
+      "totalUploadedBufferKb": 4816.8,
+      "gpuTexturesCount": 4
+    },
+    "gltfPath": "/tmp/sitecraft-www.pawww.shop-1796668541029/models/scene/scene.gltf"
+  }
+}

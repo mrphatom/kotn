@@ -1,0 +1,6489 @@
+{
+  "compiledAt": "2026-12-31T02:47:42.473Z",
+  "totalSites": 51,
+  "sites": [
+    {
+      "slug": "aardvarkbookclub.com",
+      "url": "https://www.aardvarkbookclub.com",
+      "category": "ecommerce",
+      "subcategories": [
+        "editorial"
+      ],
+      "mode": "light",
+      "rating": 5,
+      "favorite": true,
+      "colorFormula": {
+        "background": "#FFFFFF",
+        "foreground": "#000000",
+        "contrastRatio": 21,
+        "accents": [
+          "#3B308F",
+          "#FAED8F",
+          "#FF008C",
+          "#FFD24A"
+        ],
+        "gradientCount": 0,
+        "sampleGradients": []
+      },
+      "typographyFormula": {
+        "displayFont": "Champ",
+        "bodyFont": "Degular",
+        "monoFont": null,
+        "h1SizePx": 120,
+        "bodySizePx": 18,
+        "scaleRatio": 6.67,
+        "h1LetterSpacing": "-1.2px",
+        "licensedWarnings": []
+      },
+      "layoutFormat": {
+        "heroPattern": "webgl-kinetic-display",
+        "sectionCount": 19,
+        "sectionCadence": [
+          {
+            "tag": "header",
+            "heightPx": 80,
+            "display": "flex"
+          },
+          {
+            "tag": "header",
+            "heightPx": 39,
+            "display": "flex"
+          },
+          {
+            "tag": "footer",
+            "heightPx": 104,
+            "display": "flex"
+          },
+          {
+            "tag": "section",
+            "heightPx": 1050,
+            "display": "flex"
+          },
+          {
+            "tag": "section",
+            "heightPx": 1164,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 836,
+            "display": "block"
+          },
+          {
+            "tag": "header",
+            "heightPx": 152,
+            "display": "flex"
+          },
+          {
+            "tag": "section",
+            "heightPx": 2700,
+            "display": "block"
+          }
+        ],
+        "breakpoints": [
+          479,
+          767,
+          768,
+          991
+        ],
+        "radiusSignature": "soft-pill-organic",
+        "topRadii": [
+          "10.5px",
+          "6px",
+          "24px",
+          "18px",
+          "12px"
+        ],
+        "topSpacing": [
+          "12px",
+          "9px",
+          "6px",
+          "15px",
+          "24px",
+          "5.25px"
+        ]
+      },
+      "motionSecret": {
+        "hasGsap": true,
+        "hasLenis": true,
+        "lenisLerp": null,
+        "gsapPlugins": [
+          "CustomEase",
+          "ScrollSmoother",
+          "ScrollTrigger",
+          "SplitText"
+        ],
+        "easings": [
+          "circ.out",
+          "elastic.in(1,0.72)",
+          "elastic.out(1, 0.72)",
+          "elastic.out(1, 0.75)",
+          "elastic.out(1,0.4)",
+          "elastic.out(1,0.72)",
+          "elastic.out(1,0.75)",
+          "expo",
+          "expo.out",
+          "none",
+          "power1.in",
+          "power1.inOut",
+          "power2.in",
+          "power2.out",
+          "power4",
+          "sine.inOut"
+        ],
+        "durationsSec": [
+          0.2,
+          0.25,
+          0.35,
+          0.4,
+          0.45,
+          0.5,
+          0.6,
+          0.625,
+          0.65,
+          0.7,
+          0.725,
+          0.75,
+          0.8,
+          0.85,
+          0.875,
+          0.95,
+          1,
+          1.05,
+          1.1,
+          1.25,
+          3
+        ],
+        "interactionCount": 10
+      },
+      "webglSecret": {
+        "hasWebgl": false,
+        "engines": [],
+        "customShaderCount": 0,
+        "postProcessingPasses": [],
+        "uniformCount": 0
+      },
+      "designSecret": "light ecommerce canvas · #FFFFFF/#000000 (21:1) · Champ display at 6.67x scale · webgl-kinetic-display hero (soft-pill-organic) · Lenis + GSAP [CustomEase/ScrollSmoother/ScrollTrigger]"
+    },
+    {
+      "slug": "acctual.com",
+      "url": "https://www.acctual.com",
+      "category": "fintech",
+      "subcategories": [
+        "saas"
+      ],
+      "mode": "light",
+      "rating": 5,
+      "favorite": true,
+      "colorFormula": {
+        "background": "#F7FAFC",
+        "foreground": "#000000",
+        "contrastRatio": 20.03,
+        "accents": [
+          "#8D8D8D",
+          "#0000EE",
+          "#1E1E1E",
+          "#FFFFFF"
+        ],
+        "gradientCount": 0,
+        "sampleGradients": []
+      },
+      "typographyFormula": {
+        "displayFont": "Open Runde",
+        "bodyFont": "Inter",
+        "monoFont": "Fragment Mono",
+        "h1SizePx": 64,
+        "bodySizePx": 14,
+        "scaleRatio": 4.57,
+        "h1LetterSpacing": "-1.92px",
+        "licensedWarnings": []
+      },
+      "layoutFormat": {
+        "heroPattern": "webgl-kinetic-display",
+        "sectionCount": 0,
+        "sectionCadence": [],
+        "breakpoints": [
+          799,
+          800,
+          1099,
+          1100
+        ],
+        "radiusSignature": "soft-pill-organic",
+        "topRadii": [
+          "100px",
+          "16px",
+          "32px",
+          "888px",
+          "1250px"
+        ],
+        "topSpacing": [
+          "24px",
+          "12px",
+          "10px",
+          "4px",
+          "8px",
+          "28px"
+        ]
+      },
+      "motionSecret": {
+        "hasGsap": true,
+        "hasLenis": false,
+        "lenisLerp": null,
+        "gsapPlugins": [],
+        "easings": [],
+        "durationsSec": [
+          1
+        ],
+        "interactionCount": 9
+      },
+      "webglSecret": {
+        "hasWebgl": true,
+        "engines": [
+          "Raw WebGL / Custom Renderer"
+        ],
+        "customShaderCount": 0,
+        "postProcessingPasses": [],
+        "uniformCount": 0
+      },
+      "designSecret": "light fintech canvas · #F7FAFC/#000000 (20.03:1) · Open Runde display at 4.57x scale · webgl-kinetic-display hero (soft-pill-organic) · GSAP + WebGL"
+    },
+    {
+      "slug": "agrumeafarm.it--en",
+      "url": "https://www.agrumeafarm.it/en",
+      "category": "food",
+      "subcategories": [
+        "ecommerce"
+      ],
+      "mode": "light",
+      "rating": 5,
+      "favorite": true,
+      "colorFormula": {
+        "background": "#FDF3EB",
+        "foreground": "#762530",
+        "contrastRatio": 9.24,
+        "accents": [
+          "#E94E1B",
+          "#FFFFFF"
+        ],
+        "gradientCount": 0,
+        "sampleGradients": []
+      },
+      "typographyFormula": {
+        "displayFont": "ivystyle-sans",
+        "bodyFont": "ivymode",
+        "monoFont": null,
+        "h1SizePx": 32,
+        "bodySizePx": 13,
+        "scaleRatio": 2.46,
+        "h1LetterSpacing": "normal",
+        "licensedWarnings": [
+          "Proprietary/licensed font host detected: use.typekit.net (substitute an open-license equivalent)"
+        ]
+      },
+      "layoutFormat": {
+        "heroPattern": "webgl-interactive-hero",
+        "sectionCount": 3,
+        "sectionCadence": [
+          {
+            "tag": "header",
+            "heightPx": 97,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 900,
+            "display": "block"
+          },
+          {
+            "tag": "footer",
+            "heightPx": 40,
+            "display": "block"
+          }
+        ],
+        "breakpoints": [
+          480,
+          1024
+        ],
+        "radiusSignature": "tactile-rounded",
+        "topRadii": [
+          "50%",
+          "1px",
+          "0px 0px 15px",
+          "999px",
+          "14px"
+        ],
+        "topSpacing": [
+          "30px",
+          "0.5px",
+          "1px",
+          "10px",
+          "12px",
+          "20px"
+        ]
+      },
+      "motionSecret": {
+        "hasGsap": true,
+        "hasLenis": true,
+        "lenisLerp": null,
+        "gsapPlugins": [
+          "CustomEase",
+          "ScrollSmoother",
+          "ScrollTrigger"
+        ],
+        "easings": [
+          "expo",
+          "none",
+          "power4"
+        ],
+        "durationsSec": [],
+        "interactionCount": 6
+      },
+      "webglSecret": {
+        "hasWebgl": true,
+        "engines": [
+          "Three.js"
+        ],
+        "customShaderCount": 1,
+        "postProcessingPasses": [],
+        "uniformCount": 0
+      },
+      "designSecret": "light food canvas · #FDF3EB/#762530 (9.24:1) · ivystyle-sans display at 2.46x scale · webgl-interactive-hero hero (tactile-rounded) · Lenis + GSAP [CustomEase/ScrollSmoother/ScrollTrigger] + WebGL (1 custom shaders)"
+    },
+    {
+      "slug": "app.phatom.dev",
+      "url": "https://app.phatom.dev/",
+      "category": "studio",
+      "subcategories": [
+        "saas"
+      ],
+      "mode": "light",
+      "rating": 5,
+      "favorite": true,
+      "colorFormula": {
+        "background": "#F4F1E8",
+        "foreground": "#000000",
+        "contrastRatio": 18.59,
+        "accents": [
+          "#14201A",
+          "#C6F36B",
+          "#FFFFFF",
+          "#0F1F18"
+        ],
+        "gradientCount": 0,
+        "sampleGradients": []
+      },
+      "typographyFormula": {
+        "displayFont": "Bricolage Grotesque",
+        "bodyFont": "Figtree",
+        "monoFont": null,
+        "h1SizePx": 72,
+        "bodySizePx": 21,
+        "scaleRatio": 3.43,
+        "h1LetterSpacing": "-2.52px",
+        "licensedWarnings": []
+      },
+      "layoutFormat": {
+        "heroPattern": "oversized-editorial-type",
+        "sectionCount": 6,
+        "sectionCadence": [
+          {
+            "tag": "header",
+            "heightPx": 77,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 841,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 1227,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 1090,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 871,
+            "display": "block"
+          },
+          {
+            "tag": "footer",
+            "heightPx": 390,
+            "display": "block"
+          }
+        ],
+        "breakpoints": [
+          760,
+          1024
+        ],
+        "radiusSignature": "soft-pill-organic",
+        "topRadii": [
+          "999px",
+          "14px",
+          "22px",
+          "12px",
+          "10px"
+        ],
+        "topSpacing": [
+          "10px",
+          "14px",
+          "28px",
+          "24px",
+          "8px",
+          "2px"
+        ]
+      },
+      "motionSecret": {
+        "hasGsap": true,
+        "hasLenis": false,
+        "lenisLerp": null,
+        "gsapPlugins": [
+          "ScrollTrigger"
+        ],
+        "easings": [
+          "none",
+          "power2.out"
+        ],
+        "durationsSec": [],
+        "interactionCount": 12
+      },
+      "webglSecret": {
+        "hasWebgl": false,
+        "engines": [],
+        "customShaderCount": 0,
+        "postProcessingPasses": [],
+        "uniformCount": 0
+      },
+      "designSecret": "light studio canvas · #F4F1E8/#000000 (18.59:1) · Bricolage Grotesque display at 3.43x scale · oversized-editorial-type hero (soft-pill-organic) · GSAP [ScrollTrigger]"
+    },
+    {
+      "slug": "aqryl.app",
+      "url": "https://aqryl.app/",
+      "category": "fintech",
+      "subcategories": [],
+      "mode": "light",
+      "rating": 5,
+      "favorite": true,
+      "colorFormula": {
+        "background": "#FFFFFF",
+        "foreground": "#000000",
+        "contrastRatio": 21,
+        "accents": [
+          "#0066CC",
+          "#059669",
+          "#15803D",
+          "#DCFCE7"
+        ],
+        "gradientCount": 1,
+        "sampleGradients": [
+          "linear-gradient(to right bottom in oklab, rgb(0, 0, 0) 0%, rgb(0, 42, 99) 50%, rgb(0, 102, 204) 100%)"
+        ]
+      },
+      "typographyFormula": {
+        "displayFont": "Helvetica",
+        "bodyFont": "Geist",
+        "monoFont": "Geist Mono",
+        "h1SizePx": 36,
+        "bodySizePx": 14,
+        "scaleRatio": 2.57,
+        "h1LetterSpacing": "-0.9px",
+        "licensedWarnings": []
+      },
+      "layoutFormat": {
+        "heroPattern": "structured-product-hero",
+        "sectionCount": 3,
+        "sectionCadence": [
+          {
+            "tag": "div",
+            "heightPx": 9955,
+            "display": "flex"
+          },
+          {
+            "tag": "header",
+            "heightPx": 64,
+            "display": "flex"
+          },
+          {
+            "tag": "footer",
+            "heightPx": 309,
+            "display": "block"
+          }
+        ],
+        "breakpoints": [
+          1023
+        ],
+        "radiusSignature": "tactile-rounded",
+        "topRadii": [
+          "12px",
+          "3.35544e+07px",
+          "3px 3px 0px 0px",
+          "8px",
+          "0px 3px 3px 0px"
+        ],
+        "topSpacing": [
+          "4px",
+          "8px",
+          "16px",
+          "20px",
+          "14px",
+          "12px"
+        ]
+      },
+      "motionSecret": {
+        "hasGsap": true,
+        "hasLenis": false,
+        "lenisLerp": null,
+        "gsapPlugins": [],
+        "easings": [],
+        "durationsSec": [
+          1.05,
+          1.25
+        ],
+        "interactionCount": 10
+      },
+      "webglSecret": {
+        "hasWebgl": false,
+        "engines": [],
+        "customShaderCount": 0,
+        "postProcessingPasses": [],
+        "uniformCount": 0
+      },
+      "designSecret": "light fintech canvas · #FFFFFF/#000000 (21:1) · Helvetica display at 2.57x scale · structured-product-hero hero (tactile-rounded) · GSAP"
+    },
+    {
+      "slug": "atlascard.com",
+      "url": "https://atlascard.com",
+      "category": "fintech",
+      "subcategories": [
+        "ecommerce"
+      ],
+      "mode": "dark",
+      "rating": 4,
+      "favorite": false,
+      "colorFormula": {
+        "background": "#000000",
+        "foreground": "#F8F8F8",
+        "contrastRatio": 19.77,
+        "accents": [
+          "#001391",
+          "#FFFFFF",
+          "#808080",
+          "#0F0F0F"
+        ],
+        "gradientCount": 5,
+        "sampleGradients": [
+          "linear-gradient(173deg, rgb(255, 255, 255) -54.74%, rgba(255, 255, 255, 0) 230.93%)",
+          "linear-gradient(oklch(0.8861 0.0112 63.34), oklch(0.5759 0.0275 83.37))",
+          "linear-gradient(90deg, rgba(255, 255, 255, 0.6), rgb(255, 255, 255))"
+        ]
+      },
+      "typographyFormula": {
+        "displayFont": null,
+        "bodyFont": null,
+        "monoFont": "ApercuMono Pro Medium",
+        "h1SizePx": null,
+        "bodySizePx": 16,
+        "scaleRatio": null,
+        "h1LetterSpacing": null,
+        "licensedWarnings": []
+      },
+      "layoutFormat": {
+        "heroPattern": "full-bleed-video-hero",
+        "sectionCount": 1,
+        "sectionCadence": [
+          {
+            "tag": "footer",
+            "heightPx": 1170,
+            "display": "block"
+          }
+        ],
+        "breakpoints": [
+          390,
+          768,
+          1024,
+          1440
+        ],
+        "radiusSignature": "soft-pill-organic",
+        "topRadii": [
+          "1440px",
+          "0px 0px 24px 24px",
+          "8px",
+          "4px",
+          "24px"
+        ],
+        "topSpacing": [
+          "32px",
+          "8px",
+          "16px",
+          "2px",
+          "3px",
+          "normal 60px"
+        ]
+      },
+      "motionSecret": {
+        "hasGsap": false,
+        "hasLenis": false,
+        "lenisLerp": null,
+        "gsapPlugins": [],
+        "easings": [],
+        "durationsSec": [],
+        "interactionCount": 6
+      },
+      "webglSecret": {
+        "hasWebgl": false,
+        "engines": [],
+        "customShaderCount": 0,
+        "postProcessingPasses": [],
+        "uniformCount": 0
+      },
+      "designSecret": "dark fintech canvas · #000000/#F8F8F8 (19.77:1) · full-bleed-video-hero hero (soft-pill-organic)"
+    },
+    {
+      "slug": "becketts-hotel",
+      "url": "local://home/boxd/becketts-hotel",
+      "category": "hospitality",
+      "subcategories": [
+        "editorial"
+      ],
+      "mode": "light",
+      "rating": 5,
+      "favorite": true,
+      "colorFormula": {
+        "background": "#F0F0F0",
+        "foreground": "#111111",
+        "contrastRatio": 16.57,
+        "accents": [
+          "#FFFFFF",
+          "#E5BF48",
+          "#F3EFE6",
+          "#DE527D"
+        ],
+        "gradientCount": 3,
+        "sampleGradients": [
+          "linear-gradient(to top, oklab(0 0 0 / 0.85) 0%, oklab(0 0 0 / 0.2) 50%, rgba(0, 0, 0, 0) 100%)",
+          "linear-gradient(to top, oklab(0.177638 -2.23517e-8 0 / 0.9) 0%, oklab(0.177638 -2.23517e-8 0 / 0.2) 50%, rgba(0, 0, 0, 0) 100%)",
+          "linear-gradient(oklab(0.177638 -2.23517e-8 0 / 0.8) 0%, oklab(0.177638 -2.23517e-8 0 / 0.35) 50%, rgba(0, 0, 0, 0) 100%)"
+        ]
+      },
+      "typographyFormula": {
+        "displayFont": "Titan One",
+        "bodyFont": "Newsreader",
+        "monoFont": null,
+        "h1SizePx": 72,
+        "bodySizePx": 24,
+        "scaleRatio": 3,
+        "h1LetterSpacing": "-1.44px",
+        "licensedWarnings": []
+      },
+      "layoutFormat": {
+        "heroPattern": "webgl-kinetic-display",
+        "sectionCount": 2,
+        "sectionCadence": [
+          {
+            "tag": "header",
+            "heightPx": 80,
+            "display": "block"
+          },
+          {
+            "tag": "footer",
+            "heightPx": 757,
+            "display": "block"
+          }
+        ],
+        "breakpoints": [
+          390,
+          768,
+          1024,
+          1440
+        ],
+        "radiusSignature": "tactile-rounded",
+        "topRadii": [
+          "3.35544e+07px",
+          "12px",
+          "16px",
+          "8px",
+          "9999px"
+        ],
+        "topSpacing": [
+          "16px",
+          "32px",
+          "12px",
+          "24px",
+          "6px",
+          "8px"
+        ]
+      },
+      "motionSecret": {
+        "hasGsap": false,
+        "hasLenis": true,
+        "lenisLerp": null,
+        "gsapPlugins": [],
+        "easings": [],
+        "durationsSec": [],
+        "interactionCount": 8
+      },
+      "webglSecret": {
+        "hasWebgl": true,
+        "engines": [],
+        "customShaderCount": 4,
+        "postProcessingPasses": [],
+        "uniformCount": 0
+      },
+      "designSecret": "light hospitality canvas · #F0F0F0/#111111 (16.57:1) · Titan One display at 3x scale · webgl-kinetic-display hero (tactile-rounded) · Lenis + WebGL (4 custom shaders)"
+    },
+    {
+      "slug": "bitgpt.xyz",
+      "url": "https://bitgpt.xyz",
+      "category": "ai",
+      "subcategories": [
+        "web3"
+      ],
+      "mode": "light",
+      "rating": 5,
+      "favorite": true,
+      "colorFormula": {
+        "background": "#FFFFFF",
+        "foreground": "#000000",
+        "contrastRatio": 21,
+        "accents": [
+          "#0000EE",
+          "#E8E8E8"
+        ],
+        "gradientCount": 0,
+        "sampleGradients": []
+      },
+      "typographyFormula": {
+        "displayFont": "Geist",
+        "bodyFont": "Geist",
+        "monoFont": null,
+        "h1SizePx": 72,
+        "bodySizePx": 14,
+        "scaleRatio": 5.14,
+        "h1LetterSpacing": "-2.88px",
+        "licensedWarnings": []
+      },
+      "layoutFormat": {
+        "heroPattern": "full-bleed-video-hero",
+        "sectionCount": 0,
+        "sectionCadence": [],
+        "breakpoints": [
+          809,
+          810,
+          1199,
+          1200,
+          1439,
+          1440
+        ],
+        "radiusSignature": "soft-pill-organic",
+        "topRadii": [
+          "16px",
+          "10000px",
+          "99px",
+          "7500px",
+          "75000px"
+        ],
+        "topSpacing": [
+          "10px",
+          "8px",
+          "4px",
+          "48px",
+          "2px",
+          "32px"
+        ]
+      },
+      "motionSecret": {
+        "hasGsap": true,
+        "hasLenis": true,
+        "lenisLerp": null,
+        "gsapPlugins": [],
+        "easings": [],
+        "durationsSec": [
+          1
+        ],
+        "interactionCount": 4
+      },
+      "webglSecret": {
+        "hasWebgl": false,
+        "engines": [],
+        "customShaderCount": 0,
+        "postProcessingPasses": [],
+        "uniformCount": 0
+      },
+      "designSecret": "light ai canvas · #FFFFFF/#000000 (21:1) · Geist display at 5.14x scale · full-bleed-video-hero hero (soft-pill-organic) · Lenis + GSAP"
+    },
+    {
+      "slug": "carnilove.ashfall.studio",
+      "url": "https://carnilove.ashfall.studio",
+      "category": "ecommerce",
+      "subcategories": [
+        "food",
+        "studio"
+      ],
+      "mode": "dark",
+      "rating": 4,
+      "favorite": false,
+      "colorFormula": {
+        "background": "#74003D",
+        "foreground": "#F6E1CE",
+        "contrastRatio": 9.16,
+        "accents": [
+          "#4A002A",
+          "#F00037",
+          "#FFF3E4",
+          "#000000"
+        ],
+        "gradientCount": 0,
+        "sampleGradients": []
+      },
+      "typographyFormula": {
+        "displayFont": null,
+        "bodyFont": "Matter",
+        "monoFont": null,
+        "h1SizePx": null,
+        "bodySizePx": 15,
+        "scaleRatio": null,
+        "h1LetterSpacing": null,
+        "licensedWarnings": []
+      },
+      "layoutFormat": {
+        "heroPattern": "webgl-interactive-hero",
+        "sectionCount": 3,
+        "sectionCadence": [
+          {
+            "tag": "header",
+            "heightPx": 72,
+            "display": "block"
+          },
+          {
+            "tag": "div",
+            "heightPx": 10931,
+            "display": "block"
+          },
+          {
+            "tag": "footer",
+            "heightPx": 916,
+            "display": "flex"
+          }
+        ],
+        "breakpoints": [
+          768,
+          1024,
+          1032
+        ],
+        "radiusSignature": "tactile-rounded",
+        "topRadii": [
+          "3.35544e+07px"
+        ],
+        "topSpacing": [
+          "18px",
+          "9px",
+          "36px",
+          "normal 9px",
+          "7.2px",
+          "9.9px"
+        ]
+      },
+      "motionSecret": {
+        "hasGsap": true,
+        "hasLenis": false,
+        "lenisLerp": null,
+        "gsapPlugins": [
+          "CustomEase",
+          "Draggable",
+          "MotionPathPlugin",
+          "Observer",
+          "ScrollSmoother",
+          "ScrollTrigger",
+          "SplitText"
+        ],
+        "easings": [
+          "elastic.out(0.75, 0.35)",
+          "expo",
+          "expo.out",
+          "none",
+          "power2.out",
+          "power4"
+        ],
+        "durationsSec": [
+          1,
+          1.2,
+          1.3,
+          1.4
+        ],
+        "interactionCount": 2
+      },
+      "webglSecret": {
+        "hasWebgl": true,
+        "engines": [
+          "Three.js"
+        ],
+        "customShaderCount": 0,
+        "postProcessingPasses": [],
+        "uniformCount": 0
+      },
+      "designSecret": "dark ecommerce canvas · #74003D/#F6E1CE (9.16:1) · webgl-interactive-hero hero (tactile-rounded) · GSAP [CustomEase/Draggable/MotionPathPlugin] + WebGL"
+    },
+    {
+      "slug": "catskills-showcase.pages.dev",
+      "url": "https://catskills-showcase.pages.dev",
+      "category": "ecommerce",
+      "subcategories": [
+        "climate"
+      ],
+      "mode": "light",
+      "rating": 5,
+      "favorite": true,
+      "colorFormula": {
+        "background": "#EAEFD1",
+        "foreground": "#223A28",
+        "contrastRatio": 10.43,
+        "accents": [
+          "#FFFFFF",
+          "#6D910A",
+          "#F1F4E2",
+          "#000000"
+        ],
+        "gradientCount": 0,
+        "sampleGradients": []
+      },
+      "typographyFormula": {
+        "displayFont": "Instrument Serif",
+        "bodyFont": "Instrument Sans",
+        "monoFont": null,
+        "h1SizePx": 106.24,
+        "bodySizePx": 18,
+        "scaleRatio": 5.9,
+        "h1LetterSpacing": "-4.2496px",
+        "licensedWarnings": []
+      },
+      "layoutFormat": {
+        "heroPattern": "webgl-kinetic-display",
+        "sectionCount": 20,
+        "sectionCadence": [
+          {
+            "tag": "header",
+            "heightPx": 107,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 1613,
+            "display": "flex"
+          },
+          {
+            "tag": "section",
+            "heightPx": 1331,
+            "display": "block"
+          },
+          {
+            "tag": "footer",
+            "heightPx": 323,
+            "display": "flex"
+          },
+          {
+            "tag": "section",
+            "heightPx": 911,
+            "display": "block"
+          },
+          {
+            "tag": "header",
+            "heightPx": 276,
+            "display": "flex"
+          },
+          {
+            "tag": "section",
+            "heightPx": 2634,
+            "display": "block"
+          },
+          {
+            "tag": "header",
+            "heightPx": 145,
+            "display": "grid"
+          }
+        ],
+        "breakpoints": [
+          374,
+          375,
+          479,
+          767,
+          768,
+          899,
+          929,
+          991,
+          1023,
+          1279,
+          1280,
+          1439
+        ],
+        "radiusSignature": "soft-pill-organic",
+        "topRadii": [
+          "50%",
+          "9999px",
+          "99px",
+          "10px",
+          "40px"
+        ],
+        "topSpacing": [
+          "24px",
+          "16px",
+          "40px",
+          "20px",
+          "30px",
+          "32px"
+        ]
+      },
+      "motionSecret": {
+        "hasGsap": true,
+        "hasLenis": false,
+        "lenisLerp": null,
+        "gsapPlugins": [
+          "ScrollSmoother",
+          "ScrollTrigger",
+          "SplitText"
+        ],
+        "easings": [
+          "back.out(1.4)",
+          "elastic.out(1, 0.45)",
+          "expo",
+          "none",
+          "power1.easeInOut",
+          "power2.inOut",
+          "power2.out",
+          "power3.easeOut",
+          "power3.out",
+          "power4"
+        ],
+        "durationsSec": [
+          1,
+          2.4
+        ],
+        "interactionCount": 9
+      },
+      "webglSecret": {
+        "hasWebgl": false,
+        "engines": [],
+        "customShaderCount": 0,
+        "postProcessingPasses": [],
+        "uniformCount": 0
+      },
+      "designSecret": "light ecommerce canvas · #EAEFD1/#223A28 (10.43:1) · Instrument Serif display at 5.9x scale · webgl-kinetic-display hero (soft-pill-organic) · GSAP [ScrollSmoother/ScrollTrigger/SplitText]"
+    },
+    {
+      "slug": "doomscalise.com",
+      "url": "https://doomscalise.com/",
+      "category": "portfolio",
+      "subcategories": [
+        "studio",
+        "gaming"
+      ],
+      "mode": "dark",
+      "rating": 5,
+      "favorite": true,
+      "colorFormula": {
+        "background": "#000000",
+        "foreground": "#EDEDED",
+        "contrastRatio": 17.94,
+        "accents": [
+          "#7D7D7D",
+          "#0B0B0B",
+          "#C4C4BF",
+          "#FFFFFF"
+        ],
+        "gradientCount": 2,
+        "sampleGradients": [
+          "radial-gradient(circle, rgba(0, 0, 0, 0.07) 0.6px, rgba(0, 0, 0, 0) 0.9px), linear-gradient(rgb(239, 237, 229), rgb(230, 227, 217))",
+          "linear-gradient(100deg, rgba(0, 0, 0, 0) 30%, rgba(255, 255, 255, 0.08) 50%, rgba(0, 0, 0, 0) 70%)"
+        ]
+      },
+      "typographyFormula": {
+        "displayFont": "Geist",
+        "bodyFont": "Geist",
+        "monoFont": null,
+        "h1SizePx": 149.76,
+        "bodySizePx": 66.24,
+        "scaleRatio": 2.26,
+        "h1LetterSpacing": "-8.9856px",
+        "licensedWarnings": []
+      },
+      "layoutFormat": {
+        "heroPattern": "webgl-kinetic-display",
+        "sectionCount": 13,
+        "sectionCadence": [
+          {
+            "tag": "header",
+            "heightPx": 74,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 3060,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 1027,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 3960,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 3420,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 6300,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 1887,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 1384,
+            "display": "block"
+          }
+        ],
+        "breakpoints": [
+          360,
+          400,
+          600,
+          900
+        ],
+        "radiusSignature": "tactile-rounded",
+        "topRadii": [
+          "999px",
+          "1px",
+          "3px",
+          "50%",
+          "14px"
+        ],
+        "topSpacing": [
+          "22px",
+          "10px",
+          "8px",
+          "46.08px",
+          "20px",
+          "12px"
+        ]
+      },
+      "motionSecret": {
+        "hasGsap": false,
+        "hasLenis": false,
+        "lenisLerp": null,
+        "gsapPlugins": [],
+        "easings": [],
+        "durationsSec": [],
+        "interactionCount": 8
+      },
+      "webglSecret": {
+        "hasWebgl": true,
+        "engines": [
+          "Raw WebGL / Custom Renderer"
+        ],
+        "customShaderCount": 8,
+        "postProcessingPasses": [],
+        "uniformCount": 0
+      },
+      "designSecret": "dark portfolio canvas · #000000/#EDEDED (17.94:1) · Geist display at 2.26x scale · webgl-kinetic-display hero (tactile-rounded) · WebGL (8 custom shaders)"
+    },
+    {
+      "slug": "eddy-naboulet.dev",
+      "url": "https://eddy-naboulet.dev",
+      "category": "portfolio",
+      "subcategories": [
+        "gaming"
+      ],
+      "mode": "dark",
+      "rating": 5,
+      "favorite": true,
+      "colorFormula": {
+        "background": "#14100A",
+        "foreground": "#FFA02E",
+        "contrastRatio": 9.31,
+        "accents": [
+          "#FFE2B0"
+        ],
+        "gradientCount": 1,
+        "sampleGradients": [
+          "repeating-linear-gradient(90deg, rgb(255, 160, 46) 0px, rgb(255, 160, 46) 8px, rgba(0, 0, 0, 0) 8px, rgba(0, 0, 0, 0) 11px)"
+        ]
+      },
+      "typographyFormula": {
+        "displayFont": "DotGothic16",
+        "bodyFont": "DotGothic16",
+        "monoFont": null,
+        "h1SizePx": 30,
+        "bodySizePx": 10,
+        "scaleRatio": 3,
+        "h1LetterSpacing": "normal",
+        "licensedWarnings": []
+      },
+      "layoutFormat": {
+        "heroPattern": "webgl-interactive-hero",
+        "sectionCount": 20,
+        "sectionCadence": [
+          {
+            "tag": "header",
+            "heightPx": 49,
+            "display": "block"
+          },
+          {
+            "tag": "header",
+            "heightPx": 205,
+            "display": "block"
+          },
+          {
+            "tag": "header",
+            "heightPx": 0,
+            "display": "flex"
+          },
+          {
+            "tag": "header",
+            "heightPx": 0,
+            "display": "flex"
+          },
+          {
+            "tag": "footer",
+            "heightPx": 0,
+            "display": "block"
+          },
+          {
+            "tag": "header",
+            "heightPx": 0,
+            "display": "flex"
+          },
+          {
+            "tag": "footer",
+            "heightPx": 0,
+            "display": "block"
+          },
+          {
+            "tag": "header",
+            "heightPx": 0,
+            "display": "flex"
+          }
+        ],
+        "breakpoints": [
+          390,
+          768,
+          1024,
+          1440
+        ],
+        "radiusSignature": "sharp-editorial",
+        "topRadii": [],
+        "topSpacing": [
+          "3px",
+          "26px",
+          "24px",
+          "14px",
+          "18px",
+          "6px"
+        ]
+      },
+      "motionSecret": {
+        "hasGsap": true,
+        "hasLenis": false,
+        "lenisLerp": null,
+        "gsapPlugins": [
+          "CustomEase",
+          "ScrollSmoother",
+          "ScrollTrigger"
+        ],
+        "easings": [],
+        "durationsSec": [
+          1
+        ],
+        "interactionCount": 1
+      },
+      "webglSecret": {
+        "hasWebgl": true,
+        "engines": [
+          "Three.js"
+        ],
+        "customShaderCount": 2,
+        "postProcessingPasses": [
+          "RenderPass / ShaderPass"
+        ],
+        "uniformCount": 48
+      },
+      "designSecret": "dark portfolio canvas · #14100A/#FFA02E (9.31:1) · DotGothic16 display at 3x scale · webgl-interactive-hero hero (sharp-editorial) · GSAP [CustomEase/ScrollSmoother/ScrollTrigger] + WebGL (2 custom shaders)"
+    },
+    {
+      "slug": "exp.fiddle.digital",
+      "url": "https://exp.fiddle.digital",
+      "category": "studio",
+      "subcategories": [
+        "gaming"
+      ],
+      "mode": "light",
+      "rating": 5,
+      "favorite": true,
+      "colorFormula": {
+        "background": "#C8C2CF",
+        "foreground": "#101214",
+        "contrastRatio": 10.79,
+        "accents": [
+          "#596375",
+          "#FFFFFF",
+          "#DED4E6",
+          "#E6DFE4"
+        ],
+        "gradientCount": 1,
+        "sampleGradients": [
+          "linear-gradient(0deg, rgb(16, 18, 20))"
+        ]
+      },
+      "typographyFormula": {
+        "displayFont": null,
+        "bodyFont": null,
+        "monoFont": "KHTekaMono",
+        "h1SizePx": null,
+        "bodySizePx": 16,
+        "scaleRatio": null,
+        "h1LetterSpacing": null,
+        "licensedWarnings": []
+      },
+      "layoutFormat": {
+        "heroPattern": "webgl-interactive-hero",
+        "sectionCount": 3,
+        "sectionCadence": [
+          {
+            "tag": "div",
+            "heightPx": 900,
+            "display": "block"
+          },
+          {
+            "tag": "header",
+            "heightPx": 65,
+            "display": "block"
+          },
+          {
+            "tag": "footer",
+            "heightPx": 72,
+            "display": "block"
+          }
+        ],
+        "breakpoints": [
+          1024,
+          1025,
+          1600,
+          1920,
+          2560
+        ],
+        "radiusSignature": "tactile-rounded",
+        "topRadii": [
+          "6px",
+          "12px"
+        ],
+        "topSpacing": [
+          "normal 4px",
+          "12px",
+          "36px",
+          "4px",
+          "5.62781px",
+          "16px"
+        ]
+      },
+      "motionSecret": {
+        "hasGsap": true,
+        "hasLenis": false,
+        "lenisLerp": null,
+        "gsapPlugins": [
+          "SplitText"
+        ],
+        "easings": [],
+        "durationsSec": [
+          1.2
+        ],
+        "interactionCount": 7
+      },
+      "webglSecret": {
+        "hasWebgl": true,
+        "engines": [
+          "Three.js"
+        ],
+        "customShaderCount": 58,
+        "postProcessingPasses": [
+          "EffectComposer",
+          "RenderPass / ShaderPass"
+        ],
+        "uniformCount": 60
+      },
+      "designSecret": "light studio canvas · #C8C2CF/#101214 (10.79:1) · webgl-interactive-hero hero (tactile-rounded) · GSAP [SplitText] + WebGL (58 custom shaders)"
+    },
+    {
+      "slug": "floema.com--en",
+      "url": "https://floema.com/en/",
+      "category": "ecommerce",
+      "subcategories": [
+        "climate",
+        "real-estate"
+      ],
+      "mode": "light",
+      "rating": 5,
+      "favorite": true,
+      "colorFormula": {
+        "background": "#F2EFEA",
+        "foreground": "#241F21",
+        "contrastRatio": 14.16,
+        "accents": [
+          "#FFFFFF",
+          "#E9E778",
+          "#D6D6D6",
+          "#000000"
+        ],
+        "gradientCount": 3,
+        "sampleGradients": [
+          "linear-gradient(to top, rgb(255, 255, 255), color(srgb 1 1 1 / 0.8), color(srgb 0 0 0 / 0))",
+          "linear-gradient(to right, rgb(255, 255, 255), color(srgb 1 1 1 / 0.8), color(srgb 0 0 0 / 0))",
+          "linear-gradient(to left, rgb(255, 255, 255), color(srgb 1 1 1 / 0.8), color(srgb 0 0 0 / 0))"
+        ]
+      },
+      "typographyFormula": {
+        "displayFont": "Zimula",
+        "bodyFont": "sans-serif",
+        "monoFont": null,
+        "h1SizePx": 57.2,
+        "bodySizePx": 15,
+        "scaleRatio": 3.81,
+        "h1LetterSpacing": "-2.288px",
+        "licensedWarnings": []
+      },
+      "layoutFormat": {
+        "heroPattern": "webgl-kinetic-display",
+        "sectionCount": 8,
+        "sectionCadence": [
+          {
+            "tag": "header",
+            "heightPx": 900,
+            "display": "flex"
+          },
+          {
+            "tag": "section",
+            "heightPx": 8100,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 844,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 764,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 1049,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 689,
+            "display": "block"
+          },
+          {
+            "tag": "div",
+            "heightPx": 896,
+            "display": "block"
+          },
+          {
+            "tag": "footer",
+            "heightPx": 1160,
+            "display": "block"
+          }
+        ],
+        "breakpoints": [
+          390,
+          768,
+          1024,
+          1440
+        ],
+        "radiusSignature": "soft-pill-organic",
+        "topRadii": [
+          "12px",
+          "30px",
+          "60px",
+          "15px",
+          "32px"
+        ],
+        "topSpacing": [
+          "22.5px",
+          "12.775px",
+          "15px",
+          "6px",
+          "12px",
+          "3px"
+        ]
+      },
+      "motionSecret": {
+        "hasGsap": true,
+        "hasLenis": true,
+        "lenisLerp": null,
+        "gsapPlugins": [
+          "CustomEase",
+          "ScrollSmoother",
+          "ScrollTrigger",
+          "SplitText"
+        ],
+        "easings": [],
+        "durationsSec": [
+          1,
+          1.2,
+          1.3,
+          1.5,
+          2
+        ],
+        "interactionCount": 12
+      },
+      "webglSecret": {
+        "hasWebgl": false,
+        "engines": [],
+        "customShaderCount": 0,
+        "postProcessingPasses": [],
+        "uniformCount": 0
+      },
+      "designSecret": "light ecommerce canvas · #F2EFEA/#241F21 (14.16:1) · Zimula display at 3.81x scale · webgl-kinetic-display hero (soft-pill-organic) · Lenis + GSAP [CustomEase/ScrollSmoother/ScrollTrigger]"
+    },
+    {
+      "slug": "frantz-lamothe.com",
+      "url": "https://frantz-lamothe.com",
+      "category": "portfolio",
+      "subcategories": [
+        "ecommerce"
+      ],
+      "mode": "light",
+      "rating": 5,
+      "favorite": true,
+      "colorFormula": {
+        "background": "#F7F7F4",
+        "foreground": "#18181B",
+        "contrastRatio": 16.51,
+        "accents": [
+          "#F9F9F7",
+          "#6B6B74",
+          "#71717A",
+          "#D92D20"
+        ],
+        "gradientCount": 0,
+        "sampleGradients": []
+      },
+      "typographyFormula": {
+        "displayFont": "Inter",
+        "bodyFont": "Inter",
+        "monoFont": null,
+        "h1SizePx": 88,
+        "bodySizePx": 16,
+        "scaleRatio": 5.5,
+        "h1LetterSpacing": "-3.08px",
+        "licensedWarnings": []
+      },
+      "layoutFormat": {
+        "heroPattern": "webgl-kinetic-display",
+        "sectionCount": 4,
+        "sectionCadence": [
+          {
+            "tag": "header",
+            "heightPx": 65,
+            "display": "block"
+          },
+          {
+            "tag": "div",
+            "heightPx": 5005,
+            "display": "block"
+          },
+          {
+            "tag": "div",
+            "heightPx": 0,
+            "display": "none"
+          },
+          {
+            "tag": "footer",
+            "heightPx": 400,
+            "display": "block"
+          }
+        ],
+        "breakpoints": [
+          359,
+          380,
+          399,
+          400,
+          520,
+          559,
+          560,
+          599,
+          600,
+          639,
+          640,
+          699
+        ],
+        "radiusSignature": "sharp-editorial",
+        "topRadii": [
+          "2px",
+          "50%"
+        ],
+        "topSpacing": [
+          "6px",
+          "1px",
+          "20px",
+          "8px",
+          "16px",
+          "32px"
+        ]
+      },
+      "motionSecret": {
+        "hasGsap": false,
+        "hasLenis": false,
+        "lenisLerp": null,
+        "gsapPlugins": [],
+        "easings": [],
+        "durationsSec": [],
+        "interactionCount": 12
+      },
+      "webglSecret": {
+        "hasWebgl": true,
+        "engines": [
+          "Raw WebGL / Custom Renderer"
+        ],
+        "customShaderCount": 0,
+        "postProcessingPasses": [],
+        "uniformCount": 15
+      },
+      "designSecret": "light portfolio canvas · #F7F7F4/#18181B (16.51:1) · Inter display at 5.5x scale · webgl-kinetic-display hero (sharp-editorial) · WebGL"
+    },
+    {
+      "slug": "fruitful.com",
+      "url": "https://www.fruitful.com",
+      "category": "fintech",
+      "subcategories": [],
+      "mode": "light",
+      "rating": 5,
+      "favorite": true,
+      "colorFormula": {
+        "background": "#FFFFFF",
+        "foreground": "#000000",
+        "contrastRatio": 21,
+        "accents": [
+          "#111111",
+          "#7A828F",
+          "#EEBED4",
+          "#61BC76"
+        ],
+        "gradientCount": 10,
+        "sampleGradients": [
+          "linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.7))",
+          "radial-gradient(circle, rgb(255, 255, 255) 0px, rgb(255, 255, 255) 7.02826px, rgba(0, 0, 0, 0) 7.02826px)",
+          "linear-gradient(rgba(255, 255, 255, 0), rgb(255, 255, 255))"
+        ]
+      },
+      "typographyFormula": {
+        "displayFont": "PP Neue Montreal",
+        "bodyFont": "PP Neue Montreal",
+        "monoFont": "PP Neue Montreal Mono",
+        "h1SizePx": 68,
+        "bodySizePx": 14,
+        "scaleRatio": 4.86,
+        "h1LetterSpacing": "-0.68px",
+        "licensedWarnings": []
+      },
+      "layoutFormat": {
+        "heroPattern": "full-bleed-video-hero",
+        "sectionCount": 8,
+        "sectionCadence": [
+          {
+            "tag": "div",
+            "heightPx": 4914,
+            "display": "block"
+          },
+          {
+            "tag": "header",
+            "heightPx": 900,
+            "display": "flex"
+          },
+          {
+            "tag": "section",
+            "heightPx": 199,
+            "display": "block"
+          },
+          {
+            "tag": "div",
+            "heightPx": 3032,
+            "display": "block"
+          },
+          {
+            "tag": "div",
+            "heightPx": 1470,
+            "display": "block"
+          },
+          {
+            "tag": "div",
+            "heightPx": 770,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 1018,
+            "display": "block"
+          },
+          {
+            "tag": "footer",
+            "heightPx": 452,
+            "display": "block"
+          }
+        ],
+        "breakpoints": [
+          410,
+          479,
+          480,
+          767,
+          768,
+          991,
+          1440,
+          1500,
+          1920
+        ],
+        "radiusSignature": "soft-pill-organic",
+        "topRadii": [
+          "3.00264px",
+          "12px",
+          "20px",
+          "50%",
+          "8px"
+        ],
+        "topSpacing": [
+          "8px",
+          "6.00529px",
+          "16px",
+          "3.00264px",
+          "12px",
+          "6px"
+        ]
+      },
+      "motionSecret": {
+        "hasGsap": true,
+        "hasLenis": true,
+        "lenisLerp": null,
+        "gsapPlugins": [
+          "CustomEase",
+          "ScrollSmoother",
+          "ScrollTrigger"
+        ],
+        "easings": [
+          "back.out(1)",
+          "back.out(1.2)",
+          "back.out(1.4)",
+          "back.out(1.5)",
+          "back.out(1.6)",
+          "back.out(1.7)",
+          "back.out(1.8)",
+          "back.out(2)",
+          "back.out(2.2)",
+          "back.out(2.5)",
+          "back.out(3)",
+          "back.out(4)",
+          "back.out(5)",
+          "elastic.out(1,0.25)",
+          "expo",
+          "expo.inOut",
+          "expo.out",
+          "none",
+          "power1.in",
+          "power1.inOut",
+          "power2",
+          "power2.in",
+          "power2.inOut",
+          "power2.out",
+          "power3",
+          "power3.in",
+          "power3.inOut",
+          "power3.out",
+          "power4",
+          "sine.inOut"
+        ],
+        "durationsSec": [
+          1,
+          1.1,
+          1.2,
+          1.3,
+          1.4,
+          1.5,
+          1.6,
+          1.8,
+          2,
+          3,
+          4
+        ],
+        "interactionCount": 11
+      },
+      "webglSecret": {
+        "hasWebgl": false,
+        "engines": [],
+        "customShaderCount": 0,
+        "postProcessingPasses": [],
+        "uniformCount": 0
+      },
+      "designSecret": "light fintech canvas · #FFFFFF/#000000 (21:1) · PP Neue Montreal display at 4.86x scale · full-bleed-video-hero hero (soft-pill-organic) · Lenis + GSAP [CustomEase/ScrollSmoother/ScrollTrigger]"
+    },
+    {
+      "slug": "garcy.studio--studio",
+      "url": "https://www.garcy.studio/studio",
+      "category": "studio",
+      "subcategories": [],
+      "mode": "light",
+      "rating": 5,
+      "favorite": true,
+      "colorFormula": {
+        "background": "#FAFAFA",
+        "foreground": "#141413",
+        "contrastRatio": 17.66,
+        "accents": [
+          "#FFFFFF",
+          "#9D9D9D",
+          "#DADADA",
+          "#EEEEEE"
+        ],
+        "gradientCount": 10,
+        "sampleGradients": [
+          "linear-gradient(90deg, rgba(255, 255, 255, 0.125), rgba(0, 0, 0, 0.133) 35%, rgba(0, 0, 0, 0.467) 48%, rgba(255, 255, 255, 0.094) 52%, rgba(0, 0, 0, 0.133)), none",
+          "repeating-linear-gradient(0deg, rgba(0, 0, 0, 0) 0px, rgba(0, 0, 0, 0) 3px, rgba(255, 255, 255, 0.267) 4px, rgba(0, 0, 0, 0.467) 5px)",
+          "radial-gradient(circle, rgb(34, 34, 34) 12%, rgb(159, 165, 165) 13%, rgb(159, 165, 165) 40%, rgb(85, 85, 85) 41%, rgb(85, 85, 85) 44%, rgb(196, 200, 200) 45%, rgb(196, 200, 200) 60%, rgb(16, 18, 18) 61%)"
+        ]
+      },
+      "typographyFormula": {
+        "displayFont": "Restart Soft",
+        "bodyFont": "Restart Soft",
+        "monoFont": "ABC Diatype Mono",
+        "h1SizePx": 32,
+        "bodySizePx": 16,
+        "scaleRatio": 2,
+        "h1LetterSpacing": "normal",
+        "licensedWarnings": []
+      },
+      "layoutFormat": {
+        "heroPattern": "webgl-interactive-hero",
+        "sectionCount": 11,
+        "sectionCadence": [
+          {
+            "tag": "section",
+            "heightPx": 0,
+            "display": "none"
+          },
+          {
+            "tag": "section",
+            "heightPx": 892,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 0,
+            "display": "none"
+          },
+          {
+            "tag": "section",
+            "heightPx": 892,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 892,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 892,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 892,
+            "display": "block"
+          },
+          {
+            "tag": "div",
+            "heightPx": 892,
+            "display": "block"
+          }
+        ],
+        "breakpoints": [
+          400,
+          520,
+          600,
+          699,
+          700,
+          1000
+        ],
+        "radiusSignature": "soft-pill-organic",
+        "topRadii": [
+          "8px",
+          "12px",
+          "6px",
+          "17.19px",
+          "1px"
+        ],
+        "topSpacing": [
+          "12px",
+          "4px",
+          "8px",
+          "2px",
+          "14px",
+          "16px"
+        ]
+      },
+      "motionSecret": {
+        "hasGsap": false,
+        "hasLenis": false,
+        "lenisLerp": null,
+        "gsapPlugins": [],
+        "easings": [],
+        "durationsSec": [],
+        "interactionCount": 12
+      },
+      "webglSecret": {
+        "hasWebgl": false,
+        "engines": [],
+        "customShaderCount": 0,
+        "postProcessingPasses": [],
+        "uniformCount": 0
+      },
+      "designSecret": "light studio canvas · #FAFAFA/#141413 (17.66:1) · Restart Soft display at 2x scale · webgl-interactive-hero hero (soft-pill-organic)"
+    },
+    {
+      "slug": "garcy.studio",
+      "url": "https://www.garcy.studio",
+      "category": "studio",
+      "subcategories": [
+        "ecommerce"
+      ],
+      "mode": "light",
+      "rating": 5,
+      "favorite": true,
+      "colorFormula": {
+        "background": "#FAFAFA",
+        "foreground": "#141413",
+        "contrastRatio": 17.66,
+        "accents": [
+          "#FFFFFF",
+          "#EEEEEE",
+          "#DADADA",
+          "#000000"
+        ],
+        "gradientCount": 10,
+        "sampleGradients": [
+          "linear-gradient(90deg, rgba(255, 255, 255, 0.125), rgba(0, 0, 0, 0.133) 35%, rgba(0, 0, 0, 0.467) 48%, rgba(255, 255, 255, 0.094) 52%, rgba(0, 0, 0, 0.133)), none",
+          "repeating-linear-gradient(0deg, rgba(0, 0, 0, 0) 0px, rgba(0, 0, 0, 0) 3px, rgba(255, 255, 255, 0.267) 4px, rgba(0, 0, 0, 0.467) 5px)",
+          "radial-gradient(circle, rgb(34, 34, 34) 12%, rgb(159, 165, 165) 13%, rgb(159, 165, 165) 40%, rgb(85, 85, 85) 41%, rgb(85, 85, 85) 44%, rgb(196, 200, 200) 45%, rgb(196, 200, 200) 60%, rgb(16, 18, 18) 61%)"
+        ]
+      },
+      "typographyFormula": {
+        "displayFont": "Restart Soft",
+        "bodyFont": "Restart Soft",
+        "monoFont": "ABC Diatype Mono",
+        "h1SizePx": 32,
+        "bodySizePx": 16,
+        "scaleRatio": 2,
+        "h1LetterSpacing": "normal",
+        "licensedWarnings": []
+      },
+      "layoutFormat": {
+        "heroPattern": "webgl-interactive-hero",
+        "sectionCount": 11,
+        "sectionCadence": [
+          {
+            "tag": "section",
+            "heightPx": 892,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 892,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 0,
+            "display": "none"
+          },
+          {
+            "tag": "section",
+            "heightPx": 892,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 892,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 892,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 892,
+            "display": "block"
+          },
+          {
+            "tag": "div",
+            "heightPx": 892,
+            "display": "block"
+          }
+        ],
+        "breakpoints": [
+          520,
+          600,
+          699,
+          700,
+          1000
+        ],
+        "radiusSignature": "soft-pill-organic",
+        "topRadii": [
+          "8px",
+          "6px",
+          "1px",
+          "20px",
+          "12px"
+        ],
+        "topSpacing": [
+          "4px",
+          "2px",
+          "14px",
+          "16px",
+          "12px",
+          "10px"
+        ]
+      },
+      "motionSecret": {
+        "hasGsap": false,
+        "hasLenis": false,
+        "lenisLerp": null,
+        "gsapPlugins": [],
+        "easings": [],
+        "durationsSec": [],
+        "interactionCount": 7
+      },
+      "webglSecret": {
+        "hasWebgl": false,
+        "engines": [],
+        "customShaderCount": 0,
+        "postProcessingPasses": [],
+        "uniformCount": 0
+      },
+      "designSecret": "light studio canvas · #FAFAFA/#141413 (17.66:1) · Restart Soft display at 2x scale · webgl-interactive-hero hero (soft-pill-organic)"
+    },
+    {
+      "slug": "grandecharte.co",
+      "url": "https://grandecharte.co",
+      "category": "studio",
+      "subcategories": [
+        "ecommerce"
+      ],
+      "mode": "light",
+      "rating": 5,
+      "favorite": true,
+      "colorFormula": {
+        "background": "#E0DBD9",
+        "foreground": "#000000",
+        "contrastRatio": 15.3,
+        "accents": [
+          "#111111",
+          "#526354",
+          "#FFFFFF",
+          "#DFDBD8"
+        ],
+        "gradientCount": 2,
+        "sampleGradients": [
+          "linear-gradient(rgba(224, 219, 217, 0.5), rgba(224, 219, 217, 0.5)), url(\"https://grandecharte.co/assets/whadehell.png\")",
+          "conic-gradient(from 20deg, rgb(125, 221, 176), rgb(142, 201, 238), rgb(194, 155, 233), rgb(245, 195, 152), rgb(125, 221, 176))"
+        ]
+      },
+      "typographyFormula": {
+        "displayFont": "Poppins",
+        "bodyFont": "Arial",
+        "monoFont": null,
+        "h1SizePx": 13,
+        "bodySizePx": 11,
+        "scaleRatio": 1.18,
+        "h1LetterSpacing": "-0.455px",
+        "licensedWarnings": []
+      },
+      "layoutFormat": {
+        "heroPattern": "webgl-interactive-hero",
+        "sectionCount": 5,
+        "sectionCadence": [
+          {
+            "tag": "section",
+            "heightPx": 1980,
+            "display": "block"
+          },
+          {
+            "tag": "div",
+            "heightPx": 6465,
+            "display": "block"
+          },
+          {
+            "tag": "div",
+            "heightPx": 80,
+            "display": "block"
+          },
+          {
+            "tag": "div",
+            "heightPx": 612,
+            "display": "block"
+          },
+          {
+            "tag": "footer",
+            "heightPx": 352,
+            "display": "block"
+          }
+        ],
+        "breakpoints": [
+          375,
+          402,
+          430,
+          440,
+          480,
+          500,
+          530,
+          576,
+          600,
+          640,
+          700,
+          766
+        ],
+        "radiusSignature": "soft-pill-organic",
+        "topRadii": [
+          "44px",
+          "1440px",
+          "3px",
+          "50%"
+        ],
+        "topSpacing": [
+          "8px",
+          "16px",
+          "12px",
+          "10px",
+          "7px",
+          "15px"
+        ]
+      },
+      "motionSecret": {
+        "hasGsap": true,
+        "hasLenis": true,
+        "lenisLerp": null,
+        "gsapPlugins": [
+          "ScrollSmoother",
+          "ScrollTrigger"
+        ],
+        "easings": [
+          "back.out(1.2)",
+          "expo",
+          "none",
+          "power1.in",
+          "power1.inOut",
+          "power2.in",
+          "power2.inOut",
+          "power2.out",
+          "power3.out",
+          "power4",
+          "sine.inOut"
+        ],
+        "durationsSec": [
+          1
+        ],
+        "interactionCount": 7
+      },
+      "webglSecret": {
+        "hasWebgl": true,
+        "engines": [
+          "Three.js"
+        ],
+        "customShaderCount": 38,
+        "postProcessingPasses": [],
+        "uniformCount": 0
+      },
+      "designSecret": "light studio canvas · #E0DBD9/#000000 (15.3:1) · Poppins display at 1.18x scale · webgl-interactive-hero hero (soft-pill-organic) · Lenis + GSAP [ScrollSmoother/ScrollTrigger] + WebGL (38 custom shaders)"
+    },
+    {
+      "slug": "helius.dev",
+      "url": "https://helius.dev/",
+      "category": "devtools",
+      "subcategories": [],
+      "mode": "dark",
+      "rating": 5,
+      "favorite": true,
+      "colorFormula": {
+        "background": "#000000",
+        "foreground": "#FAFAFA",
+        "contrastRatio": 20.12,
+        "accents": [
+          "#FF664D",
+          "#D3D3D9",
+          "#9F9FAC",
+          "#7D7D8C"
+        ],
+        "gradientCount": 1,
+        "sampleGradients": [
+          "image-set(url(\"https://www.helius.dev/illustrations/dflowimage.webp\") 1dppx type(\"image/webp\"), url(\"https://www.helius.dev/illustrations/dflowimage.png\") 1dppx type(\"image/png\")), linear-gradient(rgba(27, 27, 34, 0) 25."
+        ]
+      },
+      "typographyFormula": {
+        "displayFont": "TWK Lausanne Pan",
+        "bodyFont": "Geist Sans",
+        "monoFont": "Geist Mono",
+        "h1SizePx": 56,
+        "bodySizePx": 16,
+        "scaleRatio": 3.5,
+        "h1LetterSpacing": "-1.4px",
+        "licensedWarnings": []
+      },
+      "layoutFormat": {
+        "heroPattern": "webgl-kinetic-display",
+        "sectionCount": 2,
+        "sectionCadence": [
+          {
+            "tag": "header",
+            "heightPx": 72,
+            "display": "block"
+          },
+          {
+            "tag": "footer",
+            "heightPx": 927,
+            "display": "block"
+          }
+        ],
+        "breakpoints": [
+          390,
+          768,
+          1024,
+          1440
+        ],
+        "radiusSignature": "soft-pill-organic",
+        "topRadii": [
+          "10px",
+          "9999px",
+          "12px",
+          "20px 20px 24px 24px",
+          "6px"
+        ],
+        "topSpacing": [
+          "8px",
+          "12px",
+          "16px",
+          "normal 12px",
+          "10px",
+          "24px"
+        ]
+      },
+      "motionSecret": {
+        "hasGsap": false,
+        "hasLenis": false,
+        "lenisLerp": null,
+        "gsapPlugins": [],
+        "easings": [],
+        "durationsSec": [],
+        "interactionCount": 12
+      },
+      "webglSecret": {
+        "hasWebgl": true,
+        "engines": [
+          "Three.js"
+        ],
+        "customShaderCount": 8,
+        "postProcessingPasses": [],
+        "uniformCount": 0
+      },
+      "designSecret": "dark devtools canvas · #000000/#FAFAFA (20.12:1) · TWK Lausanne Pan display at 3.5x scale · webgl-kinetic-display hero (soft-pill-organic) · WebGL (8 custom shaders)"
+    },
+    {
+      "slug": "helloaria.eu",
+      "url": "https://www.helloaria.eu",
+      "category": "fintech",
+      "subcategories": [
+        "devtools",
+        "saas"
+      ],
+      "mode": "dark",
+      "rating": 4,
+      "favorite": false,
+      "colorFormula": {
+        "background": "#072929",
+        "foreground": "#F2F1EC",
+        "contrastRatio": 13.67,
+        "accents": [
+          "#041717",
+          "#FFFFFF",
+          "#E6EAEA",
+          "#2DFFCC"
+        ],
+        "gradientCount": 4,
+        "sampleGradients": [
+          "linear-gradient(to top, rgb(255, 255, 255), color(srgb 1 1 1 / 0.8), color(srgb 0 0 0 / 0))",
+          "linear-gradient(to right, rgb(255, 255, 255), color(srgb 1 1 1 / 0.8), color(srgb 0 0 0 / 0))",
+          "linear-gradient(to left, rgb(255, 255, 255), color(srgb 1 1 1 / 0.8), color(srgb 0 0 0 / 0))"
+        ]
+      },
+      "typographyFormula": {
+        "displayFont": "F37Lineca",
+        "bodyFont": "sans-serif",
+        "monoFont": null,
+        "h1SizePx": 128,
+        "bodySizePx": 15,
+        "scaleRatio": 8.53,
+        "h1LetterSpacing": "-2.56px",
+        "licensedWarnings": []
+      },
+      "layoutFormat": {
+        "heroPattern": "webgl-kinetic-display",
+        "sectionCount": 10,
+        "sectionCadence": [
+          {
+            "tag": "header",
+            "heightPx": 80,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 957,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 673,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 1039,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 1190,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 733,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 2095,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 771,
+            "display": "block"
+          }
+        ],
+        "breakpoints": [
+          320,
+          390,
+          400,
+          480,
+          500,
+          580,
+          640,
+          768,
+          890,
+          1024,
+          1200,
+          1280
+        ],
+        "radiusSignature": "soft-pill-organic",
+        "topRadii": [
+          "4px",
+          "15px",
+          "9999px",
+          "60px",
+          "7.5px"
+        ],
+        "topSpacing": [
+          "22.5px",
+          "24px",
+          "7.5px",
+          "15px",
+          "6px",
+          "3px"
+        ]
+      },
+      "motionSecret": {
+        "hasGsap": true,
+        "hasLenis": false,
+        "lenisLerp": null,
+        "gsapPlugins": [],
+        "easings": [],
+        "durationsSec": [
+          1,
+          2,
+          7
+        ],
+        "interactionCount": 12
+      },
+      "webglSecret": {
+        "hasWebgl": true,
+        "engines": [
+          "Raw WebGL / Custom Renderer"
+        ],
+        "customShaderCount": 2,
+        "postProcessingPasses": [],
+        "uniformCount": 0
+      },
+      "designSecret": "dark fintech canvas · #072929/#F2F1EC (13.67:1) · F37Lineca display at 8.53x scale · webgl-kinetic-display hero (soft-pill-organic) · GSAP + WebGL (2 custom shaders)"
+    },
+    {
+      "slug": "henrietta.wearetattoodigital.com",
+      "url": "https://henrietta.wearetattoodigital.com",
+      "category": "food",
+      "subcategories": [
+        "ecommerce"
+      ],
+      "mode": "light",
+      "rating": 5,
+      "favorite": true,
+      "colorFormula": {
+        "background": "#E3A898",
+        "foreground": "#333333",
+        "contrastRatio": 6.21,
+        "accents": [
+          "#2D2A26",
+          "#EAE6E3",
+          "#8B231A",
+          "#EFC415"
+        ],
+        "gradientCount": 0,
+        "sampleGradients": []
+      },
+      "typographyFormula": {
+        "displayFont": "Arial",
+        "bodyFont": null,
+        "monoFont": null,
+        "h1SizePx": 38,
+        "bodySizePx": 16,
+        "scaleRatio": 2.38,
+        "h1LetterSpacing": "normal",
+        "licensedWarnings": []
+      },
+      "layoutFormat": {
+        "heroPattern": "webgl-interactive-hero",
+        "sectionCount": 0,
+        "sectionCadence": [],
+        "breakpoints": [
+          479,
+          480,
+          767,
+          768,
+          991,
+          992,
+          1024,
+          1200,
+          1400
+        ],
+        "radiusSignature": "soft-pill-organic",
+        "topRadii": [
+          "100%",
+          "5px",
+          "17.28px",
+          "0%",
+          "14.4px"
+        ],
+        "topSpacing": [
+          "28.8px",
+          "14.4px",
+          "43.2px",
+          "20px",
+          "7.2px",
+          "24px"
+        ]
+      },
+      "motionSecret": {
+        "hasGsap": true,
+        "hasLenis": true,
+        "lenisLerp": null,
+        "gsapPlugins": [
+          "CustomEase",
+          "ScrollSmoother",
+          "ScrollTrigger",
+          "SplitText"
+        ],
+        "easings": [
+          "expo",
+          "none",
+          "power2.out",
+          "power4"
+        ],
+        "durationsSec": [
+          1.56,
+          1.6,
+          1.62,
+          1.64,
+          2,
+          2.02,
+          2.31,
+          2.37,
+          3.19,
+          8
+        ],
+        "interactionCount": 8
+      },
+      "webglSecret": {
+        "hasWebgl": false,
+        "engines": [],
+        "customShaderCount": 0,
+        "postProcessingPasses": [],
+        "uniformCount": 0
+      },
+      "designSecret": "light food canvas · #E3A898/#333333 (6.21:1) · Arial display at 2.38x scale · webgl-interactive-hero hero (soft-pill-organic) · Lenis + GSAP [CustomEase/ScrollSmoother/ScrollTrigger]"
+    },
+    {
+      "slug": "iyo.ai",
+      "url": "https://www.iyo.ai",
+      "category": "ecommerce",
+      "subcategories": [
+        "ai"
+      ],
+      "mode": "dark",
+      "rating": 5,
+      "favorite": true,
+      "colorFormula": {
+        "background": "#101010",
+        "foreground": "#DDDEE3",
+        "contrastRatio": 14.16,
+        "accents": [
+          "#151515",
+          "#242426",
+          "#00C261",
+          "#F9F9FB"
+        ],
+        "gradientCount": 0,
+        "sampleGradients": []
+      },
+      "typographyFormula": {
+        "displayFont": "Magnetik",
+        "bodyFont": "Magnetik",
+        "monoFont": null,
+        "h1SizePx": 33.6,
+        "bodySizePx": 16,
+        "scaleRatio": 2.1,
+        "h1LetterSpacing": "normal",
+        "licensedWarnings": []
+      },
+      "layoutFormat": {
+        "heroPattern": "webgl-interactive-hero",
+        "sectionCount": 0,
+        "sectionCadence": [],
+        "breakpoints": [],
+        "radiusSignature": "sharp-editorial",
+        "topRadii": [],
+        "topSpacing": []
+      },
+      "motionSecret": {
+        "hasGsap": false,
+        "hasLenis": true,
+        "lenisLerp": null,
+        "gsapPlugins": [],
+        "easings": [],
+        "durationsSec": [],
+        "interactionCount": 0
+      },
+      "webglSecret": {
+        "hasWebgl": true,
+        "engines": [],
+        "customShaderCount": 4,
+        "postProcessingPasses": [],
+        "uniformCount": 0
+      },
+      "designSecret": "dark ecommerce canvas · #101010/#DDDEE3 (14.16:1) · Magnetik display at 2.1x scale · webgl-interactive-hero hero (sharp-editorial) · Lenis + WebGL (4 custom shaders)"
+    },
+    {
+      "slug": "jakapams-food",
+      "url": "local://home/boxd/jakapams-food",
+      "category": "food",
+      "subcategories": [
+        "ecommerce"
+      ],
+      "mode": "light",
+      "rating": 5,
+      "favorite": true,
+      "colorFormula": {
+        "background": "#F9ECE2",
+        "foreground": "#211B18",
+        "contrastRatio": 14.68,
+        "accents": [
+          "#9B0D1E",
+          "#F8CA12",
+          "#6C5B53",
+          "#FFF4E8"
+        ],
+        "gradientCount": 0,
+        "sampleGradients": []
+      },
+      "typographyFormula": {
+        "displayFont": "Barlow Condensed",
+        "bodyFont": "DM Sans",
+        "monoFont": null,
+        "h1SizePx": 66,
+        "bodySizePx": 14,
+        "scaleRatio": 4.71,
+        "h1LetterSpacing": "-1.32px",
+        "licensedWarnings": []
+      },
+      "layoutFormat": {
+        "heroPattern": "oversized-editorial-type",
+        "sectionCount": 9,
+        "sectionCadence": [
+          {
+            "tag": "header",
+            "heightPx": 60,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 607,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 524,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 825,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 501,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 975,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 573,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 611,
+            "display": "block"
+          }
+        ],
+        "breakpoints": [
+          540,
+          639
+        ],
+        "radiusSignature": "tactile-rounded",
+        "topRadii": [
+          "14px",
+          "3.35544e+07px"
+        ],
+        "topSpacing": [
+          "12px",
+          "32px",
+          "8px",
+          "16px",
+          "7px",
+          "20px"
+        ]
+      },
+      "motionSecret": {
+        "hasGsap": false,
+        "hasLenis": false,
+        "lenisLerp": null,
+        "gsapPlugins": [],
+        "easings": [],
+        "durationsSec": [],
+        "interactionCount": 3
+      },
+      "webglSecret": {
+        "hasWebgl": false,
+        "engines": [],
+        "customShaderCount": 0,
+        "postProcessingPasses": [],
+        "uniformCount": 0
+      },
+      "designSecret": "light food canvas · #F9ECE2/#211B18 (14.68:1) · Barlow Condensed display at 4.71x scale · oversized-editorial-type hero (tactile-rounded)"
+    },
+    {
+      "slug": "jeskojets.com",
+      "url": "https://jeskojets.com/",
+      "category": "hospitality",
+      "subcategories": [
+        "studio",
+        "real-estate"
+      ],
+      "mode": "light",
+      "rating": 5,
+      "favorite": true,
+      "colorFormula": {
+        "background": "#FFF8ED",
+        "foreground": "#312726",
+        "contrastRatio": 13.74,
+        "accents": [
+          "#FFFFFF",
+          "#7A716E",
+          "#DBDBDB",
+          "#000000"
+        ],
+        "gradientCount": 8,
+        "sampleGradients": [
+          "radial-gradient(circle, rgba(0, 0, 0, 0) 25%, rgba(0, 0, 0, 0.4))",
+          "radial-gradient(50% 50%, rgba(255, 255, 255, 0) 0%, rgba(0, 0, 0, 0.2) 80%, rgba(0, 0, 0, 0.35) 100%)",
+          "linear-gradient(rgba(1, 90, 169, 0) 0%, rgba(1, 90, 169, 0.01) 11.79%, rgba(1, 90, 169, 0.03) 21.38%, rgba(1, 90, 169, 0.07) 29.12%, rgba(1, 90, 169, 0.12) 35.34%, rgba(1, 90, 169, 0.18) 40.37%, rgba(1, 90, 169, 0.25) 44"
+        ]
+      },
+      "typographyFormula": {
+        "displayFont": "GT America Expanded",
+        "bodyFont": "GT America Extended",
+        "monoFont": null,
+        "h1SizePx": 72,
+        "bodySizePx": 11.9952,
+        "scaleRatio": 6,
+        "h1LetterSpacing": "-5.76px",
+        "licensedWarnings": []
+      },
+      "layoutFormat": {
+        "heroPattern": "webgl-kinetic-display",
+        "sectionCount": 0,
+        "sectionCadence": [],
+        "breakpoints": [
+          479,
+          767,
+          768,
+          991
+        ],
+        "radiusSignature": "tactile-rounded",
+        "topRadii": [
+          "7.992px",
+          "5.9904px",
+          "50%"
+        ],
+        "topSpacing": [
+          "11.9952px",
+          "5.9904px",
+          "95.9904px",
+          "7.992px",
+          "3.9888px",
+          "19.9872px"
+        ]
+      },
+      "motionSecret": {
+        "hasGsap": true,
+        "hasLenis": true,
+        "lenisLerp": null,
+        "gsapPlugins": [
+          "CustomEase",
+          "ScrollSmoother",
+          "ScrollTrigger",
+          "SplitText"
+        ],
+        "easings": [
+          "elastic.out(1, 0.3)",
+          "expo",
+          "none",
+          "power4",
+          "power4.out"
+        ],
+        "durationsSec": [
+          1,
+          1.2,
+          1.6,
+          2,
+          2.4
+        ],
+        "interactionCount": 8
+      },
+      "webglSecret": {
+        "hasWebgl": true,
+        "engines": [
+          "Three.js"
+        ],
+        "customShaderCount": 2,
+        "postProcessingPasses": [
+          "EffectComposer",
+          "RenderPass / ShaderPass"
+        ],
+        "uniformCount": 0
+      },
+      "designSecret": "light hospitality canvas · #FFF8ED/#312726 (13.74:1) · GT America Expanded display at 6x scale · webgl-kinetic-display hero (tactile-rounded) · Lenis + GSAP [CustomEase/ScrollSmoother/ScrollTrigger] + WebGL (2 custom shaders)"
+    },
+    {
+      "slug": "justxpend.ai",
+      "url": "https://justxpend.ai",
+      "category": "fintech",
+      "subcategories": [
+        "ai",
+        "web3"
+      ],
+      "mode": "light",
+      "rating": 4,
+      "favorite": false,
+      "colorFormula": {
+        "background": "#FFFFFF",
+        "foreground": "#1C3F69",
+        "contrastRatio": 10.69,
+        "accents": [
+          "#034DBC",
+          "#5B6573",
+          "#7C828A",
+          "#EBF1F0"
+        ],
+        "gradientCount": 6,
+        "sampleGradients": [
+          "linear-gradient(to right, oklab(0.149338 -0.000437617 -0.0045895 / 0.85) 0%, oklab(0.149338 -0.000437617 -0.0045895 / 0.55) 50%, oklab(0.149338 -0.000437617 -0.0045895 / 0.3) 100%)",
+          "linear-gradient(to top, oklab(0.149338 -0.000437617 -0.0045895 / 0.9) 0%, rgba(0, 0, 0, 0) 50%, oklab(0.149338 -0.000437617 -0.0045895 / 0.25) 100%)",
+          "linear-gradient(to top, oklab(0.149338 -0.000437617 -0.0045895 / 0.85) 0%, oklab(0.149338 -0.000437617 -0.0045895 / 0.15) 50%, rgba(0, 0, 0, 0) 100%)"
+        ]
+      },
+      "typographyFormula": {
+        "displayFont": "baseNeue",
+        "bodyFont": "creato",
+        "monoFont": "JetBrains Mono",
+        "h1SizePx": 72,
+        "bodySizePx": 12,
+        "scaleRatio": 6,
+        "h1LetterSpacing": "-0.72px",
+        "licensedWarnings": []
+      },
+      "layoutFormat": {
+        "heroPattern": "oversized-editorial-type",
+        "sectionCount": 2,
+        "sectionCadence": [
+          {
+            "tag": "header",
+            "heightPx": 60,
+            "display": "block"
+          },
+          {
+            "tag": "footer",
+            "heightPx": 482,
+            "display": "block"
+          }
+        ],
+        "breakpoints": [
+          390,
+          768,
+          1024,
+          1440
+        ],
+        "radiusSignature": "soft-pill-organic",
+        "topRadii": [
+          "3.35544e+07px",
+          "16px",
+          "20px",
+          "100px",
+          "24px"
+        ],
+        "topSpacing": [
+          "24px",
+          "8px",
+          "16px",
+          "12px",
+          "40px",
+          "20px"
+        ]
+      },
+      "motionSecret": {
+        "hasGsap": true,
+        "hasLenis": false,
+        "lenisLerp": null,
+        "gsapPlugins": [],
+        "easings": [],
+        "durationsSec": [
+          1,
+          4.5
+        ],
+        "interactionCount": 12
+      },
+      "webglSecret": {
+        "hasWebgl": false,
+        "engines": [],
+        "customShaderCount": 0,
+        "postProcessingPasses": [],
+        "uniformCount": 0
+      },
+      "designSecret": "light fintech canvas · #FFFFFF/#1C3F69 (10.69:1) · baseNeue display at 6x scale · oversized-editorial-type hero (soft-pill-organic) · GSAP"
+    },
+    {
+      "slug": "kotn.boxd.sh",
+      "url": "https://kotn.boxd.sh/",
+      "category": "general",
+      "subcategories": [],
+      "mode": "dark",
+      "rating": 3,
+      "favorite": false,
+      "colorFormula": {
+        "background": "#111110",
+        "foreground": "#F2F1EC",
+        "contrastRatio": 16.71,
+        "accents": [
+          "#EAE6DE",
+          "#4B463D",
+          "#F5F1E8",
+          "#C2AE8E"
+        ],
+        "gradientCount": 8,
+        "sampleGradients": [
+          "linear-gradient(90deg, rgb(44, 118, 132), rgb(124, 192, 202))",
+          "linear-gradient(rgba(10, 10, 9, 0.8), rgba(10, 10, 9, 0.3) 24%, rgba(10, 10, 9, 0.08) 46%, rgba(10, 10, 9, 0.52) 74%, rgba(10, 10, 9, 0.9)), radial-gradient(120% 85% at 72% 28%, rgba(0, 0, 0, 0) 42%, rgba(10, 10, 9, 0.38",
+          "linear-gradient(rgba(10, 10, 9, 0.72), rgba(10, 10, 9, 0.38) 40%, rgba(10, 10, 9, 0.82)), radial-gradient(90% 80% at 30% 45%, rgba(10, 10, 9, 0.28) 0%, rgba(0, 0, 0, 0) 70%)"
+        ]
+      },
+      "typographyFormula": {
+        "displayFont": "Instrument Serif",
+        "bodyFont": "Geist Mono",
+        "monoFont": "Geist Mono",
+        "h1SizePx": 135.36,
+        "bodySizePx": 10.5,
+        "scaleRatio": 12.89,
+        "h1LetterSpacing": "-2.97792px",
+        "licensedWarnings": []
+      },
+      "layoutFormat": {
+        "heroPattern": "webgl-kinetic-display",
+        "sectionCount": 11,
+        "sectionCadence": [
+          {
+            "tag": "header",
+            "heightPx": 77,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 900,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 2700,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 2453,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 5040,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 1419,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 2520,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 1067,
+            "display": "block"
+          }
+        ],
+        "breakpoints": [
+          420,
+          640,
+          760,
+          900,
+          901,
+          1024,
+          1240
+        ],
+        "radiusSignature": "soft-pill-organic",
+        "topRadii": [
+          "999px",
+          "50%",
+          "2px",
+          "10px",
+          "22px"
+        ],
+        "topSpacing": [
+          "12px",
+          "8px",
+          "14px",
+          "11px",
+          "10px",
+          "7px"
+        ]
+      },
+      "motionSecret": {
+        "hasGsap": false,
+        "hasLenis": false,
+        "lenisLerp": null,
+        "gsapPlugins": [],
+        "easings": [],
+        "durationsSec": [],
+        "interactionCount": 0
+      },
+      "webglSecret": {
+        "hasWebgl": false,
+        "engines": [],
+        "customShaderCount": 0,
+        "postProcessingPasses": [],
+        "uniformCount": 0
+      },
+      "designSecret": "dark general canvas · #111110/#F2F1EC (16.71:1) · Instrument Serif display at 12.89x scale · webgl-kinetic-display hero (soft-pill-organic)"
+    },
+    {
+      "slug": "labs.phatom.dev",
+      "url": "https://labs.phatom.dev/",
+      "category": "studio",
+      "subcategories": [
+        "devtools"
+      ],
+      "mode": "light",
+      "rating": 5,
+      "favorite": true,
+      "colorFormula": {
+        "background": "#F2F3EE",
+        "foreground": "#0E100D",
+        "contrastRatio": 17.14,
+        "accents": [
+          "#FFFFFF",
+          "#000000",
+          "#9AE600",
+          "#BBFD6A"
+        ],
+        "gradientCount": 2,
+        "sampleGradients": [
+          "linear-gradient(135deg, rgba(187, 253, 106, 0.45) 0%, rgba(255, 255, 255, 0.16) 50%, rgba(187, 253, 106, 0.45) 100%)",
+          "linear-gradient(135deg, rgba(187, 253, 106, 0.35) 0%, rgba(255, 255, 255, 0.16) 50%, rgba(187, 253, 106, 0.35) 100%)"
+        ]
+      },
+      "typographyFormula": {
+        "displayFont": "Bebas Neue",
+        "bodyFont": "Inter Tight",
+        "monoFont": null,
+        "h1SizePx": 103.68,
+        "bodySizePx": 14.4,
+        "scaleRatio": 7.2,
+        "h1LetterSpacing": "normal",
+        "licensedWarnings": []
+      },
+      "layoutFormat": {
+        "heroPattern": "webgl-kinetic-display",
+        "sectionCount": 7,
+        "sectionCadence": [
+          {
+            "tag": "div",
+            "heightPx": 180,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 2232,
+            "display": "block"
+          },
+          {
+            "tag": "header",
+            "heightPx": 69,
+            "display": "flex"
+          },
+          {
+            "tag": "section",
+            "heightPx": 2126,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 3326,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 7042,
+            "display": "block"
+          },
+          {
+            "tag": "footer",
+            "heightPx": 534,
+            "display": "block"
+          }
+        ],
+        "breakpoints": [
+          390,
+          768,
+          1024,
+          1440
+        ],
+        "radiusSignature": "tactile-rounded",
+        "topRadii": [
+          "3.35544e+07px",
+          "7.2px",
+          "12px",
+          "4px",
+          "14.4px"
+        ],
+        "topSpacing": [
+          "8px",
+          "24px",
+          "16px",
+          "1px",
+          "40px",
+          "12px"
+        ]
+      },
+      "motionSecret": {
+        "hasGsap": true,
+        "hasLenis": true,
+        "lenisLerp": 0.085,
+        "gsapPlugins": [
+          "ScrollSmoother",
+          "ScrollTrigger",
+          "SplitText"
+        ],
+        "easings": [
+          "back.out(1.7)",
+          "expo",
+          "none",
+          "power1.inOut",
+          "power2.in",
+          "power2.inOut",
+          "power2.out",
+          "power3.inOut",
+          "power3.out",
+          "power4"
+        ],
+        "durationsSec": [
+          1,
+          2,
+          2.2
+        ],
+        "interactionCount": 4
+      },
+      "webglSecret": {
+        "hasWebgl": true,
+        "engines": [
+          "Three.js"
+        ],
+        "customShaderCount": 16,
+        "postProcessingPasses": [],
+        "uniformCount": 17
+      },
+      "designSecret": "light studio canvas · #F2F3EE/#0E100D (17.14:1) · Bebas Neue display at 7.2x scale · webgl-kinetic-display hero (tactile-rounded) · Lenis + GSAP [ScrollSmoother/ScrollTrigger/SplitText] + WebGL (16 custom shaders)"
+    },
+    {
+      "slug": "landgoedvanmaurik.nl--kaart",
+      "url": "https://landgoedvanmaurik.nl/kaart",
+      "category": "real-estate",
+      "subcategories": [
+        "interactive-map",
+        "property-discovery"
+      ],
+      "mode": "light",
+      "rating": 4,
+      "favorite": false,
+      "colorFormula": {
+        "background": "#F5F3EA",
+        "foreground": "#1D3030",
+        "contrastRatio": 12.45,
+        "accents": [
+          "#FFFFFF",
+          "#000000",
+          "#1C1812",
+          "#1F395F"
+        ],
+        "gradientCount": 0,
+        "sampleGradients": []
+      },
+      "typographyFormula": {
+        "displayFont": "Instrument Serif",
+        "bodyFont": "Google Sans",
+        "monoFont": null,
+        "h1SizePx": 74.88,
+        "bodySizePx": 13,
+        "scaleRatio": 5.76,
+        "h1LetterSpacing": "1.4976px",
+        "licensedWarnings": []
+      },
+      "layoutFormat": {
+        "heroPattern": "webgl-kinetic-display",
+        "sectionCount": 2,
+        "sectionCadence": [
+          {
+            "tag": "div",
+            "heightPx": 900,
+            "display": "block"
+          },
+          {
+            "tag": "header",
+            "heightPx": 113,
+            "display": "grid"
+          }
+        ],
+        "breakpoints": [
+          900
+        ],
+        "radiusSignature": "soft-pill-organic",
+        "topRadii": [
+          "3.35544e+07px",
+          "24px",
+          "37.5px",
+          "40px",
+          "30px"
+        ],
+        "topSpacing": [
+          "10px",
+          "16px",
+          "5px",
+          "8px",
+          "6px",
+          "8.5px"
+        ]
+      },
+      "motionSecret": {
+        "hasGsap": true,
+        "hasLenis": false,
+        "lenisLerp": null,
+        "gsapPlugins": [
+          "ScrollTrigger"
+        ],
+        "easings": [
+          "none",
+          "power3"
+        ],
+        "durationsSec": [],
+        "interactionCount": 0
+      },
+      "webglSecret": {
+        "hasWebgl": false,
+        "engines": [],
+        "customShaderCount": 0,
+        "postProcessingPasses": [
+          "RenderPass / ShaderPass"
+        ],
+        "uniformCount": 24
+      },
+      "designSecret": "light real-estate canvas · #F5F3EA/#1D3030 (12.45:1) · Instrument Serif display at 5.76x scale · webgl-kinetic-display hero (soft-pill-organic) · GSAP [ScrollTrigger]"
+    },
+    {
+      "slug": "landgoedvanmaurik.nl--perceel-28",
+      "url": "https://landgoedvanmaurik.nl/perceel/28",
+      "category": "general",
+      "subcategories": [],
+      "mode": "unknown",
+      "rating": 3,
+      "favorite": false,
+      "colorFormula": {
+        "background": null,
+        "foreground": null,
+        "contrastRatio": null,
+        "accents": [],
+        "gradientCount": 0,
+        "sampleGradients": []
+      },
+      "typographyFormula": {
+        "displayFont": null,
+        "bodyFont": null,
+        "monoFont": null,
+        "h1SizePx": null,
+        "bodySizePx": 16,
+        "scaleRatio": null,
+        "h1LetterSpacing": null,
+        "licensedWarnings": []
+      },
+      "layoutFormat": {
+        "heroPattern": "webgl-interactive-hero",
+        "sectionCount": 0,
+        "sectionCadence": [],
+        "breakpoints": [],
+        "radiusSignature": "sharp-editorial",
+        "topRadii": [],
+        "topSpacing": []
+      },
+      "motionSecret": {
+        "hasGsap": false,
+        "hasLenis": false,
+        "lenisLerp": null,
+        "gsapPlugins": [],
+        "easings": [],
+        "durationsSec": [],
+        "interactionCount": 0
+      },
+      "webglSecret": {
+        "hasWebgl": false,
+        "engines": [],
+        "customShaderCount": 0,
+        "postProcessingPasses": [],
+        "uniformCount": 0
+      },
+      "designSecret": "unknown general canvas · webgl-interactive-hero hero (sharp-editorial)"
+    },
+    {
+      "slug": "larevoltosa.es",
+      "url": "https://larevoltosa.es",
+      "category": "food",
+      "subcategories": [
+        "ecommerce"
+      ],
+      "mode": "light",
+      "rating": 5,
+      "favorite": true,
+      "colorFormula": {
+        "background": "#F4F2EA",
+        "foreground": "#000000",
+        "contrastRatio": 18.74,
+        "accents": [
+          "#FE3E29"
+        ],
+        "gradientCount": 0,
+        "sampleGradients": []
+      },
+      "typographyFormula": {
+        "displayFont": "Teko",
+        "bodyFont": "Times New Roman",
+        "monoFont": "Vulf Mono",
+        "h1SizePx": null,
+        "bodySizePx": 16,
+        "scaleRatio": null,
+        "h1LetterSpacing": null,
+        "licensedWarnings": []
+      },
+      "layoutFormat": {
+        "heroPattern": "webgl-interactive-hero",
+        "sectionCount": 1,
+        "sectionCadence": [
+          {
+            "tag": "section",
+            "heightPx": 5769,
+            "display": "block"
+          }
+        ],
+        "breakpoints": [
+          600,
+          723,
+          724,
+          767,
+          1190,
+          1191
+        ],
+        "radiusSignature": "soft-pill-organic",
+        "topRadii": [
+          "24px",
+          "50%"
+        ],
+        "topSpacing": [
+          "8px",
+          "24px",
+          "100px",
+          "12px",
+          "28px",
+          "225px"
+        ]
+      },
+      "motionSecret": {
+        "hasGsap": true,
+        "hasLenis": true,
+        "lenisLerp": null,
+        "gsapPlugins": [
+          "ScrollSmoother",
+          "ScrollTrigger",
+          "SplitText"
+        ],
+        "easings": [
+          "elastic.out(1, 0.3)",
+          "elastic.out(1, 0.5)",
+          "expo",
+          "none",
+          "power1.inOut",
+          "power1.out",
+          "power2.in",
+          "power2.inOut",
+          "power2.out",
+          "power3.inOut",
+          "power3.out",
+          "power4",
+          "power4.in",
+          "power4.out",
+          "sine.inOut"
+        ],
+        "durationsSec": [
+          1,
+          1.2,
+          1.5,
+          2,
+          3,
+          4,
+          5,
+          8
+        ],
+        "interactionCount": 8
+      },
+      "webglSecret": {
+        "hasWebgl": false,
+        "engines": [],
+        "customShaderCount": 0,
+        "postProcessingPasses": [
+          "RenderPass / ShaderPass"
+        ],
+        "uniformCount": 0
+      },
+      "designSecret": "light food canvas · #F4F2EA/#000000 (18.74:1) · Teko display · webgl-interactive-hero hero (soft-pill-organic) · Lenis + GSAP [ScrollSmoother/ScrollTrigger/SplitText]"
+    },
+    {
+      "slug": "lemfi.com--en-gb",
+      "url": "https://lemfi.com/en-gb",
+      "category": "fintech",
+      "subcategories": [],
+      "mode": "light",
+      "rating": 5,
+      "favorite": true,
+      "colorFormula": {
+        "background": "#FFFFFF",
+        "foreground": "#000000",
+        "contrastRatio": 21,
+        "accents": [
+          "#212120",
+          "#F5F5EE",
+          "#D7D7D1",
+          "#545452"
+        ],
+        "gradientCount": 2,
+        "sampleGradients": [
+          "linear-gradient(160deg, rgb(58, 58, 56), rgb(28, 28, 27))",
+          "linear-gradient(rgba(0, 0, 0, 0) 45%, rgba(0, 0, 0, 0.55))"
+        ]
+      },
+      "typographyFormula": {
+        "displayFont": "Inline Eighty",
+        "bodyFont": "Lab Grotesque",
+        "monoFont": null,
+        "h1SizePx": 99.936,
+        "bodySizePx": 26.64,
+        "scaleRatio": 3.75,
+        "h1LetterSpacing": "normal",
+        "licensedWarnings": []
+      },
+      "layoutFormat": {
+        "heroPattern": "webgl-kinetic-display",
+        "sectionCount": 3,
+        "sectionCadence": [
+          {
+            "tag": "header",
+            "heightPx": 99,
+            "display": "block"
+          },
+          {
+            "tag": "div",
+            "heightPx": 900,
+            "display": "block"
+          },
+          {
+            "tag": "footer",
+            "heightPx": 756,
+            "display": "block"
+          }
+        ],
+        "breakpoints": [
+          575,
+          576,
+          767,
+          768,
+          991,
+          992,
+          1199,
+          1200,
+          1400
+        ],
+        "radiusSignature": "soft-pill-organic",
+        "topRadii": [
+          "50%",
+          "100px",
+          "30.528px",
+          "30.24px",
+          "22.8114px"
+        ],
+        "topSpacing": [
+          "28.512px",
+          "72px",
+          "14.6718px",
+          "6px",
+          "10px",
+          "21.6px"
+        ]
+      },
+      "motionSecret": {
+        "hasGsap": false,
+        "hasLenis": false,
+        "lenisLerp": null,
+        "gsapPlugins": [],
+        "easings": [
+          "expo.in",
+          "expo.inOut",
+          "expo.out",
+          "none",
+          "power2.in",
+          "power2.out",
+          "power3.out",
+          "power4.out"
+        ],
+        "durationsSec": [],
+        "interactionCount": 11
+      },
+      "webglSecret": {
+        "hasWebgl": true,
+        "engines": [
+          "Raw WebGL / Custom Renderer"
+        ],
+        "customShaderCount": 2,
+        "postProcessingPasses": [],
+        "uniformCount": 0
+      },
+      "designSecret": "light fintech canvas · #FFFFFF/#000000 (21:1) · Inline Eighty display at 3.75x scale · webgl-kinetic-display hero (soft-pill-organic) · WebGL (2 custom shaders)"
+    },
+    {
+      "slug": "loopsii.com",
+      "url": "https://loopsii.com",
+      "category": "saas",
+      "subcategories": [
+        "studio"
+      ],
+      "mode": "light",
+      "rating": 5,
+      "favorite": true,
+      "colorFormula": {
+        "background": "#C4F041",
+        "foreground": "#141413",
+        "contrastRatio": 13.95,
+        "accents": [
+          "#000000",
+          "#FFFFFF",
+          "#F0F0F0",
+          "#BCE6FA"
+        ],
+        "gradientCount": 0,
+        "sampleGradients": []
+      },
+      "typographyFormula": {
+        "displayFont": "Saans VF",
+        "bodyFont": "Saans VF",
+        "monoFont": "Geist Mono",
+        "h1SizePx": 12,
+        "bodySizePx": 55.5,
+        "scaleRatio": 0.22,
+        "h1LetterSpacing": "normal",
+        "licensedWarnings": []
+      },
+      "layoutFormat": {
+        "heroPattern": "webgl-interactive-hero",
+        "sectionCount": 17,
+        "sectionCadence": [
+          {
+            "tag": "header",
+            "heightPx": 872,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 2250,
+            "display": "flex"
+          },
+          {
+            "tag": "section",
+            "heightPx": 2700,
+            "display": "flex"
+          },
+          {
+            "tag": "section",
+            "heightPx": 2414,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 0,
+            "display": "none"
+          },
+          {
+            "tag": "header",
+            "heightPx": 0,
+            "display": "flex"
+          },
+          {
+            "tag": "section",
+            "heightPx": 2268,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 3089,
+            "display": "block"
+          }
+        ],
+        "breakpoints": [
+          390,
+          768,
+          1024,
+          1440,
+          1920
+        ],
+        "radiusSignature": "tactile-rounded",
+        "topRadii": [
+          "3.35544e+07px",
+          "15px",
+          "7.5px",
+          "3px 3px 0px 0px",
+          "0px 15px 15px"
+        ],
+        "topSpacing": [
+          "7.5px",
+          "11.25px",
+          "15px",
+          "22.5px",
+          "3px",
+          "3.75px"
+        ]
+      },
+      "motionSecret": {
+        "hasGsap": true,
+        "hasLenis": true,
+        "lenisLerp": null,
+        "gsapPlugins": [
+          "CustomEase",
+          "ScrollSmoother",
+          "ScrollTrigger"
+        ],
+        "easings": [],
+        "durationsSec": [
+          1,
+          1.1,
+          1.4,
+          1.9
+        ],
+        "interactionCount": 7
+      },
+      "webglSecret": {
+        "hasWebgl": true,
+        "engines": [],
+        "customShaderCount": 48,
+        "postProcessingPasses": [],
+        "uniformCount": 0
+      },
+      "designSecret": "light saas canvas · #C4F041/#141413 (13.95:1) · Saans VF display at 0.22x scale · webgl-interactive-hero hero (tactile-rounded) · Lenis + GSAP [CustomEase/ScrollSmoother/ScrollTrigger] + WebGL (48 custom shaders)"
+    },
+    {
+      "slug": "magicbeans.app",
+      "url": "https://magicbeans.app",
+      "category": "fintech",
+      "subcategories": [
+        "saas"
+      ],
+      "mode": "light",
+      "rating": 4,
+      "favorite": false,
+      "colorFormula": {
+        "background": "#FFFFFF",
+        "foreground": "#1A1A19",
+        "contrastRatio": 17.42,
+        "accents": [
+          "#333331",
+          "#000000",
+          "#FAF9F7",
+          "#44C67F"
+        ],
+        "gradientCount": 0,
+        "sampleGradients": []
+      },
+      "typographyFormula": {
+        "displayFont": "__Inter_f367f3",
+        "bodyFont": "__Inter_f367f3",
+        "monoFont": "__Roboto_Mono_4c3c58",
+        "h1SizePx": 64,
+        "bodySizePx": 17,
+        "scaleRatio": 3.76,
+        "h1LetterSpacing": "normal",
+        "licensedWarnings": []
+      },
+      "layoutFormat": {
+        "heroPattern": "webgl-kinetic-display",
+        "sectionCount": 2,
+        "sectionCadence": [
+          {
+            "tag": "header",
+            "heightPx": 36,
+            "display": "flex"
+          },
+          {
+            "tag": "footer",
+            "heightPx": 800,
+            "display": "flex"
+          }
+        ],
+        "breakpoints": [
+          530,
+          600,
+          640,
+          768,
+          893,
+          1024,
+          1280
+        ],
+        "radiusSignature": "tactile-rounded",
+        "topRadii": [
+          "8px",
+          "16px",
+          "9999px",
+          "12px"
+        ],
+        "topSpacing": [
+          "8px",
+          "32px",
+          "24px",
+          "12px",
+          "16px",
+          "40px"
+        ]
+      },
+      "motionSecret": {
+        "hasGsap": true,
+        "hasLenis": false,
+        "lenisLerp": null,
+        "gsapPlugins": [],
+        "easings": [],
+        "durationsSec": [
+          1,
+          5.2,
+          6
+        ],
+        "interactionCount": 4
+      },
+      "webglSecret": {
+        "hasWebgl": false,
+        "engines": [],
+        "customShaderCount": 0,
+        "postProcessingPasses": [],
+        "uniformCount": 0
+      },
+      "designSecret": "light fintech canvas · #FFFFFF/#1A1A19 (17.42:1) · __Inter_f367f3 display at 3.76x scale · webgl-kinetic-display hero (tactile-rounded) · GSAP"
+    },
+    {
+      "slug": "metic.studio--en",
+      "url": "https://metic.studio/en",
+      "category": "studio",
+      "subcategories": [
+        "portfolio"
+      ],
+      "mode": "light",
+      "rating": 5,
+      "favorite": true,
+      "colorFormula": {
+        "background": "#F4F4F2",
+        "foreground": "#121214",
+        "contrastRatio": 16.99,
+        "accents": [
+          "#62626A",
+          "#4A4A50",
+          "#FF3E3E",
+          "#E9E9E6"
+        ],
+        "gradientCount": 4,
+        "sampleGradients": [
+          "linear-gradient(to top, rgb(244, 244, 242) 0%, oklab(0.96659 -0.000706047 0.0025602 / 0.7) 50%, rgba(0, 0, 0, 0) 100%)",
+          "radial-gradient(110px, rgba(255, 255, 255, 0.16), rgba(0, 0, 0, 0) 60%)",
+          "radial-gradient(110px, color(srgb 0.0705882 0.0705882 0.0784314 / 0.07), rgba(0, 0, 0, 0) 60%)"
+        ]
+      },
+      "typographyFormula": {
+        "displayFont": "Bricolage Grotesque",
+        "bodyFont": "Space Grotesk",
+        "monoFont": "IBM Plex Mono",
+        "h1SizePx": 103.68,
+        "bodySizePx": 14,
+        "scaleRatio": 7.41,
+        "h1LetterSpacing": "-3.6288px",
+        "licensedWarnings": []
+      },
+      "layoutFormat": {
+        "heroPattern": "webgl-kinetic-display",
+        "sectionCount": 9,
+        "sectionCadence": [
+          {
+            "tag": "header",
+            "heightPx": 72,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 900,
+            "display": "flex"
+          },
+          {
+            "tag": "section",
+            "heightPx": 1087,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 910,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 1124,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 2033,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 857,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 954,
+            "display": "block"
+          }
+        ],
+        "breakpoints": [
+          390,
+          768,
+          1024,
+          1440
+        ],
+        "radiusSignature": "tactile-rounded",
+        "topRadii": [
+          "50%",
+          "999px",
+          "3.35544e+07px",
+          "12px",
+          "3px"
+        ],
+        "topSpacing": [
+          "4px",
+          "6px",
+          "12px",
+          "9.6px",
+          "8px",
+          "28px"
+        ]
+      },
+      "motionSecret": {
+        "hasGsap": true,
+        "hasLenis": false,
+        "lenisLerp": null,
+        "gsapPlugins": [
+          "CustomEase",
+          "MotionPathPlugin",
+          "ScrollSmoother",
+          "ScrollTrigger"
+        ],
+        "easings": [
+          "back.out(2)",
+          "back.out(2.6)",
+          "back.out(3)",
+          "expo",
+          "none",
+          "power1.inOut",
+          "power2.in",
+          "power2.inOut",
+          "power2.out",
+          "power3.in",
+          "power3.inOut",
+          "power3.out",
+          "power4",
+          "steps(12)"
+        ],
+        "durationsSec": [
+          1.1,
+          1.4
+        ],
+        "interactionCount": 8
+      },
+      "webglSecret": {
+        "hasWebgl": true,
+        "engines": [
+          "Three.js"
+        ],
+        "customShaderCount": 8,
+        "postProcessingPasses": [
+          "RenderPass / ShaderPass"
+        ],
+        "uniformCount": 0
+      },
+      "designSecret": "light studio canvas · #F4F4F2/#121214 (16.99:1) · Bricolage Grotesque display at 7.41x scale · webgl-kinetic-display hero (tactile-rounded) · GSAP [CustomEase/MotionPathPlugin/ScrollSmoother] + WebGL (8 custom shaders)"
+    },
+    {
+      "slug": "nocturnaldream.com",
+      "url": "https://www.nocturnaldream.com",
+      "category": "gaming",
+      "subcategories": [
+        "studio",
+        "editorial"
+      ],
+      "mode": "dark",
+      "rating": 5,
+      "favorite": true,
+      "colorFormula": {
+        "background": "#020203",
+        "foreground": "#CFD8DE",
+        "contrastRatio": 14.35,
+        "accents": [
+          "#E6ECF0",
+          "#98A4AD",
+          "#000000",
+          "#9D968E"
+        ],
+        "gradientCount": 0,
+        "sampleGradients": []
+      },
+      "typographyFormula": {
+        "displayFont": null,
+        "bodyFont": null,
+        "monoFont": null,
+        "h1SizePx": null,
+        "bodySizePx": 16,
+        "scaleRatio": null,
+        "h1LetterSpacing": null,
+        "licensedWarnings": []
+      },
+      "layoutFormat": {
+        "heroPattern": "webgl-interactive-hero",
+        "sectionCount": 0,
+        "sectionCadence": [],
+        "breakpoints": [],
+        "radiusSignature": "sharp-editorial",
+        "topRadii": [],
+        "topSpacing": []
+      },
+      "motionSecret": {
+        "hasGsap": false,
+        "hasLenis": false,
+        "lenisLerp": null,
+        "gsapPlugins": [],
+        "easings": [],
+        "durationsSec": [],
+        "interactionCount": 0
+      },
+      "webglSecret": {
+        "hasWebgl": true,
+        "engines": [],
+        "customShaderCount": 272,
+        "postProcessingPasses": [],
+        "uniformCount": 0
+      },
+      "designSecret": "dark gaming canvas · #020203/#CFD8DE (14.35:1) · webgl-interactive-hero hero (sharp-editorial) · WebGL (272 custom shaders)"
+    },
+    {
+      "slug": "noth.in",
+      "url": "https://www.noth.in",
+      "category": "studio",
+      "subcategories": [
+        "ai",
+        "editorial"
+      ],
+      "mode": "light",
+      "rating": 5,
+      "favorite": true,
+      "colorFormula": {
+        "background": "#FFFFFF",
+        "foreground": "#000000",
+        "contrastRatio": 21,
+        "accents": [
+          "#8E8E8E",
+          "#9A9A94"
+        ],
+        "gradientCount": 1,
+        "sampleGradients": [
+          "linear-gradient(0deg, rgb(0, 0, 0), rgba(0, 0, 0, 0))"
+        ]
+      },
+      "typographyFormula": {
+        "displayFont": "Ppneuemontreal",
+        "bodyFont": "Ppneuemontreal",
+        "monoFont": "IBM Plex Mono",
+        "h1SizePx": 12.6,
+        "bodySizePx": 10.8,
+        "scaleRatio": 1.17,
+        "h1LetterSpacing": "-0.126px",
+        "licensedWarnings": []
+      },
+      "layoutFormat": {
+        "heroPattern": "webgl-interactive-hero",
+        "sectionCount": 1,
+        "sectionCadence": [
+          {
+            "tag": "footer",
+            "heightPx": 900,
+            "display": "flex"
+          }
+        ],
+        "breakpoints": [
+          479,
+          720,
+          767,
+          768,
+          991,
+          992
+        ],
+        "radiusSignature": "soft-pill-organic",
+        "topRadii": [
+          "3.6px",
+          "100px",
+          "90px",
+          "50%",
+          "10px"
+        ],
+        "topSpacing": [
+          "14.4px",
+          "18px",
+          "10.8px",
+          "21.6px",
+          "12.6px",
+          "16px"
+        ]
+      },
+      "motionSecret": {
+        "hasGsap": true,
+        "hasLenis": true,
+        "lenisLerp": null,
+        "gsapPlugins": [
+          "ScrollSmoother",
+          "ScrollTrigger"
+        ],
+        "easings": [
+          "back.out(0.9)",
+          "back.out(1.2)",
+          "back.out(1.8)",
+          "cubic-bezier(.22,1,.36,1)",
+          "elastic.out(1, 0.35)",
+          "elastic.out(1, 0.8)",
+          "expo",
+          "none",
+          "power1.out",
+          "power2.in",
+          "power2.inOut",
+          "power2.out",
+          "power3.in",
+          "power3.inOut",
+          "power3.out",
+          "power4",
+          "power4.inOut",
+          "power4.out"
+        ],
+        "durationsSec": [
+          1,
+          1.2,
+          1.4,
+          1.5,
+          1.8,
+          2
+        ],
+        "interactionCount": 4
+      },
+      "webglSecret": {
+        "hasWebgl": true,
+        "engines": [
+          "Three.js"
+        ],
+        "customShaderCount": 16,
+        "postProcessingPasses": [
+          "RenderPass / ShaderPass"
+        ],
+        "uniformCount": 23
+      },
+      "designSecret": "light studio canvas · #FFFFFF/#000000 (21:1) · Ppneuemontreal display at 1.17x scale · webgl-interactive-hero hero (soft-pill-organic) · Lenis + GSAP [ScrollSmoother/ScrollTrigger] + WebGL (16 custom shaders)"
+    },
+    {
+      "slug": "painteddog.press",
+      "url": "https://painteddog.press",
+      "category": "editorial",
+      "subcategories": [
+        "ecommerce"
+      ],
+      "mode": "light",
+      "rating": 5,
+      "favorite": true,
+      "colorFormula": {
+        "background": "#E7D7BF",
+        "foreground": "#1A1A1A",
+        "contrastRatio": 12.32,
+        "accents": [
+          "#000000",
+          "#FFFFFF",
+          "#F9F6F0",
+          "#6A7282"
+        ],
+        "gradientCount": 0,
+        "sampleGradients": []
+      },
+      "typographyFormula": {
+        "displayFont": "fields",
+        "bodyFont": "fields",
+        "monoFont": null,
+        "h1SizePx": null,
+        "bodySizePx": 18,
+        "scaleRatio": null,
+        "h1LetterSpacing": null,
+        "licensedWarnings": [
+          "Proprietary/licensed font host detected: use.typekit.net (substitute an open-license equivalent)"
+        ]
+      },
+      "layoutFormat": {
+        "heroPattern": "webgl-interactive-hero",
+        "sectionCount": 2,
+        "sectionCadence": [
+          {
+            "tag": "div",
+            "heightPx": 2180,
+            "display": "block"
+          },
+          {
+            "tag": "footer",
+            "heightPx": 370,
+            "display": "block"
+          }
+        ],
+        "breakpoints": [
+          352,
+          425,
+          440,
+          480,
+          576,
+          768,
+          845
+        ],
+        "radiusSignature": "tactile-rounded",
+        "topRadii": [
+          "2px",
+          "6px",
+          "1px",
+          "0px 0px 6px 6px",
+          "3.35544e+07px"
+        ],
+        "topSpacing": [
+          "8px",
+          "4px",
+          "16px",
+          "24px",
+          "32px",
+          "normal 8px"
+        ]
+      },
+      "motionSecret": {
+        "hasGsap": false,
+        "hasLenis": false,
+        "lenisLerp": null,
+        "gsapPlugins": [],
+        "easings": [
+          "power2.in",
+          "power2.inOut",
+          "power2.out",
+          "power3.in",
+          "power3.out"
+        ],
+        "durationsSec": [],
+        "interactionCount": 12
+      },
+      "webglSecret": {
+        "hasWebgl": true,
+        "engines": [
+          "Three.js"
+        ],
+        "customShaderCount": 6,
+        "postProcessingPasses": [],
+        "uniformCount": 0
+      },
+      "designSecret": "light editorial canvas · #E7D7BF/#1A1A1A (12.32:1) · fields display · webgl-interactive-hero hero (tactile-rounded) · WebGL (6 custom shaders)"
+    },
+    {
+      "slug": "pawww.shop",
+      "url": "https://www.pawww.shop",
+      "category": "ecommerce",
+      "subcategories": [
+        "gaming",
+        "studio"
+      ],
+      "mode": "light",
+      "rating": 5,
+      "favorite": true,
+      "colorFormula": {
+        "background": "#F3F4F6",
+        "foreground": "#000000",
+        "contrastRatio": 19.08,
+        "accents": [
+          "#FFFFFF",
+          "#4A5565",
+          "#E5E7EB",
+          "#6A7282"
+        ],
+        "gradientCount": 0,
+        "sampleGradients": []
+      },
+      "typographyFormula": {
+        "displayFont": "Oswald",
+        "bodyFont": "Oswald",
+        "monoFont": null,
+        "h1SizePx": null,
+        "bodySizePx": 36,
+        "scaleRatio": null,
+        "h1LetterSpacing": null,
+        "licensedWarnings": []
+      },
+      "layoutFormat": {
+        "heroPattern": "webgl-interactive-hero",
+        "sectionCount": 0,
+        "sectionCadence": [],
+        "breakpoints": [
+          390,
+          768,
+          1024,
+          1440
+        ],
+        "radiusSignature": "tactile-rounded",
+        "topRadii": [
+          "6px",
+          "3.35544e+07px",
+          "12px",
+          "8px",
+          "4px"
+        ],
+        "topSpacing": [
+          "8px",
+          "12px",
+          "16px",
+          "20px",
+          "32px",
+          "24px"
+        ]
+      },
+      "motionSecret": {
+        "hasGsap": true,
+        "hasLenis": false,
+        "lenisLerp": null,
+        "gsapPlugins": [
+          "ScrollTrigger",
+          "SplitText"
+        ],
+        "easings": [
+          "back.out(1.7)",
+          "none",
+          "power1.inOut",
+          "power1.out",
+          "power2.in",
+          "power2.inOut",
+          "power2.out"
+        ],
+        "durationsSec": [
+          2.5
+        ],
+        "interactionCount": 7
+      },
+      "webglSecret": {
+        "hasWebgl": true,
+        "engines": [
+          "Three.js"
+        ],
+        "customShaderCount": 18,
+        "postProcessingPasses": [],
+        "uniformCount": 0
+      },
+      "designSecret": "light ecommerce canvas · #F3F4F6/#000000 (19.08:1) · Oswald display · webgl-interactive-hero hero (tactile-rounded) · GSAP [ScrollTrigger/SplitText] + WebGL (18 custom shaders)"
+    },
+    {
+      "slug": "premotio.com",
+      "url": "https://premotio.com",
+      "category": "devtools",
+      "subcategories": [
+        "saas",
+        "ai"
+      ],
+      "mode": "light",
+      "rating": 5,
+      "favorite": true,
+      "colorFormula": {
+        "background": "#F5F5F7",
+        "foreground": "#1D1D1F",
+        "contrastRatio": 15.46,
+        "accents": [
+          "#6E6E73",
+          "#FFFFFF",
+          "#98989D",
+          "#000000"
+        ],
+        "gradientCount": 0,
+        "sampleGradients": []
+      },
+      "typographyFormula": {
+        "displayFont": "Inter Tight",
+        "bodyFont": "Inter Tight",
+        "monoFont": null,
+        "h1SizePx": 99.9999,
+        "bodySizePx": 16,
+        "scaleRatio": 6.25,
+        "h1LetterSpacing": "normal",
+        "licensedWarnings": []
+      },
+      "layoutFormat": {
+        "heroPattern": "webgl-kinetic-display",
+        "sectionCount": 5,
+        "sectionCadence": [
+          {
+            "tag": "header",
+            "heightPx": 56,
+            "display": "block"
+          },
+          {
+            "tag": "div",
+            "heightPx": 49238,
+            "display": "block"
+          },
+          {
+            "tag": "footer",
+            "heightPx": 749,
+            "display": "flex"
+          },
+          {
+            "tag": "div",
+            "heightPx": 747,
+            "display": "block"
+          },
+          {
+            "tag": "div",
+            "heightPx": 900,
+            "display": "block"
+          }
+        ],
+        "breakpoints": [
+          390,
+          768,
+          1024,
+          1440
+        ],
+        "radiusSignature": "soft-pill-organic",
+        "topRadii": [
+          "999px",
+          "26px",
+          "20px"
+        ],
+        "topSpacing": [
+          "7.99999px",
+          "28px",
+          "9.99999px",
+          "63.9999px",
+          "2px",
+          "36px"
+        ]
+      },
+      "motionSecret": {
+        "hasGsap": true,
+        "hasLenis": true,
+        "lenisLerp": null,
+        "gsapPlugins": [
+          "ScrollSmoother",
+          "ScrollTrigger"
+        ],
+        "easings": [],
+        "durationsSec": [
+          1,
+          1.1,
+          1.4,
+          4
+        ],
+        "interactionCount": 11
+      },
+      "webglSecret": {
+        "hasWebgl": true,
+        "engines": [
+          "Raw WebGL / Custom Renderer"
+        ],
+        "customShaderCount": 0,
+        "postProcessingPasses": [
+          "RenderPass / ShaderPass"
+        ],
+        "uniformCount": 0
+      },
+      "designSecret": "light devtools canvas · #F5F5F7/#1D1D1F (15.46:1) · Inter Tight display at 6.25x scale · webgl-kinetic-display hero (soft-pill-organic) · Lenis + GSAP [ScrollSmoother/ScrollTrigger] + WebGL"
+    },
+    {
+      "slug": "quietcubes.com",
+      "url": "https://quietcubes.com",
+      "category": "ecommerce",
+      "subcategories": [
+        "real-estate"
+      ],
+      "mode": "light",
+      "rating": 5,
+      "favorite": true,
+      "colorFormula": {
+        "background": "#F3EFEA",
+        "foreground": "#1F1D1B",
+        "contrastRatio": 14.68,
+        "accents": [
+          "#FFFFFF",
+          "#5B5650",
+          "#6B655E",
+          "#F6F2ED"
+        ],
+        "gradientCount": 6,
+        "sampleGradients": [
+          "linear-gradient(rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.035))",
+          "radial-gradient(55% 90% at 88% 26%, rgba(255, 138, 51, 0.22) 0%, rgba(255, 138, 51, 0) 72%), none",
+          "linear-gradient(90deg, rgb(196, 194, 177) 0%, rgb(167, 150, 131) 10%, rgb(201, 195, 188) 20%, rgb(198, 190, 186) 35%, rgb(191, 185, 180) 50%, rgb(188, 182, 177) 65%, rgb(192, 181, 176) 80%, rgb(202, 189, 181) 90%, rgb(20"
+        ]
+      },
+      "typographyFormula": {
+        "displayFont": "Inter Tight",
+        "bodyFont": "Inter Tight",
+        "monoFont": null,
+        "h1SizePx": 79.2,
+        "bodySizePx": 18.72,
+        "scaleRatio": 4.23,
+        "h1LetterSpacing": "-3.168px",
+        "licensedWarnings": []
+      },
+      "layoutFormat": {
+        "heroPattern": "webgl-kinetic-display",
+        "sectionCount": 17,
+        "sectionCadence": [
+          {
+            "tag": "header",
+            "heightPx": 74,
+            "display": "block"
+          },
+          {
+            "tag": "div",
+            "heightPx": 884,
+            "display": "flex"
+          },
+          {
+            "tag": "section",
+            "heightPx": 129,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 1972,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 872,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 900,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 1684,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 900,
+            "display": "flex"
+          }
+        ],
+        "breakpoints": [
+          420,
+          520,
+          560,
+          600,
+          640,
+          700,
+          760,
+          820,
+          860,
+          861,
+          900,
+          920
+        ],
+        "radiusSignature": "soft-pill-organic",
+        "topRadii": [
+          "50%",
+          "999px",
+          "14px",
+          "18px",
+          "26px"
+        ],
+        "topSpacing": [
+          "10px",
+          "28px",
+          "8px",
+          "6px",
+          "14px",
+          "16px"
+        ]
+      },
+      "motionSecret": {
+        "hasGsap": false,
+        "hasLenis": false,
+        "lenisLerp": null,
+        "gsapPlugins": [],
+        "easings": [],
+        "durationsSec": [],
+        "interactionCount": 10
+      },
+      "webglSecret": {
+        "hasWebgl": false,
+        "engines": [],
+        "customShaderCount": 0,
+        "postProcessingPasses": [],
+        "uniformCount": 0
+      },
+      "designSecret": "light ecommerce canvas · #F3EFEA/#1F1D1B (14.68:1) · Inter Tight display at 4.23x scale · webgl-kinetic-display hero (soft-pill-organic)"
+    },
+    {
+      "slug": "screenagers.io",
+      "url": "https://screenagers.io/",
+      "category": "studio",
+      "subcategories": [
+        "portfolio"
+      ],
+      "mode": "dark",
+      "rating": 5,
+      "favorite": true,
+      "colorFormula": {
+        "background": "#000000",
+        "foreground": "#F2F1EC",
+        "contrastRatio": 18.57,
+        "accents": [
+          "#F4F4F6",
+          "#E3E935",
+          "#8C909B",
+          "#FFFFFF"
+        ],
+        "gradientCount": 4,
+        "sampleGradients": [
+          "linear-gradient(90deg, rgba(227, 233, 53, 0.35), rgb(227, 233, 53) 28%)",
+          "repeating-linear-gradient(rgba(0, 0, 0, 0) 0px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0.4) 2px, rgba(0, 0, 0, 0.4) 3px), none",
+          "repeating-linear-gradient(to right, rgba(255, 255, 255, 0.004) 0px, rgba(255, 255, 255, 0.004) 1px, rgba(0, 0, 0, 0) 1px, rgba(0, 0, 0, 0) 342px)"
+        ]
+      },
+      "typographyFormula": {
+        "displayFont": "Inter",
+        "bodyFont": "Inter",
+        "monoFont": "JetBrains Mono",
+        "h1SizePx": 16,
+        "bodySizePx": 16,
+        "scaleRatio": 1,
+        "h1LetterSpacing": "normal",
+        "licensedWarnings": []
+      },
+      "layoutFormat": {
+        "heroPattern": "webgl-interactive-hero",
+        "sectionCount": 2,
+        "sectionCadence": [
+          {
+            "tag": "header",
+            "heightPx": 900,
+            "display": "flex"
+          },
+          {
+            "tag": "footer",
+            "heightPx": 321,
+            "display": "block"
+          }
+        ],
+        "breakpoints": [
+          390,
+          768,
+          1024,
+          1440
+        ],
+        "radiusSignature": "sharp-editorial",
+        "topRadii": [
+          "50%"
+        ],
+        "topSpacing": [
+          "14px",
+          "6.6px",
+          "10px",
+          "7px",
+          "3px",
+          "12.96px"
+        ]
+      },
+      "motionSecret": {
+        "hasGsap": true,
+        "hasLenis": true,
+        "lenisLerp": null,
+        "gsapPlugins": [
+          "ScrollTrigger"
+        ],
+        "easings": [
+          "expo.out",
+          "none"
+        ],
+        "durationsSec": [
+          1.05,
+          1.6
+        ],
+        "interactionCount": 12
+      },
+      "webglSecret": {
+        "hasWebgl": true,
+        "engines": [
+          "Three.js"
+        ],
+        "customShaderCount": 373,
+        "postProcessingPasses": [],
+        "uniformCount": 6
+      },
+      "designSecret": "dark studio canvas · #000000/#F2F1EC (18.57:1) · Inter display at 1x scale · webgl-interactive-hero hero (sharp-editorial) · Lenis + GSAP [ScrollTrigger] + WebGL (373 custom shaders)"
+    },
+    {
+      "slug": "solar-eco-fund-dbb052a544347ea905bf5c43.webflow.io",
+      "url": "https://solar-eco-fund-dbb052a544347ea905bf5c43.webflow.io",
+      "category": "climate",
+      "subcategories": [
+        "editorial"
+      ],
+      "mode": "light",
+      "rating": 5,
+      "favorite": true,
+      "colorFormula": {
+        "background": "#F5F5F5",
+        "foreground": "#212121",
+        "contrastRatio": 14.77,
+        "accents": [
+          "#616161",
+          "#0000EE",
+          "#FFFFFF",
+          "#333333"
+        ],
+        "gradientCount": 3,
+        "sampleGradients": [
+          "linear-gradient(90deg, rgb(98, 0, 226), rgb(171, 102, 255))",
+          "linear-gradient(90deg, rgb(255, 255, 255) 34%, rgba(255, 255, 255, 0))",
+          "linear-gradient(270deg, rgb(255, 255, 255) 34%, rgba(255, 255, 255, 0))"
+        ]
+      },
+      "typographyFormula": {
+        "displayFont": "Opensaucetwo",
+        "bodyFont": "Opensaucetwo",
+        "monoFont": null,
+        "h1SizePx": 60,
+        "bodySizePx": 20,
+        "scaleRatio": 3,
+        "h1LetterSpacing": "normal",
+        "licensedWarnings": []
+      },
+      "layoutFormat": {
+        "heroPattern": "structured-product-hero",
+        "sectionCount": 9,
+        "sectionCadence": [
+          {
+            "tag": "header",
+            "heightPx": 108,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 869,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 943,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 991,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 1210,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 845,
+            "display": "block"
+          },
+          {
+            "tag": "div",
+            "heightPx": 0,
+            "display": "none"
+          },
+          {
+            "tag": "div",
+            "heightPx": 0,
+            "display": "none"
+          }
+        ],
+        "breakpoints": [
+          479,
+          480,
+          767,
+          768,
+          991,
+          992
+        ],
+        "radiusSignature": "soft-pill-organic",
+        "topRadii": [
+          "60px",
+          "100px",
+          "0px 0px 60px 60px",
+          "0px 0px 50px 50px",
+          "50px"
+        ],
+        "topSpacing": [
+          "40px",
+          "24px",
+          "16px",
+          "15px",
+          "20px",
+          "80px"
+        ]
+      },
+      "motionSecret": {
+        "hasGsap": false,
+        "hasLenis": false,
+        "lenisLerp": null,
+        "gsapPlugins": [],
+        "easings": [],
+        "durationsSec": [],
+        "interactionCount": 7
+      },
+      "webglSecret": {
+        "hasWebgl": false,
+        "engines": [],
+        "customShaderCount": 0,
+        "postProcessingPasses": [],
+        "uniformCount": 0
+      },
+      "designSecret": "light climate canvas · #F5F5F5/#212121 (14.77:1) · Opensaucetwo display at 3x scale · structured-product-hero hero (soft-pill-organic)"
+    },
+    {
+      "slug": "squads.so",
+      "url": "https://squads.so/",
+      "category": "web3",
+      "subcategories": [],
+      "mode": "dark",
+      "rating": 5,
+      "favorite": true,
+      "colorFormula": {
+        "background": "#111113",
+        "foreground": "#F2F1EC",
+        "contrastRatio": 16.68,
+        "accents": [
+          "#000000",
+          "#FFFFFF",
+          "#0000EE",
+          "#0E0E0F"
+        ],
+        "gradientCount": 2,
+        "sampleGradients": [
+          "linear-gradient(rgba(14, 14, 15, 0) 0%, rgb(14, 14, 15) 100%)",
+          "linear-gradient(5406deg, rgb(146, 146, 146) 0%, rgb(206, 206, 206) 56.5%)"
+        ]
+      },
+      "typographyFormula": {
+        "displayFont": "Inter",
+        "bodyFont": "Inter",
+        "monoFont": null,
+        "h1SizePx": 56,
+        "bodySizePx": 16,
+        "scaleRatio": 3.5,
+        "h1LetterSpacing": "-2.8px",
+        "licensedWarnings": []
+      },
+      "layoutFormat": {
+        "heroPattern": "structured-product-hero",
+        "sectionCount": 0,
+        "sectionCadence": [],
+        "breakpoints": [
+          810,
+          1200,
+          1440,
+          1920
+        ],
+        "radiusSignature": "soft-pill-organic",
+        "topRadii": [
+          "8px",
+          "18px"
+        ],
+        "topSpacing": [
+          "10px",
+          "20px",
+          "13px",
+          "5.6px",
+          "53px",
+          "247px"
+        ]
+      },
+      "motionSecret": {
+        "hasGsap": true,
+        "hasLenis": false,
+        "lenisLerp": null,
+        "gsapPlugins": [],
+        "easings": [],
+        "durationsSec": [
+          1
+        ],
+        "interactionCount": 5
+      },
+      "webglSecret": {
+        "hasWebgl": false,
+        "engines": [],
+        "customShaderCount": 0,
+        "postProcessingPasses": [],
+        "uniformCount": 0
+      },
+      "designSecret": "dark web3 canvas · #111113/#F2F1EC (16.68:1) · Inter display at 3.5x scale · structured-product-hero hero (soft-pill-organic) · GSAP"
+    },
+    {
+      "slug": "stabyl.com",
+      "url": "https://stabyl.com",
+      "category": "fintech",
+      "subcategories": [
+        "saas"
+      ],
+      "mode": "light",
+      "rating": 4,
+      "favorite": false,
+      "colorFormula": {
+        "background": "#FFFFFF",
+        "foreground": "#000000",
+        "contrastRatio": 21,
+        "accents": [
+          "#0000EE",
+          "#1C1C1C",
+          "#5E5E5E",
+          "#22242A"
+        ],
+        "gradientCount": 0,
+        "sampleGradients": []
+      },
+      "typographyFormula": {
+        "displayFont": "Host Grotesk",
+        "bodyFont": "Host Grotesk",
+        "monoFont": "Fragment Mono",
+        "h1SizePx": 72,
+        "bodySizePx": 27,
+        "scaleRatio": 2.67,
+        "h1LetterSpacing": "normal",
+        "licensedWarnings": []
+      },
+      "layoutFormat": {
+        "heroPattern": "oversized-editorial-type",
+        "sectionCount": 0,
+        "sectionCadence": [],
+        "breakpoints": [
+          809,
+          810,
+          1199,
+          1279,
+          1280
+        ],
+        "radiusSignature": "soft-pill-organic",
+        "topRadii": [
+          "8px",
+          "1000px",
+          "2px",
+          "24px",
+          "4px"
+        ],
+        "topSpacing": [
+          "8px",
+          "32px",
+          "20px",
+          "12px",
+          "10px",
+          "16px"
+        ]
+      },
+      "motionSecret": {
+        "hasGsap": true,
+        "hasLenis": false,
+        "lenisLerp": null,
+        "gsapPlugins": [],
+        "easings": [],
+        "durationsSec": [
+          1
+        ],
+        "interactionCount": 4
+      },
+      "webglSecret": {
+        "hasWebgl": false,
+        "engines": [],
+        "customShaderCount": 0,
+        "postProcessingPasses": [],
+        "uniformCount": 0
+      },
+      "designSecret": "light fintech canvas · #FFFFFF/#000000 (21:1) · Host Grotesk display at 2.67x scale · oversized-editorial-type hero (soft-pill-organic) · GSAP"
+    },
+    {
+      "slug": "tyshahello.win",
+      "url": "https://tyshahello.win",
+      "category": "real-estate",
+      "subcategories": [],
+      "mode": "dark",
+      "rating": 4,
+      "favorite": false,
+      "colorFormula": {
+        "background": "#111110",
+        "foreground": "#F2F1EC",
+        "contrastRatio": 16.71,
+        "accents": [
+          "#EAE6DE",
+          "#2E2D2B",
+          "#C9C3B8",
+          "#000000"
+        ],
+        "gradientCount": 2,
+        "sampleGradients": [
+          "linear-gradient(rgba(11, 11, 10, 0.66), rgba(11, 11, 10, 0.5) 24%, rgba(11, 11, 10, 0.12) 40%, rgba(11, 11, 10, 0.08) 50%, rgba(11, 11, 10, 0.55) 58%, rgba(11, 11, 10, 0.82))",
+          "linear-gradient(rgba(17, 17, 16, 0.72), rgba(17, 17, 16, 0.42), rgba(17, 17, 16, 0.2) 24%, rgba(17, 17, 16, 0.55) 42%, rgba(17, 17, 16, 0.55) 60%, rgba(17, 17, 16, 0.2) 78%, rgba(17, 17, 16, 0.65))"
+        ]
+      },
+      "typographyFormula": {
+        "displayFont": "Instrument Serif",
+        "bodyFont": "Inter Tight",
+        "monoFont": "Geist Mono",
+        "h1SizePx": 56,
+        "bodySizePx": 20.048,
+        "scaleRatio": 2.79,
+        "h1LetterSpacing": "-1.12px",
+        "licensedWarnings": []
+      },
+      "layoutFormat": {
+        "heroPattern": "webgl-kinetic-display",
+        "sectionCount": 14,
+        "sectionCadence": [
+          {
+            "tag": "header",
+            "heightPx": 77,
+            "display": "grid"
+          },
+          {
+            "tag": "section",
+            "heightPx": 900,
+            "display": "flex"
+          },
+          {
+            "tag": "section",
+            "heightPx": 2880,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 861,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 1298,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 1473,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 2269,
+            "display": "block"
+          },
+          {
+            "tag": "div",
+            "heightPx": 241,
+            "display": "block"
+          }
+        ],
+        "breakpoints": [
+          360,
+          760,
+          761,
+          1023,
+          1024,
+          1025,
+          1100,
+          1101,
+          1279,
+          1439,
+          1599,
+          1600
+        ],
+        "radiusSignature": "sharp-editorial",
+        "topRadii": [
+          "999px",
+          "1px",
+          "50%"
+        ],
+        "topSpacing": [
+          "16px",
+          "20px",
+          "normal 20px",
+          "10px",
+          "12px",
+          "8px"
+        ]
+      },
+      "motionSecret": {
+        "hasGsap": false,
+        "hasLenis": false,
+        "lenisLerp": null,
+        "gsapPlugins": [],
+        "easings": [],
+        "durationsSec": [],
+        "interactionCount": 11
+      },
+      "webglSecret": {
+        "hasWebgl": true,
+        "engines": [
+          "Raw WebGL / Custom Renderer"
+        ],
+        "customShaderCount": 0,
+        "postProcessingPasses": [],
+        "uniformCount": 0
+      },
+      "designSecret": "dark real-estate canvas · #111110/#F2F1EC (16.71:1) · Instrument Serif display at 2.79x scale · webgl-kinetic-display hero (sharp-editorial) · WebGL"
+    },
+    {
+      "slug": "ugly.cash",
+      "url": "https://ugly.cash",
+      "category": "fintech",
+      "subcategories": [],
+      "mode": "light",
+      "rating": 5,
+      "favorite": true,
+      "colorFormula": {
+        "background": "#F2F2F2",
+        "foreground": "#000000",
+        "contrastRatio": 18.76,
+        "accents": [
+          "#0000EE",
+          "#FFFFFF",
+          "#F0ECE3",
+          "#61605D"
+        ],
+        "gradientCount": 7,
+        "sampleGradients": [
+          "linear-gradient(rgb(0, 0, 0) 0%, rgba(0, 0, 0, 0) 100%)",
+          "linear-gradient(-90deg, rgb(0, 0, 0) 0%, rgba(174, 174, 174, 0) 100%)",
+          "linear-gradient(rgba(0, 0, 0, 0) 0%, rgb(0, 0, 0) 100%)"
+        ]
+      },
+      "typographyFormula": {
+        "displayFont": "Helvetica Now Display Cn Bold",
+        "bodyFont": "Roboto",
+        "monoFont": null,
+        "h1SizePx": 164,
+        "bodySizePx": 14,
+        "scaleRatio": 11.71,
+        "h1LetterSpacing": "-5.48px",
+        "licensedWarnings": []
+      },
+      "layoutFormat": {
+        "heroPattern": "webgl-kinetic-display",
+        "sectionCount": 0,
+        "sectionCadence": [],
+        "breakpoints": [
+          500,
+          810,
+          1200,
+          1440
+        ],
+        "radiusSignature": "soft-pill-organic",
+        "topRadii": [
+          "1px 0px 0px 1px",
+          "16px",
+          "0px 0px 1px 1px",
+          "43px",
+          "46px"
+        ],
+        "topSpacing": [
+          "10px",
+          "20px",
+          "16px",
+          "24px",
+          "180px",
+          "60px"
+        ]
+      },
+      "motionSecret": {
+        "hasGsap": true,
+        "hasLenis": false,
+        "lenisLerp": null,
+        "gsapPlugins": [],
+        "easings": [],
+        "durationsSec": [
+          1
+        ],
+        "interactionCount": 3
+      },
+      "webglSecret": {
+        "hasWebgl": true,
+        "engines": [
+          "Raw WebGL / Custom Renderer"
+        ],
+        "customShaderCount": 2,
+        "postProcessingPasses": [],
+        "uniformCount": 0
+      },
+      "designSecret": "light fintech canvas · #F2F2F2/#000000 (18.76:1) · Helvetica Now Display Cn Bold display at 11.71x scale · webgl-kinetic-display hero (soft-pill-organic) · GSAP + WebGL (2 custom shaders)"
+    },
+    {
+      "slug": "unanim.studio--en",
+      "url": "https://unanim.studio/en",
+      "category": "studio",
+      "subcategories": [],
+      "mode": "light",
+      "rating": 5,
+      "favorite": true,
+      "colorFormula": {
+        "background": "#FFFFFF",
+        "foreground": "#000000",
+        "contrastRatio": 21,
+        "accents": [
+          "#1E1E1E"
+        ],
+        "gradientCount": 0,
+        "sampleGradients": []
+      },
+      "typographyFormula": {
+        "displayFont": "Saans",
+        "bodyFont": "Saans",
+        "monoFont": null,
+        "h1SizePx": 45.7142,
+        "bodySizePx": 13,
+        "scaleRatio": 3.52,
+        "h1LetterSpacing": "-0.950856px",
+        "licensedWarnings": []
+      },
+      "layoutFormat": {
+        "heroPattern": "webgl-interactive-hero",
+        "sectionCount": 2,
+        "sectionCadence": [
+          {
+            "tag": "div",
+            "heightPx": 5690,
+            "display": "block"
+          },
+          {
+            "tag": "footer",
+            "heightPx": 712,
+            "display": "block"
+          }
+        ],
+        "breakpoints": [
+          390,
+          768,
+          1024,
+          1440
+        ],
+        "radiusSignature": "soft-pill-organic",
+        "topRadii": [
+          "7.61904px",
+          "9.5238px",
+          "33.3333px",
+          "9999px",
+          "52.3809px"
+        ],
+        "topSpacing": [
+          "19.0476px",
+          "4.7619px",
+          "11.4286px",
+          "9.33332px",
+          "20px",
+          "1.90476px"
+        ]
+      },
+      "motionSecret": {
+        "hasGsap": true,
+        "hasLenis": false,
+        "lenisLerp": null,
+        "gsapPlugins": [
+          "ScrollSmoother",
+          "ScrollTrigger"
+        ],
+        "easings": [],
+        "durationsSec": [],
+        "interactionCount": 5
+      },
+      "webglSecret": {
+        "hasWebgl": true,
+        "engines": [
+          "Raw WebGL / Custom Renderer"
+        ],
+        "customShaderCount": 0,
+        "postProcessingPasses": [],
+        "uniformCount": 0
+      },
+      "designSecret": "light studio canvas · #FFFFFF/#000000 (21:1) · Saans display at 3.52x scale · webgl-interactive-hero hero (soft-pill-organic) · GSAP [ScrollSmoother/ScrollTrigger] + WebGL"
+    },
+    {
+      "slug": "wise.com",
+      "url": "https://wise.com",
+      "category": "fintech",
+      "subcategories": [],
+      "mode": "light",
+      "rating": 5,
+      "favorite": true,
+      "colorFormula": {
+        "background": "#FFFFFF",
+        "foreground": "#454745",
+        "contrastRatio": 9.37,
+        "accents": [
+          "#163300",
+          "#0E0F0C",
+          "#9FE870",
+          "#CF2929"
+        ],
+        "gradientCount": 0,
+        "sampleGradients": []
+      },
+      "typographyFormula": {
+        "displayFont": "Wise Sans",
+        "bodyFont": "Wise Sans",
+        "monoFont": null,
+        "h1SizePx": 88.5,
+        "bodySizePx": 40,
+        "scaleRatio": 2.21,
+        "h1LetterSpacing": "normal",
+        "licensedWarnings": []
+      },
+      "layoutFormat": {
+        "heroPattern": "full-bleed-video-hero",
+        "sectionCount": 17,
+        "sectionCadence": [
+          {
+            "tag": "section",
+            "heightPx": 617,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 176,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 1093,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 1001,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 577,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 591,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 273,
+            "display": "block"
+          },
+          {
+            "tag": "section",
+            "heightPx": 747,
+            "display": "block"
+          }
+        ],
+        "breakpoints": [
+          320,
+          374,
+          481,
+          484,
+          575,
+          576,
+          590,
+          600,
+          640,
+          767,
+          768,
+          839
+        ],
+        "radiusSignature": "soft-pill-organic",
+        "topRadii": [
+          "9999px",
+          "18.7693px",
+          "50%",
+          "1000px",
+          "2px"
+        ],
+        "topSpacing": [
+          "12px",
+          "4px",
+          "8px",
+          "9.38462px",
+          "3px",
+          "16px"
+        ]
+      },
+      "motionSecret": {
+        "hasGsap": false,
+        "hasLenis": false,
+        "lenisLerp": null,
+        "gsapPlugins": [],
+        "easings": [],
+        "durationsSec": [],
+        "interactionCount": 12
+      },
+      "webglSecret": {
+        "hasWebgl": false,
+        "engines": [],
+        "customShaderCount": 0,
+        "postProcessingPasses": [],
+        "uniformCount": 0
+      },
+      "designSecret": "light fintech canvas · #FFFFFF/#454745 (9.37:1) · Wise Sans display at 2.21x scale · full-bleed-video-hero hero (soft-pill-organic)"
+    },
+    {
+      "slug": "wise.design",
+      "url": "https://wise.design",
+      "category": "fintech",
+      "subcategories": [
+        "studio"
+      ],
+      "mode": "light",
+      "rating": 5,
+      "favorite": true,
+      "colorFormula": {
+        "background": "#FFFFFF",
+        "foreground": "#000000",
+        "contrastRatio": 21,
+        "accents": [
+          "#F0F0F0",
+          "#F5F5F5",
+          "#163300",
+          "#9FE870"
+        ],
+        "gradientCount": 0,
+        "sampleGradients": []
+      },
+      "typographyFormula": {
+        "displayFont": null,
+        "bodyFont": "Inter:Regular",
+        "monoFont": null,
+        "h1SizePx": null,
+        "bodySizePx": 12,
+        "scaleRatio": null,
+        "h1LetterSpacing": null,
+        "licensedWarnings": []
+      },
+      "layoutFormat": {
+        "heroPattern": "full-bleed-video-hero",
+        "sectionCount": 0,
+        "sectionCadence": [],
+        "breakpoints": [
+          390,
+          768,
+          1024,
+          1440
+        ],
+        "radiusSignature": "soft-pill-organic",
+        "topRadii": [
+          "64px",
+          "294.118px",
+          "999px",
+          "6.67px",
+          "14px"
+        ],
+        "topSpacing": [
+          "4px",
+          "32px",
+          "6.667px",
+          "5px",
+          "23px",
+          "150px"
+        ]
+      },
+      "motionSecret": {
+        "hasGsap": true,
+        "hasLenis": false,
+        "lenisLerp": null,
+        "gsapPlugins": [],
+        "easings": [
+          "backIn",
+          "backInOut",
+          "backOut"
+        ],
+        "durationsSec": [
+          0.5,
+          1
+        ],
+        "interactionCount": 6
+      },
+      "webglSecret": {
+        "hasWebgl": false,
+        "engines": [],
+        "customShaderCount": 0,
+        "postProcessingPasses": [],
+        "uniformCount": 0
+      },
+      "designSecret": "light fintech canvas · #FFFFFF/#000000 (21:1) · full-bleed-video-hero hero (soft-pill-organic) · GSAP"
+    },
+    {
+      "slug": "yaas-energy.com",
+      "url": "https://yaas-energy.com",
+      "category": "food",
+      "subcategories": [
+        "ecommerce"
+      ],
+      "mode": "dark",
+      "rating": 5,
+      "favorite": true,
+      "colorFormula": {
+        "background": "#0B0A09",
+        "foreground": "#FFFFFF",
+        "contrastRatio": 19.78,
+        "accents": [
+          "#212121",
+          "#E53A6B",
+          "#D9D9D9",
+          "#E43A6C"
+        ],
+        "gradientCount": 7,
+        "sampleGradients": [
+          "linear-gradient(160deg, rgb(229, 58, 107) 0%, rgb(168, 25, 75) 100%)",
+          "linear-gradient(160deg, rgb(0, 133, 198) 0%, rgb(0, 81, 122) 100%)",
+          "radial-gradient(circle, rgba(255, 255, 255, 0.55), rgba(255, 255, 255, 0.22) 38%, rgba(255, 255, 255, 0) 68%)"
+        ]
+      },
+      "typographyFormula": {
+        "displayFont": "Helvetica Neue",
+        "bodyFont": "Bounded",
+        "monoFont": null,
+        "h1SizePx": 32,
+        "bodySizePx": 16.3915,
+        "scaleRatio": 1.95,
+        "h1LetterSpacing": "normal",
+        "licensedWarnings": []
+      },
+      "layoutFormat": {
+        "heroPattern": "webgl-interactive-hero",
+        "sectionCount": 1,
+        "sectionCadence": [
+          {
+            "tag": "footer",
+            "heightPx": 900,
+            "display": "flex"
+          }
+        ],
+        "breakpoints": [
+          599,
+          639,
+          640,
+          959,
+          960,
+          1023,
+          1199,
+          1200
+        ],
+        "radiusSignature": "soft-pill-organic",
+        "topRadii": [
+          "20px",
+          "100px",
+          "10px",
+          "720px 720px 0px 0px",
+          "20.4894px"
+        ],
+        "topSpacing": [
+          "25.6117px",
+          "20px",
+          "27.648px",
+          "20.4894px",
+          "8.19574px",
+          "100px"
+        ]
+      },
+      "motionSecret": {
+        "hasGsap": true,
+        "hasLenis": true,
+        "lenisLerp": null,
+        "gsapPlugins": [
+          "ScrollSmoother",
+          "ScrollTrigger"
+        ],
+        "easings": [
+          "expo",
+          "none",
+          "power1.in",
+          "power2.inOut",
+          "power2.out",
+          "power3.in",
+          "power3.out",
+          "power4",
+          "sine.inOut"
+        ],
+        "durationsSec": [
+          1,
+          1.15
+        ],
+        "interactionCount": 9
+      },
+      "webglSecret": {
+        "hasWebgl": true,
+        "engines": [
+          "Three.js"
+        ],
+        "customShaderCount": 0,
+        "postProcessingPasses": [],
+        "uniformCount": 0
+      },
+      "designSecret": "dark food canvas · #0B0A09/#FFFFFF (19.78:1) · Helvetica Neue display at 1.95x scale · webgl-interactive-hero hero (soft-pill-organic) · Lenis + GSAP [ScrollSmoother/ScrollTrigger] + WebGL"
+    }
+  ],
+  "byCategory": {
+    "ai": {
+      "count": 1,
+      "modeSplit": {
+        "light": 1
+      },
+      "topFontPairings": [
+        {
+          "pair": "Geist / Geist",
+          "count": 1
+        }
+      ],
+      "topColorPairs": [
+        {
+          "bg": "#FFFFFF",
+          "fg": "#000000",
+          "contrast": 21,
+          "from": "bitgpt.xyz"
+        }
+      ],
+      "heroPatterns": [
+        {
+          "pattern": "full-bleed-video-hero",
+          "count": 1
+        }
+      ],
+      "avgScaleRatio": 5.14,
+      "topGsapPlugins": [],
+      "topEasings": [],
+      "medianDurationSec": 1,
+      "webglRate": 0
+    },
+    "climate": {
+      "count": 1,
+      "modeSplit": {
+        "light": 1
+      },
+      "topFontPairings": [
+        {
+          "pair": "Opensaucetwo / Opensaucetwo",
+          "count": 1
+        }
+      ],
+      "topColorPairs": [
+        {
+          "bg": "#F5F5F5",
+          "fg": "#212121",
+          "contrast": 14.77,
+          "from": "solar-eco-fund-dbb052a544347ea905bf5c43.webflow.io"
+        }
+      ],
+      "heroPatterns": [
+        {
+          "pattern": "structured-product-hero",
+          "count": 1
+        }
+      ],
+      "avgScaleRatio": 3,
+      "topGsapPlugins": [],
+      "topEasings": [],
+      "medianDurationSec": null,
+      "webglRate": 0
+    },
+    "devtools": {
+      "count": 2,
+      "modeSplit": {
+        "dark": 1,
+        "light": 1
+      },
+      "topFontPairings": [
+        {
+          "pair": "TWK Lausanne Pan / Geist Sans",
+          "count": 1
+        },
+        {
+          "pair": "Inter Tight / Inter Tight",
+          "count": 1
+        }
+      ],
+      "topColorPairs": [
+        {
+          "bg": "#000000",
+          "fg": "#FAFAFA",
+          "contrast": 20.12,
+          "from": "helius.dev"
+        },
+        {
+          "bg": "#F5F5F7",
+          "fg": "#1D1D1F",
+          "contrast": 15.46,
+          "from": "premotio.com"
+        }
+      ],
+      "heroPatterns": [
+        {
+          "pattern": "webgl-kinetic-display",
+          "count": 2
+        }
+      ],
+      "avgScaleRatio": 4.88,
+      "topGsapPlugins": [
+        "ScrollSmoother",
+        "ScrollTrigger"
+      ],
+      "topEasings": [],
+      "medianDurationSec": 1.25,
+      "webglRate": 1
+    },
+    "ecommerce": {
+      "count": 7,
+      "modeSplit": {
+        "light": 5,
+        "dark": 2
+      },
+      "topFontPairings": [
+        {
+          "pair": "Champ / Degular",
+          "count": 1
+        },
+        {
+          "pair": "Instrument Serif / Instrument Sans",
+          "count": 1
+        },
+        {
+          "pair": "Zimula / sans-serif",
+          "count": 1
+        },
+        {
+          "pair": "Magnetik / Magnetik",
+          "count": 1
+        },
+        {
+          "pair": "Oswald / Oswald",
+          "count": 1
+        }
+      ],
+      "topColorPairs": [
+        {
+          "bg": "#FFFFFF",
+          "fg": "#000000",
+          "contrast": 21,
+          "from": "aardvarkbookclub.com"
+        },
+        {
+          "bg": "#74003D",
+          "fg": "#F6E1CE",
+          "contrast": 9.16,
+          "from": "carnilove.ashfall.studio"
+        },
+        {
+          "bg": "#EAEFD1",
+          "fg": "#223A28",
+          "contrast": 10.43,
+          "from": "catskills-showcase.pages.dev"
+        },
+        {
+          "bg": "#F2EFEA",
+          "fg": "#241F21",
+          "contrast": 14.16,
+          "from": "floema.com--en"
+        },
+        {
+          "bg": "#101010",
+          "fg": "#DDDEE3",
+          "contrast": 14.16,
+          "from": "iyo.ai"
+        }
+      ],
+      "heroPatterns": [
+        {
+          "pattern": "webgl-kinetic-display",
+          "count": 4
+        },
+        {
+          "pattern": "webgl-interactive-hero",
+          "count": 3
+        }
+      ],
+      "avgScaleRatio": 4.54,
+      "topGsapPlugins": [
+        "ScrollTrigger",
+        "SplitText",
+        "ScrollSmoother",
+        "CustomEase",
+        "Draggable"
+      ],
+      "topEasings": [
+        "none",
+        "power2.out",
+        "expo",
+        "power4",
+        "expo.out"
+      ],
+      "medianDurationSec": 1,
+      "webglRate": 0.43
+    },
+    "editorial": {
+      "count": 1,
+      "modeSplit": {
+        "light": 1
+      },
+      "topFontPairings": [
+        {
+          "pair": "fields / fields",
+          "count": 1
+        }
+      ],
+      "topColorPairs": [
+        {
+          "bg": "#E7D7BF",
+          "fg": "#1A1A1A",
+          "contrast": 12.32,
+          "from": "painteddog.press"
+        }
+      ],
+      "heroPatterns": [
+        {
+          "pattern": "webgl-interactive-hero",
+          "count": 1
+        }
+      ],
+      "avgScaleRatio": null,
+      "topGsapPlugins": [],
+      "topEasings": [
+        "power2.in",
+        "power2.inOut",
+        "power2.out",
+        "power3.in",
+        "power3.out"
+      ],
+      "medianDurationSec": null,
+      "webglRate": 1
+    },
+    "fintech": {
+      "count": 12,
+      "modeSplit": {
+        "light": 10,
+        "dark": 2
+      },
+      "topFontPairings": [
+        {
+          "pair": "Open Runde / Inter",
+          "count": 1
+        },
+        {
+          "pair": "Helvetica / Geist",
+          "count": 1
+        },
+        {
+          "pair": "PP Neue Montreal / PP Neue Montreal",
+          "count": 1
+        },
+        {
+          "pair": "F37Lineca / sans-serif",
+          "count": 1
+        },
+        {
+          "pair": "baseNeue / creato",
+          "count": 1
+        }
+      ],
+      "topColorPairs": [
+        {
+          "bg": "#F7FAFC",
+          "fg": "#000000",
+          "contrast": 20.03,
+          "from": "acctual.com"
+        },
+        {
+          "bg": "#FFFFFF",
+          "fg": "#000000",
+          "contrast": 21,
+          "from": "aqryl.app"
+        },
+        {
+          "bg": "#000000",
+          "fg": "#F8F8F8",
+          "contrast": 19.77,
+          "from": "atlascard.com"
+        },
+        {
+          "bg": "#FFFFFF",
+          "fg": "#000000",
+          "contrast": 21,
+          "from": "fruitful.com"
+        },
+        {
+          "bg": "#072929",
+          "fg": "#F2F1EC",
+          "contrast": 13.67,
+          "from": "helloaria.eu"
+        }
+      ],
+      "heroPatterns": [
+        {
+          "pattern": "webgl-kinetic-display",
+          "count": 5
+        },
+        {
+          "pattern": "full-bleed-video-hero",
+          "count": 4
+        },
+        {
+          "pattern": "oversized-editorial-type",
+          "count": 2
+        },
+        {
+          "pattern": "structured-product-hero",
+          "count": 1
+        }
+      ],
+      "avgScaleRatio": 5.06,
+      "topGsapPlugins": [
+        "CustomEase",
+        "ScrollSmoother",
+        "ScrollTrigger"
+      ],
+      "topEasings": [
+        "expo.inOut",
+        "expo.out",
+        "none",
+        "power2.in",
+        "power2.out"
+      ],
+      "medianDurationSec": 1.27,
+      "webglRate": 0.33
+    },
+    "food": {
+      "count": 5,
+      "modeSplit": {
+        "light": 4,
+        "dark": 1
+      },
+      "topFontPairings": [
+        {
+          "pair": "ivystyle-sans / ivymode",
+          "count": 1
+        },
+        {
+          "pair": "Arial / same",
+          "count": 1
+        },
+        {
+          "pair": "Barlow Condensed / DM Sans",
+          "count": 1
+        },
+        {
+          "pair": "Teko / Times New Roman",
+          "count": 1
+        },
+        {
+          "pair": "Helvetica Neue / Bounded",
+          "count": 1
+        }
+      ],
+      "topColorPairs": [
+        {
+          "bg": "#FDF3EB",
+          "fg": "#762530",
+          "contrast": 9.24,
+          "from": "agrumeafarm.it--en"
+        },
+        {
+          "bg": "#E3A898",
+          "fg": "#333333",
+          "contrast": 6.21,
+          "from": "henrietta.wearetattoodigital.com"
+        },
+        {
+          "bg": "#F9ECE2",
+          "fg": "#211B18",
+          "contrast": 14.68,
+          "from": "jakapams-food"
+        },
+        {
+          "bg": "#F4F2EA",
+          "fg": "#000000",
+          "contrast": 18.74,
+          "from": "larevoltosa.es"
+        },
+        {
+          "bg": "#0B0A09",
+          "fg": "#FFFFFF",
+          "contrast": 19.78,
+          "from": "yaas-energy.com"
+        }
+      ],
+      "heroPatterns": [
+        {
+          "pattern": "webgl-interactive-hero",
+          "count": 4
+        },
+        {
+          "pattern": "oversized-editorial-type",
+          "count": 1
+        }
+      ],
+      "avgScaleRatio": 2.88,
+      "topGsapPlugins": [
+        "ScrollSmoother",
+        "ScrollTrigger",
+        "CustomEase",
+        "SplitText"
+      ],
+      "topEasings": [
+        "expo",
+        "none",
+        "power4",
+        "power2.out",
+        "power2.inOut"
+      ],
+      "medianDurationSec": 2,
+      "webglRate": 0.4
+    },
+    "gaming": {
+      "count": 1,
+      "modeSplit": {
+        "dark": 1
+      },
+      "topFontPairings": [],
+      "topColorPairs": [
+        {
+          "bg": "#020203",
+          "fg": "#CFD8DE",
+          "contrast": 14.35,
+          "from": "nocturnaldream.com"
+        }
+      ],
+      "heroPatterns": [
+        {
+          "pattern": "webgl-interactive-hero",
+          "count": 1
+        }
+      ],
+      "avgScaleRatio": null,
+      "topGsapPlugins": [],
+      "topEasings": [],
+      "medianDurationSec": null,
+      "webglRate": 1
+    },
+    "general": {
+      "count": 2,
+      "modeSplit": {
+        "dark": 1,
+        "unknown": 1
+      },
+      "topFontPairings": [
+        {
+          "pair": "Instrument Serif / Geist Mono",
+          "count": 1
+        }
+      ],
+      "topColorPairs": [
+        {
+          "bg": "#111110",
+          "fg": "#F2F1EC",
+          "contrast": 16.71,
+          "from": "kotn.boxd.sh"
+        }
+      ],
+      "heroPatterns": [
+        {
+          "pattern": "webgl-kinetic-display",
+          "count": 1
+        },
+        {
+          "pattern": "webgl-interactive-hero",
+          "count": 1
+        }
+      ],
+      "avgScaleRatio": 12.89,
+      "topGsapPlugins": [],
+      "topEasings": [],
+      "medianDurationSec": null,
+      "webglRate": 0
+    },
+    "hospitality": {
+      "count": 2,
+      "modeSplit": {
+        "light": 2
+      },
+      "topFontPairings": [
+        {
+          "pair": "Titan One / Newsreader",
+          "count": 1
+        },
+        {
+          "pair": "GT America Expanded / GT America Extended",
+          "count": 1
+        }
+      ],
+      "topColorPairs": [
+        {
+          "bg": "#F0F0F0",
+          "fg": "#111111",
+          "contrast": 16.57,
+          "from": "becketts-hotel"
+        },
+        {
+          "bg": "#FFF8ED",
+          "fg": "#312726",
+          "contrast": 13.74,
+          "from": "jeskojets.com"
+        }
+      ],
+      "heroPatterns": [
+        {
+          "pattern": "webgl-kinetic-display",
+          "count": 2
+        }
+      ],
+      "avgScaleRatio": 4.5,
+      "topGsapPlugins": [
+        "CustomEase",
+        "ScrollSmoother",
+        "ScrollTrigger",
+        "SplitText"
+      ],
+      "topEasings": [
+        "elastic.out(1, 0.3)",
+        "expo",
+        "none",
+        "power4",
+        "power4.out"
+      ],
+      "medianDurationSec": 1.6,
+      "webglRate": 1
+    },
+    "portfolio": {
+      "count": 3,
+      "modeSplit": {
+        "dark": 2,
+        "light": 1
+      },
+      "topFontPairings": [
+        {
+          "pair": "Geist / Geist",
+          "count": 1
+        },
+        {
+          "pair": "DotGothic16 / DotGothic16",
+          "count": 1
+        },
+        {
+          "pair": "Inter / Inter",
+          "count": 1
+        }
+      ],
+      "topColorPairs": [
+        {
+          "bg": "#000000",
+          "fg": "#EDEDED",
+          "contrast": 17.94,
+          "from": "doomscalise.com"
+        },
+        {
+          "bg": "#14100A",
+          "fg": "#FFA02E",
+          "contrast": 9.31,
+          "from": "eddy-naboulet.dev"
+        },
+        {
+          "bg": "#F7F7F4",
+          "fg": "#18181B",
+          "contrast": 16.51,
+          "from": "frantz-lamothe.com"
+        }
+      ],
+      "heroPatterns": [
+        {
+          "pattern": "webgl-kinetic-display",
+          "count": 2
+        },
+        {
+          "pattern": "webgl-interactive-hero",
+          "count": 1
+        }
+      ],
+      "avgScaleRatio": 3.59,
+      "topGsapPlugins": [
+        "CustomEase",
+        "ScrollSmoother",
+        "ScrollTrigger"
+      ],
+      "topEasings": [],
+      "medianDurationSec": 1,
+      "webglRate": 1
+    },
+    "real-estate": {
+      "count": 2,
+      "modeSplit": {
+        "light": 1,
+        "dark": 1
+      },
+      "topFontPairings": [
+        {
+          "pair": "Instrument Serif / Google Sans",
+          "count": 1
+        },
+        {
+          "pair": "Instrument Serif / Inter Tight",
+          "count": 1
+        }
+      ],
+      "topColorPairs": [
+        {
+          "bg": "#F5F3EA",
+          "fg": "#1D3030",
+          "contrast": 12.45,
+          "from": "landgoedvanmaurik.nl--kaart"
+        },
+        {
+          "bg": "#111110",
+          "fg": "#F2F1EC",
+          "contrast": 16.71,
+          "from": "tyshahello.win"
+        }
+      ],
+      "heroPatterns": [
+        {
+          "pattern": "webgl-kinetic-display",
+          "count": 2
+        }
+      ],
+      "avgScaleRatio": 4.28,
+      "topGsapPlugins": [
+        "ScrollTrigger"
+      ],
+      "topEasings": [
+        "none",
+        "power3"
+      ],
+      "medianDurationSec": null,
+      "webglRate": 0.5
+    },
+    "saas": {
+      "count": 1,
+      "modeSplit": {
+        "light": 1
+      },
+      "topFontPairings": [
+        {
+          "pair": "Saans VF / Saans VF",
+          "count": 1
+        }
+      ],
+      "topColorPairs": [
+        {
+          "bg": "#C4F041",
+          "fg": "#141413",
+          "contrast": 13.95,
+          "from": "loopsii.com"
+        }
+      ],
+      "heroPatterns": [
+        {
+          "pattern": "webgl-interactive-hero",
+          "count": 1
+        }
+      ],
+      "avgScaleRatio": 0.22,
+      "topGsapPlugins": [
+        "CustomEase",
+        "ScrollSmoother",
+        "ScrollTrigger"
+      ],
+      "topEasings": [],
+      "medianDurationSec": 1.25,
+      "webglRate": 1
+    },
+    "studio": {
+      "count": 10,
+      "modeSplit": {
+        "light": 9,
+        "dark": 1
+      },
+      "topFontPairings": [
+        {
+          "pair": "Restart Soft / Restart Soft",
+          "count": 2
+        },
+        {
+          "pair": "Bricolage Grotesque / Figtree",
+          "count": 1
+        },
+        {
+          "pair": "Poppins / Arial",
+          "count": 1
+        },
+        {
+          "pair": "Bebas Neue / Inter Tight",
+          "count": 1
+        },
+        {
+          "pair": "Bricolage Grotesque / Space Grotesk",
+          "count": 1
+        }
+      ],
+      "topColorPairs": [
+        {
+          "bg": "#F4F1E8",
+          "fg": "#000000",
+          "contrast": 18.59,
+          "from": "app.phatom.dev"
+        },
+        {
+          "bg": "#C8C2CF",
+          "fg": "#101214",
+          "contrast": 10.79,
+          "from": "exp.fiddle.digital"
+        },
+        {
+          "bg": "#FAFAFA",
+          "fg": "#141413",
+          "contrast": 17.66,
+          "from": "garcy.studio--studio"
+        },
+        {
+          "bg": "#FAFAFA",
+          "fg": "#141413",
+          "contrast": 17.66,
+          "from": "garcy.studio"
+        },
+        {
+          "bg": "#E0DBD9",
+          "fg": "#000000",
+          "contrast": 15.3,
+          "from": "grandecharte.co"
+        }
+      ],
+      "heroPatterns": [
+        {
+          "pattern": "webgl-interactive-hero",
+          "count": 7
+        },
+        {
+          "pattern": "webgl-kinetic-display",
+          "count": 2
+        },
+        {
+          "pattern": "oversized-editorial-type",
+          "count": 1
+        }
+      ],
+      "avgScaleRatio": 3.21,
+      "topGsapPlugins": [
+        "ScrollTrigger",
+        "ScrollSmoother",
+        "SplitText",
+        "CustomEase",
+        "MotionPathPlugin"
+      ],
+      "topEasings": [
+        "none",
+        "power2.out",
+        "expo",
+        "power2.in",
+        "power2.inOut"
+      ],
+      "medianDurationSec": 1.4,
+      "webglRate": 0.7
+    },
+    "web3": {
+      "count": 1,
+      "modeSplit": {
+        "dark": 1
+      },
+      "topFontPairings": [
+        {
+          "pair": "Inter / Inter",
+          "count": 1
+        }
+      ],
+      "topColorPairs": [
+        {
+          "bg": "#111113",
+          "fg": "#F2F1EC",
+          "contrast": 16.68,
+          "from": "squads.so"
+        }
+      ],
+      "heroPatterns": [
+        {
+          "pattern": "structured-product-hero",
+          "count": 1
+        }
+      ],
+      "avgScaleRatio": 3.5,
+      "topGsapPlugins": [],
+      "topEasings": [],
+      "medianDurationSec": 1,
+      "webglRate": 0
+    }
+  },
+  "globalStats": {
+    "topFontPairings": [
+      {
+        "pair": "Inter / Inter",
+        "count": 3
+      },
+      {
+        "pair": "Geist / Geist",
+        "count": 2
+      },
+      {
+        "pair": "Restart Soft / Restart Soft",
+        "count": 2
+      },
+      {
+        "pair": "Inter Tight / Inter Tight",
+        "count": 2
+      },
+      {
+        "pair": "Champ / Degular",
+        "count": 1
+      },
+      {
+        "pair": "Open Runde / Inter",
+        "count": 1
+      },
+      {
+        "pair": "ivystyle-sans / ivymode",
+        "count": 1
+      },
+      {
+        "pair": "Bricolage Grotesque / Figtree",
+        "count": 1
+      },
+      {
+        "pair": "Helvetica / Geist",
+        "count": 1
+      },
+      {
+        "pair": "Titan One / Newsreader",
+        "count": 1
+      }
+    ],
+    "topHeroPatterns": [
+      {
+        "pattern": "webgl-kinetic-display",
+        "count": 20
+      },
+      {
+        "pattern": "webgl-interactive-hero",
+        "count": 19
+      },
+      {
+        "pattern": "full-bleed-video-hero",
+        "count": 5
+      },
+      {
+        "pattern": "oversized-editorial-type",
+        "count": 4
+      },
+      {
+        "pattern": "structured-product-hero",
+        "count": 3
+      }
+    ],
+    "topGsapPlugins": [
+      {
+        "plugin": "ScrollTrigger",
+        "count": 22
+      },
+      {
+        "plugin": "ScrollSmoother",
+        "count": 18
+      },
+      {
+        "plugin": "CustomEase",
+        "count": 10
+      },
+      {
+        "plugin": "SplitText",
+        "count": 10
+      },
+      {
+        "plugin": "MotionPathPlugin",
+        "count": 2
+      },
+      {
+        "plugin": "Draggable",
+        "count": 1
+      },
+      {
+        "plugin": "Observer",
+        "count": 1
+      }
+    ],
+    "topEasings": [
+      {
+        "easing": "none",
+        "count": 18
+      },
+      {
+        "easing": "power2.out",
+        "count": 15
+      },
+      {
+        "easing": "expo",
+        "count": 13
+      },
+      {
+        "easing": "power4",
+        "count": 13
+      },
+      {
+        "easing": "power2.in",
+        "count": 10
+      },
+      {
+        "easing": "power2.inOut",
+        "count": 10
+      },
+      {
+        "easing": "power3.out",
+        "count": 10
+      },
+      {
+        "easing": "power1.inOut",
+        "count": 7
+      }
+    ],
+    "radiusDistribution": {
+      "soft-pill-organic": 30,
+      "tactile-rounded": 14,
+      "sharp-editorial": 7
+    }
+  }
+}

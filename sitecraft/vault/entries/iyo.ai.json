@@ -1,0 +1,271 @@
+{
+  "slug": "iyo.ai",
+  "url": "https://www.iyo.ai",
+  "hostname": "www.iyo.ai",
+  "title": "iyO. Computers you can talk to.",
+  "description": "We make agentic computers you can talk to.",
+  "capturedAt": "2026-12-07T18:43:40.567Z",
+  "updatedAt": "2026-12-07T18:43:40.567Z",
+  "captureDirs": [
+    "/tmp/sitecraft-session-pw_95ffb350"
+  ],
+  "thumbnails": {
+    "desktop": "/home/boxd/.sitecraft/vault/thumbs/iyo.ai-desktop.png"
+  },
+  "category": "ecommerce",
+  "subcategories": [
+    "ai"
+  ],
+  "rating": 5,
+  "favorite": true,
+  "mode": "dark",
+  "tags": [
+    "ai-hardware",
+    "custom-shaders",
+    "dark",
+    "dark-mode",
+    "ecommerce",
+    "gpgpu-particles",
+    "lenis",
+    "lenis-smooth-scroll",
+    "minimal-luxury",
+    "three-js",
+    "threejs",
+    "webflow",
+    "webgl",
+    "webgl-interactive-hero",
+    "webgl-three-js"
+  ],
+  "vibe": "Minimal obsidian AI-hardware storefront in Webflow + Lenis featuring an active Three.js WebGL2 GPGPU mouse-reactive particle field (RawShaderMaterial), #101010/#DDDEE3 pearl-on-black polarity, and Magnetik display type",
+  "strengths": [
+    "WebGL 3D scene (4 custom shaders)",
+    "Lenis smooth-scroll inertia"
+  ],
+  "notes": [
+    "Webflow + Lenis + active Three.js WebGL2 GPGPU mouse-reactive particle simulation (RawShaderMaterial with u_positions, u_original, u_mouse, u_mouseVelocity, u_shapeScale, u_patternMix, u_friction, u_baseToShape, u_baseToMouse) — 61 draw calls, 2 active programs, 4 active custom shaders, live scene.gltf exported",
+    "Minimal obsidian hardware DTC palette: --black #101010, --light-black #151515, --dark-grey #242426, --pearl-white #DDDEE3, --white #F9F9FB, and status green #00C261",
+    "Restrained Magnetik typography (33.6px H1 in pearl white #DDDEE3) over full-viewport 1440x900 interactive particle canvas"
+  ],
+  "stack": {
+    "libraries": [
+      "WebGL / Three.js",
+      "Three.js",
+      "Lenis"
+    ],
+    "frameworkPayloads": [
+      "Webflow"
+    ],
+    "scrollHeight": 900,
+    "wordCount": 120,
+    "canvasCount": 1,
+    "svgCount": 5,
+    "videoCount": 0
+  },
+  "design": {
+    "pageBackground": "#101010",
+    "pageText": "#DDDEE3",
+    "cssVariables": {
+      "--black": "#101010",
+      "--almost-white": "#edeced",
+      "--pearl-white": "#dddee3",
+      "--dark-grey-lighter": "#303030",
+      "--white-5": "#dddee30d",
+      "--white": "#f9f9fb",
+      "--light-black": "#151515",
+      "--dark-grey": "#242426",
+      "--black-50": "#10101080"
+    },
+    "colors": [
+      {
+        "hex": "#101010",
+        "oklch": "oklch(0.173 0 0)",
+        "roles": [
+          "background"
+        ],
+        "count": 115
+      },
+      {
+        "hex": "#DDDEE3",
+        "oklch": "oklch(0.9013 0.0069 277.2)",
+        "roles": [
+          "text"
+        ],
+        "count": 78
+      },
+      {
+        "hex": "#151515",
+        "oklch": "oklch(0.1957 0 0)",
+        "roles": [
+          "background"
+        ],
+        "count": 20
+      },
+      {
+        "hex": "#242426",
+        "oklch": "oklch(0.2611 0.0037 286.1)",
+        "roles": [
+          "background"
+        ],
+        "count": 16
+      },
+      {
+        "hex": "#00C261",
+        "oklch": "oklch(0.7126 0.1898 151.4)",
+        "roles": [
+          "accent"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#F9F9FB",
+        "oklch": "oklch(0.9827 0.0026 286.4)",
+        "roles": [
+          "text"
+        ],
+        "count": 25
+      }
+    ],
+    "gradients": [],
+    "radii": [],
+    "shadows": [],
+    "spacingScale": [],
+    "breakpointsDetected": [],
+    "easingsAndDurations": {
+      "easings": [],
+      "durations": []
+    }
+  },
+  "typography": {
+    "displayFont": "Magnetik",
+    "bodyFont": "Magnetik",
+    "monoFont": null,
+    "loadedFontsCount": 1,
+    "licensedHostWarnings": [],
+    "scale": [
+      {
+        "tag": "h1",
+        "fontFamily": "Magnetik",
+        "fontSize": "33.6px",
+        "fontWeight": "400",
+        "lineHeight": "36.8px",
+        "letterSpacing": "normal",
+        "sample": "We make agentic computers you can talk to"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Magnetik",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "sample": "iyO. Computers you can talk to."
+      }
+    ]
+  },
+  "layout": {
+    "heroPattern": "webgl-interactive-hero",
+    "sectionCount": 0,
+    "sections": [],
+    "headings": [
+      {
+        "text": "We make agentic computers you can talk to"
+      }
+    ],
+    "landmarks": [],
+    "inlineSvgCount": 0
+  },
+  "motion": {
+    "lenisDetected": true,
+    "lenisOptions": null,
+    "pinSpacerCount": 0,
+    "gsapPlugins": [],
+    "gsapEasings": [],
+    "gsapDurations": [],
+    "scrollTriggerConfigs": [],
+    "gsapCallsCount": 0,
+    "keyframes": [],
+    "scrollMotionHighlights": [],
+    "rafSampleCount": 0,
+    "interactions": []
+  },
+  "webgl": {
+    "enginesDetected": [],
+    "contextsCount": 1,
+    "totalDrawCalls": 61,
+    "customShaderCount": 4,
+    "activeShaderCount": 4,
+    "postProcessingPasses": [],
+    "threeMaterials": [],
+    "shaderUniformNames": [],
+    "sampleUniforms": [
+      {
+        "name": "u_time"
+      },
+      {
+        "name": "u_dt"
+      },
+      {
+        "name": "u_positions"
+      },
+      {
+        "name": "u_original"
+      },
+      {
+        "name": "u_mouse"
+      },
+      {
+        "name": "u_mouseVelocity"
+      },
+      {
+        "name": "u_shapeScale"
+      },
+      {
+        "name": "u_aspect"
+      },
+      {
+        "name": "u_patternMix"
+      },
+      {
+        "name": "u_patternParams"
+      },
+      {
+        "name": "u_geometryFrequency"
+      },
+      {
+        "name": "u_geometrySize"
+      },
+      {
+        "name": "u_geometryDistortion"
+      },
+      {
+        "name": "u_textureMixInfluence"
+      },
+      {
+        "name": "u_textureScale"
+      },
+      {
+        "name": "u_texturePercent"
+      },
+      {
+        "name": "u_friction"
+      },
+      {
+        "name": "u_baseToShape"
+      },
+      {
+        "name": "u_baseToMouse"
+      },
+      {
+        "name": "u_baseMouseRadius"
+      }
+    ],
+    "sceneSummary": [
+      {
+        "canvasSize": "1440x900",
+        "totalMeshes": 1,
+        "totalTriangles": 8,
+        "lightsCount": 0
+      }
+    ]
+  }
+}

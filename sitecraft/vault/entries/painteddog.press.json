@@ -1,0 +1,815 @@
+{
+  "slug": "painteddog.press",
+  "url": "https://painteddog.press",
+  "hostname": "painteddog.press",
+  "title": "Painted Dog Press | Independent South African Fiction",
+  "description": "Discover independent South African fiction from Painted Dog Press. Explore new releases, authors and curated publications.",
+  "capturedAt": "2026-12-07T18:56:14.357Z",
+  "updatedAt": "2026-12-07T19:02:28.532Z",
+  "captureDirs": [
+    "/tmp/sitecraft-painteddog.press-1796669738348"
+  ],
+  "thumbnails": {
+    "desktop": "/home/boxd/.sitecraft/vault/thumbs/painteddog.press-desktop.png"
+  },
+  "category": "editorial",
+  "subcategories": [
+    "ecommerce"
+  ],
+  "rating": 5,
+  "favorite": true,
+  "mode": "light",
+  "tags": [
+    "css-motion-transforms",
+    "custom-shaders",
+    "editorial",
+    "gltf-3d",
+    "independent-press",
+    "light",
+    "micro-interactions",
+    "publishing",
+    "three-js",
+    "threejs",
+    "view-transitions",
+    "warm-paper",
+    "webgl",
+    "webgl-interactive-hero",
+    "webgl-three-js"
+  ],
+  "vibe": "Tactile literary press & bookshop pairing warm parchment (#E7D7BF / #F9F6F0) and #1A1A1A ink with an active Three.js WebGL2 3D book stack (6 custom shaders, 504 FBO passes) and View Transition page slides",
+  "strengths": [
+    "Three.js 3D scene (6 custom shaders)",
+    "12 measured hover/transition states"
+  ],
+  "notes": [
+    "Independent South African fiction press with active Three.js WebGL2 3D book stack (9,021 draw calls, 13 active programs, 26 active shaders / 6 custom, 504 FBO passes, 10 meshes, live scene.gltf exported)",
+    "Warm tactile literary palette (--background #E7D7BF parchment, #F9F6F0 cream paper, #1A1A1A ink) with View Transition slide keyframes (--vt-duration-exit/enter) and 2px crisp print radii",
+    "Note: Typekit 'fields' font flagged in licensedHostWarnings — substitute an open-license editorial serif in original builds"
+  ],
+  "stack": {
+    "libraries": [
+      "WebGL / Three.js",
+      "CSS / Motion Transforms",
+      "Three.js"
+    ],
+    "frameworkPayloads": [],
+    "scrollHeight": 2180,
+    "wordCount": 119,
+    "canvasCount": 1,
+    "svgCount": 21,
+    "videoCount": 1
+  },
+  "design": {
+    "pageBackground": "#E7D7BF",
+    "pageText": "#1A1A1A",
+    "cssVariables": {
+      "--background": "#e7d7bf",
+      "--foreground": "#1a1a1a",
+      "--vt-duration-exit": ".2s",
+      "--vt-duration-enter": ".3s"
+    },
+    "colors": [
+      {
+        "hex": "#000000",
+        "oklch": "oklch(0 0 0)",
+        "roles": [
+          "border",
+          "text",
+          "background"
+        ],
+        "count": 244
+      },
+      {
+        "hex": "#1A1A1A",
+        "oklch": "oklch(0.2178 0 0)",
+        "roles": [
+          "text"
+        ],
+        "count": 102
+      },
+      {
+        "hex": "#FFFFFF",
+        "oklch": "oklch(1 0 0)",
+        "roles": [
+          "text",
+          "border"
+        ],
+        "count": 12
+      },
+      {
+        "hex": "#F9F6F0",
+        "oklch": "oklch(0.9738 0.0086 84.6)",
+        "roles": [
+          "background"
+        ],
+        "count": 11
+      },
+      {
+        "hex": "#6A7282",
+        "oklch": "oklch(0.551 0.0267 264.3)",
+        "roles": [
+          "text"
+        ],
+        "count": 5
+      },
+      {
+        "hex": "#F2EFE9",
+        "oklch": "oklch(0.9528 0.0086 84.6)",
+        "roles": [
+          "background"
+        ],
+        "count": 3
+      },
+      {
+        "hex": "#212121",
+        "oklch": "oklch(0.2478 0 0)",
+        "roles": [
+          "text"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#E7D7BF",
+        "oklch": "oklch(0.8858 0.0367 78.1)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      }
+    ],
+    "gradients": [],
+    "radii": [
+      {
+        "value": "2px",
+        "count": 8
+      },
+      {
+        "value": "6px",
+        "count": 2
+      },
+      {
+        "value": "1px",
+        "count": 2
+      },
+      {
+        "value": "0px 0px 6px 6px",
+        "count": 1
+      },
+      {
+        "value": "3.35544e+07px",
+        "count": 1
+      },
+      {
+        "value": "8px",
+        "count": 1
+      }
+    ],
+    "shadows": [
+      {
+        "value": "rgba(172, 171, 171, 0.3) 0px -1px 10px 0px",
+        "count": 1
+      },
+      {
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.16) 0px 6px 14px 0px",
+        "count": 1
+      }
+    ],
+    "spacingScale": [
+      {
+        "value": "8px",
+        "count": 28
+      },
+      {
+        "value": "4px",
+        "count": 22
+      },
+      {
+        "value": "16px",
+        "count": 18
+      },
+      {
+        "value": "24px",
+        "count": 7
+      },
+      {
+        "value": "32px",
+        "count": 5
+      },
+      {
+        "value": "normal 8px",
+        "count": 4
+      },
+      {
+        "value": "40px",
+        "count": 3
+      },
+      {
+        "value": "1px",
+        "count": 3
+      },
+      {
+        "value": "48px",
+        "count": 3
+      },
+      {
+        "value": "2px",
+        "count": 1
+      },
+      {
+        "value": "10px",
+        "count": 1
+      },
+      {
+        "value": "60px",
+        "count": 1
+      }
+    ],
+    "breakpointsDetected": [
+      352,
+      425,
+      440,
+      480,
+      576,
+      768,
+      845
+    ],
+    "easingsAndDurations": {
+      "easings": [
+        {
+          "value": "cubic-bezier(0.4, 0, 0.2, 1)",
+          "count": 15
+        },
+        {
+          "value": "cubic-bezier(0, 0, 0.2, 1)",
+          "count": 10
+        }
+      ],
+      "durations": [
+        {
+          "value": "0.2s",
+          "count": 11
+        },
+        {
+          "value": "0.3s",
+          "count": 10
+        },
+        {
+          "value": "0.6s",
+          "count": 3
+        },
+        {
+          "value": "0.5s",
+          "count": 1
+        }
+      ]
+    }
+  },
+  "typography": {
+    "displayFont": "fields",
+    "bodyFont": "fields",
+    "monoFont": null,
+    "loadedFontsCount": 20,
+    "licensedHostWarnings": [
+      "Proprietary/licensed font host detected: use.typekit.net (substitute an open-license equivalent)"
+    ],
+    "scale": [
+      {
+        "tag": "h2",
+        "fontFamily": "fields, serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "sample": "Painted Dog Press"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "fields, serif",
+        "fontSize": "18px",
+        "fontWeight": "700",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "sample": "We value your privacy"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "fields, serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "sample": "We use cookies to enhance your browsing experience, serve pe"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "fields, serif",
+        "fontSize": "12px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "sample": "No cookies to display."
+      },
+      {
+        "tag": "a",
+        "fontFamily": "fields, serif",
+        "fontSize": "24px",
+        "fontWeight": "500",
+        "lineHeight": "36px",
+        "letterSpacing": "normal",
+        "sample": "News"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "fields, serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "sample": "The Comics Journal"
+      },
+      {
+        "tag": "button",
+        "fontFamily": "fields, serif",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "sample": "Customise"
+      },
+      {
+        "tag": "button",
+        "fontFamily": "fields, serif",
+        "fontSize": "16px",
+        "fontWeight": "700",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "sample": "Necessary"
+      },
+      {
+        "tag": "nav",
+        "fontFamily": "fields, serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "sample": "For ReadersNewsletterReviewsBrowse Stack"
+      }
+    ]
+  },
+  "layout": {
+    "heroPattern": "webgl-interactive-hero",
+    "sectionCount": 2,
+    "sections": [
+      {
+        "index": 0,
+        "tag": "div",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 2180
+        },
+        "display": "block",
+        "position": "static",
+        "heading": ""
+      },
+      {
+        "index": 1,
+        "tag": "footer",
+        "id": "",
+        "rect": {
+          "x": 33,
+          "y": 1785,
+          "width": 1374,
+          "height": 370
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": ""
+      }
+    ],
+    "headings": [
+      {
+        "level": 2,
+        "text": "Painted Dog Press"
+      }
+    ],
+    "landmarks": [
+      {
+        "tag": "main",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "footer",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "nav",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "nav",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "nav",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "nav",
+        "role": "",
+        "ariaLabel": ""
+      }
+    ],
+    "inlineSvgCount": 21
+  },
+  "motion": {
+    "lenisDetected": false,
+    "lenisOptions": null,
+    "pinSpacerCount": 0,
+    "gsapPlugins": [],
+    "gsapEasings": [
+      "power2.in",
+      "power2.inOut",
+      "power2.out",
+      "power3.in",
+      "power3.out"
+    ],
+    "gsapDurations": [],
+    "scrollTriggerConfigs": [],
+    "gsapCallsCount": 0,
+    "keyframes": [
+      {
+        "name": "arrow-bounce",
+        "body": "@keyframes arrow-bounce { \n  0%, 100% { transform: translate(0px); }\n  50% { transform: translate(-4px); }\n}"
+      },
+      {
+        "name": "fadeIn",
+        "body": "@keyframes fadeIn { \n  0% { opacity: 0; }\n  100% { opacity: 1; }\n}"
+      },
+      {
+        "name": "archive-slide-up",
+        "body": "@keyframes archive-slide-up { \n  0% { opacity: 0; transform: translateY(60px); }\n  100% { opacity: 1; transform: translateY(0px); }\n}"
+      },
+      {
+        "name": "archive-fade-in",
+        "body": "@keyframes archive-fade-in { \n  0% { opacity: 0; }\n  100% { opacity: 1; }\n}"
+      },
+      {
+        "name": "article-slide-from-right",
+        "body": "@keyframes article-slide-from-right { \n  0% { opacity: 0; transform: translate(80px); }\n  100% { opacity: 1; transform: translate(0px); }\n}"
+      },
+      {
+        "name": "article-text-fade-in",
+        "body": "@keyframes article-text-fade-in { \n  0% { opacity: 0; }\n  100% { opacity: 1; }\n}"
+      },
+      {
+        "name": "vt-page-slide-in",
+        "body": "@keyframes vt-page-slide-in { \n  0% { opacity: 0; transform: translate(100px); }\n  100% { opacity: 1; transform: translate(0px); }\n}"
+      },
+      {
+        "name": "vt-page-slide-out",
+        "body": "@keyframes vt-page-slide-out { \n  0% { opacity: 1; transform: translate(0px); }\n  100% { opacity: 0; transform: translate(100px); }\n}"
+      }
+    ],
+    "scrollMotionHighlights": [],
+    "rafSampleCount": 0,
+    "interactions": [
+      {
+        "selector": "button.cky-btn.cky-btn-customize",
+        "tag": "button",
+        "text": "Customise",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button.cky-btn.cky-btn-reject",
+        "tag": "button",
+        "text": "Reject All",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button.cky-btn.cky-btn-accept",
+        "tag": "button",
+        "text": "Accept All",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a",
+        "tag": "a",
+        "text": "",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.relative.inline-block",
+        "tag": "a",
+        "text": "News",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button.relative.m-0",
+        "tag": "button",
+        "text": "Newsletter",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.relative.inline-block",
+        "tag": "a",
+        "text": "Reviews",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.relative.inline-block",
+        "tag": "a",
+        "text": "",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button.relative.m-0",
+        "tag": "button",
+        "text": "Cart",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.relative.inline-block",
+        "tag": "a",
+        "text": "Log In",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button.relative.m-0",
+        "tag": "button",
+        "text": "Menu",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.block.shrink-0",
+        "tag": "a",
+        "text": "",
+        "transition": "all",
+        "cursor": "none",
+        "changes": {}
+      }
+    ]
+  },
+  "webgl": {
+    "enginesDetected": [
+      "Three.js"
+    ],
+    "contextsCount": 2,
+    "totalDrawCalls": 9021,
+    "customShaderCount": 6,
+    "activeShaderCount": 26,
+    "postProcessingPasses": [],
+    "threeMaterials": [],
+    "shaderUniformNames": [],
+    "sampleUniforms": [
+      {
+        "name": "projectionMatrix",
+        "setter": "uniformMatrix4fv",
+        "sampleValue": [
+          false,
+          {
+            "0": 0.0057051475159823895,
+            "1": 0,
+            "2": -0.9241607189178467,
+            "3": 0,
+            "4": 0,
+            "5": 0.9241783022880554,
+            "6": 0,
+            "7": 0,
+            "8": 0.9241607189178467,
+            "9": 0,
+            "10": 0.0057051475159823895,
+            "11": 0,
+            "12": 0.00605789665132761,
+            "13": -0.136466383934021,
+            "14": -0.06865502148866653,
+            "15": 1
+          }
+        ]
+      },
+      {
+        "name": "map",
+        "setter": "uniform1i",
+        "sampleValue": 0
+      },
+      {
+        "name": "modelViewMatrix",
+        "setter": "uniformMatrix4fv",
+        "sampleValue": [
+          false,
+          {
+            "0": 0.0057051475159823895,
+            "1": 0,
+            "2": -0.9241607189178467,
+            "3": 0,
+            "4": 0,
+            "5": 0.9241783022880554,
+            "6": 0,
+            "7": 0,
+            "8": 0.9241607189178467,
+            "9": 0,
+            "10": 0.0057051475159823895,
+            "11": 0,
+            "12": 0.00605789665132761,
+            "13": -0.136466383934021,
+            "14": -0.06865502148866653,
+            "15": 1
+          }
+        ]
+      },
+      {
+        "name": "envMap",
+        "setter": "uniform1i",
+        "sampleValue": 0
+      },
+      {
+        "name": "samples",
+        "setter": "uniform1i",
+        "sampleValue": 8
+      },
+      {
+        "name": "latitudinal",
+        "setter": "uniform1i",
+        "sampleValue": false
+      },
+      {
+        "name": "dTheta",
+        "setter": "uniform1f",
+        "sampleValue": 0.105
+      },
+      {
+        "name": "mipInt",
+        "setter": "uniform1f",
+        "sampleValue": -2
+      },
+      {
+        "name": "poleAxis",
+        "setter": "uniform3f",
+        "sampleValue": [
+          -1.618,
+          0.618,
+          0
+        ]
+      },
+      {
+        "name": "weights[0]",
+        "setter": "uniform1fv",
+        "sampleValue": [
+          0.168,
+          0.154,
+          0.118,
+          0.076
+        ]
+      },
+      {
+        "name": "envMap",
+        "setter": "uniform1i",
+        "sampleValue": 0
+      },
+      {
+        "name": "projectionMatrix",
+        "setter": "uniformMatrix4fv",
+        "sampleValue": [
+          false,
+          {
+            "0": 0.0057051475159823895,
+            "1": 0,
+            "2": -0.9241607189178467,
+            "3": 0,
+            "4": 0,
+            "5": 0.9241783022880554,
+            "6": 0,
+            "7": 0,
+            "8": 0.9241607189178467,
+            "9": 0,
+            "10": 0.0057051475159823895,
+            "11": 0,
+            "12": 0.00605789665132761,
+            "13": -0.136466383934021,
+            "14": -0.06865502148866653,
+            "15": 1
+          }
+        ]
+      },
+      {
+        "name": "viewMatrix",
+        "setter": "uniformMatrix4fv",
+        "sampleValue": [
+          false,
+          {
+            "0": 0.0057051475159823895,
+            "1": 0,
+            "2": -0.9241607189178467,
+            "3": 0,
+            "4": 0,
+            "5": 0.9241783022880554,
+            "6": 0,
+            "7": 0,
+            "8": 0.9241607189178467,
+            "9": 0,
+            "10": 0.0057051475159823895,
+            "11": 0,
+            "12": 0.00605789665132761,
+            "13": -0.136466383934021,
+            "14": -0.06865502148866653,
+            "15": 1
+          }
+        ]
+      },
+      {
+        "name": "isOrthographic",
+        "setter": "uniform1i",
+        "sampleValue": false
+      },
+      {
+        "name": "receiveShadow",
+        "setter": "uniform1i",
+        "sampleValue": true
+      },
+      {
+        "name": "directionalLightShadows[0].shadowIntensity",
+        "setter": "uniform1f",
+        "sampleValue": 1
+      },
+      {
+        "name": "directionalLightShadows[0].shadowBias",
+        "setter": "uniform1f",
+        "sampleValue": 0
+      },
+      {
+        "name": "directionalLightShadows[0].shadowNormalBias",
+        "setter": "uniform1f",
+        "sampleValue": 0
+      },
+      {
+        "name": "directionalLightShadows[0].shadowRadius",
+        "setter": "uniform1f",
+        "sampleValue": 1
+      },
+      {
+        "name": "directionalLightShadows[0].shadowMapSize",
+        "setter": "uniform2f",
+        "sampleValue": [
+          2048,
+          2048
+        ]
+      }
+    ],
+    "sceneSummary": [
+      {
+        "canvasSize": "1440x1350",
+        "totalMeshes": 10,
+        "totalTriangles": 1998,
+        "lightsCount": 3,
+        "camera": {
+          "type": "PerspectiveCamera",
+          "fov": 43.087904158648115,
+          "near": 0.1,
+          "far": 2000,
+          "position": [
+            0,
+            0,
+            0.35
+          ]
+        }
+      }
+    ],
+    "gpuStats": {
+      "totalFboPasses": 504,
+      "totalInstancedDraws": 0,
+      "maxInstanceCount": 0,
+      "totalUploadedBufferKb": 64.3,
+      "gpuTexturesCount": 3
+    },
+    "gltfPath": "/tmp/sitecraft-painteddog.press-1796669738348/models/scene/scene.gltf"
+  }
+}

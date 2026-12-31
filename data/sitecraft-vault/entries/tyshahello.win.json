@@ -1,0 +1,1464 @@
+{
+  "slug": "tyshahello.win",
+  "url": "https://tyshahello.win",
+  "hostname": "tyshahello.win",
+  "title": "TYSHA — Architecture of silence",
+  "description": "TYSHA designs private houses in quiet places, thirty minutes from everything. 25 dB inside.",
+  "capturedAt": "2026-12-22T13:23:17.885Z",
+  "updatedAt": "2026-12-22T13:34:32.631Z",
+  "captureDirs": [
+    "/home/boxd/sitecraft/captures/tyshahello.win",
+    "/tmp/sitecraft-tyshahello.win-1797945850351",
+    "/tmp/sitecraft-tyshahello.win-1797945850345",
+    "/tmp/sitecraft-tyshahello.win-1797945850350",
+    "/tmp/sitecraft-tyshahello.win-1797946108933"
+  ],
+  "thumbnails": {
+    "desktop": "/home/boxd/.sitecraft/vault/thumbs/tyshahello.win-desktop.png",
+    "mobile": "/home/boxd/.sitecraft/vault/thumbs/tyshahello.win-mobile.png"
+  },
+  "category": "real-estate",
+  "subcategories": [],
+  "rating": 4,
+  "favorite": false,
+  "mode": "dark",
+  "tags": [
+    "architecture",
+    "css-motion-transforms",
+    "dark",
+    "editorial-property",
+    "gradients",
+    "measured-metrics",
+    "micro-interactions",
+    "quiet-luxury",
+    "raw-webgl-custom-renderer",
+    "typography",
+    "webgl",
+    "webgl-kinetic-display"
+  ],
+  "vibe": "Quiet architectural storytelling with generous editorial type, restrained imagery, dark and chalk surfaces, and measured proof points.",
+  "strengths": [
+    "Raw WebGL / Custom Renderer 3D scene (0 custom shaders)",
+    "2 layered CSS gradient(s)",
+    "11 measured hover/transition states"
+  ],
+  "notes": [
+    "Use sectional editorial storytelling and real, scannable evidence; do not copy brand copy or property photography.",
+    "Avoid scroll-jacking; keep transitions subtle and readable.",
+    "Use editorial pacing and real, scannable information; do not copy brand copy or property photography.",
+    "Use restrained, accessible transitions; no scroll-jacking."
+  ],
+  "stack": {
+    "libraries": [
+      "CSS / Motion Transforms",
+      "Raw WebGL / Custom Renderer"
+    ],
+    "frameworkPayloads": [],
+    "scrollHeight": 16601,
+    "wordCount": 772,
+    "canvasCount": 0,
+    "svgCount": 7,
+    "videoCount": 0
+  },
+  "design": {
+    "pageBackground": "#111110",
+    "pageText": "#000000",
+    "cssVariables": {
+      "--ez": "cubic-bezier(.16,.84,.24,1)"
+    },
+    "colors": [
+      {
+        "hex": "#EAE6DE",
+        "oklch": "oklch(0.9258 0.0116 84.6)",
+        "roles": [
+          "background",
+          "text",
+          "border"
+        ],
+        "count": 354
+      },
+      {
+        "hex": "#2E2D2B",
+        "oklch": "oklch(0.2975 0.0038 84.6)",
+        "roles": [
+          "text",
+          "border"
+        ],
+        "count": 169
+      },
+      {
+        "hex": "#C9C3B8",
+        "oklch": "oklch(0.819 0.0166 82.8)",
+        "roles": [
+          "text"
+        ],
+        "count": 27
+      },
+      {
+        "hex": "#000000",
+        "oklch": "oklch(0 0 0)",
+        "roles": [
+          "text"
+        ],
+        "count": 21
+      },
+      {
+        "hex": "#111110",
+        "oklch": "oklch(0.1772 0.002 106.6)",
+        "roles": [
+          "background",
+          "text"
+        ],
+        "count": 20
+      },
+      {
+        "hex": "#8C8781",
+        "oklch": "oklch(0.6259 0.0107 72.6)",
+        "roles": [
+          "text"
+        ],
+        "count": 19
+      },
+      {
+        "hex": "#7F7A73",
+        "oklch": "oklch(0.5818 0.0122 76.5)",
+        "roles": [
+          "text"
+        ],
+        "count": 10
+      },
+      {
+        "hex": "#FFFFFF",
+        "oklch": "oklch(1 0 0)",
+        "roles": [
+          "background",
+          "border"
+        ],
+        "count": 8
+      },
+      {
+        "hex": "#A39E96",
+        "oklch": "oklch(0.7011 0.0129 79.8)",
+        "roles": [
+          "text"
+        ],
+        "count": 7
+      },
+      {
+        "hex": "#C2AE8E",
+        "oklch": "oklch(0.7597 0.0495 79.5)",
+        "roles": [
+          "background"
+        ],
+        "count": 6
+      },
+      {
+        "hex": "#6B665F",
+        "oklch": "oklch(0.5127 0.0125 76.5)",
+        "roles": [
+          "text"
+        ],
+        "count": 6
+      },
+      {
+        "hex": "#5A554E",
+        "oklch": "oklch(0.452 0.0129 76.5)",
+        "roles": [
+          "text"
+        ],
+        "count": 6
+      },
+      {
+        "hex": "#61594E",
+        "oklch": "oklch(0.4683 0.0201 75.9)",
+        "roles": [
+          "background"
+        ],
+        "count": 3
+      },
+      {
+        "hex": "#D8CFC1",
+        "oklch": "oklch(0.8579 0.0215 79.1)",
+        "roles": [
+          "border"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#21242A",
+        "oklch": "oklch(0.2598 0.0121 264.3)",
+        "roles": [
+          "background"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#0B0B0A",
+        "oklch": "oklch(0.1491 0.0021 106.7)",
+        "roles": [
+          "background"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#4C4745",
+        "oklch": "oklch(0.4021 0.0075 43.2)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#786552",
+        "oklch": "oklch(0.5198 0.0376 66.8)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#55524F",
+        "oklch": "oklch(0.4404 0.0063 67.7)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#72675A",
+        "oklch": "oklch(0.5202 0.0243 71.9)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      }
+    ],
+    "gradients": [
+      {
+        "value": "linear-gradient(rgba(11, 11, 10, 0.66), rgba(11, 11, 10, 0.5) 24%, rgba(11, 11, 10, 0.12) 40%, rgba(11, 11, 10, 0.08) 50%, rgba(11, 11, 10, 0.55) 58%, rgba(11, 11, 10, 0.82))",
+        "count": 1
+      },
+      {
+        "value": "linear-gradient(rgba(17, 17, 16, 0.72), rgba(17, 17, 16, 0.42), rgba(17, 17, 16, 0.2) 24%, rgba(17, 17, 16, 0.55) 42%, rgba(17, 17, 16, 0.55) 60%, rgba(17, 17, 16, 0.2) 78%, rgba(17, 17, 16, 0.65))",
+        "count": 1
+      }
+    ],
+    "radii": [
+      {
+        "value": "999px",
+        "count": 16
+      },
+      {
+        "value": "1px",
+        "count": 5
+      },
+      {
+        "value": "50%",
+        "count": 5
+      }
+    ],
+    "shadows": [
+      {
+        "value": "rgba(234, 230, 222, 0.12) 0px 0px 0px 1px",
+        "count": 1
+      }
+    ],
+    "spacingScale": [
+      {
+        "value": "16px",
+        "count": 39
+      },
+      {
+        "value": "20px",
+        "count": 39
+      },
+      {
+        "value": "normal 20px",
+        "count": 16
+      },
+      {
+        "value": "10px",
+        "count": 14
+      },
+      {
+        "value": "12px",
+        "count": 10
+      },
+      {
+        "value": "8px",
+        "count": 10
+      },
+      {
+        "value": "24px",
+        "count": 9
+      },
+      {
+        "value": "18px",
+        "count": 7
+      },
+      {
+        "value": "40px",
+        "count": 4
+      },
+      {
+        "value": "14px",
+        "count": 3
+      },
+      {
+        "value": "4px",
+        "count": 3
+      },
+      {
+        "value": "28px",
+        "count": 3
+      },
+      {
+        "value": "36px",
+        "count": 3
+      },
+      {
+        "value": "6px",
+        "count": 2
+      },
+      {
+        "value": "0.5px",
+        "count": 1
+      },
+      {
+        "value": "2px",
+        "count": 1
+      }
+    ],
+    "breakpointsDetected": [
+      360,
+      760,
+      761,
+      1023,
+      1024,
+      1025,
+      1100,
+      1101,
+      1279,
+      1439,
+      1599,
+      1600
+    ],
+    "easingsAndDurations": {
+      "easings": [
+        {
+          "value": "ease",
+          "count": 10
+        },
+        {
+          "value": "ease, ease",
+          "count": 9
+        },
+        {
+          "value": "cubic-bezier(0.16, 0.84, 0.24, 1)",
+          "count": 5
+        },
+        {
+          "value": "ease, cubic-bezier(0.2, 0.7, 0.2, 1)",
+          "count": 4
+        },
+        {
+          "value": "cubic-bezier(0.2, 0.7, 0.2, 1)",
+          "count": 2
+        },
+        {
+          "value": "cubic-bezier(0.4, 0, 0.2, 1)",
+          "count": 1
+        },
+        {
+          "value": "ease, cubic-bezier(0.16, 0.84, 0.24, 1)",
+          "count": 1
+        },
+        {
+          "value": "cubic-bezier(0.2, 0.7, 0.2, 1), cubic-bezier(0.2, 0.7, 0.2, 1), cubic-bezier(0.2, 0.7, 0.2, 1), cubic-bezier(0.2, 0.7, 0.2, 1), ease, ease",
+          "count": 1
+        },
+        {
+          "value": "cubic-bezier(0.5, 0, 0.15, 1)",
+          "count": 1
+        }
+      ],
+      "durations": [
+        {
+          "value": "0.3s",
+          "count": 9
+        },
+        {
+          "value": "0.4s, 0.4s",
+          "count": 5
+        },
+        {
+          "value": "0.5s, 0.6s",
+          "count": 4
+        },
+        {
+          "value": "0.25s, 0.25s",
+          "count": 4
+        },
+        {
+          "value": "0.4s",
+          "count": 2
+        },
+        {
+          "value": "0.6s",
+          "count": 2
+        },
+        {
+          "value": "0.7s",
+          "count": 2
+        },
+        {
+          "value": "0.3s, 0.4s",
+          "count": 1
+        },
+        {
+          "value": "0.35s, 0.35s, 0.35s, 0.35s, 0.35s, 0.3s",
+          "count": 1
+        },
+        {
+          "value": "0.85s",
+          "count": 1
+        }
+      ]
+    }
+  },
+  "typography": {
+    "displayFont": "Instrument Serif",
+    "bodyFont": "Inter Tight",
+    "monoFont": "Geist Mono",
+    "loadedFontsCount": 6,
+    "licensedHostWarnings": [],
+    "scale": [
+      {
+        "tag": "h1",
+        "fontFamily": "\"Instrument Serif\", Georgia, serif",
+        "fontSize": "56px",
+        "fontWeight": "400",
+        "lineHeight": "54.88px",
+        "letterSpacing": "-1.12px",
+        "sample": "Architectureof silence."
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "\"Instrument Serif\", Georgia, serif",
+        "fontSize": "72.08px",
+        "fontWeight": "400",
+        "lineHeight": "69.1968px",
+        "letterSpacing": "-1.4416px",
+        "sample": "Silence has a number."
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "\"Instrument Serif\", Georgia, serif",
+        "fontSize": "56px",
+        "fontWeight": "400",
+        "lineHeight": "54.88px",
+        "letterSpacing": "-1.12px",
+        "sample": "A day at Lull House, measured."
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "\"Inter Tight\", sans-serif",
+        "fontSize": "24px",
+        "fontWeight": "700",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "sample": "Voices"
+      },
+      {
+        "tag": "h3",
+        "fontFamily": "\"Inter Tight\", sans-serif",
+        "fontSize": "32px",
+        "fontWeight": "500",
+        "lineHeight": "normal",
+        "letterSpacing": "-0.96px",
+        "sample": "Land"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Inter Tight\", sans-serif",
+        "fontSize": "20.048px",
+        "fontWeight": "400",
+        "lineHeight": "29.0696px",
+        "letterSpacing": "normal",
+        "sample": "We design homes where the loudest thing is the rain. In quie"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Instrument Serif\", Georgia, serif",
+        "fontSize": "95.04px",
+        "fontWeight": "400",
+        "lineHeight": "96.9408px",
+        "letterSpacing": "-1.9008px",
+        "sample": "We don’t build far from the city. We build far from the nois"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Inter Tight\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "23.2px",
+        "letterSpacing": "normal",
+        "sample": "We find quiet before you buy it. Every plot gets a seven-day"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "\"Geist Mono\", monospace",
+        "fontSize": "12px",
+        "fontWeight": "500",
+        "lineHeight": "14.4px",
+        "letterSpacing": "0.48px",
+        "sample": "Skip to content"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "\"Geist Mono\", monospace",
+        "fontSize": "12px",
+        "fontWeight": "400",
+        "lineHeight": "17.4px",
+        "letterSpacing": "0.48px",
+        "sample": "TyshaArchitecture"
+      },
+      {
+        "tag": "button",
+        "fontFamily": "\"Geist Mono\", monospace",
+        "fontSize": "12px",
+        "fontWeight": "400",
+        "lineHeight": "12px",
+        "letterSpacing": "0.48px",
+        "sample": "Sound off"
+      },
+      {
+        "tag": "button",
+        "fontFamily": "\"Inter Tight\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "sample": "06:10 Mist on the lake31 dB"
+      },
+      {
+        "tag": "button",
+        "fontFamily": "\"Geist Mono\", monospace",
+        "fontSize": "13px",
+        "fontWeight": "500",
+        "lineHeight": "13px",
+        "letterSpacing": "0.52px",
+        "sample": "Start a project →"
+      },
+      {
+        "tag": "nav",
+        "fontFamily": "\"Geist Mono\", monospace",
+        "fontSize": "12px",
+        "fontWeight": "400",
+        "lineHeight": "17.4px",
+        "letterSpacing": "0.48px",
+        "sample": "ProjectsMethodStudioContact"
+      },
+      {
+        "tag": "nav",
+        "fontFamily": "\"Inter Tight\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "sample": "01Projects40 dB02Method33 dB03Studio27 dB04Contact25 dB"
+      }
+    ]
+  },
+  "layout": {
+    "heroPattern": "webgl-kinetic-display",
+    "sectionCount": 14,
+    "sections": [
+      {
+        "index": 0,
+        "tag": "header",
+        "id": "",
+        "rect": {
+          "x": 20,
+          "y": 20,
+          "width": 1385,
+          "height": 77
+        },
+        "display": "grid",
+        "position": "absolute",
+        "heading": ""
+      },
+      {
+        "index": 1,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1425,
+          "height": 900
+        },
+        "display": "flex",
+        "position": "relative",
+        "heading": "Architectureof silence."
+      },
+      {
+        "index": 2,
+        "tag": "section",
+        "id": "statement",
+        "rect": {
+          "x": 0,
+          "y": 900,
+          "width": 1425,
+          "height": 2880
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": ""
+      },
+      {
+        "index": 3,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 3780,
+          "width": 1425,
+          "height": 861
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "Silence has a number."
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 4641,
+          "width": 1425,
+          "height": 1298
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "Silence is builtin four layers."
+      },
+      {
+        "index": 5,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 5939,
+          "width": 1425,
+          "height": 1473
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "Quiet,not far."
+      },
+      {
+        "index": 6,
+        "tag": "section",
+        "id": "projects",
+        "rect": {
+          "x": 0,
+          "y": 7412,
+          "width": 1425,
+          "height": 2269
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "Selectedsilence."
+      },
+      {
+        "index": 7,
+        "tag": "div",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 9681,
+          "width": 1425,
+          "height": 241
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": ""
+      },
+      {
+        "index": 8,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 9922,
+          "width": 1425,
+          "height": 3600
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "A day at Lull House, measured."
+      },
+      {
+        "index": 9,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 13522,
+          "width": 1425,
+          "height": 594
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "Five steps, one number."
+      },
+      {
+        "index": 10,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 14116,
+          "width": 1425,
+          "height": 452
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "Voices"
+      },
+      {
+        "index": 11,
+        "tag": "section",
+        "id": "studio",
+        "rect": {
+          "x": 0,
+          "y": 14567,
+          "width": 1425,
+          "height": 461
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "Studio in numbers"
+      },
+      {
+        "index": 12,
+        "tag": "section",
+        "id": "contact",
+        "rect": {
+          "x": 0,
+          "y": 15028,
+          "width": 1425,
+          "height": 900
+        },
+        "display": "flex",
+        "position": "relative",
+        "heading": "Start with a quiet conversation."
+      },
+      {
+        "index": 13,
+        "tag": "footer",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 15928,
+          "width": 1425,
+          "height": 673
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": ""
+      }
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Architectureof silence."
+      },
+      {
+        "level": 2,
+        "text": "Silence has a number."
+      },
+      {
+        "level": 2,
+        "text": "Silence is builtin four layers."
+      },
+      {
+        "level": 3,
+        "text": "Land"
+      },
+      {
+        "level": 3,
+        "text": "Form"
+      },
+      {
+        "level": 3,
+        "text": "Matter"
+      },
+      {
+        "level": 3,
+        "text": "Rhythm"
+      },
+      {
+        "level": 2,
+        "text": "Quiet,not far."
+      },
+      {
+        "level": 2,
+        "text": "Selectedsilence."
+      },
+      {
+        "level": 2,
+        "text": "A day at Lull House, measured."
+      },
+      {
+        "level": 2,
+        "text": "Five steps, one number."
+      },
+      {
+        "level": 2,
+        "text": "Voices"
+      },
+      {
+        "level": 2,
+        "text": "Studio in numbers"
+      },
+      {
+        "level": 2,
+        "text": "Start with a quiet conversation."
+      },
+      {
+        "level": 2,
+        "text": "Where would you like it quiet?"
+      },
+      {
+        "level": 2,
+        "text": "How quiet should it be?"
+      },
+      {
+        "level": 2,
+        "text": "How do we reach you?"
+      }
+    ],
+    "landmarks": [
+      {
+        "tag": "header",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "nav",
+        "role": "",
+        "ariaLabel": "Main"
+      },
+      {
+        "tag": "main",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "section",
+        "role": "",
+        "ariaLabel": "Hero"
+      },
+      {
+        "tag": "section",
+        "role": "",
+        "ariaLabel": "Statement"
+      },
+      {
+        "tag": "section",
+        "role": "",
+        "ariaLabel": "Silence has a number"
+      },
+      {
+        "tag": "section",
+        "role": "",
+        "ariaLabel": "Four layers"
+      },
+      {
+        "tag": "section",
+        "role": "",
+        "ariaLabel": "Quiet, not far"
+      },
+      {
+        "tag": "section",
+        "role": "",
+        "ariaLabel": "Selected projects"
+      },
+      {
+        "tag": "section",
+        "role": "",
+        "ariaLabel": "A day at Lull House, measured"
+      },
+      {
+        "tag": "section",
+        "role": "",
+        "ariaLabel": "How it goes"
+      },
+      {
+        "tag": "section",
+        "role": "",
+        "ariaLabel": "Start a project"
+      },
+      {
+        "tag": "footer",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "nav",
+        "role": "",
+        "ariaLabel": "Menu"
+      },
+      {
+        "tag": "nav",
+        "role": "",
+        "ariaLabel": "Quick links"
+      }
+    ],
+    "inlineSvgCount": 7
+  },
+  "motion": {
+    "lenisDetected": false,
+    "lenisOptions": null,
+    "pinSpacerCount": 0,
+    "gsapPlugins": [],
+    "gsapEasings": [],
+    "gsapDurations": [],
+    "scrollTriggerConfigs": [],
+    "gsapCallsCount": 0,
+    "keyframes": [
+      {
+        "name": "t-vt-out",
+        "body": "@keyframes t-vt-out { \n  100% { opacity: 0; transform: translateY(-12px); }\n}"
+      },
+      {
+        "name": "t-vt-in",
+        "body": "@keyframes t-vt-in { \n  0% { opacity: 0; transform: translateY(12px); }\n}"
+      },
+      {
+        "name": "t-vt-fade",
+        "body": "@keyframes t-vt-fade { \n  100% { opacity: 0; }\n}"
+      },
+      {
+        "name": "m-breathe",
+        "body": "@keyframes m-breathe { \n  100% { transform: scale(1.035); }\n}"
+      },
+      {
+        "name": "m-step",
+        "body": "@keyframes m-step { \n  0% { opacity: 0; transform: translate3d(calc(var(--dir,1) * 24px),0,0); }\n}"
+      },
+      {
+        "name": "t-vt-x-out",
+        "body": "@keyframes t-vt-x-out { \n  100% { opacity: 0; }\n}"
+      },
+      {
+        "name": "t-vt-x-in",
+        "body": "@keyframes t-vt-x-in { \n  0% { opacity: 0; }\n}"
+      },
+      {
+        "name": "t-vt-head",
+        "body": "@keyframes t-vt-head { \n  0% { opacity: 0; transform: translateY(-10px); }\n}"
+      },
+      {
+        "name": "t-vt-rise",
+        "body": "@keyframes t-vt-rise { \n  0% { opacity: 0; transform: translateY(16px); }\n}"
+      }
+    ],
+    "scrollMotionHighlights": [
+      {
+        "scrollPct": 11,
+        "changedCount": 11,
+        "samples": [
+          {
+            "selector": "img.fill.cover",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 0)",
+            "transformAfter": "matrix(1.18, 0, 0, 1.18, 0, 270)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "svg",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -120)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "img.pill-img",
+            "transformBefore": "none",
+            "transformAfter": "none",
+            "opacityBefore": "1",
+            "opacityAfter": "0"
+          },
+          {
+            "selector": "div.fill.st-layer",
+            "transformBefore": "none",
+            "transformAfter": "none",
+            "opacityBefore": "0.002",
+            "opacityAfter": "1",
+            "clipPathBefore": "inset(172.8px 760.9px 649.3px 464.5px round 39px)",
+            "clipPathAfter": "inset(7.7px 33.7px 28.8px 20.6px round 1.7px)"
+          }
+        ]
+      },
+      {
+        "scrollPct": 22,
+        "changedCount": 11,
+        "samples": [
+          {
+            "selector": "div.fill.st-layer",
+            "transformBefore": "none",
+            "transformAfter": "none",
+            "opacityBefore": "1",
+            "opacityAfter": "1",
+            "clipPathBefore": "inset(7.7px 33.7px 28.8px 20.6px round 1.7px)",
+            "clipPathAfter": "none"
+          },
+          {
+            "selector": "img.fill.cover",
+            "transformBefore": "matrix(0.9619, 0, 0, 0.9619, -6.6, -6.1)",
+            "transformAfter": "matrix(1.05, 0, 0, 1.05, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.fill.bg",
+            "transformBefore": "none",
+            "transformAfter": "none",
+            "opacityBefore": "0.956",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.st-over",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 60)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacityBefore": "0.002",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 33,
+        "changedCount": 16,
+        "samples": [
+          {
+            "selector": "section.sec-paper-rule",
+            "transformBefore": "matrix3d(0.9976, 0, 0, 0, 0, 0.997496, -0.0144161, 8.00897e-06, 0, 0.0144508, 0.999896, -0.000555498, 0, 0, 0, 1)",
+            "transformAfter": "none",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "section.sec-ink",
+            "transformBefore": "none",
+            "transformAfter": "matrix3d(0.9989, 0, 0, 0, 0, 0.998877, 0.00679924, -3.77736e-06, 0, -0.00680673, 0.999977, -0.000555543, 0, 0, 0, 1)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "article.stack-16",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 20)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -10.1)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "h3.h-s.m-0",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 56)",
+            "transformAfter": "none",
+            "opacityBefore": "0",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 44,
+        "changedCount": 15,
+        "samples": [
+          {
+            "selector": "section.sec-ink",
+            "transformBefore": "matrix3d(0.9989, 0, 0, 0, 0, 0.998877, 0.00679924, -3.77736e-06, 0, -0.00680673, 0.999977, -0.000555543, 0, 0, 0, 1)",
+            "transformAfter": "none",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "article.stack-16",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, -10.1)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -20)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "article.stack-mt-80",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, -23.8)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -60)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "article.stack-mt-160",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, -31)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -100)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 56,
+        "changedCount": 13,
+        "samples": [
+          {
+            "selector": "section.sec-paper-open",
+            "transformBefore": "matrix3d(0.9947, 0, 0, 0, 0, 0.994183, 0.0320772, -1.78207e-05, 0, -0.0322481, 0.99948, -0.000555267, 0, 0, 0, 1)",
+            "transformAfter": "none",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "section#projects.sec-sand",
+            "transformBefore": "matrix3d(0.9953, 0, 0, 0, 0, 0.994886, -0.0286933, 1.59407e-05, 0, 0.0288288, 0.999584, -0.000555325, 0, 0, 0, 1)",
+            "transformAfter": "none",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "a.col-1-7.stack-16",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 26.9)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -30)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "a.col-8-12.stack-mt-240",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 100)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -100)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 67,
+        "changedCount": 10,
+        "samples": [
+          {
+            "selector": "article.col-3-7.stack-16",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, -7.4)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -60)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "article.col-9-13.stack-mt-160",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 10.8)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -130)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.num-xl.marquee",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, -541.5, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "h2.col-1-5.h-l",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 56)",
+            "transformAfter": "none",
+            "opacityBefore": "0",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 78,
+        "changedCount": 6,
+        "samples": [
+          {
+            "selector": "div.fill.day-bar",
+            "transformBefore": "matrix(0.201829, 0, 0, 1, 0, 0)",
+            "transformAfter": "matrix(0.848125, 0, 0, 1, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "b",
+            "transformBefore": "matrix(1, 0, 0, 0.381, 0, 0)",
+            "transformAfter": "matrix(1, 0, 0, 0.249, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "b",
+            "transformBefore": "matrix(1, 0, 0, 0.281, 0, 0)",
+            "transformAfter": "matrix(1, 0, 0, 0.195, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "b",
+            "transformBefore": "matrix(1, 0, 0, 0.317, 0, 0)",
+            "transformAfter": "matrix(1, 0, 0, 0.354, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 89,
+        "changedCount": 9,
+        "samples": [
+          {
+            "selector": "div.fill.day-bar",
+            "transformBefore": "matrix(0.848125, 0, 0, 1, 0, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "section.sec-paper",
+            "transformBefore": "none",
+            "transformAfter": "matrix3d(0.9908, 0, 0, 0, 0, 0.989222, 0.055895, -3.10528e-05, 0, -0.056414, 0.998407, -0.000554671, 0, 0, 0, 1)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "section.sec-paper-rule",
+            "transformBefore": "none",
+            "transformAfter": "matrix3d(0.9977, 0, 0, 0, 0, 0.9976, 0.014139, -7.855e-06, 0, -0.0141716, 0.9999, -0.0005555, 0, 0, 0, 1)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "section#studio.sec-ink",
+            "transformBefore": "none",
+            "transformAfter": "matrix3d(0.9923, 0, 0, 0, 0, 0.991212, -0.0464496, 2.58054e-05, 0, 0.0468101, 0.998904, -0.000554947, 0, 0, 0, 1)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      }
+    ],
+    "rafSampleCount": 13,
+    "interactions": [
+      {
+        "selector": "a.col-1-4.brand",
+        "tag": "a",
+        "text": "TyshaArchitecture",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(234, 230, 222)",
+            "after": "rgb(194, 174, 142)"
+          },
+          "borderColor": {
+            "before": "rgb(234, 230, 222)",
+            "after": "rgb(194, 174, 142)"
+          }
+        }
+      },
+      {
+        "selector": "a",
+        "tag": "a",
+        "text": "Projects",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(234, 230, 222)",
+            "after": "rgb(194, 174, 142)"
+          },
+          "borderColor": {
+            "before": "rgb(234, 230, 222)",
+            "after": "rgb(194, 174, 142)"
+          }
+        }
+      },
+      {
+        "selector": "a",
+        "tag": "a",
+        "text": "Method",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(234, 230, 222)",
+            "after": "rgb(194, 174, 142)"
+          },
+          "borderColor": {
+            "before": "rgb(234, 230, 222)",
+            "after": "rgb(194, 174, 142)"
+          }
+        }
+      },
+      {
+        "selector": "a",
+        "tag": "a",
+        "text": "Studio",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(234, 230, 222)",
+            "after": "rgb(194, 174, 142)"
+          },
+          "borderColor": {
+            "before": "rgb(234, 230, 222)",
+            "after": "rgb(194, 174, 142)"
+          }
+        }
+      },
+      {
+        "selector": "a",
+        "tag": "a",
+        "text": "Contact",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(234, 230, 222)",
+            "after": "rgb(194, 174, 142)"
+          },
+          "borderColor": {
+            "before": "rgb(234, 230, 222)",
+            "after": "rgb(194, 174, 142)"
+          }
+        }
+      },
+      {
+        "selector": "button.t-pill.t-sound",
+        "tag": "button",
+        "text": "Sound off",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(234, 230, 222)",
+            "after": "rgb(17, 17, 16)"
+          },
+          "backgroundColor": {
+            "before": "rgba(0, 0, 0, 0)",
+            "after": "rgb(234, 230, 222)"
+          },
+          "borderColor": {
+            "before": "rgb(234, 230, 222)",
+            "after": "rgb(17, 17, 16)"
+          }
+        }
+      },
+      {
+        "selector": "a.link-line",
+        "tag": "a",
+        "text": "See the projects",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(234, 230, 222)",
+            "after": "rgb(194, 174, 142)"
+          },
+          "borderColor": {
+            "before": "rgb(234, 230, 222)",
+            "after": "rgb(194, 174, 142) rgb(194, 174, 142) rgb(234, 230, 222)"
+          }
+        }
+      },
+      {
+        "selector": "a.link-line",
+        "tag": "a",
+        "text": "Start a project",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(234, 230, 222)",
+            "after": "rgb(194, 174, 142)"
+          },
+          "borderColor": {
+            "before": "rgb(234, 230, 222)",
+            "after": "rgb(194, 174, 142) rgb(194, 174, 142) rgb(234, 230, 222)"
+          }
+        }
+      },
+      {
+        "selector": "a.u",
+        "tag": "a",
+        "text": "LULL_HOUSE.JPG",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(234, 230, 222)",
+            "after": "rgb(194, 174, 142)"
+          },
+          "borderColor": {
+            "before": "rgb(234, 230, 222)",
+            "after": "rgb(194, 174, 142)"
+          }
+        }
+      },
+      {
+        "selector": "a.u",
+        "tag": "a",
+        "text": "PINE_COURT.JPG",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(234, 230, 222)",
+            "after": "rgb(194, 174, 142)"
+          },
+          "borderColor": {
+            "before": "rgb(234, 230, 222)",
+            "after": "rgb(194, 174, 142)"
+          }
+        }
+      },
+      {
+        "selector": "a",
+        "tag": "a",
+        "text": "",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(0, 0, 0)",
+            "after": "rgb(194, 174, 142)"
+          },
+          "borderColor": {
+            "before": "rgb(0, 0, 0)",
+            "after": "rgb(194, 174, 142)"
+          }
+        }
+      }
+    ]
+  },
+  "webgl": {
+    "enginesDetected": [
+      "Raw WebGL / Custom Renderer"
+    ],
+    "contextsCount": 4,
+    "totalDrawCalls": 0,
+    "customShaderCount": 0,
+    "activeShaderCount": 0,
+    "postProcessingPasses": [],
+    "threeMaterials": [],
+    "shaderUniformNames": [],
+    "sampleUniforms": [],
+    "sceneSummary": [],
+    "gpuStats": {
+      "totalFboPasses": 0,
+      "totalInstancedDraws": 0,
+      "maxInstanceCount": 0,
+      "totalUploadedBufferKb": 0,
+      "gpuTexturesCount": 0
+    }
+  }
+}

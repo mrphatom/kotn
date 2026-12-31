@@ -1,0 +1,1450 @@
+{
+  "slug": "fruitful.com",
+  "url": "https://www.fruitful.com",
+  "hostname": "www.fruitful.com",
+  "title": "Fruitful - Your money, finally figured out",
+  "description": "Get a 1-on-1 Fruitful Guide to build and automate your personal money system - income, bills, spending, saving, investing - so progress sticks without the stress.",
+  "capturedAt": "2026-12-07T15:11:44.895Z",
+  "updatedAt": "2026-12-07T15:14:22.956Z",
+  "captureDirs": [
+    "/tmp/sitecraft-www.fruitful.com-1796656256297"
+  ],
+  "thumbnails": {
+    "desktop": "/home/boxd/.sitecraft/vault/thumbs/fruitful.com-desktop.png",
+    "mobile": "/home/boxd/.sitecraft/vault/thumbs/fruitful.com-mobile.png"
+  },
+  "category": "fintech",
+  "subcategories": [],
+  "rating": 5,
+  "favorite": true,
+  "mode": "light",
+  "tags": [
+    "css-motion-transforms",
+    "editorial-serif-accent",
+    "fintech",
+    "full-bleed-video-hero",
+    "gradients",
+    "gsap",
+    "interactive-hero",
+    "lenis",
+    "lenis-smooth-scroll",
+    "light",
+    "micro-interactions",
+    "pill-buttons",
+    "scroll-choreography",
+    "scrolltrigger",
+    "wealth-planning"
+  ],
+  "vibe": "Award-tier human wealth-planning site powered by Lenis + 129 GSAP/43 ScrollTrigger choreography, pairing PP Neue Montreal, Figtree Variable, and Source Serif 4 with emerald (#054F31), mint (#D1FADF), and blush (#EEBED4) surfaces",
+  "strengths": [
+    "GSAP choreography (CustomEase, ScrollSmoother, ScrollTrigger)",
+    "Lenis smooth-scroll inertia",
+    "10 layered CSS gradient(s)",
+    "11 measured hover/transition states"
+  ],
+  "notes": [
+    "Full Lenis + GSAP choreography: 129 runtime GSAP calls, 43 ScrollTriggers, 27 live rAF tracks, CustomEase/ScrollSmoother/ScrollTrigger, and 37 recovered source maps",
+    "PP Neue Montreal (68px H1, 52px H2) + Figtree Variable UI + Source Serif 4 editorial accents with 120 :root CSS tokens",
+    "Warm human wealth-planning palette: crisp #FFFFFF + #054F31 forest emerald + #61BC76 green + #D1FADF mint + #EEBED4 blush pink with tactile 0.97x scale-down button hover states"
+  ],
+  "stack": {
+    "libraries": [
+      "GSAP",
+      "ScrollTrigger",
+      "Lenis",
+      "CSS / Motion Transforms"
+    ],
+    "frameworkPayloads": [],
+    "scrollHeight": 13467,
+    "wordCount": 2347,
+    "canvasCount": 0,
+    "svgCount": 103,
+    "videoCount": 5
+  },
+  "design": {
+    "pageBackground": "#FFFFFF",
+    "pageText": "#000000",
+    "cssVariables": {
+      "--color--white": "white",
+      "--_typography---font--ui": "\"Figtree Variable\",Arial,sans-serif",
+      "--color--black": "black",
+      "--_responsive---font-size--text-regular": "1rem",
+      "--_typography---line-height--body": "1.375",
+      "--_typography---font-weight--body": "var(--_typography---font-weight--medium)",
+      "--_typography---letter-spacing--body": "-.004em",
+      "--_typography---font--title": "\"PP Neue Montreal\",Arial,sans-serif",
+      "--_responsive---font-size--h1": "4rem",
+      "--_typography---line-height--h1": ".95",
+      "--_typography---font-weight--title": "var(--_typography---font-weight--medium)",
+      "--_typography---letter-spacing--title": "-.01em",
+      "--_responsive---font-size--h2": "3.25rem",
+      "--_typography---line-height--h2": "1",
+      "--_typography---font-weight--medium": "500",
+      "--_responsive---font-size--h3": "2.5rem",
+      "--_typography---line-height--h3": "1.1",
+      "--_responsive---font-size--h4": "1.75rem",
+      "--_typography---line-height--h4": "1.25",
+      "--_typography---font-weight--semibold": "600",
+      "--color--grey-700": "#7a828f",
+      "--radius--desktop": "1.25rem",
+      "--color--grey-50": "#f9fafb",
+      "--_responsive---font-size--h0": "5.625rem",
+      "--_typography---line-height--h0": ".85",
+      "--_responsive---font-size--text-small": ".875rem",
+      "--_responsive---font-size--text-large": "1.325rem",
+      "--_typography---font--body": "\"PP Neue Montreal\",Arial,sans-serif",
+      "--_responsive---font-size--text-tiny": ".75rem",
+      "--color--violet-100": "#f3ebfb",
+      "--color--grey-200": "#eceff4",
+      "--color--grey-100": "#f5f7fb",
+      "--_responsive---font-size--text-medium": "1.125rem",
+      "--color--green-800": "#0b7443",
+      "--color--transparent": "transparent",
+      "--color--green-900": "#054f31",
+      "--color--green-100": "#d1fadf",
+      "--color--green-600": "#039855",
+      "--color--green-700": "#0e8e52",
+      "--color--grey-400": "#c1c7d1",
+      "--color--peach-100": "#fffbf7",
+      "--_responsive---text-size--nav-item-size": "clamp(.75rem,1.5vw,1rem)",
+      "--color--peach-900": "#fee9d1",
+      "--radius--button": "5rem",
+      "--color--green-200": "#b5ebc8",
+      "--color--droplet-100": "#eff7ff",
+      "--color--grey-800": "#5b616b",
+      "--_responsive---font-size--h6": "1.25rem",
+      "--color--droplet-200": "#dff0ff",
+      "--color--yellow-900": "#6f5e2b",
+      "--color--droplet-900": "#0d4b85",
+      "--color--yellow-100": "#fdf1d7",
+      "--color--wasabi-100": "#f2f9eb",
+      "--color--wasabi-900": "#334222",
+      "--color--green-50": "#f2f9eb",
+      "--color--violet-50": "#f9f5fd",
+      "--color--grey-900": "#3d4148",
+      "--calculator--bg-secondary": "#e4e4e4",
+      "--calculator--text-secondary": "#5f5f5f",
+      "--color--wasabi-300": "#d5ecbd",
+      "--_theme---form--input-placeholder": "#b7b7b7",
+      "--_theme---form--input-border": "#d5d5d5",
+      "--_theme---form--input-bg": "whitesmoke",
+      "--color--green-lightest": "#e8f5eb",
+      "--color--green-1200": "#173e26",
+      "--color--green-0": "#e1fdea",
+      "--color--green-leaf": "#61bc76",
+      "--color--light": "whitesmoke",
+      "--color--grey-0": "#f5f5f7",
+      "--_responsive---radius--regular": "1.25rem",
+      "--_typography---line-height--1-5": "1.5",
+      "--color--white-40": "color-mix(in srgb,var(--color--white)40%,transparent 0%)",
+      "--color--droplet-300": "#d3e9ff",
+      "--color--yellow-300": "#fbe6b2",
+      "--color--white-20": "color-mix(in srgb,var(--color--white)20%,transparent 0%)",
+      "--color--neutral-800": "#303438",
+      "--_responsive---section-padding--medium": "5rem",
+      "--_responsive---section-padding--large": "7rem",
+      "--_responsive---padding-global": "5%",
+      "--_responsive---section-padding--hero": "10rem"
+    },
+    "colors": [
+      {
+        "hex": "#000000",
+        "oklch": "oklch(0 0 0)",
+        "roles": [
+          "text",
+          "background"
+        ],
+        "count": 1033
+      },
+      {
+        "hex": "#111111",
+        "oklch": "oklch(0.1776 0 0)",
+        "roles": [
+          "text"
+        ],
+        "count": 188
+      },
+      {
+        "hex": "#FFFFFF",
+        "oklch": "oklch(1 0 0)",
+        "roles": [
+          "background",
+          "text",
+          "border"
+        ],
+        "count": 129
+      },
+      {
+        "hex": "#7A828F",
+        "oklch": "oklch(0.6044 0.0219 260.2)",
+        "roles": [
+          "text"
+        ],
+        "count": 25
+      },
+      {
+        "hex": "#EEBED4",
+        "oklch": "oklch(0.8502 0.0617 349.2)",
+        "roles": [
+          "background"
+        ],
+        "count": 21
+      },
+      {
+        "hex": "#61BC76",
+        "oklch": "oklch(0.721 0.134 149.5)",
+        "roles": [
+          "text",
+          "background"
+        ],
+        "count": 16
+      },
+      {
+        "hex": "#7D7D7D",
+        "oklch": "oklch(0.5897 0 0)",
+        "roles": [
+          "text"
+        ],
+        "count": 15
+      },
+      {
+        "hex": "#ECEFF4",
+        "oklch": "oklch(0.9513 0.0074 260.7)",
+        "roles": [
+          "border",
+          "background"
+        ],
+        "count": 12
+      },
+      {
+        "hex": "#C1C7D1",
+        "oklch": "oklch(0.828 0.0155 260.7)",
+        "roles": [
+          "text"
+        ],
+        "count": 12
+      },
+      {
+        "hex": "#F5F5F5",
+        "oklch": "oklch(0.9702 0 0)",
+        "roles": [
+          "background"
+        ],
+        "count": 7
+      },
+      {
+        "hex": "#5B616B",
+        "oklch": "oklch(0.4909 0.0177 260.7)",
+        "roles": [
+          "text"
+        ],
+        "count": 6
+      },
+      {
+        "hex": "#F3F4F6",
+        "oklch": "oklch(0.967 0.0029 264.5)",
+        "roles": [
+          "background"
+        ],
+        "count": 6
+      },
+      {
+        "hex": "#054F31",
+        "oklch": "oklch(0.3781 0.0843 159.1)",
+        "roles": [
+          "background",
+          "text"
+        ],
+        "count": 5
+      },
+      {
+        "hex": "#D1FADF",
+        "oklch": "oklch(0.9489 0.0556 156.3)",
+        "roles": [
+          "background"
+        ],
+        "count": 5
+      },
+      {
+        "hex": "#027A48",
+        "oklch": "oklch(0.51 0.1218 156.6)",
+        "roles": [
+          "text",
+          "background"
+        ],
+        "count": 5
+      },
+      {
+        "hex": "#E2EDF0",
+        "oklch": "oklch(0.9387 0.0124 215.8)",
+        "roles": [
+          "border"
+        ],
+        "count": 5
+      },
+      {
+        "hex": "#F7DFE9",
+        "oklch": "oklch(0.926 0.0294 350.5)",
+        "roles": [
+          "background",
+          "text"
+        ],
+        "count": 5
+      },
+      {
+        "hex": "#A17187",
+        "oklch": "oklch(0.6044 0.0674 350.2)",
+        "roles": [
+          "background",
+          "text"
+        ],
+        "count": 5
+      },
+      {
+        "hex": "#E4E4E4",
+        "oklch": "oklch(0.9189 0 0)",
+        "roles": [
+          "border",
+          "background"
+        ],
+        "count": 4
+      },
+      {
+        "hex": "#55424B",
+        "oklch": "oklch(0.4025 0.0297 348.4)",
+        "roles": [
+          "background"
+        ],
+        "count": 4
+      }
+    ],
+    "gradients": [
+      {
+        "value": "linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.7))",
+        "count": 4
+      },
+      {
+        "value": "radial-gradient(circle, rgb(255, 255, 255) 0px, rgb(255, 255, 255) 7.02826px, rgba(0, 0, 0, 0) 7.02826px)",
+        "count": 3
+      },
+      {
+        "value": "linear-gradient(rgba(255, 255, 255, 0), rgb(255, 255, 255))",
+        "count": 3
+      },
+      {
+        "value": "linear-gradient(rgba(218, 237, 228, 0.2) 0%, rgb(180, 208, 216) 47%, rgb(255, 255, 255) 100%)",
+        "count": 2
+      },
+      {
+        "value": "linear-gradient(rgba(214, 214, 214, 0) 0%, rgb(239, 239, 239) 47%, rgb(255, 255, 255) 100%)",
+        "count": 2
+      },
+      {
+        "value": "linear-gradient(rgb(230, 242, 236), rgb(205, 224, 228) 44%, rgb(255, 255, 255) 88%, rgb(255, 255, 255))",
+        "count": 1
+      },
+      {
+        "value": "linear-gradient(rgb(215, 236, 255), rgb(176, 221, 186))",
+        "count": 1
+      },
+      {
+        "value": "radial-gradient(46% 64% at 49.4% 16%, rgba(139, 213, 182, 0.34) 0%, rgba(139, 213, 182, 0.2) 45%, rgba(139, 213, 182, 0) 100%)",
+        "count": 1
+      },
+      {
+        "value": "linear-gradient(rgba(255, 255, 255, 0) 65.2%, rgb(255, 255, 255) 90%)",
+        "count": 1
+      },
+      {
+        "value": "linear-gradient(rgba(255, 255, 255, 0) 80.7%, rgb(255, 255, 255) 90%)",
+        "count": 1
+      }
+    ],
+    "radii": [
+      {
+        "value": "3.00264px",
+        "count": 18
+      },
+      {
+        "value": "12px",
+        "count": 15
+      },
+      {
+        "value": "20px",
+        "count": 15
+      },
+      {
+        "value": "50%",
+        "count": 14
+      },
+      {
+        "value": "8px",
+        "count": 13
+      },
+      {
+        "value": "12.0106px",
+        "count": 12
+      },
+      {
+        "value": "80px 80px 0px 0px",
+        "count": 10
+      },
+      {
+        "value": "16px",
+        "count": 7
+      },
+      {
+        "value": "6.00529px",
+        "count": 7
+      },
+      {
+        "value": "4px",
+        "count": 6
+      },
+      {
+        "value": "200px",
+        "count": 5
+      },
+      {
+        "value": "100px",
+        "count": 5
+      }
+    ],
+    "shadows": [
+      {
+        "value": "rgba(0, 0, 0, 0.02) 0px 18px 32px 0px, rgba(0, 0, 0, 0.03) 0px 16px 16px 0px, rgba(0, 0, 0, 0.03) 0px 4px 8px 0px",
+        "count": 9
+      },
+      {
+        "value": "rgba(0, 0, 0, 0.04) 0px 1px 2px 0px, rgba(0, 0, 0, 0.06) 0px 8px 24px 0px",
+        "count": 7
+      },
+      {
+        "value": "rgba(0, 0, 0, 0.02) 0px 3px 9px 0px",
+        "count": 5
+      },
+      {
+        "value": "rgba(0, 0, 0, 0.01) 0px 3px 6px 0px, rgba(0, 0, 0, 0.03) 0px 10px 10px 0px, rgba(0, 0, 0, 0.01) 0px 23px 14px 0px",
+        "count": 4
+      },
+      {
+        "value": "rgba(0, 0, 0, 0.05) 0px 25px 16px 0px, rgba(0, 0, 0, 0.1) 0px 10px 10px 0px, rgba(0, 0, 0, 0.1) 0px 3px 6px 0px",
+        "count": 4
+      },
+      {
+        "value": "rgba(0, 0, 0, 0.06) 0px 1px 3px 0px",
+        "count": 3
+      },
+      {
+        "value": "rgba(0, 0, 0, 0.06) 0px 32px 48px 0px, rgba(0, 0, 0, 0.02) 0px 16px 16px 0px",
+        "count": 2
+      },
+      {
+        "value": "rgba(0, 0, 0, 0.08) 0px 6px 6px 0px, rgba(0, 0, 0, 0.04) 0px 2px 5px 0px",
+        "count": 1
+      },
+      {
+        "value": "rgb(58, 58, 60) 0px 0px 0px 1px inset",
+        "count": 1
+      },
+      {
+        "value": "rgba(0, 0, 0, 0.06) 0px 9.75598px 14.6264px 0px, rgba(0, 0, 0, 0.02) 0px 4.87799px 4.87799px 0px",
+        "count": 1
+      }
+    ],
+    "spacingScale": [
+      {
+        "value": "8px",
+        "count": 66
+      },
+      {
+        "value": "6.00529px",
+        "count": 27
+      },
+      {
+        "value": "16px",
+        "count": 25
+      },
+      {
+        "value": "3.00264px",
+        "count": 21
+      },
+      {
+        "value": "12px",
+        "count": 20
+      },
+      {
+        "value": "6px",
+        "count": 18
+      },
+      {
+        "value": "32px",
+        "count": 16
+      },
+      {
+        "value": "4.50396px",
+        "count": 15
+      },
+      {
+        "value": "9.00793px",
+        "count": 15
+      },
+      {
+        "value": "24px",
+        "count": 13
+      },
+      {
+        "value": "4px",
+        "count": 13
+      },
+      {
+        "value": "12.0106px",
+        "count": 12
+      },
+      {
+        "value": "21px",
+        "count": 10
+      },
+      {
+        "value": "7.31699px",
+        "count": 8
+      },
+      {
+        "value": "48px",
+        "count": 7
+      },
+      {
+        "value": "20px",
+        "count": 7
+      }
+    ],
+    "breakpointsDetected": [
+      410,
+      479,
+      480,
+      767,
+      768,
+      991,
+      1440,
+      1500,
+      1920
+    ],
+    "easingsAndDurations": {
+      "easings": [
+        {
+          "value": "cubic-bezier(0.77, 0, 0.175, 1)",
+          "count": 11
+        },
+        {
+          "value": "cubic-bezier(0.165, 0.84, 0.44, 1)",
+          "count": 8
+        },
+        {
+          "value": "ease",
+          "count": 6
+        },
+        {
+          "value": "ease, cubic-bezier(1, 0.007, 1, 0.007), ease",
+          "count": 6
+        },
+        {
+          "value": "ease, ease",
+          "count": 5
+        },
+        {
+          "value": "cubic-bezier(0.175, 0.885, 0.32, 1.275)",
+          "count": 4
+        },
+        {
+          "value": "cubic-bezier(0.215, 0.61, 0.355, 1)",
+          "count": 1
+        },
+        {
+          "value": "cubic-bezier(1, 0.007, 1, 0.007), ease",
+          "count": 1
+        },
+        {
+          "value": "cubic-bezier(0.175, 0.885, 0.32, 1.275), cubic-bezier(0.215, 0.61, 0.355, 1)",
+          "count": 1
+        }
+      ],
+      "durations": [
+        {
+          "value": "0.6s",
+          "count": 10
+        },
+        {
+          "value": "0.3s",
+          "count": 9
+        },
+        {
+          "value": "0.2s, 0.05s, 0.2s",
+          "count": 6
+        },
+        {
+          "value": "0.45s",
+          "count": 5
+        },
+        {
+          "value": "0.2s, 0.2s",
+          "count": 5
+        },
+        {
+          "value": "0.2s",
+          "count": 3
+        },
+        {
+          "value": "0.75s",
+          "count": 3
+        },
+        {
+          "value": "0.45s, 0.3s",
+          "count": 1
+        },
+        {
+          "value": "0.5s, 0.35s",
+          "count": 1
+        }
+      ]
+    }
+  },
+  "typography": {
+    "displayFont": "PP Neue Montreal",
+    "bodyFont": "PP Neue Montreal",
+    "monoFont": "PP Neue Montreal Mono",
+    "loadedFontsCount": 9,
+    "licensedHostWarnings": [],
+    "scale": [
+      {
+        "tag": "h1",
+        "fontFamily": "\"PP Neue Montreal\", Arial, sans-serif",
+        "fontSize": "68px",
+        "fontWeight": "500",
+        "lineHeight": "64.6px",
+        "letterSpacing": "-0.68px",
+        "sample": "Turn every paycheckinto peace of mind."
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "\"PP Neue Montreal\", Arial, sans-serif",
+        "fontSize": "52px",
+        "fontWeight": "500",
+        "lineHeight": "52px",
+        "letterSpacing": "-0.52px",
+        "sample": "Fruitful has been named best product in multiple categories "
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "\"PP Neue Montreal\", Arial, sans-serif",
+        "fontSize": "40px",
+        "fontWeight": "500",
+        "lineHeight": "44px",
+        "letterSpacing": "-0.4px",
+        "sample": "We don't just show you what to do.We make it happen."
+      },
+      {
+        "tag": "h3",
+        "fontFamily": "\"PP Neue Montreal\", Arial, sans-serif",
+        "fontSize": "40px",
+        "fontWeight": "600",
+        "lineHeight": "40px",
+        "letterSpacing": "-0.4px",
+        "sample": "BestPlanning Platform"
+      },
+      {
+        "tag": "h3",
+        "fontFamily": "\"PP Neue Montreal\", Arial, sans-serif",
+        "fontSize": "24px",
+        "fontWeight": "500",
+        "lineHeight": "26.4px",
+        "letterSpacing": "-0.24px",
+        "sample": "Made for your life."
+      },
+      {
+        "tag": "h3",
+        "fontFamily": "\"Source Serif 4\", Georgia, serif",
+        "fontSize": "30.0264px",
+        "fontWeight": "500",
+        "lineHeight": "31.5278px",
+        "letterSpacing": "-1.50132px",
+        "sample": "Give every paycheck a plan"
+      },
+      {
+        "tag": "h3",
+        "fontFamily": "\"PP Neue Montreal\", Arial, sans-serif",
+        "fontSize": "28px",
+        "fontWeight": "500",
+        "lineHeight": "30.8px",
+        "letterSpacing": "-0.28px",
+        "sample": "Built for you"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"PP Neue Montreal\", Arial, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "lineHeight": "19.25px",
+        "letterSpacing": "-0.064px",
+        "sample": "Explore Fruitful"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Figtree Variable\", Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "22px",
+        "letterSpacing": "-0.064px",
+        "sample": "Get a personalized money system that automatically puts ever"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Figtree Variable\", Arial, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "lineHeight": "19.25px",
+        "letterSpacing": "-0.064px",
+        "sample": "ⓘ"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "\"PP Neue Montreal\", Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "22px",
+        "letterSpacing": "-0.064px",
+        "sample": "Guides"
+      },
+      {
+        "tag": "button",
+        "fontFamily": "\"Figtree Variable\", Arial, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "lineHeight": "19.25px",
+        "letterSpacing": "normal",
+        "sample": "Get organized"
+      },
+      {
+        "tag": "button",
+        "fontFamily": "\"Figtree Variable\", Arial, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "19.25px",
+        "letterSpacing": "normal",
+        "sample": "Get organized"
+      },
+      {
+        "tag": "nav",
+        "fontFamily": "\"PP Neue Montreal\", Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "22px",
+        "letterSpacing": "-0.064px",
+        "sample": "MembershipGuides /* Tooltip - Icon Types */ [data-css-toolti"
+      }
+    ]
+  },
+  "layout": {
+    "heroPattern": "full-bleed-video-hero",
+    "sectionCount": 8,
+    "sections": [
+      {
+        "index": 0,
+        "tag": "div",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 4914
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "Turn every paycheckinto peace of mind."
+      },
+      {
+        "index": 1,
+        "tag": "header",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 900
+        },
+        "display": "flex",
+        "position": "relative",
+        "heading": "Turn every paycheckinto peace of mind."
+      },
+      {
+        "index": 2,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 4914,
+          "width": 1440,
+          "height": 199
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": ""
+      },
+      {
+        "index": 3,
+        "tag": "div",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 5113,
+          "width": 1440,
+          "height": 3032
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "This is your financialdream machine."
+      },
+      {
+        "index": 4,
+        "tag": "div",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 8145,
+          "width": 1440,
+          "height": 1470
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "People love Fruitful."
+      },
+      {
+        "index": 5,
+        "tag": "div",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 9615,
+          "width": 1440,
+          "height": 770
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "Powered by better-for-you financial products."
+      },
+      {
+        "index": 6,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 10385,
+          "width": 1440,
+          "height": 1018
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "Build your future now.Start for free."
+      },
+      {
+        "index": 7,
+        "tag": "footer",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 12251,
+          "width": 1440,
+          "height": 452
+        },
+        "display": "block",
+        "position": "static",
+        "heading": ""
+      }
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Turn every paycheckinto peace of mind."
+      },
+      {
+        "level": 2,
+        "text": "Fruitful has been named best product in multiple categories and rated 4.8 out of 5 by Trustpilot."
+      },
+      {
+        "level": 3,
+        "text": "BestPlanning Platform"
+      },
+      {
+        "level": 3,
+        "text": "ExcellentRated 4.8 / 5"
+      },
+      {
+        "level": 3,
+        "text": "BestBanking Card"
+      },
+      {
+        "level": 2,
+        "text": "We don't just show you what to do.We make it happen."
+      },
+      {
+        "level": 2,
+        "text": "We don't just showyou what to do.We make it happen."
+      },
+      {
+        "level": 2,
+        "text": "Never stress again."
+      },
+      {
+        "level": 3,
+        "text": "Made for your life."
+      },
+      {
+        "level": 3,
+        "text": "Give every paycheck a plan"
+      },
+      {
+        "level": 2,
+        "text": "This is your financialdream machine."
+      },
+      {
+        "level": 3,
+        "text": "Built for you"
+      },
+      {
+        "level": 3,
+        "text": "Full Picture"
+      },
+      {
+        "level": 3,
+        "text": "Effortless"
+      },
+      {
+        "level": 3,
+        "text": "Goal driven"
+      },
+      {
+        "level": 2,
+        "text": "It’s all built for you.Just turn it on,and watch it work."
+      },
+      {
+        "level": 2,
+        "text": "It’s all built for you.Just turn it on, andwatch it work."
+      },
+      {
+        "level": 3,
+        "text": "Build It"
+      },
+      {
+        "level": 3,
+        "text": "Refine it"
+      },
+      {
+        "level": 3,
+        "text": "Turn it on"
+      }
+    ],
+    "landmarks": [
+      {
+        "tag": "nav",
+        "role": "",
+        "ariaLabel": "Main"
+      },
+      {
+        "tag": "main",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "header",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "footer",
+        "role": "contentinfo",
+        "ariaLabel": ""
+      }
+    ],
+    "inlineSvgCount": 40
+  },
+  "motion": {
+    "lenisDetected": true,
+    "lenisOptions": null,
+    "pinSpacerCount": 0,
+    "gsapPlugins": [
+      "CustomEase",
+      "ScrollSmoother",
+      "ScrollTrigger"
+    ],
+    "gsapEasings": [
+      "back.out(1)",
+      "back.out(1.2)",
+      "back.out(1.4)",
+      "back.out(1.5)",
+      "back.out(1.6)",
+      "back.out(1.7)",
+      "back.out(1.8)",
+      "back.out(2)",
+      "back.out(2.2)",
+      "back.out(2.5)",
+      "back.out(3)",
+      "back.out(4)",
+      "back.out(5)",
+      "elastic.out(1,0.25)",
+      "expo",
+      "expo.inOut",
+      "expo.out",
+      "none",
+      "power1.in",
+      "power1.inOut",
+      "power2",
+      "power2.in",
+      "power2.inOut",
+      "power2.out",
+      "power3",
+      "power3.in",
+      "power3.inOut",
+      "power3.out",
+      "power4",
+      "sine.inOut"
+    ],
+    "gsapDurations": [
+      1,
+      1.1,
+      1.2,
+      1.3,
+      1.4,
+      1.5,
+      1.6,
+      1.8,
+      2,
+      3,
+      4
+    ],
+    "scrollTriggerConfigs": [
+      "scrollTrigger:{trigger:r,start:\"top 95%\",end:\"top 60%\"}",
+      "scrollTrigger:{trigger:o,start:\"top 85%\",end:\"bottom center\",scrub:!0}",
+      "scrollTrigger:{trigger:a,start:\"top 65%\",end:\"top top\",scrub:1}",
+      "scrollTrigger:{trigger:t,start:\"top center\",end:\"top bottom\",onEnter:()=>Ms(e,1)}",
+      "scrollTrigger:{trigger:t,start:\"top center\",end:\"top bottom\",onEnter:()=>Ms(e,.15)}",
+      "scrollTrigger:{trigger:t,start:\"top center\",end:\"top bottom\",onEnter:()=>Ms(e,.2)}",
+      "scrollTrigger:{trigger:t,start:\"top bottom\",end:\"center center\",scrub:!0}",
+      "scrollTrigger:{trigger:o,start:\"top bottom\",end:\"top 40%\",scrub:!0}",
+      "scrollTrigger:{trigger:o,start:\"bottom 60%\",end:\"bottom top\",scrub:!0}",
+      "scrollTrigger:{trigger:y?l:t,start:y?\"top 85%\":\"top 70%\",end:y?\"bottom 75%\":\"bottom 65%\",scrub:.6}",
+      "scrollTrigger:{trigger:o,start:\"top top\",end:\"bottom bottom\",scrub:!0}",
+      "scrollTrigger:{trigger:t,start:\"top bottom\",end:\"top 20%\",scrub:1}"
+    ],
+    "gsapCallsCount": 129,
+    "keyframes": [
+      {
+        "name": "spin",
+        "body": "@keyframes spin { \n  0% { transform: rotate(0deg); }\n  100% { transform: rotate(360deg); }\n}"
+      },
+      {
+        "name": "translateX",
+        "body": "@keyframes translateX { \n  100% { transform: translateX(-100%); }\n}"
+      }
+    ],
+    "scrollMotionHighlights": [
+      {
+        "scrollPct": 13,
+        "changedCount": 34,
+        "samples": [
+          {
+            "selector": "a.nav-logo.w-inline-block",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, -2.17007)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacityBefore": "0.8853",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.nav-center",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, -36.9554)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacityBefore": "0.0875",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div#w-node-_7ad880a4-050f-26b2-0f02-cae987714583-021a6add.nav_right",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, -33.0259)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -40.5)",
+            "opacityBefore": "0.1845",
+            "opacityAfter": "0"
+          },
+          {
+            "selector": "path",
+            "transformBefore": "none",
+            "transformAfter": "none",
+            "opacityBefore": "0.2346",
+            "opacityAfter": "0"
+          }
+        ]
+      },
+      {
+        "scrollPct": 25,
+        "changedCount": 62,
+        "samples": [
+          {
+            "selector": "a.nav-logo.w-inline-block",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -18.9141)",
+            "opacityBefore": "1",
+            "opacityAfter": "0"
+          },
+          {
+            "selector": "div.nav-center",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -40.5)",
+            "opacityBefore": "1",
+            "opacityAfter": "0"
+          },
+          {
+            "selector": "div.gf_heading-w.xs--hide",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, -44)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -44)",
+            "opacityBefore": "1",
+            "opacityAfter": "0"
+          },
+          {
+            "selector": "div.char",
+            "transformBefore": "none",
+            "transformAfter": "none",
+            "opacityBefore": "0.9946",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 38,
+        "changedCount": 20,
+        "samples": [
+          {
+            "selector": "div.goalflow_progress-active",
+            "transformBefore": "matrix(1, 0, 0, 0.5735, 0, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.gf-hint.is--card",
+            "transformBefore": "none",
+            "transformAfter": "none",
+            "opacityBefore": "1",
+            "opacityAfter": "0"
+          },
+          {
+            "selector": "svg",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 2.1066)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 0.261)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.gf-system2",
+            "transformBefore": "none",
+            "transformAfter": "none",
+            "opacityBefore": "1",
+            "opacityAfter": "0"
+          }
+        ]
+      },
+      {
+        "scrollPct": 50,
+        "changedCount": 1,
+        "samples": [
+          {
+            "selector": "svg",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 0.261)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 1.2654)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 63,
+        "changedCount": 1,
+        "samples": [
+          {
+            "selector": "svg",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 1.2654)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 0.8212)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 75,
+        "changedCount": 1,
+        "samples": [
+          {
+            "selector": "svg",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 0.8212)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 4.4038)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 88,
+        "changedCount": 1,
+        "samples": [
+          {
+            "selector": "svg",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 4.4038)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 1.1059)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 100,
+        "changedCount": 1,
+        "samples": [
+          {
+            "selector": "svg",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 1.1059)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 5.6402)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      }
+    ],
+    "rafSampleCount": 27,
+    "interactions": [
+      {
+        "selector": "a.nav-logo.w-inline-block",
+        "tag": "a",
+        "text": "",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {
+          "transform": {
+            "before": "matrix(1, 0, 0, 1, 0, -0.19832)",
+            "after": "matrix(1, 0, 0, 1, 0, 0)"
+          },
+          "opacity": {
+            "before": "0.9895",
+            "after": "1"
+          }
+        }
+      },
+      {
+        "selector": "div.dd-toggle",
+        "tag": "div",
+        "text": "Membership",
+        "transition": "opacity 0.2s cubic-bezier(0.215, 0.61, 0.355, 1)",
+        "cursor": "pointer",
+        "changes": {
+          "opacity": {
+            "before": "1",
+            "after": "0.6"
+          }
+        }
+      },
+      {
+        "selector": "a.nav_item-size",
+        "tag": "a",
+        "text": "Guides",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.nav-button.is--secondary",
+        "tag": "a",
+        "text": "Log in",
+        "transition": "color 0.3s",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(0, 0, 0)",
+            "after": "rgb(215, 253, 222)"
+          },
+          "borderColor": {
+            "before": "rgb(0, 0, 0)",
+            "after": "rgb(215, 253, 222)"
+          },
+          "transform": {
+            "before": "none",
+            "after": "matrix(0.9787, 0, 0, 0.9787, 0, 0)"
+          }
+        }
+      },
+      {
+        "selector": "a.nav-button.is--primary",
+        "tag": "a",
+        "text": "Get started",
+        "transition": "background-color 0.45s cubic-bezier(1, 0.007, 1, 0.007), color 0.3s",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(217, 255, 224)",
+            "after": "rgb(16, 85, 39)"
+          },
+          "backgroundColor": {
+            "before": "rgb(11, 116, 67)",
+            "after": "rgb(15, 119, 70)"
+          },
+          "borderColor": {
+            "before": "rgb(217, 255, 224)",
+            "after": "rgb(16, 85, 39)"
+          },
+          "transform": {
+            "before": "none",
+            "after": "matrix(0.976, 0, 0, 0.976, 0, 0)"
+          }
+        }
+      },
+      {
+        "selector": "button.button.is--green",
+        "tag": "button",
+        "text": "",
+        "transition": "border 0.45s, background-color 0.45s cubic-bezier(1, 0.007, 1, 0.007), color 0.45s",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(255, 255, 255)",
+            "after": "rgb(50, 159, 108)"
+          },
+          "borderColor": {
+            "before": "rgb(255, 255, 255)",
+            "after": "rgb(50, 159, 108)"
+          },
+          "transform": {
+            "before": "none",
+            "after": "matrix(0.9634, 0, 0, 0.9634, 0, 0)"
+          }
+        }
+      },
+      {
+        "selector": "button.h-chat-hero_item",
+        "tag": "button",
+        "text": "Get organized",
+        "transition": "color 0.2s, background-color 0.2s",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(122, 130, 143)",
+            "after": "rgb(0, 0, 0)"
+          },
+          "backgroundColor": {
+            "before": "rgb(255, 255, 255)",
+            "after": "rgb(236, 239, 244)"
+          },
+          "borderColor": {
+            "before": "rgb(122, 130, 143)",
+            "after": "rgb(0, 0, 0)"
+          }
+        }
+      },
+      {
+        "selector": "button.h-chat-hero_item",
+        "tag": "button",
+        "text": "Save more",
+        "transition": "color 0.2s, background-color 0.2s",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(122, 130, 143)",
+            "after": "rgb(0, 0, 0)"
+          },
+          "backgroundColor": {
+            "before": "rgb(255, 255, 255)",
+            "after": "rgb(236, 239, 244)"
+          },
+          "borderColor": {
+            "before": "rgb(122, 130, 143)",
+            "after": "rgb(0, 0, 0)"
+          }
+        }
+      },
+      {
+        "selector": "button.h-chat-hero_item",
+        "tag": "button",
+        "text": "Pay off debt",
+        "transition": "color 0.2s, background-color 0.2s",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(122, 130, 143)",
+            "after": "rgb(0, 0, 0)"
+          },
+          "backgroundColor": {
+            "before": "rgb(255, 255, 255)",
+            "after": "rgb(236, 239, 244)"
+          },
+          "borderColor": {
+            "before": "rgb(122, 130, 143)",
+            "after": "rgb(0, 0, 0)"
+          }
+        }
+      },
+      {
+        "selector": "button.h-chat-hero_item",
+        "tag": "button",
+        "text": "Invest smarter",
+        "transition": "color 0.2s, background-color 0.2s",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(122, 130, 143)",
+            "after": "rgb(0, 0, 0)"
+          },
+          "backgroundColor": {
+            "before": "rgb(255, 255, 255)",
+            "after": "rgb(236, 239, 244)"
+          },
+          "borderColor": {
+            "before": "rgb(122, 130, 143)",
+            "after": "rgb(0, 0, 0)"
+          }
+        }
+      },
+      {
+        "selector": "button.h-chat-hero_item",
+        "tag": "button",
+        "text": "End the stress",
+        "transition": "color 0.2s, background-color 0.2s",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(122, 130, 143)",
+            "after": "rgb(0, 0, 0)"
+          },
+          "backgroundColor": {
+            "before": "rgb(255, 255, 255)",
+            "after": "rgb(236, 239, 244)"
+          },
+          "borderColor": {
+            "before": "rgb(122, 130, 143)",
+            "after": "rgb(0, 0, 0)"
+          }
+        }
+      }
+    ]
+  },
+  "webgl": {
+    "enginesDetected": [],
+    "contextsCount": 0,
+    "totalDrawCalls": 0,
+    "customShaderCount": 0,
+    "activeShaderCount": 0,
+    "postProcessingPasses": [],
+    "threeMaterials": [],
+    "shaderUniformNames": [],
+    "sampleUniforms": [],
+    "sceneSummary": [],
+    "gpuStats": {
+      "totalFboPasses": 0,
+      "totalInstancedDraws": 0,
+      "maxInstanceCount": 0,
+      "totalUploadedBufferKb": 0,
+      "gpuTexturesCount": 0
+    }
+  }
+}

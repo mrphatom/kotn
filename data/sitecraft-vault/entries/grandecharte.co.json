@@ -1,0 +1,1197 @@
+{
+  "slug": "grandecharte.co",
+  "url": "https://grandecharte.co",
+  "hostname": "grandecharte.co",
+  "title": "Agence UX | Web | Mobile & Ecommerce ✦ Casablanca, Maroc",
+  "description": "Expertise UX, développement web et mobile à Casablanca, Maroc : Sites, E-commerce, DevOps et apps sur-mesure alliant design, performance et scalabilité.",
+  "capturedAt": "2026-12-07T18:59:04.364Z",
+  "updatedAt": "2026-12-07T19:02:28.589Z",
+  "captureDirs": [
+    "/tmp/sitecraft-grandecharte.co-1796669813074"
+  ],
+  "thumbnails": {
+    "desktop": "/home/boxd/.sitecraft/vault/thumbs/grandecharte.co-desktop.png"
+  },
+  "category": "studio",
+  "subcategories": [
+    "ecommerce"
+  ],
+  "rating": 5,
+  "favorite": true,
+  "mode": "light",
+  "tags": [
+    "agency",
+    "css-motion-transforms",
+    "custom-shaders",
+    "editorial-serif",
+    "gradients",
+    "gsap",
+    "lenis",
+    "lenis-smooth-scroll",
+    "light",
+    "micro-interactions",
+    "scroll-choreography",
+    "scrolltrigger",
+    "studio",
+    "terracotta",
+    "three-js",
+    "threejs",
+    "warm-sand",
+    "webgl",
+    "webgl-interactive-hero",
+    "webgl-three-js"
+  ],
+  "vibe": "Warm editorial UX & ecommerce agency in Lenis + GSAP + Three.js pairing sand (#E7DDCF), sage (#556B5B), and terracotta (#DD6013) with Gageexo 130px display, Haboro serif, and orbital gyroscope hero motion",
+  "strengths": [
+    "Three.js 3D scene (38 custom shaders)",
+    "GSAP choreography (ScrollSmoother, ScrollTrigger)",
+    "Lenis smooth-scroll inertia",
+    "2 layered CSS gradient(s)",
+    "7 measured hover/transition states"
+  ],
+  "notes": [
+    "Casablanca/Toronto digital agency with Lenis + GSAP (ScrollSmoother, ScrollTrigger, back.out(1.2)) + Three.js WebGL2 across 6 canvases and 71 scroll-animated nodes",
+    "Warm luxury editorial palette (--cl-bg #E7DDCF sand, --cl-bg-dark #181818, --cl-orange #DD6013 terracotta, --cl-green #556B5B sage) with Gageexo 118-130px display + Haboro Contrast editorial serif + Poppins",
+    "Gyroscope/orbital glass hero (HeroGyroscope keyframes), prism gradient orbit, and skewed word-by-word scroll reveals"
+  ],
+  "stack": {
+    "libraries": [
+      "Lenis",
+      "WebGL / Three.js",
+      "CSS / Motion Transforms",
+      "GSAP",
+      "Three.js"
+    ],
+    "frameworkPayloads": [],
+    "scrollHeight": 8589,
+    "wordCount": 93,
+    "canvasCount": 6,
+    "svgCount": 52,
+    "videoCount": 1
+  },
+  "design": {
+    "pageBackground": "#E0DBD9",
+    "pageText": "#000000",
+    "cssVariables": {
+      "--radius-2xl": "1rem",
+      "--radius-3xl": "1.5rem",
+      "--cl-bg": "#e7ddcf",
+      "--spacing": ".25rem",
+      "--black": "#000",
+      "--cl-bg-dark": "#181818",
+      "--cl-txt": "#000",
+      "--cl-txt-light": "#dbcab6",
+      "--cl-orange": "#dd6013",
+      "--cl-orange-dark": "#96410d",
+      "--cl-green": "#556b5b",
+      "--cl-white": "#fff",
+      "--text-sm": ".875rem",
+      "--color-white": "#fff",
+      "--text-sm--line-height": "calc(1.25 / .875)",
+      "--easeOutQuart": "cubic-bezier(.165,.84,.44,1)",
+      "--easeInOutQuart": "cubic-bezier(.76,0,.24,1)",
+      "--easeInOutCubic": "cubic-bezier(.65,0,.35,1)",
+      "--easeInOutQuad": "cubic-bezier(.45,0,.55,1)",
+      "--color-black": "#000",
+      "--ease-out": "cubic-bezier(0,0,.2,1)",
+      "--animate-pulse": "pulse 2s cubic-bezier(.4,0,.6,1) infinite",
+      "--blur-sm": "8px",
+      "--blur-md": "12px",
+      "--aspect-video": "16/9",
+      "--default-transition-duration": ".15s",
+      "--default-transition-timing-function": "cubic-bezier(.4,0,.2,1)"
+    },
+    "colors": [
+      {
+        "hex": "#000000",
+        "oklch": "oklch(0 0 0)",
+        "roles": [
+          "text",
+          "border"
+        ],
+        "count": 89
+      },
+      {
+        "hex": "#111111",
+        "oklch": "oklch(0.1776 0 0)",
+        "roles": [
+          "text"
+        ],
+        "count": 31
+      },
+      {
+        "hex": "#526354",
+        "oklch": "oklch(0.4807 0.0316 148.4)",
+        "roles": [
+          "text"
+        ],
+        "count": 10
+      },
+      {
+        "hex": "#FFFFFF",
+        "oklch": "oklch(1 0 0)",
+        "roles": [
+          "background"
+        ],
+        "count": 6
+      },
+      {
+        "hex": "#E0DBD9",
+        "oklch": "oklch(0.8948 0.0061 43.3)",
+        "roles": [
+          "background"
+        ],
+        "count": 3
+      },
+      {
+        "hex": "#DFDBD8",
+        "oklch": "oklch(0.8937 0.006 59.6)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#222C24",
+        "oklch": "oklch(0.2808 0.0201 150.9)",
+        "roles": [
+          "text"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#E9EEF0",
+        "oklch": "oklch(0.9459 0.006 223.5)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#748D7F",
+        "oklch": "oklch(0.6196 0.0354 160.7)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      }
+    ],
+    "gradients": [
+      {
+        "value": "linear-gradient(rgba(224, 219, 217, 0.5), rgba(224, 219, 217, 0.5)), url(\"https://grandecharte.co/assets/whadehell.png\")",
+        "count": 1
+      },
+      {
+        "value": "conic-gradient(from 20deg, rgb(125, 221, 176), rgb(142, 201, 238), rgb(194, 155, 233), rgb(245, 195, 152), rgb(125, 221, 176))",
+        "count": 1
+      }
+    ],
+    "radii": [
+      {
+        "value": "44px",
+        "count": 6
+      },
+      {
+        "value": "1440px",
+        "count": 1
+      },
+      {
+        "value": "3px",
+        "count": 1
+      },
+      {
+        "value": "50%",
+        "count": 1
+      }
+    ],
+    "shadows": [
+      {
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.1) 0px 2px 4px -2px",
+        "count": 5
+      }
+    ],
+    "spacingScale": [
+      {
+        "value": "8px",
+        "count": 11
+      },
+      {
+        "value": "16px",
+        "count": 6
+      },
+      {
+        "value": "12px",
+        "count": 3
+      },
+      {
+        "value": "10px",
+        "count": 1
+      },
+      {
+        "value": "7px",
+        "count": 1
+      },
+      {
+        "value": "15px",
+        "count": 1
+      }
+    ],
+    "breakpointsDetected": [
+      375,
+      402,
+      430,
+      440,
+      480,
+      500,
+      530,
+      576,
+      600,
+      640,
+      700,
+      766
+    ],
+    "easingsAndDurations": {
+      "easings": [
+        {
+          "value": "ease",
+          "count": 9
+        },
+        {
+          "value": "ease, ease",
+          "count": 8
+        },
+        {
+          "value": "cubic-bezier(0.4, 0, 0.2, 1)",
+          "count": 6
+        },
+        {
+          "value": "cubic-bezier(0, 0, 0.2, 1)",
+          "count": 5
+        },
+        {
+          "value": "cubic-bezier(0.165, 0.84, 0.44, 1), cubic-bezier(0.165, 0.84, 0.44, 1)",
+          "count": 5
+        },
+        {
+          "value": "ease-in-out",
+          "count": 1
+        }
+      ],
+      "durations": [
+        {
+          "value": "0.5s",
+          "count": 14
+        },
+        {
+          "value": "0.8s, 0.8s",
+          "count": 7
+        },
+        {
+          "value": "0.6s, 0.6s",
+          "count": 5
+        },
+        {
+          "value": "0.3s",
+          "count": 4
+        },
+        {
+          "value": "0.8s",
+          "count": 2
+        },
+        {
+          "value": "0.4s",
+          "count": 1
+        },
+        {
+          "value": "0.12s, 0.18s",
+          "count": 1
+        }
+      ]
+    }
+  },
+  "typography": {
+    "displayFont": "Poppins",
+    "bodyFont": "Arial",
+    "monoFont": null,
+    "loadedFontsCount": 34,
+    "licensedHostWarnings": [],
+    "scale": [
+      {
+        "tag": "h1",
+        "fontFamily": "Poppins, \"Poppins Fallback\"",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "lineHeight": "15.6px",
+        "letterSpacing": "-0.455px",
+        "sample": "Agence web et digitale à Casablanca : sites, e-commerce et a"
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "haborocontrastnormregular, \"haborocontrastnormregular Fallback\"",
+        "fontSize": "26px",
+        "fontWeight": "400",
+        "lineHeight": "39px",
+        "letterSpacing": "normal",
+        "sample": "Dernière étude de cas avec BI NEWVISION"
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "haborocontrastnormregular, \"haborocontrastnormregular Fallback\"",
+        "fontSize": "40px",
+        "fontWeight": "400",
+        "lineHeight": "40px",
+        "letterSpacing": "normal",
+        "sample": "Esprits Digitaux.Une agence pensée pour l’impact."
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "Gageexo, \"Gageexo Fallback\"",
+        "fontSize": "70px",
+        "fontWeight": "400",
+        "lineHeight": "70px",
+        "letterSpacing": "normal",
+        "sample": "DERNIÈRES ÉTUDES DE CAS"
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "Gageexo, \"Gageexo Fallback\"",
+        "fontSize": "118px",
+        "fontWeight": "400",
+        "lineHeight": "111px",
+        "letterSpacing": "1px",
+        "sample": "Le Pouvoir de l'expertise digitale"
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "Gageexo, \"Gageexo Fallback\"",
+        "fontSize": "38px",
+        "fontWeight": "400",
+        "lineHeight": "38px",
+        "letterSpacing": "normal",
+        "sample": "Expertise Technologique"
+      },
+      {
+        "tag": "h3",
+        "fontFamily": "haborocontrastnormregular, \"haborocontrastnormregular Fallback\"",
+        "fontSize": "40px",
+        "fontWeight": "400",
+        "lineHeight": "40px",
+        "letterSpacing": "normal",
+        "sample": "Découvrez nos"
+      },
+      {
+        "tag": "h3",
+        "fontFamily": "haborocontrastnormregular, \"haborocontrastnormregular Fallback\"",
+        "fontSize": "26px",
+        "fontWeight": "400",
+        "lineHeight": "31.2px",
+        "letterSpacing": "normal",
+        "sample": "1Moment, parapharmacie en ligne reliée à ses boutiques"
+      },
+      {
+        "tag": "h3",
+        "fontFamily": "Gageexo, \"Gageexo Fallback\"",
+        "fontSize": "70px",
+        "fontWeight": "400",
+        "lineHeight": "70px",
+        "letterSpacing": "normal",
+        "sample": "GRANDE CHARTE DIGITAL?"
+      },
+      {
+        "tag": "h3",
+        "fontFamily": "Gageexo, \"Gageexo Fallback\"",
+        "fontSize": "130px",
+        "fontWeight": "400",
+        "lineHeight": "124px",
+        "letterSpacing": "3px",
+        "sample": "PARLONS-EN !"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "11px",
+        "fontWeight": "400",
+        "lineHeight": "16.5px",
+        "letterSpacing": "0.88px",
+        "sample": "Préparation de l'expérience"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Poppins, \"Poppins Fallback\"",
+        "fontSize": "11px",
+        "fontWeight": "400",
+        "lineHeight": "12.43px",
+        "letterSpacing": "-0.385px",
+        "sample": "8+ ANS À FAÇONNERLE NUMÉRIQUE."
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Poppins, \"Poppins Fallback\"",
+        "fontSize": "16px",
+        "fontWeight": "700",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "sample": "#Morocco #Casablanca #Toronto"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "haborocontrastnormregular, \"haborocontrastnormregular Fallback\"",
+        "fontSize": "20px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "sample": "Nous concevons des expériences premium où stratégie, esthéti"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Poppins, \"Poppins Fallback\"",
+        "fontSize": "16px",
+        "fontWeight": "300",
+        "lineHeight": "27.2px",
+        "letterSpacing": "normal",
+        "sample": "Nous concevons, développons et faisons grandir des produits "
+      },
+      {
+        "tag": "a",
+        "fontFamily": "Poppins, \"Poppins Fallback\"",
+        "fontSize": "15px",
+        "fontWeight": "500",
+        "lineHeight": "15px",
+        "letterSpacing": "0.6px",
+        "sample": "Accueil"
+      }
+    ]
+  },
+  "layout": {
+    "heroPattern": "webgl-interactive-hero",
+    "sectionCount": 5,
+    "sections": [
+      {
+        "index": 0,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 1980
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "Agence web et digitale à Casablanca : sites, e-commerce et applications mobiles "
+      },
+      {
+        "index": 1,
+        "tag": "div",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 1080,
+          "width": 1440,
+          "height": 6465
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "Dernière étude de cas avec BI NEWVISION"
+      },
+      {
+        "index": 2,
+        "tag": "div",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 7545,
+          "width": 1440,
+          "height": 80
+        },
+        "display": "block",
+        "position": "static",
+        "heading": ""
+      },
+      {
+        "index": 3,
+        "tag": "div",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 7625,
+          "width": 1440,
+          "height": 612
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "AVEZ-VOUSUN PROJET ?"
+      },
+      {
+        "index": 4,
+        "tag": "footer",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 8237,
+          "width": 1440,
+          "height": 352
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "Accès rapide"
+      }
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Agence web et digitale à Casablanca : sites, e-commerce et applications mobiles au Maroc."
+      },
+      {
+        "level": 2,
+        "text": "Dernière étude de cas avec BI NEWVISION"
+      },
+      {
+        "level": 2,
+        "text": "Esprits Digitaux.Une agence pensée pour l’impact."
+      },
+      {
+        "level": 2,
+        "text": "Axés sur le B2B nous livrons stratégie, design et développement pensés pour la croissance."
+      },
+      {
+        "level": 3,
+        "text": "Découvrez nos"
+      },
+      {
+        "level": 2,
+        "text": "DERNIÈRES ÉTUDES DE CAS"
+      },
+      {
+        "level": 3,
+        "text": "1Moment, parapharmacie en ligne reliée à ses boutiques"
+      },
+      {
+        "level": 3,
+        "text": "Orbimap 3D, maquette orbitale interactive"
+      },
+      {
+        "level": 3,
+        "text": "Refonte échosystème Immolys"
+      },
+      {
+        "level": 3,
+        "text": "Refonte de BI NewVision"
+      },
+      {
+        "level": 3,
+        "text": "Projet Artmapp"
+      },
+      {
+        "level": 2,
+        "text": "Le Pouvoir de l'expertise digitale"
+      },
+      {
+        "level": 2,
+        "text": "Pourquoi collaborer avec"
+      },
+      {
+        "level": 3,
+        "text": "GRANDE CHARTE DIGITAL?"
+      },
+      {
+        "level": 2,
+        "text": "Expertise Technologique"
+      },
+      {
+        "level": 2,
+        "text": "Collaboration & Alignement"
+      },
+      {
+        "level": 2,
+        "text": "Approche Centrée Utilisateur"
+      },
+      {
+        "level": 2,
+        "text": "Agence web et digitale à Casablanca, pour tout le Maroc"
+      },
+      {
+        "level": 2,
+        "text": "AVEZ-VOUSUN PROJET ?"
+      },
+      {
+        "level": 3,
+        "text": "PARLONS-EN !"
+      }
+    ],
+    "landmarks": [
+      {
+        "tag": "nav",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "main",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "section",
+        "role": "",
+        "ariaLabel": "Grande Charte, expérience en verre"
+      },
+      {
+        "tag": "footer",
+        "role": "",
+        "ariaLabel": ""
+      }
+    ],
+    "inlineSvgCount": 40
+  },
+  "motion": {
+    "lenisDetected": true,
+    "lenisOptions": null,
+    "pinSpacerCount": 0,
+    "gsapPlugins": [
+      "ScrollSmoother",
+      "ScrollTrigger"
+    ],
+    "gsapEasings": [
+      "back.out(1.2)",
+      "expo",
+      "none",
+      "power1.in",
+      "power1.inOut",
+      "power2.in",
+      "power2.inOut",
+      "power2.out",
+      "power3.out",
+      "power4",
+      "sine.inOut"
+    ],
+    "gsapDurations": [
+      1
+    ],
+    "scrollTriggerConfigs": [
+      "scrollTrigger:{trigger:r?.current||a,start:\"top 95%\",toggleActions:\"play none none none\"}"
+    ],
+    "gsapCallsCount": 0,
+    "keyframes": [
+      {
+        "name": "ani",
+        "body": "@-webkit-keyframes ani { \n  0% { mask-position: 0px 0px; }\n  100% { mask-position: 100% 0px; }\n}"
+      },
+      {
+        "name": "ani",
+        "body": "@keyframes ani { \n  0% { mask-position: 0px 0px; }\n  100% { mask-position: 100% 0px; }\n}"
+      },
+      {
+        "name": "ani2",
+        "body": "@-webkit-keyframes ani2 { \n  0% { mask-position: 100% 0px; }\n  100% { mask-position: 0px 0px; }\n}"
+      },
+      {
+        "name": "ani2",
+        "body": "@keyframes ani2 { \n  0% { mask-position: 100% 0px; }\n  100% { mask-position: 0px 0px; }\n}"
+      },
+      {
+        "name": "rotate",
+        "body": "@keyframes rotate { \n  0% { transform: rotate(0deg); }\n  100% { transform: rotate(1turn); }\n}"
+      },
+      {
+        "name": "rotate-reverse",
+        "body": "@keyframes rotate-reverse { \n  0% { transform: rotate(0deg); }\n  100% { transform: rotate(-1turn); }\n}"
+      },
+      {
+        "name": "marquee",
+        "body": "@keyframes marquee { \n  0% { transform: translate(0px); }\n  100% { transform: translateX(calc(-100% - var(--gap))); }\n}"
+      },
+      {
+        "name": "scroll",
+        "body": "@keyframes scroll { \n  100% { transform: translate(calc(-50% - 0.5rem)); }\n}"
+      },
+      {
+        "name": "star-rotate",
+        "body": "@keyframes star-rotate { \n  0% { transform: rotate(0deg); }\n  100% { transform: rotate(1turn); }\n}"
+      },
+      {
+        "name": "galaxy-fade",
+        "body": "@keyframes galaxy-fade { \n  0% { opacity: 0; }\n  100% { opacity: 1; }\n}"
+      },
+      {
+        "name": "pulse",
+        "body": "@keyframes pulse { \n  50% { opacity: 0.5; }\n}"
+      },
+      {
+        "name": "infinite-scroll",
+        "body": "@keyframes infinite-scroll { \n  0% { transform: translate(0px); }\n  100% { transform: translate(-100%); }\n}"
+      },
+      {
+        "name": "page_progress__jY4sP",
+        "body": "@keyframes page_progress__jY4sP { \n  0% { transform: translateX(-110%); }\n  100% { transform: translateX(400%); }\n}"
+      },
+      {
+        "name": "glass-lab-progress",
+        "body": "@keyframes glass-lab-progress { \n  0% { transform: translateX(-110%); }\n  100% { transform: translateX(400%); }\n}"
+      },
+      {
+        "name": "PrismGradient_orbit___WLnQ",
+        "body": "@keyframes PrismGradient_orbit___WLnQ { \n  100% { transform: rotate(1turn); }\n}"
+      },
+      {
+        "name": "gc-contact-color-orbit",
+        "body": "@keyframes gc-contact-color-orbit { \n  100% { transform: rotate(1turn); }\n}"
+      }
+    ],
+    "scrollMotionHighlights": [
+      {
+        "scrollPct": 25,
+        "changedCount": 45,
+        "samples": [
+          {
+            "selector": "div.glass-home-ring",
+            "transformBefore": "none",
+            "transformAfter": "none",
+            "opacityBefore": "1",
+            "opacityAfter": "0"
+          },
+          {
+            "selector": "div.glass-intro-signature",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -45)",
+            "opacityBefore": "1",
+            "opacityAfter": "0"
+          },
+          {
+            "selector": "div.glass-scroll-home",
+            "transformBefore": "none",
+            "transformAfter": "none",
+            "opacityBefore": "0",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div",
+            "transformBefore": "matrix(1, 0, 0, 1, -402.497, 0)",
+            "transformAfter": "none",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 50,
+        "changedCount": 71,
+        "samples": [
+          {
+            "selector": "div",
+            "transformBefore": "matrix(1.3, 0, 0, 1.3, 0, -100.54)",
+            "transformAfter": "matrix(1.3, 0, 0, 1.3, 0, 60)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div",
+            "transformBefore": "matrix(1.3, 0, 0, 1.3, 0, -93.0674)",
+            "transformAfter": "matrix(1.3, 0, 0, 1.3, 0, 60)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "span.word",
+            "transformBefore": "matrix(0.999391, -0.0348995, 0.0348995, 0.999391, 0, 46)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "span.word",
+            "transformBefore": "matrix(0.999391, -0.0348995, 0.0348995, 0.999391, 0, 46)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 75,
+        "changedCount": 16,
+        "samples": [
+          {
+            "selector": "div",
+            "transformBefore": "matrix(1.3, 0, 0, 1.3, 0, -11.4477)",
+            "transformAfter": "matrix(1.3, 0, 0, 1.3, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.flex.whitespace-nowrap",
+            "transformBefore": "matrix(1, 0, 0, 1, -2079.35, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, -2064.83, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "span.word",
+            "transformBefore": "matrix(0.999391, -0.0348995, 0.0348995, 0.999391, 0, 74)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "span.word",
+            "transformBefore": "matrix(0.999391, -0.0348995, 0.0348995, 0.999391, 0, 74)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      }
+    ],
+    "rafSampleCount": 0,
+    "interactions": [
+      {
+        "selector": "a",
+        "tag": "a",
+        "text": "",
+        "transition": "all",
+        "cursor": "none",
+        "changes": {}
+      },
+      {
+        "selector": "a.menu-itemes.group",
+        "tag": "a",
+        "text": "Accueil",
+        "transition": "background 0.6s cubic-bezier(0.165, 0.84, 0.44, 1), color 0.6s cubic-bezier(0.165, 0.84, 0.44, 1)",
+        "cursor": "none",
+        "changes": {}
+      },
+      {
+        "selector": "a.menu-itemes.group",
+        "tag": "a",
+        "text": "À propos",
+        "transition": "background 0.6s cubic-bezier(0.165, 0.84, 0.44, 1), color 0.6s cubic-bezier(0.165, 0.84, 0.44, 1)",
+        "cursor": "none",
+        "changes": {}
+      },
+      {
+        "selector": "a.menu-itemes.group",
+        "tag": "a",
+        "text": "Services",
+        "transition": "background 0.6s cubic-bezier(0.165, 0.84, 0.44, 1), color 0.6s cubic-bezier(0.165, 0.84, 0.44, 1)",
+        "cursor": "none",
+        "changes": {}
+      },
+      {
+        "selector": "a.menu-itemes.group",
+        "tag": "a",
+        "text": "Études de cas",
+        "transition": "background 0.6s cubic-bezier(0.165, 0.84, 0.44, 1), color 0.6s cubic-bezier(0.165, 0.84, 0.44, 1)",
+        "cursor": "none",
+        "changes": {}
+      },
+      {
+        "selector": "a.menu-itemes.group",
+        "tag": "a",
+        "text": "Contact",
+        "transition": "background 0.6s cubic-bezier(0.165, 0.84, 0.44, 1), color 0.6s cubic-bezier(0.165, 0.84, 0.44, 1)",
+        "cursor": "none",
+        "changes": {}
+      },
+      {
+        "selector": "button.styles_menu_sub.group",
+        "tag": "button",
+        "text": "MenuFermer",
+        "transition": "all",
+        "cursor": "none",
+        "changes": {}
+      }
+    ]
+  },
+  "webgl": {
+    "enginesDetected": [
+      "Three.js"
+    ],
+    "contextsCount": 8,
+    "totalDrawCalls": 999,
+    "customShaderCount": 38,
+    "activeShaderCount": 82,
+    "postProcessingPasses": [],
+    "threeMaterials": [],
+    "shaderUniformNames": [],
+    "sampleUniforms": [
+      {
+        "name": "projectionMatrix",
+        "setter": "uniformMatrix4fv",
+        "sampleValue": [
+          false,
+          {
+            "0": 0.11250007152557373,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0.11250007152557373,
+            "6": 0,
+            "7": 0,
+            "8": 0,
+            "9": 0,
+            "10": 0.11250007152557373,
+            "11": 0,
+            "12": 1.7825000286102295,
+            "13": 4.465000152587891,
+            "14": 0.08000000566244125,
+            "15": 1
+          }
+        ]
+      },
+      {
+        "name": "diffuse",
+        "setter": "uniform3f",
+        "sampleValue": [
+          0.035,
+          0.035,
+          0.035
+        ]
+      },
+      {
+        "name": "opacity",
+        "setter": "uniform1f",
+        "sampleValue": 1
+      },
+      {
+        "name": "modelViewMatrix",
+        "setter": "uniformMatrix4fv",
+        "sampleValue": [
+          false,
+          {
+            "0": 0.11250007152557373,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0.11250007152557373,
+            "6": 0,
+            "7": 0,
+            "8": 0,
+            "9": 0,
+            "10": 0.11250007152557373,
+            "11": 0,
+            "12": 1.7825000286102295,
+            "13": 4.465000152587891,
+            "14": 0.08000000566244125,
+            "15": 1
+          }
+        ]
+      },
+      {
+        "name": "projectionMatrix",
+        "setter": "uniformMatrix4fv",
+        "sampleValue": [
+          false,
+          {
+            "0": 0.11250007152557373,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0.11250007152557373,
+            "6": 0,
+            "7": 0,
+            "8": 0,
+            "9": 0,
+            "10": 0.11250007152557373,
+            "11": 0,
+            "12": 1.7825000286102295,
+            "13": 4.465000152587891,
+            "14": 0.08000000566244125,
+            "15": 1
+          }
+        ]
+      },
+      {
+        "name": "diffuse",
+        "setter": "uniform3f",
+        "sampleValue": [
+          12,
+          3.8,
+          0.9
+        ]
+      },
+      {
+        "name": "opacity",
+        "setter": "uniform1f",
+        "sampleValue": 1
+      },
+      {
+        "name": "modelViewMatrix",
+        "setter": "uniformMatrix4fv",
+        "sampleValue": [
+          false,
+          {
+            "0": 0.11250007152557373,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0.11250007152557373,
+            "6": 0,
+            "7": 0,
+            "8": 0,
+            "9": 0,
+            "10": 0.11250007152557373,
+            "11": 0,
+            "12": 1.7825000286102295,
+            "13": 4.465000152587891,
+            "14": 0.08000000566244125,
+            "15": 1
+          }
+        ]
+      },
+      {
+        "name": "samples",
+        "setter": "uniform1i",
+        "sampleValue": 8
+      },
+      {
+        "name": "latitudinal",
+        "setter": "uniform1i",
+        "sampleValue": false
+      },
+      {
+        "name": "dTheta",
+        "setter": "uniform1f",
+        "sampleValue": 0.105
+      },
+      {
+        "name": "mipInt",
+        "setter": "uniform1f",
+        "sampleValue": -2
+      },
+      {
+        "name": "poleAxis",
+        "setter": "uniform3f",
+        "sampleValue": [
+          -1.618,
+          0.618,
+          0
+        ]
+      },
+      {
+        "name": "weights[0]",
+        "setter": "uniform1fv",
+        "sampleValue": [
+          0.168,
+          0.154,
+          0.118,
+          0.076
+        ]
+      },
+      {
+        "name": "envMap",
+        "setter": "uniform1i",
+        "sampleValue": 0
+      },
+      {
+        "name": "projectionMatrix",
+        "setter": "uniformMatrix4fv",
+        "sampleValue": [
+          false,
+          {
+            "0": 0.11250007152557373,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0.11250007152557373,
+            "6": 0,
+            "7": 0,
+            "8": 0,
+            "9": 0,
+            "10": 0.11250007152557373,
+            "11": 0,
+            "12": 1.7825000286102295,
+            "13": 4.465000152587891,
+            "14": 0.08000000566244125,
+            "15": 1
+          }
+        ]
+      },
+      {
+        "name": "viewMatrix",
+        "setter": "uniformMatrix4fv",
+        "sampleValue": [
+          false,
+          {
+            "0": 0.11250007152557373,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0.11250007152557373,
+            "6": 0,
+            "7": 0,
+            "8": 0,
+            "9": 0,
+            "10": 0.11250007152557373,
+            "11": 0,
+            "12": 1.7825000286102295,
+            "13": 4.465000152587891,
+            "14": 0.08000000566244125,
+            "15": 1
+          }
+        ]
+      },
+      {
+        "name": "isOrthographic",
+        "setter": "uniform1i",
+        "sampleValue": true
+      },
+      {
+        "name": "directionalLights[0].direction",
+        "setter": "uniform3f",
+        "sampleValue": [
+          -0.686,
+          0.722,
+          0.089
+        ]
+      },
+      {
+        "name": "directionalLights[0].color",
+        "setter": "uniform3f",
+        "sampleValue": [
+          1.059,
+          1.176,
+          1.3
+        ]
+      }
+    ],
+    "sceneSummary": [
+      {
+        "canvasSize": "unknown",
+        "totalMeshes": 9,
+        "totalTriangles": 18,
+        "lightsCount": 0
+      },
+      {
+        "canvasSize": "unknown",
+        "totalMeshes": 23,
+        "totalTriangles": 168026,
+        "lightsCount": 2
+      },
+      {
+        "canvasSize": "unknown",
+        "totalMeshes": 9,
+        "totalTriangles": 18,
+        "lightsCount": 0
+      },
+      {
+        "canvasSize": "unknown",
+        "totalMeshes": 22,
+        "totalTriangles": 167976,
+        "lightsCount": 2
+      }
+    ],
+    "gpuStats": {
+      "totalFboPasses": 180,
+      "totalInstancedDraws": 0,
+      "maxInstanceCount": 0,
+      "totalUploadedBufferKb": 9196.9,
+      "gpuTexturesCount": 11
+    },
+    "gltfPath": "/tmp/sitecraft-grandecharte.co-1796669813074/models/scene/scene.gltf"
+  }
+}

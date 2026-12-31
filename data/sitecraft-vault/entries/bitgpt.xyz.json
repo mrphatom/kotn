@@ -1,0 +1,467 @@
+{
+  "slug": "bitgpt.xyz",
+  "url": "https://bitgpt.xyz",
+  "hostname": "bitgpt.xyz",
+  "title": "BitGPT | Building the Decentralized AI Economy",
+  "description": "We’re building the infrastructure to reverse that with tools that let anyone make, manage, and monetize autonomous agents without giving up privacy or control.",
+  "capturedAt": "2026-12-06T21:10:43.976Z",
+  "updatedAt": "2026-12-06T22:04:40.893Z",
+  "captureDirs": [
+    "/tmp/sitecraft-bitgpt.xyz-1796591431141"
+  ],
+  "thumbnails": {
+    "desktop": "/home/boxd/.sitecraft/vault/thumbs/bitgpt.xyz-desktop.png"
+  },
+  "category": "ai",
+  "rating": 5,
+  "favorite": true,
+  "mode": "light",
+  "tags": [
+    "css-motion-transforms",
+    "framer-motion",
+    "full-bleed-video-hero",
+    "futuristic-type",
+    "gsap-scrolltrigger",
+    "hero-reference",
+    "lenis",
+    "lenis-smooth-scroll",
+    "light",
+    "micro-interactions",
+    "web3-ai"
+  ],
+  "vibe": "Futuristic crypto-AI hero, bold display typography, and mid-section ScrollTrigger",
+  "strengths": [
+    "Lenis smooth-scroll inertia",
+    "4 measured hover/transition states"
+  ],
+  "notes": [],
+  "stack": {
+    "libraries": [
+      "Lenis",
+      "Framer Motion",
+      "CSS / Motion Transforms"
+    ],
+    "frameworkPayloads": [
+      "Framer"
+    ],
+    "scrollHeight": 10912,
+    "wordCount": 84,
+    "canvasCount": 0,
+    "svgCount": 15,
+    "videoCount": 3
+  },
+  "design": {
+    "pageBackground": "#FFFFFF",
+    "pageText": "#000000",
+    "cssVariables": {},
+    "colors": [
+      {
+        "hex": "#000000",
+        "oklch": "oklch(0 0 0)",
+        "roles": [
+          "text",
+          "background"
+        ],
+        "count": 273
+      },
+      {
+        "hex": "#0000EE",
+        "oklch": "oklch(0.429 0.2973 264.1)",
+        "roles": [
+          "text"
+        ],
+        "count": 30
+      },
+      {
+        "hex": "#FFFFFF",
+        "oklch": "oklch(1 0 0)",
+        "roles": [
+          "background",
+          "text"
+        ],
+        "count": 28
+      },
+      {
+        "hex": "#E8E8E8",
+        "oklch": "oklch(0.931 0 0)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      }
+    ],
+    "gradients": [],
+    "radii": [
+      {
+        "value": "16px",
+        "count": 12
+      },
+      {
+        "value": "10000px",
+        "count": 6
+      },
+      {
+        "value": "99px",
+        "count": 5
+      },
+      {
+        "value": "7500px",
+        "count": 2
+      },
+      {
+        "value": "75000px",
+        "count": 2
+      },
+      {
+        "value": "100000px",
+        "count": 2
+      },
+      {
+        "value": "32px",
+        "count": 1
+      },
+      {
+        "value": "34px",
+        "count": 1
+      },
+      {
+        "value": "24px",
+        "count": 1
+      },
+      {
+        "value": "4px",
+        "count": 1
+      }
+    ],
+    "shadows": [
+      {
+        "value": "rgba(0, 0, 0, 0.25) 0px 4px 4px 0px",
+        "count": 1
+      }
+    ],
+    "spacingScale": [
+      {
+        "value": "10px",
+        "count": 37
+      },
+      {
+        "value": "8px",
+        "count": 19
+      },
+      {
+        "value": "4px",
+        "count": 17
+      },
+      {
+        "value": "48px",
+        "count": 9
+      },
+      {
+        "value": "2px",
+        "count": 8
+      },
+      {
+        "value": "32px",
+        "count": 5
+      },
+      {
+        "value": "24px",
+        "count": 5
+      },
+      {
+        "value": "12px",
+        "count": 4
+      },
+      {
+        "value": "1.5px",
+        "count": 4
+      },
+      {
+        "value": "7.5px",
+        "count": 4
+      },
+      {
+        "value": "120px",
+        "count": 3
+      },
+      {
+        "value": "40px",
+        "count": 2
+      },
+      {
+        "value": "64px",
+        "count": 2
+      },
+      {
+        "value": "6px",
+        "count": 2
+      },
+      {
+        "value": "3px",
+        "count": 2
+      },
+      {
+        "value": "80px",
+        "count": 2
+      }
+    ],
+    "breakpointsDetected": [
+      809,
+      810,
+      1199,
+      1200,
+      1439,
+      1440
+    ],
+    "easingsAndDurations": {
+      "easings": [],
+      "durations": []
+    }
+  },
+  "typography": {
+    "displayFont": "Geist",
+    "bodyFont": "Geist",
+    "monoFont": null,
+    "loadedFontsCount": 49,
+    "licensedHostWarnings": [],
+    "scale": [
+      {
+        "tag": "h1",
+        "fontFamily": "Geist, \"Geist Placeholder\", sans-serif",
+        "fontSize": "72px",
+        "fontWeight": "400",
+        "lineHeight": "68.4px",
+        "letterSpacing": "-2.88px",
+        "sample": "Building the"
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "Inter, \"Inter Placeholder\", sans-serif",
+        "fontSize": "68px",
+        "fontWeight": "500",
+        "lineHeight": "88.4px",
+        "letterSpacing": "-1.36px",
+        "sample": "H402"
+      },
+      {
+        "tag": "h3",
+        "fontFamily": "Geist, \"Geist Placeholder\", sans-serif",
+        "fontSize": "42px",
+        "fontWeight": "300",
+        "lineHeight": "50.4px",
+        "letterSpacing": "-1.26px",
+        "sample": "Download our white paper"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Geist, \"Geist Placeholder\", sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "lineHeight": "16px",
+        "letterSpacing": "-0.14px",
+        "sample": "Contact us"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Geist, \"Geist Placeholder\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "19.2px",
+        "letterSpacing": "-0.48px",
+        "sample": "OPEN STANDARDS"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Geist, \"Geist Placeholder\", sans-serif",
+        "fontSize": "24px",
+        "fontWeight": "300",
+        "lineHeight": "28.8px",
+        "letterSpacing": "-0.72px",
+        "sample": "Machine2Machine payments protocol enabling agents to buy API"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "sans-serif",
+        "fontSize": "12px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "sample": "Contact us"
+      }
+    ]
+  },
+  "layout": {
+    "heroPattern": "full-bleed-video-hero",
+    "sectionCount": 0,
+    "sections": [],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Building the"
+      },
+      {
+        "level": 1,
+        "text": "Decentralized"
+      },
+      {
+        "level": 1,
+        "text": "AI Economy"
+      },
+      {
+        "level": 2,
+        "text": "H402"
+      },
+      {
+        "level": 3,
+        "text": "Download our white paper"
+      }
+    ],
+    "landmarks": [],
+    "inlineSvgCount": 15
+  },
+  "motion": {
+    "lenisDetected": true,
+    "lenisOptions": null,
+    "pinSpacerCount": 0,
+    "gsapPlugins": [],
+    "gsapEasings": [],
+    "gsapDurations": [
+      1
+    ],
+    "scrollTriggerConfigs": [],
+    "gsapCallsCount": 0,
+    "keyframes": [
+      {
+        "name": "__framer-editorbar-spinner-spin",
+        "body": "@keyframes __framer-editorbar-spinner-spin { \n  100% { transform: rotate(360deg); }\n}"
+      }
+    ],
+    "scrollMotionHighlights": [
+      {
+        "scrollPct": 50,
+        "changedCount": 1,
+        "samples": [
+          {
+            "selector": "div.framer-ei059f-container",
+            "transformBefore": "none",
+            "transformAfter": "none",
+            "opacityBefore": "0",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 67,
+        "changedCount": 2,
+        "samples": [
+          {
+            "selector": "div.framer-rz0fnw-container",
+            "transformBefore": "none",
+            "transformAfter": "none",
+            "opacityBefore": "0",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.framer-WlPcL.framer-xxxqlr",
+            "transformBefore": "none",
+            "transformAfter": "none",
+            "opacityBefore": "1",
+            "opacityAfter": "0"
+          }
+        ]
+      },
+      {
+        "scrollPct": 100,
+        "changedCount": 2,
+        "samples": [
+          {
+            "selector": "div.framer-ei059f-container",
+            "transformBefore": "none",
+            "transformAfter": "none",
+            "opacityBefore": "1",
+            "opacityAfter": "0"
+          },
+          {
+            "selector": "div.framer-rz0fnw-container",
+            "transformBefore": "none",
+            "transformAfter": "none",
+            "opacityBefore": "1",
+            "opacityAfter": "0"
+          }
+        ]
+      }
+    ],
+    "rafSampleCount": 44,
+    "interactions": [
+      {
+        "selector": "a.framer-XEb84.framer-1cjsj4n",
+        "tag": "a",
+        "text": "Contact us",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {
+          "backgroundColor": {
+            "before": "rgb(255, 255, 255)",
+            "after": "rgba(255, 255, 255, 0.796)"
+          }
+        }
+      },
+      {
+        "selector": "a.framer-6n7nm0.framer-u5ijmv",
+        "tag": "a",
+        "text": "",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.framer-ppW1H.framer-1jzxn3c",
+        "tag": "a",
+        "text": "Products",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {
+          "backgroundColor": {
+            "before": "rgba(255, 255, 255, 0)",
+            "after": "rgba(255, 255, 255, 0.082)"
+          }
+        }
+      },
+      {
+        "selector": "a.framer-ppW1H.framer-1jzxn3c",
+        "tag": "a",
+        "text": "We're hiring",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {
+          "backgroundColor": {
+            "before": "rgba(255, 255, 255, 0)",
+            "after": "rgba(255, 255, 255, 0.082)"
+          }
+        }
+      }
+    ]
+  },
+  "webgl": {
+    "enginesDetected": [],
+    "contextsCount": 0,
+    "totalDrawCalls": 0,
+    "customShaderCount": 0,
+    "activeShaderCount": 0,
+    "postProcessingPasses": [],
+    "threeMaterials": [],
+    "shaderUniformNames": [],
+    "sampleUniforms": [],
+    "sceneSummary": [],
+    "gpuStats": {
+      "totalFboPasses": 0,
+      "totalInstancedDraws": 0,
+      "maxInstanceCount": 0,
+      "totalUploadedBufferKb": 0,
+      "gpuTexturesCount": 0
+    }
+  },
+  "subcategories": [
+    "web3"
+  ]
+}

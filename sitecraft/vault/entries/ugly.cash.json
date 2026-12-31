@@ -1,0 +1,653 @@
+{
+  "slug": "ugly.cash",
+  "url": "https://ugly.cash",
+  "hostname": "ugly.cash",
+  "title": "UGLYCASH",
+  "description": "The Opportunity App",
+  "capturedAt": "2026-12-07T15:05:08.166Z",
+  "updatedAt": "2026-12-07T15:07:11.117Z",
+  "captureDirs": [
+    "/tmp/sitecraft-ugly.cash-1796655890629"
+  ],
+  "thumbnails": {
+    "desktop": "/home/boxd/.sitecraft/vault/thumbs/ugly.cash-desktop.png",
+    "mobile": "/home/boxd/.sitecraft/vault/thumbs/ugly.cash-mobile.png"
+  },
+  "category": "fintech",
+  "subcategories": [],
+  "rating": 5,
+  "favorite": true,
+  "mode": "light",
+  "tags": [
+    "condensed-display",
+    "consumer-wallet",
+    "css-motion-transforms",
+    "custom-shaders",
+    "editorial-brutalist",
+    "fintech",
+    "framer",
+    "framer-motion",
+    "gradients",
+    "high-contrast",
+    "light",
+    "liquid-metal",
+    "micro-interactions",
+    "raw-webgl-custom-renderer",
+    "webgl",
+    "webgl-kinetic-display",
+    "webgl-shader",
+    "webgl-three-js"
+  ],
+  "vibe": "Bold editorial challenger-bank aesthetic in Framer with 164px condensed Helvetica Now Display type, warm stone (#F0ECE3) & stark black polarity, and an active WebGL2 liquid-metal refraction emblem shader",
+  "strengths": [
+    "Raw WebGL / Custom Renderer 3D scene (2 custom shaders)",
+    "7 layered CSS gradient(s)",
+    "3 measured hover/transition states"
+  ],
+  "notes": [
+    "Active WebGL2 liquid-metal refraction shader (650 draw calls, snoise + u_refraction 0.06, u_liquid 1, u_patternScale 4, u_time)",
+    "Bold condensed editorial scale: Helvetica Now Display Cn Bold at 164px H1 (-5.48px tracking), 85px H2, 64px H3 paired with Inter body",
+    "Framer site with warm stone/sand (#F0ECE3, #E7E3BF) and sharp #000/#FFF polarity plus /legal route transition"
+  ],
+  "stack": {
+    "libraries": [
+      "WebGL / Three.js",
+      "Framer Motion",
+      "CSS / Motion Transforms",
+      "Raw WebGL / Custom Renderer"
+    ],
+    "frameworkPayloads": [
+      "Framer"
+    ],
+    "scrollHeight": 7693,
+    "wordCount": 306,
+    "canvasCount": 1,
+    "svgCount": 15,
+    "videoCount": 1
+  },
+  "design": {
+    "pageBackground": "#F2F2F2",
+    "pageText": "#000000",
+    "cssVariables": {},
+    "colors": [
+      {
+        "hex": "#000000",
+        "oklch": "oklch(0 0 0)",
+        "roles": [
+          "text",
+          "background"
+        ],
+        "count": 434
+      },
+      {
+        "hex": "#0000EE",
+        "oklch": "oklch(0.429 0.2973 264.1)",
+        "roles": [
+          "text"
+        ],
+        "count": 58
+      },
+      {
+        "hex": "#FFFFFF",
+        "oklch": "oklch(1 0 0)",
+        "roles": [
+          "text",
+          "background"
+        ],
+        "count": 27
+      },
+      {
+        "hex": "#F0ECE3",
+        "oklch": "oklch(0.9437 0.0127 86.8)",
+        "roles": [
+          "background"
+        ],
+        "count": 8
+      },
+      {
+        "hex": "#61605D",
+        "oklch": "oklch(0.489 0.0049 91.5)",
+        "roles": [
+          "background"
+        ],
+        "count": 8
+      },
+      {
+        "hex": "#F2F2F2",
+        "oklch": "oklch(0.9612 0 0)",
+        "roles": [
+          "background",
+          "text"
+        ],
+        "count": 4
+      },
+      {
+        "hex": "#888888",
+        "oklch": "oklch(0.6268 0 0)",
+        "roles": [
+          "text"
+        ],
+        "count": 3
+      },
+      {
+        "hex": "#E3E3E3",
+        "oklch": "oklch(0.9158 0 0)",
+        "roles": [
+          "background"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#E7E3BF",
+        "oklch": "oklch(0.9097 0.0476 102.1)",
+        "roles": [
+          "background"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#000100",
+        "oklch": "oklch(0.0582 0.0198 142.5)",
+        "roles": [
+          "background"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#3A3A3A",
+        "oklch": "oklch(0.3485 0 0)",
+        "roles": [
+          "background"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#030303",
+        "oklch": "oklch(0.0969 0 0)",
+        "roles": [
+          "background"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#0E0B0F",
+        "oklch": "oklch(0.1553 0.0097 317.7)",
+        "roles": [
+          "background"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#161424",
+        "oklch": "oklch(0.2021 0.0316 289)",
+        "roles": [
+          "background"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#0F0F2A",
+        "oklch": "oklch(0.1866 0.0535 279.9)",
+        "roles": [
+          "background"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#393752",
+        "oklch": "oklch(0.3509 0.0466 287.1)",
+        "roles": [
+          "background"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#6E6E6E",
+        "oklch": "oklch(0.5382 0 0)",
+        "roles": [
+          "text"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#DBD7D7",
+        "oklch": "oklch(0.8823 0.0044 17.2)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#F7F7F7",
+        "oklch": "oklch(0.9761 0 0)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#02BBFF",
+        "oklch": "oklch(0.7462 0.1555 233.8)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      }
+    ],
+    "gradients": [
+      {
+        "value": "linear-gradient(rgb(0, 0, 0) 0%, rgba(0, 0, 0, 0) 100%)",
+        "count": 8
+      },
+      {
+        "value": "linear-gradient(-90deg, rgb(0, 0, 0) 0%, rgba(174, 174, 174, 0) 100%)",
+        "count": 8
+      },
+      {
+        "value": "linear-gradient(rgba(0, 0, 0, 0) 0%, rgb(0, 0, 0) 100%)",
+        "count": 8
+      },
+      {
+        "value": "linear-gradient(rgb(129, 125, 114) 0%, rgb(194, 190, 172) 100%)",
+        "count": 4
+      },
+      {
+        "value": "linear-gradient(90deg, rgb(129, 125, 114) 0%, rgb(194, 190, 172) 100%)",
+        "count": 2
+      },
+      {
+        "value": "linear-gradient(rgb(194, 190, 172) 0%, rgb(129, 125, 114) 100%)",
+        "count": 2
+      },
+      {
+        "value": "linear-gradient(270deg, rgb(129, 125, 114) 0%, rgb(194, 190, 172) 100%)",
+        "count": 2
+      }
+    ],
+    "radii": [
+      {
+        "value": "1px 0px 0px 1px",
+        "count": 40
+      },
+      {
+        "value": "16px",
+        "count": 36
+      },
+      {
+        "value": "0px 0px 1px 1px",
+        "count": 14
+      },
+      {
+        "value": "43px",
+        "count": 10
+      },
+      {
+        "value": "46px",
+        "count": 8
+      },
+      {
+        "value": "100%",
+        "count": 8
+      },
+      {
+        "value": "1px 1px 0px 0px",
+        "count": 6
+      },
+      {
+        "value": "38px",
+        "count": 4
+      },
+      {
+        "value": "23px",
+        "count": 3
+      },
+      {
+        "value": "15px",
+        "count": 2
+      },
+      {
+        "value": "50%",
+        "count": 2
+      },
+      {
+        "value": "14px",
+        "count": 1
+      }
+    ],
+    "shadows": [],
+    "spacingScale": [
+      {
+        "value": "10px",
+        "count": 17
+      },
+      {
+        "value": "20px",
+        "count": 10
+      },
+      {
+        "value": "16px",
+        "count": 6
+      },
+      {
+        "value": "24px",
+        "count": 5
+      },
+      {
+        "value": "180px",
+        "count": 1
+      },
+      {
+        "value": "60px",
+        "count": 1
+      },
+      {
+        "value": "96px",
+        "count": 1
+      },
+      {
+        "value": "168px",
+        "count": 1
+      },
+      {
+        "value": "5px",
+        "count": 1
+      },
+      {
+        "value": "9px",
+        "count": 1
+      },
+      {
+        "value": "315px",
+        "count": 1
+      },
+      {
+        "value": "40px",
+        "count": 1
+      },
+      {
+        "value": "64px",
+        "count": 1
+      },
+      {
+        "value": "34px",
+        "count": 1
+      },
+      {
+        "value": "26.9px",
+        "count": 1
+      },
+      {
+        "value": "9.96px",
+        "count": 1
+      }
+    ],
+    "breakpointsDetected": [
+      500,
+      810,
+      1200,
+      1440
+    ],
+    "easingsAndDurations": {
+      "easings": [
+        {
+          "value": "ease",
+          "count": 1
+        }
+      ],
+      "durations": [
+        {
+          "value": "0.3s",
+          "count": 1
+        }
+      ]
+    }
+  },
+  "typography": {
+    "displayFont": "Helvetica Now Display Cn Bold",
+    "bodyFont": "Roboto",
+    "monoFont": null,
+    "loadedFontsCount": 50,
+    "licensedHostWarnings": [],
+    "scale": [
+      {
+        "tag": "h1",
+        "fontFamily": "\"Helvetica Now Display Cn Bold\", \"Helvetica Now Display Cn Bold Placeholder\", sans-serif",
+        "fontSize": "164px",
+        "fontWeight": "700",
+        "lineHeight": "140px",
+        "letterSpacing": "-5.48px",
+        "sample": "YOUR BANKWON'T DO THIS"
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "\"Helvetica Now Display Cn Bold\", \"Helvetica Now Display Cn Bold Placeholder\", sans-serif",
+        "fontSize": "85px",
+        "fontWeight": "700",
+        "lineHeight": "80.2023px",
+        "letterSpacing": "-1.7px",
+        "sample": "Used monthly by over 30,000 people to earn, spend, and grow "
+      },
+      {
+        "tag": "h3",
+        "fontFamily": "\"Helvetica Now Display Cn Bold\", \"Helvetica Now Display Cn Bold Placeholder\", sans-serif",
+        "fontSize": "64px",
+        "fontWeight": "700",
+        "lineHeight": "60px",
+        "letterSpacing": "-1.28px",
+        "sample": "How opportunity works on UGLYCASH"
+      },
+      {
+        "tag": "h4",
+        "fontFamily": "Inter, \"Inter Placeholder\", sans-serif",
+        "fontSize": "24px",
+        "fontWeight": "700",
+        "lineHeight": "28px",
+        "letterSpacing": "-0.48px",
+        "sample": "North AmericaCentral AmericaSouth AmericaAfricaAsia"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Roboto, \"Roboto Placeholder\", sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "18.76px",
+        "letterSpacing": "-0.2px",
+        "sample": "Get the APP"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Helvetica Now Display Cn Bold\", \"Helvetica Now Display Cn Bold Placeholder\", sans-serif",
+        "fontSize": "20px",
+        "fontWeight": "700",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "sample": "The Opportunity App.To manage, move and grow money."
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Inter, \"Inter Placeholder\", sans-serif",
+        "fontSize": "18px",
+        "fontWeight": "500",
+        "lineHeight": "21.6px",
+        "letterSpacing": "normal",
+        "sample": "EarnGet paid anywhere. Earn on what you hold."
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Inter, \"Inter Placeholder\", sans-serif",
+        "fontSize": "18px",
+        "fontWeight": "700",
+        "lineHeight": "21.6px",
+        "letterSpacing": "normal",
+        "sample": "Everyday spending, made simple"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "sans-serif",
+        "fontSize": "12px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "sample": "Get the APP"
+      }
+    ]
+  },
+  "layout": {
+    "heroPattern": "webgl-kinetic-display",
+    "sectionCount": 0,
+    "sections": [],
+    "headings": [
+      {
+        "level": 1,
+        "text": "YOUR BANKWON'T DO THIS"
+      },
+      {
+        "level": 3,
+        "text": "How opportunity works on UGLYCASH"
+      },
+      {
+        "level": 3,
+        "text": "What UGLYCASH enables"
+      },
+      {
+        "level": 2,
+        "text": "Used monthly by over 30,000 people to earn, spend, and grow money globally."
+      },
+      {
+        "level": 3,
+        "text": "From the field"
+      },
+      {
+        "level": 3,
+        "text": "Discover more"
+      },
+      {
+        "level": 3,
+        "text": "UGLYCASHcreated in San Francisco, distributed worldwide"
+      },
+      {
+        "level": 4,
+        "text": "North AmericaCentral AmericaSouth AmericaAfricaAsia"
+      },
+      {
+        "level": 4,
+        "text": "A Project"
+      }
+    ],
+    "landmarks": [],
+    "inlineSvgCount": 15
+  },
+  "motion": {
+    "lenisDetected": false,
+    "lenisOptions": null,
+    "pinSpacerCount": 0,
+    "gsapPlugins": [],
+    "gsapEasings": [],
+    "gsapDurations": [
+      1
+    ],
+    "scrollTriggerConfigs": [],
+    "gsapCallsCount": 0,
+    "keyframes": [
+      {
+        "name": "__framer-editorbar-spinner-spin",
+        "body": "@keyframes __framer-editorbar-spinner-spin { \n  100% { transform: rotate(360deg); }\n}"
+      }
+    ],
+    "scrollMotionHighlights": [],
+    "rafSampleCount": 0,
+    "interactions": [
+      {
+        "selector": "a.framer-to9ueq.framer-bpgej9",
+        "tag": "a",
+        "text": "",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.framer-bk7fso.framer-bpgej9",
+        "tag": "a",
+        "text": "",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.framer-f4kytm.framer-1so3sml",
+        "tag": "a",
+        "text": "Get the APP",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      }
+    ]
+  },
+  "webgl": {
+    "enginesDetected": [
+      "Raw WebGL / Custom Renderer"
+    ],
+    "contextsCount": 1,
+    "totalDrawCalls": 650,
+    "customShaderCount": 2,
+    "activeShaderCount": 2,
+    "postProcessingPasses": [],
+    "threeMaterials": [],
+    "shaderUniformNames": [],
+    "sampleUniforms": [
+      {
+        "name": "u_patternScale",
+        "setter": "uniform1f",
+        "sampleValue": 4
+      },
+      {
+        "name": "u_refraction",
+        "setter": "uniform1f",
+        "sampleValue": 0.06
+      },
+      {
+        "name": "u_edge",
+        "setter": "uniform1f",
+        "sampleValue": 0.5
+      },
+      {
+        "name": "u_patternBlur",
+        "setter": "uniform1f",
+        "sampleValue": 0.05
+      },
+      {
+        "name": "u_liquid",
+        "setter": "uniform1f",
+        "sampleValue": 1
+      },
+      {
+        "name": "u_ratio",
+        "setter": "uniform1f",
+        "sampleValue": 1
+      },
+      {
+        "name": "u_img_ratio",
+        "setter": "uniform1f",
+        "sampleValue": 2.762
+      },
+      {
+        "name": "u_image_texture",
+        "setter": "uniform1i",
+        "sampleValue": 0
+      },
+      {
+        "name": "u_time",
+        "setter": "uniform1f",
+        "sampleValue": 2504.263
+      }
+    ],
+    "sceneSummary": [],
+    "gpuStats": {
+      "totalFboPasses": 0,
+      "totalInstancedDraws": 0,
+      "maxInstanceCount": 0,
+      "totalUploadedBufferKb": 0,
+      "gpuTexturesCount": 1
+    }
+  }
+}

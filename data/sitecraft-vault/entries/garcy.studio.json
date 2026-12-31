@@ -1,0 +1,1185 @@
+{
+  "slug": "garcy.studio",
+  "url": "https://www.garcy.studio",
+  "hostname": "www.garcy.studio",
+  "title": "Design that makes you unmistakable — garcy.studio",
+  "description": "A brand people ask about. A website that makes things click. We design brands, websites and digital products that make your business unmistakable.",
+  "capturedAt": "2026-12-07T18:48:23.043Z",
+  "updatedAt": "2026-12-07T18:52:36.358Z",
+  "captureDirs": [
+    "/tmp/sitecraft-www.garcy.studio-1796669258162"
+  ],
+  "thumbnails": {
+    "desktop": "/home/boxd/.sitecraft/vault/thumbs/garcy.studio-desktop.png"
+  },
+  "category": "studio",
+  "subcategories": [
+    "ecommerce"
+  ],
+  "rating": 5,
+  "favorite": true,
+  "mode": "light",
+  "tags": [
+    "awwwards",
+    "css-motion-transforms",
+    "dither-canvas",
+    "full-viewport",
+    "gradients",
+    "interactive-gallery",
+    "light",
+    "micro-interactions",
+    "monospace-telemetry",
+    "retro-digital",
+    "sound-design",
+    "studio",
+    "webgl-interactive-hero",
+    "webgl-three-js"
+  ],
+  "vibe": "Awwwards-winning retro-digital studio experience with 42 dither/spotlight canvases, Restart Soft + ABC Diatype Mono typography, periwinkle #9E9EFF accents, sound toggles, and tactile analog-interference motion",
+  "strengths": [
+    "10 layered CSS gradient(s)",
+    "7 measured hover/transition states"
+  ],
+  "notes": [
+    "Awwwards-tier full-viewport interactive studio experience with 42 canvases (ambient dither + spotlight), 4 videos, and tactile retro-digital keyframes (tv-interference, floppy-analog, disk-arrival)",
+    "Restart Soft bold display paired with 8-10px ABC Diatype Mono telemetry labels, periwinkle #9E9EFF accents, and stark #000/#FFF/#FAFAFA polarity",
+    "Interactive entry modal (sound on / silent), drag-to-rotate gallery, and video-play client testimonials"
+  ],
+  "stack": {
+    "libraries": [
+      "WebGL / Three.js",
+      "CSS / Motion Transforms"
+    ],
+    "frameworkPayloads": [],
+    "scrollHeight": 900,
+    "wordCount": 76,
+    "canvasCount": 42,
+    "svgCount": 1,
+    "videoCount": 4
+  },
+  "design": {
+    "pageBackground": "#FAFAFA",
+    "pageText": "#FFFFFF",
+    "cssVariables": {
+      "--paper": "#fafafa",
+      "--mono": "\"ABC Diatype Mono\", \"SFMono-Regular\", Consolas, monospace",
+      "--card-width": "414px",
+      "--card-height": "103.142px",
+      "--card-gap": "12px",
+      "--opening-position": "50%"
+    },
+    "colors": [
+      {
+        "hex": "#FFFFFF",
+        "oklch": "oklch(1 0 0)",
+        "roles": [
+          "text",
+          "background",
+          "border"
+        ],
+        "count": 143
+      },
+      {
+        "hex": "#EEEEEE",
+        "oklch": "oklch(0.9491 0 0)",
+        "roles": [
+          "text"
+        ],
+        "count": 45
+      },
+      {
+        "hex": "#DADADA",
+        "oklch": "oklch(0.8884 0 0)",
+        "roles": [
+          "text"
+        ],
+        "count": 40
+      },
+      {
+        "hex": "#000000",
+        "oklch": "oklch(0 0 0)",
+        "roles": [
+          "background",
+          "border",
+          "text"
+        ],
+        "count": 19
+      },
+      {
+        "hex": "#9E9EFF",
+        "oklch": "oklch(0.739 0.1387 282.5)",
+        "roles": [
+          "text"
+        ],
+        "count": 19
+      },
+      {
+        "hex": "#25271C",
+        "oklch": "oklch(0.267 0.0198 116.1)",
+        "roles": [
+          "text",
+          "background"
+        ],
+        "count": 18
+      },
+      {
+        "hex": "#8D8D8D",
+        "oklch": "oklch(0.6434 0 0)",
+        "roles": [
+          "text"
+        ],
+        "count": 8
+      },
+      {
+        "hex": "#E7E7E7",
+        "oklch": "oklch(0.928 0 0)",
+        "roles": [
+          "text"
+        ],
+        "count": 7
+      },
+      {
+        "hex": "#D0D0D0",
+        "oklch": "oklch(0.8576 0 0)",
+        "roles": [
+          "text"
+        ],
+        "count": 6
+      },
+      {
+        "hex": "#8E938B",
+        "oklch": "oklch(0.6567 0.013 133.4)",
+        "roles": [
+          "background"
+        ],
+        "count": 4
+      },
+      {
+        "hex": "#090B08",
+        "oklch": "oklch(0.1459 0.0074 134.5)",
+        "roles": [
+          "background"
+        ],
+        "count": 4
+      },
+      {
+        "hex": "#121416",
+        "oklch": "oklch(0.1899 0.0051 248.1)",
+        "roles": [
+          "background"
+        ],
+        "count": 4
+      },
+      {
+        "hex": "#404040",
+        "oklch": "oklch(0.3715 0 0)",
+        "roles": [
+          "background"
+        ],
+        "count": 3
+      },
+      {
+        "hex": "#9D9D9D",
+        "oklch": "oklch(0.696 0 0)",
+        "roles": [
+          "text"
+        ],
+        "count": 3
+      },
+      {
+        "hex": "#8B8B8B",
+        "oklch": "oklch(0.6368 0 0)",
+        "roles": [
+          "text"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#2F3131",
+        "oklch": "oklch(0.3112 0.0028 197)",
+        "roles": [
+          "background"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#DFDFD7",
+        "oklch": "oklch(0.9014 0.0108 106.6)",
+        "roles": [
+          "background"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#DDE1DD",
+        "oklch": "oklch(0.9055 0.0069 145.5)",
+        "roles": [
+          "border"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#414648",
+        "oklch": "oklch(0.3903 0.0074 223.6)",
+        "roles": [
+          "text"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#25272A",
+        "oklch": "oklch(0.2719 0.0063 258.4)",
+        "roles": [
+          "background"
+        ],
+        "count": 2
+      }
+    ],
+    "gradients": [
+      {
+        "value": "linear-gradient(90deg, rgba(255, 255, 255, 0.125), rgba(0, 0, 0, 0.133) 35%, rgba(0, 0, 0, 0.467) 48%, rgba(255, 255, 255, 0.094) 52%, rgba(0, 0, 0, 0.133)), none",
+        "count": 6
+      },
+      {
+        "value": "repeating-linear-gradient(0deg, rgba(0, 0, 0, 0) 0px, rgba(0, 0, 0, 0) 3px, rgba(255, 255, 255, 0.267) 4px, rgba(0, 0, 0, 0.467) 5px)",
+        "count": 2
+      },
+      {
+        "value": "radial-gradient(circle, rgb(34, 34, 34) 12%, rgb(159, 165, 165) 13%, rgb(159, 165, 165) 40%, rgb(85, 85, 85) 41%, rgb(85, 85, 85) 44%, rgb(196, 200, 200) 45%, rgb(196, 200, 200) 60%, rgb(16, 18, 18) 61%)",
+        "count": 2
+      },
+      {
+        "value": "linear-gradient(0deg, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0)), none",
+        "count": 2
+      },
+      {
+        "value": "linear-gradient(135deg, rgba(255, 255, 255, 0.086), rgba(0, 0, 0, 0) 34%), none",
+        "count": 2
+      },
+      {
+        "value": "repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.035) 0px, rgba(255, 255, 255, 0.035) 1px, rgba(0, 0, 0, 0.035) 1px, rgba(0, 0, 0, 0.035) 2px), linear-gradient(105deg, rgb(114, 119, 123), rgb(214, 217, 217) 35%, rgb",
+        "count": 2
+      },
+      {
+        "value": "linear-gradient(90deg, rgb(11, 14, 16), rgb(51, 57, 59))",
+        "count": 2
+      },
+      {
+        "value": "linear-gradient(145deg, rgba(255, 255, 255, 0.05), rgba(0, 0, 0, 0.04)), none",
+        "count": 2
+      },
+      {
+        "value": "repeating-linear-gradient(90deg, rgb(41, 44, 28) 0px, rgb(41, 44, 28) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 4px, rgb(41, 44, 28) 4px, rgb(41, 44, 28) 5px, rgba(0, 0, 0, 0) 5px, rgba(0, 0, 0, 0) 8px, rgb(41, 44, 28)",
+        "count": 2
+      },
+      {
+        "value": "radial-gradient(360px at 50% 45%, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.024) 35%, rgba(0, 0, 0, 0.157) 100%)",
+        "count": 1
+      }
+    ],
+    "radii": [
+      {
+        "value": "8px",
+        "count": 9
+      },
+      {
+        "value": "6px",
+        "count": 8
+      },
+      {
+        "value": "1px",
+        "count": 6
+      },
+      {
+        "value": "20px",
+        "count": 5
+      },
+      {
+        "value": "12px",
+        "count": 5
+      },
+      {
+        "value": "5px",
+        "count": 4
+      },
+      {
+        "value": "0px 0px 6px 6px",
+        "count": 4
+      },
+      {
+        "value": "17px",
+        "count": 4
+      },
+      {
+        "value": "17.19px",
+        "count": 3
+      },
+      {
+        "value": "30.792px",
+        "count": 2
+      },
+      {
+        "value": "50%",
+        "count": 2
+      },
+      {
+        "value": "12px 12px 0px 0px",
+        "count": 1
+      }
+    ],
+    "shadows": [
+      {
+        "value": "rgb(0, 0, 0) 1px 1px 1px 0px inset, rgba(255, 255, 255, 0.267) 0px 1px 0px 0px",
+        "count": 4
+      },
+      {
+        "value": "rgba(255, 255, 255, 0.19) 0px 0px 0px 0.7px inset, rgba(255, 255, 255, 0.125) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0.267) 0px 16px 50px 0px",
+        "count": 2
+      },
+      {
+        "value": "rgba(0, 0, 0, 0.2) 0px 0px 0px 4px inset",
+        "count": 2
+      },
+      {
+        "value": "rgba(0, 0, 0, 0.2) 0px 0px 0px 10px",
+        "count": 2
+      },
+      {
+        "value": "rgba(255, 255, 255, 0.027) 0px 0px 0px 3px inset, rgba(0, 0, 0, 0.4) 0px -2px 0px 0px inset",
+        "count": 2
+      },
+      {
+        "value": "rgba(0, 0, 0, 0.533) 1px 0px 2px 0px inset, rgba(255, 255, 255, 0.133) 1px 1px 0px 0px",
+        "count": 2
+      },
+      {
+        "value": "rgba(0, 0, 0, 0.4) 2px 3px 3px 0px, rgba(255, 255, 255, 0.6) 1px 1px 0px 0px inset",
+        "count": 2
+      },
+      {
+        "value": "rgb(0, 0, 0) 2px 1px 2px 0px inset, rgba(255, 255, 255, 0.533) 1px 1px 0px 0px",
+        "count": 2
+      },
+      {
+        "value": "rgba(0, 0, 0, 0.4) 0px 1px 0px 0px",
+        "count": 2
+      },
+      {
+        "value": "rgba(255, 255, 255, 0.07) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0.04) 0px -1px 0px 0px inset",
+        "count": 1
+      }
+    ],
+    "spacingScale": [
+      {
+        "value": "4px",
+        "count": 6
+      },
+      {
+        "value": "2px",
+        "count": 5
+      },
+      {
+        "value": "14px",
+        "count": 4
+      },
+      {
+        "value": "16px",
+        "count": 4
+      },
+      {
+        "value": "12px",
+        "count": 4
+      },
+      {
+        "value": "10px",
+        "count": 3
+      },
+      {
+        "value": "8px",
+        "count": 3
+      },
+      {
+        "value": "23px",
+        "count": 3
+      },
+      {
+        "value": "18px",
+        "count": 2
+      },
+      {
+        "value": "40px",
+        "count": 2
+      },
+      {
+        "value": "7px",
+        "count": 2
+      },
+      {
+        "value": "20px",
+        "count": 2
+      },
+      {
+        "value": "9px",
+        "count": 1
+      },
+      {
+        "value": "25.077px",
+        "count": 1
+      },
+      {
+        "value": "28.66px",
+        "count": 1
+      },
+      {
+        "value": "17.912px",
+        "count": 1
+      }
+    ],
+    "breakpointsDetected": [
+      520,
+      600,
+      699,
+      700,
+      1000
+    ],
+    "easingsAndDurations": {
+      "easings": [
+        {
+          "value": "ease",
+          "count": 8
+        },
+        {
+          "value": "ease, ease",
+          "count": 5
+        },
+        {
+          "value": "cubic-bezier(0.7, 0, 0.2, 1), ease",
+          "count": 2
+        },
+        {
+          "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+          "count": 2
+        },
+        {
+          "value": "cubic-bezier(0.22, 1, 0.36, 1), ease, ease, cubic-bezier(0.22, 1, 0.36, 1)",
+          "count": 1
+        },
+        {
+          "value": "cubic-bezier(0.2, 0.7, 0.1, 1), ease",
+          "count": 1
+        },
+        {
+          "value": "linear",
+          "count": 1
+        },
+        {
+          "value": "cubic-bezier(0.22, 1, 0.36, 1), ease",
+          "count": 1
+        },
+        {
+          "value": "cubic-bezier(0.22, 1, 0.36, 1), cubic-bezier(0.22, 1, 0.36, 1), cubic-bezier(0.22, 1, 0.36, 1), ease",
+          "count": 1
+        }
+      ],
+      "durations": [
+        {
+          "value": "0.2s, 0.2s",
+          "count": 4
+        },
+        {
+          "value": "0.7s",
+          "count": 3
+        },
+        {
+          "value": "0.2s",
+          "count": 3
+        },
+        {
+          "value": "0.45s",
+          "count": 2
+        },
+        {
+          "value": "0.65s, 0.4s",
+          "count": 2
+        },
+        {
+          "value": "0.7s, 0.7s",
+          "count": 1
+        },
+        {
+          "value": "0.65s, 0.65s, 0.65s, 0.85s",
+          "count": 1
+        },
+        {
+          "value": "0.65s",
+          "count": 1
+        },
+        {
+          "value": "0.24s, 0.2s",
+          "count": 1
+        },
+        {
+          "value": "0.12s",
+          "count": 1
+        }
+      ]
+    }
+  },
+  "typography": {
+    "displayFont": "Restart Soft",
+    "bodyFont": "Restart Soft",
+    "monoFont": "ABC Diatype Mono",
+    "loadedFontsCount": 6,
+    "licensedHostWarnings": [],
+    "scale": [
+      {
+        "tag": "h1",
+        "fontFamily": "\"Restart Soft\", Arial, sans-serif",
+        "fontSize": "32px",
+        "fontWeight": "700",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "sample": "Brands that get that text."
+      },
+      {
+        "tag": "h1",
+        "fontFamily": "\"Restart Soft\", sans-serif",
+        "fontSize": "48px",
+        "fontWeight": "700",
+        "lineHeight": "72px",
+        "letterSpacing": "-1.92px",
+        "sample": "Branding, websites and digital product design."
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "\"Restart Soft\", sans-serif",
+        "fontSize": "24.615px",
+        "fontWeight": "600",
+        "lineHeight": "22.1535px",
+        "letterSpacing": "-1.4769px",
+        "sample": "We designforthat moment."
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "\"Restart Soft\", Arial, sans-serif",
+        "fontSize": "24px",
+        "fontWeight": "700",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "sample": "Selected projects"
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "\"Restart Soft\", sans-serif",
+        "fontSize": "27px",
+        "fontWeight": "700",
+        "lineHeight": "40.5px",
+        "letterSpacing": "normal",
+        "sample": "Selected work"
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "\"Restart Soft\", sans-serif",
+        "fontSize": "32px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "-1.28px",
+        "sample": "Let’s make something unmistakable."
+      },
+      {
+        "tag": "h3",
+        "fontFamily": "\"Restart Soft\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "600",
+        "lineHeight": "16px",
+        "letterSpacing": "-0.64px",
+        "sample": "From where we started to where we are now, the difference is"
+      },
+      {
+        "tag": "h3",
+        "fontFamily": "\"Restart Soft\", Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "-0.64px",
+        "sample": "SOFA, Society for All"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Restart Soft\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "16px",
+        "letterSpacing": "-0.64px",
+        "sample": "A brand that feels like you.Something that stops people mid-"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"ABC Diatype Mono\", SFMono-Regular, Consolas, monospace",
+        "fontSize": "8px",
+        "fontWeight": "400",
+        "lineHeight": "8px",
+        "letterSpacing": "normal",
+        "sample": "Joy through design since 2008"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"ABC Diatype Mono\", SFMono-Regular, Consolas, monospace",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "0.4px",
+        "sample": "Getting things ready"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Restart Soft\", Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "sample": "Drag to rotate and move the gallery. Use arrow keys to explo"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"ABC Diatype Mono\", SFMono-Regular, Consolas, monospace",
+        "fontSize": "9px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "0.72px",
+        "sample": "Drag to explore · Scroll to continue"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Restart Soft\", sans-serif",
+        "fontSize": "33.91px",
+        "fontWeight": "500",
+        "lineHeight": "33.91px",
+        "letterSpacing": "-1.3564px",
+        "sample": "You already know the difference.Between a brand that fits an"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "\"Restart Soft\", sans-serif",
+        "fontSize": "13px",
+        "fontWeight": "500",
+        "lineHeight": "13px",
+        "letterSpacing": "normal",
+        "sample": "← Back"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "\"Restart Soft\", Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "sample": "SOFA, Society for AllNamingBrand identityIllustration"
+      }
+    ]
+  },
+  "layout": {
+    "heroPattern": "webgl-interactive-hero",
+    "sectionCount": 11,
+    "sections": [
+      {
+        "index": 0,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 4,
+          "y": 4,
+          "width": 1432,
+          "height": 892
+        },
+        "display": "block",
+        "position": "absolute",
+        "heading": ""
+      },
+      {
+        "index": 1,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 4,
+          "y": 4,
+          "width": 1432,
+          "height": 892
+        },
+        "display": "block",
+        "position": "absolute",
+        "heading": "We designforthat moment."
+      },
+      {
+        "index": 2,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "display": "none",
+        "position": "absolute",
+        "heading": ""
+      },
+      {
+        "index": 3,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 4,
+          "y": 4,
+          "width": 1432,
+          "height": 892
+        },
+        "display": "block",
+        "position": "absolute",
+        "heading": "For thosewhodon’twantto play it safe."
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 4,
+          "y": 4,
+          "width": 1432,
+          "height": 892
+        },
+        "display": "block",
+        "position": "absolute",
+        "heading": "Selected projects"
+      },
+      {
+        "index": 5,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 4,
+          "y": 4,
+          "width": 1432,
+          "height": 892
+        },
+        "display": "block",
+        "position": "absolute",
+        "heading": "The safest thingyou can do nowis be unmistakable."
+      },
+      {
+        "index": 6,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 4,
+          "y": 4,
+          "width": 1432,
+          "height": 892
+        },
+        "display": "block",
+        "position": "absolute",
+        "heading": "Brands that get that text."
+      },
+      {
+        "index": 7,
+        "tag": "div",
+        "id": "",
+        "rect": {
+          "x": 4,
+          "y": 4,
+          "width": 1432,
+          "height": 892
+        },
+        "display": "block",
+        "position": "absolute",
+        "heading": ""
+      },
+      {
+        "index": 8,
+        "tag": "header",
+        "id": "",
+        "rect": {
+          "x": 4,
+          "y": 4,
+          "width": 1432,
+          "height": 0
+        },
+        "display": "block",
+        "position": "absolute",
+        "heading": ""
+      },
+      {
+        "index": 9,
+        "tag": "div",
+        "id": "",
+        "rect": {
+          "x": 1233,
+          "y": 829,
+          "width": 191,
+          "height": 55
+        },
+        "display": "flex",
+        "position": "absolute",
+        "heading": ""
+      },
+      {
+        "index": 10,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "display": "none",
+        "position": "static",
+        "heading": "Branding, websites and digital product design."
+      }
+    ],
+    "headings": [
+      {
+        "level": 2,
+        "text": "We designforthat moment."
+      },
+      {
+        "level": 2,
+        "text": "For thosewhodon’twantto play it safe."
+      },
+      {
+        "level": 3,
+        "text": "From where we started to where we are now, the difference is night and day."
+      },
+      {
+        "level": 3,
+        "text": "Our new brand has elevated us to a whole new level."
+      },
+      {
+        "level": 3,
+        "text": "We're always impressed by garcy.studio's ability to consistently deliver something extra."
+      },
+      {
+        "level": 3,
+        "text": "garcy.studio offers a full package of services and that’s a really big benefit."
+      },
+      {
+        "level": 3,
+        "text": "My first collaboration with garcy.studio was one of the best rebrandings that I’ve seen."
+      },
+      {
+        "level": 3,
+        "text": "Garcy.studio revitalized our website, skyrocketing our growth and customer engagement beyond expectations."
+      },
+      {
+        "level": 2,
+        "text": "Selected projects"
+      },
+      {
+        "level": 3,
+        "text": "SOFA, Society for All"
+      },
+      {
+        "level": 3,
+        "text": "Koscom"
+      },
+      {
+        "level": 3,
+        "text": "UNIT architekti"
+      },
+      {
+        "level": 3,
+        "text": "Oslo Tennisklubb"
+      },
+      {
+        "level": 3,
+        "text": "Goodveri"
+      },
+      {
+        "level": 3,
+        "text": "Magu"
+      },
+      {
+        "level": 3,
+        "text": "AOMU"
+      },
+      {
+        "level": 3,
+        "text": "Arkády"
+      },
+      {
+        "level": 3,
+        "text": "Luxury Travel Digest"
+      },
+      {
+        "level": 3,
+        "text": "Sunnysoft"
+      },
+      {
+        "level": 3,
+        "text": "Liberální institut"
+      }
+    ],
+    "landmarks": [
+      {
+        "tag": "main",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "section",
+        "role": "",
+        "ariaLabel": "Welcome to garcy.studio"
+      },
+      {
+        "tag": "section",
+        "role": "",
+        "ariaLabel": "We design for that moment"
+      },
+      {
+        "tag": "section",
+        "role": "",
+        "ariaLabel": "Project details"
+      },
+      {
+        "tag": "section",
+        "role": "",
+        "ariaLabel": "Our approach and client stories"
+      },
+      {
+        "tag": "section",
+        "role": "",
+        "ariaLabel": "Selected projects"
+      },
+      {
+        "tag": "nav",
+        "role": "",
+        "ariaLabel": "Project gallery navigation"
+      },
+      {
+        "tag": "section",
+        "role": "",
+        "ariaLabel": "Let’s make it"
+      },
+      {
+        "tag": "section",
+        "role": "",
+        "ariaLabel": "Brands that get that text"
+      },
+      {
+        "tag": "header",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "section",
+        "role": "",
+        "ariaLabel": "Studio overview"
+      },
+      {
+        "tag": "section",
+        "role": "",
+        "ariaLabel": "Choose a studio"
+      },
+      {
+        "tag": "section",
+        "role": "",
+        "ariaLabel": "Contact garcy.studio"
+      }
+    ],
+    "inlineSvgCount": 1
+  },
+  "motion": {
+    "lenisDetected": false,
+    "lenisOptions": null,
+    "pinSpacerCount": 0,
+    "gsapPlugins": [],
+    "gsapEasings": [],
+    "gsapDurations": [],
+    "scrollTriggerConfigs": [],
+    "gsapCallsCount": 0,
+    "keyframes": [
+      {
+        "name": "logo-rise",
+        "body": "@keyframes logo-rise { \n  0% { opacity: 0; transform: translateY(20px); }\n  100% { opacity: 1; transform: translateY(0px); }\n}"
+      },
+      {
+        "name": "entry-actions-in",
+        "body": "@keyframes entry-actions-in { \n  0% { transform: translate(-50%, 8px); }\n  100% { transform: translate(-50%, 0px); }\n}"
+      },
+      {
+        "name": "entry-copy-in",
+        "body": "@keyframes entry-copy-in { \n  0% { opacity: 0; translate: 0px 8px; }\n  100% { opacity: 1; translate: 0px; }\n}"
+      },
+      {
+        "name": "player-dim",
+        "body": "@keyframes player-dim { \n  0% { opacity: 0; filter: blur(8px); }\n  100% { opacity: 1; filter: blur(0px); }\n}"
+      },
+      {
+        "name": "joy-turn",
+        "body": "@keyframes joy-turn { \n  100% { rotate: 360deg; }\n}"
+      },
+      {
+        "name": "next-ready",
+        "body": "@keyframes next-ready { \n  0% { translate: 0px; }\n  35% { translate: 0px -8px; }\n  65% { translate: 0px 3px; }\n  100% { translate: 0px; }\n}"
+      },
+      {
+        "name": "next-float",
+        "body": "@keyframes next-float { \n  0%, 100% { translate: 0px; }\n  50% { translate: 0px -2px; }\n}"
+      },
+      {
+        "name": "next-ready",
+        "body": "@keyframes next-ready { \n  0% { opacity: 0; scale: 0.12; translate: 0px 20px; }\n  35% { opacity: 1; scale: 1.4; translate: 0px -22px; }\n  60% { scale: 0.88; translate: 0px 7px; }\n  80% { scale: 1.08; translate: 0px -4px; }\n  100% { scale: 1; translate: 0px; }\n}"
+      },
+      {
+        "name": "search-form",
+        "body": "@keyframes search-form { \n  0% { opacity: 0; transform: translateY(25px) scale(0.96); }\n  100% { opacity: 1; transform: none; }\n}"
+      },
+      {
+        "name": "menu-expand",
+        "body": "@keyframes menu-expand { \n  0% { clip-path: inset(0px 0px 100%); }\n  100% { clip-path: inset(0px); }\n}"
+      },
+      {
+        "name": "disk-arrival",
+        "body": "@keyframes disk-arrival { \n  0% { transform: translateY(180px); opacity: 0; }\n  100% { transform: none; opacity: 1; }\n}"
+      },
+      {
+        "name": "orbit-enter",
+        "body": "@keyframes orbit-enter { \n  0% { opacity: 0; transform: translate(-50%, 40%) rotateX(25deg); }\n  100% { opacity: 1; transform: translate(-50%, -50%); }\n}"
+      },
+      {
+        "name": "tv-interference",
+        "body": "@keyframes tv-interference { \n  0% { opacity: 0; }\n  15% { opacity: 0.8; transform: translateX(-6px); }\n  35% { opacity: 0.2; transform: translateX(8px); }\n  55% { opacity: 0.6; transform: translateY(12px); }\n  100% { opacity: 0; transform: none; }\n}"
+      },
+      {
+        "name": "screen-disruption",
+        "body": "@keyframes screen-disruption { \n  20% { filter: blur(3px) contrast(2); transform: translateX(-6px); }\n  45% { filter: blur(1px) contrast(1.5); transform: translateX(8px); }\n  100% { filter: none; transform: none; }\n}"
+      },
+      {
+        "name": "menu-background",
+        "body": "@keyframes menu-background { \n  0% { background-color: transparent; opacity: 0.15; }\n  100% { opacity: 1; }\n}"
+      },
+      {
+        "name": "book-appear",
+        "body": "@keyframes book-appear { \n  0% { opacity: 0; transform: translate3d(-65px, 85px, -130px) rotateX(8deg) rotateY(-32deg); }\n  100% { opacity: 1; transform: translateZ(-85px) rotateX(8deg) rotateY(-32deg); }\n}"
+      }
+    ],
+    "scrollMotionHighlights": [
+      {
+        "scrollPct": 25,
+        "changedCount": 2,
+        "samples": [
+          {
+            "selector": "canvas.entry-dither.ambient-dither",
+            "transformBefore": "none",
+            "transformAfter": "none",
+            "opacityBefore": "1",
+            "opacityAfter": "0.237776"
+          },
+          {
+            "selector": "canvas.entry-spotlight",
+            "transformBefore": "none",
+            "transformAfter": "none",
+            "opacityBefore": "0",
+            "opacityAfter": "0.9"
+          }
+        ]
+      },
+      {
+        "scrollPct": 50,
+        "changedCount": 1,
+        "samples": [
+          {
+            "selector": "canvas.entry-dither.ambient-dither",
+            "transformBefore": "none",
+            "transformAfter": "none",
+            "opacityBefore": "0.237776",
+            "opacityAfter": "1"
+          }
+        ]
+      }
+    ],
+    "rafSampleCount": 0,
+    "interactions": [
+      {
+        "selector": "a.awwwards-ribbon",
+        "tag": "a",
+        "text": "",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button.enter-sound.button-yellow",
+        "tag": "button",
+        "text": "Enter studio cookies onsound on",
+        "transition": "background-color 0.2s",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button.enter-silent",
+        "tag": "button",
+        "text": "Enter without cookies",
+        "transition": "background-color 0.2s",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button.person.video-play",
+        "tag": "button",
+        "text": "Lukáš KovaříkCEOBohemian Research",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button.person.video-play",
+        "tag": "button",
+        "text": "Andy KaruzaHead of MarketingNachoNacho",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "div.notifications",
+        "tag": "div",
+        "text": "",
+        "transition": "all",
+        "cursor": "default",
+        "changes": {}
+      },
+      {
+        "selector": "button.sound-button.motion-toggle",
+        "tag": "button",
+        "text": "",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {
+          "opacity": {
+            "before": "0.65",
+            "after": "1"
+          }
+        }
+      }
+    ]
+  },
+  "webgl": {
+    "enginesDetected": [],
+    "contextsCount": 0,
+    "totalDrawCalls": 0,
+    "customShaderCount": 0,
+    "activeShaderCount": 0,
+    "postProcessingPasses": [],
+    "threeMaterials": [],
+    "shaderUniformNames": [],
+    "sampleUniforms": [],
+    "sceneSummary": [],
+    "gpuStats": {
+      "totalFboPasses": 0,
+      "totalInstancedDraws": 0,
+      "maxInstanceCount": 0,
+      "totalUploadedBufferKb": 0,
+      "gpuTexturesCount": 0
+    }
+  }
+}

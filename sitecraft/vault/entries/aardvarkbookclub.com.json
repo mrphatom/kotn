@@ -1,0 +1,1278 @@
+{
+  "slug": "aardvarkbookclub.com",
+  "url": "https://www.aardvarkbookclub.com",
+  "hostname": "www.aardvarkbookclub.com",
+  "title": "Aardvark Book Club - Unbox stories worth talking about",
+  "description": "Pick up to 3 new-release hardcovers every month, delivered right to your door. New releases, gorgeous hardcovers, and zero wandering the aisles required.",
+  "capturedAt": "2026-12-07T18:28:36.902Z",
+  "updatedAt": "2026-12-07T18:28:51.957Z",
+  "captureDirs": [
+    "/tmp/sitecraft-www.aardvarkbookclub.com-1796668023922"
+  ],
+  "thumbnails": {
+    "desktop": "/home/boxd/.sitecraft/vault/thumbs/aardvarkbookclub.com-desktop.png"
+  },
+  "category": "ecommerce",
+  "subcategories": [
+    "editorial"
+  ],
+  "rating": 5,
+  "favorite": true,
+  "mode": "light",
+  "tags": [
+    "book-club",
+    "css-motion-transforms",
+    "ecommerce",
+    "gsap",
+    "handwritten-accent",
+    "lenis",
+    "lenis-smooth-scroll",
+    "light",
+    "micro-interactions",
+    "playful-editorial",
+    "scroll-choreography",
+    "scrolltrigger",
+    "splittext",
+    "subscription-dtc",
+    "webgl-kinetic-display",
+    "webgl-three-js"
+  ],
+  "vibe": "Joyful pop-editorial subscription DTC powered by Lenis + 65 GSAP/21 ScrollTrigger SplitText animations, pairing Champ 120px display, Degular UI, and handwritten notes with violet/yellow/pink/cyan color blocking",
+  "strengths": [
+    "GSAP choreography (CustomEase, ScrollSmoother, ScrollTrigger, SplitText)",
+    "Lenis smooth-scroll inertia",
+    "10 measured hover/transition states"
+  ],
+  "notes": [
+    "Lenis + GSAP choreography: 65 runtime GSAP calls, 21 ScrollTriggers (scrub: 0.2/0.5, elastic.out, SplitText char rotation), 31 recovered source maps, 325 localized assets",
+    "Playful editorial DTC palette: royal violet (#3B308F), pale yellow (#FAED8F), sunshine (#FFD24A), hot pink (#FF008C), cyan (#A4F6F8), and wine (#670A2E) on crisp white/black",
+    "Expressive type trio: Champ 700 (120px H1, 78px H2) + Degular 600 UI + Hello Organichand Webfont handwritten callouts with snappy 0.15s scale button hovers"
+  ],
+  "stack": {
+    "libraries": [
+      "GSAP",
+      "ScrollTrigger",
+      "Lenis",
+      "WebGL / Three.js",
+      "CSS / Motion Transforms"
+    ],
+    "frameworkPayloads": [],
+    "scrollHeight": 12683,
+    "wordCount": 807,
+    "canvasCount": 2,
+    "svgCount": 91,
+    "videoCount": 0
+  },
+  "design": {
+    "pageBackground": "#FFFFFF",
+    "pageText": "#000000",
+    "cssVariables": {
+      "--black": "#000",
+      "--white": "#fff",
+      "--font-size-paragraph-regular": "1.5em",
+      "--violet": "#3b308f",
+      "--font-size-handwritten-regular": "2em",
+      "--font-size-heading-l": "6.5em",
+      "--pale-yellow": "#faed8f",
+      "--font-size-heading-s": "2.5em",
+      "--bright-pink": "#fd48f2",
+      "--cyan": "#1ce8ed",
+      "--wine": "#670a2e",
+      "--yellow": "#ffd24a",
+      "--periwinkle": "#9982de",
+      "--font-size-handwritten-big": "2.5em",
+      "--magenta": "#ff008c",
+      "--orange": "#f9a220",
+      "--header-height": "6.625em",
+      "--grid-gutter": "0px",
+      "--grid-column-width": "calc(((var(--vw,1vw)*100) - (2*var(--grid-margin)))/var(--grid-columns) - (var(--grid-gutter)*(var(--grid-columns) - 1)/var(--grid-columns)))",
+      "--grid-margin": "1.5em",
+      "--soft-orange": "#fddaa6",
+      "--soft-pink": "#ffdbfd",
+      "--pale-blue": "#a4f6f8",
+      "--pale-orange": "#fbbe63",
+      "--pop-up-color": "var(--black)",
+      "--pop-up-logo-color": "var(--white)",
+      "--pop-up-color-background": "var(--white)",
+      "--font-size-heading-xs": "1.875em",
+      "--font-size-paragraph-large": "2em",
+      "--font-size-paragraph-small": "1.25em",
+      "--soft-blue": "#ddfcfc",
+      "--pale-pink": "#feb6fa",
+      "--olive": "#857521",
+      "--font-size-paragraph-medium": "1.75em",
+      "--soft-grey": "#f2f2f2",
+      "--font-size-paragraph-extra-small": "1.125em",
+      "--font-size-heading-xxl": "10em",
+      "--pale-green": "#69fe6f",
+      "--pale-periwinkle": "#c2b4eb",
+      "--soft-wine": "#f0e6ea",
+      "--font-size-heading-m": "5em",
+      "--green": "#2de124",
+      "--soft-periwinkle": "#d7cdf1",
+      "--grid-columns": "12",
+      "--faq-color-merch-green": "#8dec7e",
+      "--faq-color-merch-green-soft": "#CAF7C8"
+    },
+    "colors": [
+      {
+        "hex": "#000000",
+        "oklch": "oklch(0 0 0)",
+        "roles": [
+          "text",
+          "background"
+        ],
+        "count": 575
+      },
+      {
+        "hex": "#3B308F",
+        "oklch": "oklch(0.3829 0.1502 281.9)",
+        "roles": [
+          "text"
+        ],
+        "count": 346
+      },
+      {
+        "hex": "#FFFFFF",
+        "oklch": "oklch(1 0 0)",
+        "roles": [
+          "background",
+          "text"
+        ],
+        "count": 218
+      },
+      {
+        "hex": "#FAED8F",
+        "oklch": "oklch(0.9364 0.1161 101.5)",
+        "roles": [
+          "background",
+          "text"
+        ],
+        "count": 24
+      },
+      {
+        "hex": "#FF008C",
+        "oklch": "oklch(0.649 0.2638 358.7)",
+        "roles": [
+          "background"
+        ],
+        "count": 21
+      },
+      {
+        "hex": "#FFD24A",
+        "oklch": "oklch(0.8797 0.1554 90.1)",
+        "roles": [
+          "background",
+          "text"
+        ],
+        "count": 9
+      },
+      {
+        "hex": "#0000EE",
+        "oklch": "oklch(0.429 0.2973 264.1)",
+        "roles": [
+          "text"
+        ],
+        "count": 8
+      },
+      {
+        "hex": "#A4F6F8",
+        "oklch": "oklch(0.9214 0.0797 197.8)",
+        "roles": [
+          "background",
+          "text"
+        ],
+        "count": 8
+      },
+      {
+        "hex": "#670A2E",
+        "oklch": "oklch(0.3371 0.1256 5.3)",
+        "roles": [
+          "text"
+        ],
+        "count": 8
+      },
+      {
+        "hex": "#100809",
+        "oklch": "oklch(0.1466 0.0148 10.1)",
+        "roles": [
+          "background",
+          "text"
+        ],
+        "count": 7
+      },
+      {
+        "hex": "#9586B7",
+        "oklch": "oklch(0.6513 0.0737 298.4)",
+        "roles": [
+          "background",
+          "text"
+        ],
+        "count": 7
+      },
+      {
+        "hex": "#F1F6DE",
+        "oklch": "oklch(0.963 0.032 116.6)",
+        "roles": [
+          "background",
+          "text"
+        ],
+        "count": 7
+      },
+      {
+        "hex": "#275E1B",
+        "oklch": "oklch(0.4292 0.1145 140.3)",
+        "roles": [
+          "background",
+          "text"
+        ],
+        "count": 7
+      },
+      {
+        "hex": "#ED2630",
+        "oklch": "oklch(0.6088 0.229 25.6)",
+        "roles": [
+          "background",
+          "text"
+        ],
+        "count": 7
+      },
+      {
+        "hex": "#F1B1DB",
+        "oklch": "oklch(0.8322 0.0916 339.8)",
+        "roles": [
+          "background",
+          "text"
+        ],
+        "count": 7
+      },
+      {
+        "hex": "#DDFCFC",
+        "oklch": "oklch(0.9689 0.0321 196.6)",
+        "roles": [
+          "background",
+          "text"
+        ],
+        "count": 7
+      },
+      {
+        "hex": "#FEB6FA",
+        "oklch": "oklch(0.8645 0.1201 328.4)",
+        "roles": [
+          "text"
+        ],
+        "count": 7
+      },
+      {
+        "hex": "#F9A220",
+        "oklch": "oklch(0.781 0.1624 69.5)",
+        "roles": [
+          "background"
+        ],
+        "count": 5
+      },
+      {
+        "hex": "#F2F2F2",
+        "oklch": "oklch(0.9612 0 0)",
+        "roles": [
+          "background"
+        ],
+        "count": 4
+      },
+      {
+        "hex": "#1CE8ED",
+        "oklch": "oklch(0.8461 0.141 197.7)",
+        "roles": [
+          "background"
+        ],
+        "count": 3
+      }
+    ],
+    "gradients": [],
+    "radii": [
+      {
+        "value": "10.5px",
+        "count": 44
+      },
+      {
+        "value": "6px",
+        "count": 24
+      },
+      {
+        "value": "24px",
+        "count": 15
+      },
+      {
+        "value": "18px",
+        "count": 15
+      },
+      {
+        "value": "12px",
+        "count": 8
+      },
+      {
+        "value": "0px 0px 24px 24px",
+        "count": 6
+      },
+      {
+        "value": "60px",
+        "count": 5
+      },
+      {
+        "value": "50%",
+        "count": 4
+      },
+      {
+        "value": "19.5px",
+        "count": 4
+      }
+    ],
+    "shadows": [
+      {
+        "value": "rgb(255, 255, 255) 0px 0px 0px 3px",
+        "count": 44
+      }
+    ],
+    "spacingScale": [
+      {
+        "value": "12px",
+        "count": 26
+      },
+      {
+        "value": "9px",
+        "count": 24
+      },
+      {
+        "value": "6px",
+        "count": 22
+      },
+      {
+        "value": "15px",
+        "count": 19
+      },
+      {
+        "value": "24px",
+        "count": 17
+      },
+      {
+        "value": "5.25px",
+        "count": 12
+      },
+      {
+        "value": "1.5px",
+        "count": 11
+      },
+      {
+        "value": "18px",
+        "count": 10
+      },
+      {
+        "value": "3px",
+        "count": 6
+      },
+      {
+        "value": "18.75px",
+        "count": 5
+      },
+      {
+        "value": "27px",
+        "count": 5
+      },
+      {
+        "value": "30px",
+        "count": 4
+      },
+      {
+        "value": "21.75px",
+        "count": 3
+      },
+      {
+        "value": "120px",
+        "count": 2
+      },
+      {
+        "value": "34.5px",
+        "count": 2
+      },
+      {
+        "value": "12.75px",
+        "count": 1
+      }
+    ],
+    "breakpointsDetected": [
+      479,
+      767,
+      768,
+      991
+    ],
+    "easingsAndDurations": {
+      "easings": [
+        {
+          "value": "ease",
+          "count": 44
+        },
+        {
+          "value": "cubic-bezier(0.59, 1, 0.88, 1.01), cubic-bezier(0.59, 1, 0.88, 1.01)",
+          "count": 39
+        },
+        {
+          "value": "cubic-bezier(0.32, 0.72, 0, 1)",
+          "count": 33
+        },
+        {
+          "value": "cubic-bezier(0.4, 0, 0.2, 1)",
+          "count": 25
+        },
+        {
+          "value": "cubic-bezier(0.32, 0.72, 0, 1), cubic-bezier(0.34, 1.57, 0.64, 1), cubic-bezier(0.32, 0.72, 0, 1)",
+          "count": 22
+        },
+        {
+          "value": "cubic-bezier(0.59, 1, 0.88, 1.01), cubic-bezier(0.59, 1, 0.88, 1.01), cubic-bezier(0.59, 1, 0.88, 1.01)",
+          "count": 18
+        },
+        {
+          "value": "cubic-bezier(0.32, 0.72, 0, 1), cubic-bezier(0.34, 2.27, 0.64, 1), cubic-bezier(0.34, 2.27, 0.64, 1), cubic-bezier(0.34, 2.27, 0.64, 1)",
+          "count": 12
+        },
+        {
+          "value": "cubic-bezier(0.34, 1.57, 0.64, 1)",
+          "count": 6
+        },
+        {
+          "value": "cubic-bezier(0.32, 0.72, 0, 1), cubic-bezier(0.34, 1.57, 0.64, 1)",
+          "count": 6
+        },
+        {
+          "value": "linear(0 0%, 0.5737 7.6%, 0.8382 11.87%, 0.9463 14.19%, 1.0292 16.54%, 1.0886 18.97%, 1.1258 21.53%, 1.137 22.97%, 1.1424 24.48%, 1.1423 26.1%, 1.1366 27.86%, 1.1165 31.01%, 1.0507 38.62%, 1.0219 42.57%, 0.9995 46.99%, 0.9872 51.63%, 0.9842 58.77%, 1.0011 81.26%, 1 100%), cubic-bezier(0.34, 1.57, 0.64, 1), linear(0 0%, 0.5737 7.6%, 0.8382 11.87%, 0.9463 14.19%, 1.0292 16.54%, 1.0886 18.97%, 1.1258 21.53%, 1.137 22.97%, 1.1424 24.48%, 1.1423 26.1%, 1.1366 27.86%, 1.1165 31.01%, 1.0507 38.62%, 1.0219 42.57%, 0.9995 46.99%, 0.9872 51.63%, 0.9842 58.77%, 1.0011 81.26%, 1 100%)",
+          "count": 4
+        }
+      ],
+      "durations": [
+        {
+          "value": "0.2s",
+          "count": 44
+        },
+        {
+          "value": "0.15s, 0.15s",
+          "count": 39
+        },
+        {
+          "value": "0.15s",
+          "count": 25
+        },
+        {
+          "value": "0.15s, 0.35s, 0.25s",
+          "count": 22
+        },
+        {
+          "value": "0.15s, 0.15s, 0.15s",
+          "count": 18
+        },
+        {
+          "value": "0.25s",
+          "count": 15
+        },
+        {
+          "value": "0.5s",
+          "count": 12
+        },
+        {
+          "value": "0.1s, 0.35s, 0.35s, 0.35s",
+          "count": 12
+        },
+        {
+          "value": "0.35s",
+          "count": 6
+        },
+        {
+          "value": "0.4s",
+          "count": 6
+        }
+      ]
+    }
+  },
+  "typography": {
+    "displayFont": "Champ",
+    "bodyFont": "Degular",
+    "monoFont": null,
+    "loadedFontsCount": 6,
+    "licensedHostWarnings": [],
+    "scale": [
+      {
+        "tag": "h1",
+        "fontFamily": "Champ, Arial, sans-serif",
+        "fontSize": "120px",
+        "fontWeight": "700",
+        "lineHeight": "96px",
+        "letterSpacing": "-1.2px",
+        "sample": "Unbox stories worth talking about"
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "Champ, Arial, sans-serif",
+        "fontSize": "78px",
+        "fontWeight": "700",
+        "lineHeight": "62.4px",
+        "letterSpacing": "-0.78px",
+        "sample": "Our Dec books"
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "Degular, Arial, sans-serif",
+        "fontSize": "24px",
+        "fontWeight": "600",
+        "lineHeight": "28.8px",
+        "letterSpacing": "-0.48px",
+        "sample": "Choose from"
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "Degular, Arial, sans-serif",
+        "fontSize": "139.5px",
+        "fontWeight": "700",
+        "lineHeight": "36px",
+        "letterSpacing": "normal",
+        "sample": "A gift outside of the box"
+      },
+      {
+        "tag": "h3",
+        "fontFamily": "Champ, Arial, sans-serif",
+        "fontSize": "22.5px",
+        "fontWeight": "700",
+        "lineHeight": "19.8px",
+        "letterSpacing": "normal",
+        "sample": "Want to join the Club?"
+      },
+      {
+        "tag": "h3",
+        "fontFamily": "Champ, Arial, sans-serif",
+        "fontSize": "30px",
+        "fontWeight": "700",
+        "lineHeight": "26.4px",
+        "letterSpacing": "normal",
+        "sample": "A Beautiful Couple"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Degular, Arial, sans-serif",
+        "fontSize": "18px",
+        "fontWeight": "600",
+        "lineHeight": "21.6px",
+        "letterSpacing": "-0.36px",
+        "sample": "Join the book club that’s anything but traditional. Choose u"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Hello Organichand Webfont\", Arial, sans-serif",
+        "fontSize": "24px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "-0.48px",
+        "sample": "Shipping to the USA & Canada"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Degular, Arial, sans-serif",
+        "fontSize": "24px",
+        "fontWeight": "600",
+        "lineHeight": "28.8px",
+        "letterSpacing": "-0.48px",
+        "sample": "We drop new books on the 1st of every month. Call us creatur"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Degular, Arial, sans-serif",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "lineHeight": "18px",
+        "letterSpacing": "-0.3px",
+        "sample": "Her husband killed someone. She’s the only witness.A fast-pa"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "Degular, Arial, sans-serif",
+        "fontSize": "12px",
+        "fontWeight": "600",
+        "lineHeight": "14.4px",
+        "letterSpacing": "-0.12px",
+        "sample": "All Books"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "Degular, Arial, sans-serif",
+        "fontSize": "12px",
+        "fontWeight": "700",
+        "lineHeight": "18px",
+        "letterSpacing": "-0.36px",
+        "sample": "Log-in / Sign-up"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "Degular, Arial, sans-serif",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "lineHeight": "18px",
+        "letterSpacing": "-0.3px",
+        "sample": "en"
+      },
+      {
+        "tag": "button",
+        "fontFamily": "Degular, Arial, sans-serif",
+        "fontSize": "12px",
+        "fontWeight": "700",
+        "lineHeight": "18px",
+        "letterSpacing": "-0.36px",
+        "sample": "Menu"
+      },
+      {
+        "tag": "nav",
+        "fontFamily": "Degular, Arial, sans-serif",
+        "fontSize": "12px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "sample": "All BooksGiftingMerchFAQLog-in / Sign-up"
+      }
+    ]
+  },
+  "layout": {
+    "heroPattern": "webgl-kinetic-display",
+    "sectionCount": 19,
+    "sections": [
+      {
+        "index": 0,
+        "tag": "header",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 80
+        },
+        "display": "flex",
+        "position": "fixed",
+        "heading": ""
+      },
+      {
+        "index": 1,
+        "tag": "header",
+        "id": "",
+        "rect": {
+          "x": 360,
+          "y": 315,
+          "width": 720,
+          "height": 39
+        },
+        "display": "flex",
+        "position": "sticky",
+        "heading": ""
+      },
+      {
+        "index": 2,
+        "tag": "footer",
+        "id": "",
+        "rect": {
+          "x": 606,
+          "y": 661,
+          "width": 228,
+          "height": 104
+        },
+        "display": "flex",
+        "position": "static",
+        "heading": ""
+      },
+      {
+        "index": 3,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 1050
+        },
+        "display": "flex",
+        "position": "relative",
+        "heading": "Unbox stories worth talking about"
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 1050,
+          "width": 1440,
+          "height": 1164
+        },
+        "display": "block",
+        "position": "static",
+        "heading": "Our Dec books"
+      },
+      {
+        "index": 5,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 2214,
+          "width": 1440,
+          "height": 836
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "How it works"
+      },
+      {
+        "index": 6,
+        "tag": "header",
+        "id": "",
+        "rect": {
+          "x": 18,
+          "y": 2232,
+          "width": 1404,
+          "height": 152
+        },
+        "display": "flex",
+        "position": "relative",
+        "heading": "How it works"
+      },
+      {
+        "index": 7,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 3033,
+          "width": 1440,
+          "height": 2700
+        },
+        "display": "block",
+        "position": "static",
+        "heading": "Want to join the Club?"
+      },
+      {
+        "index": 8,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 5733,
+          "width": 1440,
+          "height": 1390
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "Choose from"
+      },
+      {
+        "index": 9,
+        "tag": "header",
+        "id": "",
+        "rect": {
+          "x": 18,
+          "y": 5733,
+          "width": 1404,
+          "height": 149
+        },
+        "display": "flex",
+        "position": "relative",
+        "heading": "Choose from"
+      },
+      {
+        "index": 10,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 7122,
+          "width": 1440,
+          "height": 810
+        },
+        "display": "flex",
+        "position": "relative",
+        "heading": ""
+      },
+      {
+        "index": 11,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 7932,
+          "width": 1440,
+          "height": 685
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "Common questions"
+      },
+      {
+        "index": 12,
+        "tag": "header",
+        "id": "",
+        "rect": {
+          "x": 18,
+          "y": 7932,
+          "width": 1404,
+          "height": 326
+        },
+        "display": "flex",
+        "position": "static",
+        "heading": "Common questions"
+      },
+      {
+        "index": 13,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 8617,
+          "width": 1440,
+          "height": 971
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "A gift outside of the box"
+      },
+      {
+        "index": 14,
+        "tag": "header",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 8617,
+          "width": 1440,
+          "height": 282
+        },
+        "display": "block",
+        "position": "static",
+        "heading": "A gift outside of the box"
+      },
+      {
+        "index": 15,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 9588,
+          "width": 1440,
+          "height": 335
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": ""
+      },
+      {
+        "index": 16,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 9923,
+          "width": 1440,
+          "height": 1149
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "Want to join the Club?"
+      },
+      {
+        "index": 17,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 11072,
+          "width": 1440,
+          "height": 1185
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "Aardvark Exclusive"
+      },
+      {
+        "index": 18,
+        "tag": "footer",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 12136,
+          "width": 1440,
+          "height": 547
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "Join our mailing list"
+      }
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Unbox stories worth talking about"
+      },
+      {
+        "level": 3,
+        "text": "Want to join the Club?"
+      },
+      {
+        "level": 2,
+        "text": "Our Dec books"
+      },
+      {
+        "level": 3,
+        "text": "A Beautiful Couple"
+      },
+      {
+        "level": 3,
+        "text": "Compensation"
+      },
+      {
+        "level": 3,
+        "text": "Honeysuckle"
+      },
+      {
+        "level": 3,
+        "text": "The Santa Claus Con"
+      },
+      {
+        "level": 3,
+        "text": "Twelve Bad Nights"
+      },
+      {
+        "level": 3,
+        "text": "Villain Edit"
+      },
+      {
+        "level": 2,
+        "text": "How it works"
+      },
+      {
+        "level": 3,
+        "text": "Explore our books"
+      },
+      {
+        "level": 3,
+        "text": "Build your box"
+      },
+      {
+        "level": 3,
+        "text": "Check your doorstep"
+      },
+      {
+        "level": 3,
+        "text": "Share your reads"
+      },
+      {
+        "level": 3,
+        "text": "Want to join the Club?"
+      },
+      {
+        "level": 2,
+        "text": "Choose from"
+      },
+      {
+        "level": 3,
+        "text": "Want to join the Club?"
+      },
+      {
+        "level": 2,
+        "text": "Common questions"
+      },
+      {
+        "level": 3,
+        "text": "How much does membership cost, my wallet is asking?"
+      },
+      {
+        "level": 3,
+        "text": "What countries does Aardvark ship to?"
+      }
+    ],
+    "landmarks": [
+      {
+        "tag": "header",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "nav",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "header",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "nav",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "footer",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "main",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "header",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "header",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "header",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "header",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "footer",
+        "role": "",
+        "ariaLabel": ""
+      }
+    ],
+    "inlineSvgCount": 40
+  },
+  "motion": {
+    "lenisDetected": true,
+    "lenisOptions": null,
+    "pinSpacerCount": 0,
+    "gsapPlugins": [
+      "CustomEase",
+      "ScrollSmoother",
+      "ScrollTrigger",
+      "SplitText"
+    ],
+    "gsapEasings": [
+      "circ.out",
+      "elastic.in(1,0.72)",
+      "elastic.out(1, 0.72)",
+      "elastic.out(1, 0.75)",
+      "elastic.out(1,0.4)",
+      "elastic.out(1,0.72)",
+      "elastic.out(1,0.75)",
+      "expo",
+      "expo.out",
+      "none",
+      "power1.in",
+      "power1.inOut",
+      "power2.in",
+      "power2.out",
+      "power4",
+      "sine.inOut"
+    ],
+    "gsapDurations": [
+      0.2,
+      0.25,
+      0.35,
+      0.4,
+      0.45,
+      0.5,
+      0.6,
+      0.625,
+      0.65,
+      0.7,
+      0.725,
+      0.75,
+      0.8,
+      0.85,
+      0.875,
+      0.95,
+      1,
+      1.05,
+      1.1,
+      1.25,
+      3
+    ],
+    "scrollTriggerConfigs": [
+      "scrollTrigger: { trigger: trigger, start: \"top 80%\", // trigger kommt unten in den Viewport end: \"bottom bottom\", toggleActions: \"play none none reverse\", }",
+      "scrollTrigger: { trigger: wrap, start: startTrigger, end: endTrigger, scrub: true }",
+      "scrollTrigger: { trigger: element, start: '-40% bottom', end: '60% top', scrub: 0.5 }",
+      "scrollTrigger: { trigger: element, start: \"top 72%\", once: true, }",
+      "scrollTrigger: { trigger: element, start: \"top 25%\", once: true, }",
+      "scrollTrigger: { trigger: element, start: \"top 85%\", once: true, }",
+      "scrollTrigger: { trigger: element, start: \"top 95%\", }",
+      "scrollTrigger: { trigger: el, start: \"clamp(top bottom)\", end: \"clamp(top top)\", scrub: 0.2, }"
+    ],
+    "gsapCallsCount": 65,
+    "keyframes": [
+      {
+        "name": "spin",
+        "body": "@keyframes spin { \n  0% { transform: rotate(0deg); }\n  100% { transform: rotate(360deg); }\n}"
+      }
+    ],
+    "scrollMotionHighlights": [
+      {
+        "scrollPct": 25,
+        "changedCount": 33,
+        "samples": [
+          {
+            "selector": "path",
+            "transformBefore": "matrix(0.99993, 0.0118, -0.0118, 0.99993, 10.0931, -13.2108)",
+            "transformAfter": "matrix(0.9999, 0.01433, -0.01433, 0.9999, 12.274, -16.0306)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "path",
+            "transformBefore": "matrix(0.99993, 0.0118, -0.0118, 0.99993, 15.4804, -16.1017)",
+            "transformAfter": "matrix(0.9999, 0.01433, -0.01433, 0.9999, 18.8201, -19.5345)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "span.split-char",
+            "transformBefore": "matrix(0.999883, -0.0153077, 0.0153077, 0.999883, 0.24, -0.4776)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "span.split-char",
+            "transformBefore": "matrix(0.999811, -0.0194225, 0.0194225, 0.999811, 0.3024, -0.6072)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 50,
+        "changedCount": 2,
+        "samples": [
+          {
+            "selector": "path",
+            "transformBefore": "matrix(0.9999, 0.01433, -0.01433, 0.9999, 12.274, -16.0306)",
+            "transformAfter": "matrix(0.9999, 0.01381, -0.01381, 0.9999, 11.8327, -15.4458)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "path",
+            "transformBefore": "matrix(0.9999, 0.01433, -0.01433, 0.9999, 18.8201, -19.5345)",
+            "transformAfter": "matrix(0.9999, 0.01381, -0.01381, 0.9999, 18.1422, -18.8209)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      }
+    ],
+    "rafSampleCount": 0,
+    "interactions": [
+      {
+        "selector": "a.header__title-link.w-inline-block",
+        "tag": "a",
+        "text": "",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.button.w-inline-block",
+        "tag": "a",
+        "text": "All Books",
+        "transition": "scale 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.button.w-inline-block",
+        "tag": "a",
+        "text": "Gifting",
+        "transition": "scale 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.button.w-inline-block",
+        "tag": "a",
+        "text": "Merch",
+        "transition": "scale 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.button.w-inline-block",
+        "tag": "a",
+        "text": "FAQ",
+        "transition": "scale 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.button-alt.w-inline-block",
+        "tag": "a",
+        "text": "Log-in / Sign-up",
+        "transition": "scale 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.button.w-inline-block",
+        "tag": "a",
+        "text": "🇬🇧 Shopping from the UK?",
+        "transition": "scale 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.button-social.w-inline-block",
+        "tag": "a",
+        "text": "",
+        "transition": "scale 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.button-alt.w-inline-block",
+        "tag": "a",
+        "text": "Log-in / Sign-up now",
+        "transition": "scale 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button.pop-up__button",
+        "tag": "button",
+        "text": "",
+        "transition": "scale 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "pointer",
+        "changes": {}
+      }
+    ]
+  },
+  "webgl": {
+    "enginesDetected": [],
+    "contextsCount": 0,
+    "totalDrawCalls": 0,
+    "customShaderCount": 0,
+    "activeShaderCount": 0,
+    "postProcessingPasses": [],
+    "threeMaterials": [],
+    "shaderUniformNames": [],
+    "sampleUniforms": [],
+    "sceneSummary": [],
+    "gpuStats": {
+      "totalFboPasses": 0,
+      "totalInstancedDraws": 0,
+      "maxInstanceCount": 0,
+      "totalUploadedBufferKb": 0,
+      "gpuTexturesCount": 0
+    }
+  }
+}

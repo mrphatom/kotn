@@ -1,0 +1,119 @@
+[
+  {
+    "id": "lesson-align-secondary-hero-cta-vertically-centered-wit",
+    "lesson": "Align secondary hero CTA vertically centered with primary CTA pill",
+    "fix": "Always set align-items: center (items-center) on hero CTA flex rows so text links never float top-aligned beside pill buttons.",
+    "area": "layout",
+    "scopes": [
+      "global"
+    ],
+    "origin": "user-correction",
+    "timesReinforced": 1,
+    "createdAt": "2026-12-29T19:12:17.215Z",
+    "updatedAt": "2026-12-29T19:12:17.215Z"
+  },
+  {
+    "id": "lesson-avoid-repeating-arrow-icons-across-every-button-",
+    "lesson": "Avoid repeating arrow icons across every button/link in a single view",
+    "fix": "Reserve directional arrows (→ / ↓) for at most 1 primary CTA per section; drop decorative arrows from secondary links and scroll labels.",
+    "area": "micro-interaction",
+    "scopes": [
+      "global"
+    ],
+    "origin": "user-correction",
+    "timesReinforced": 1,
+    "createdAt": "2026-12-29T19:12:17.260Z",
+    "updatedAt": "2026-12-29T19:12:17.260Z"
+  },
+  {
+    "id": "lesson-keep-initial-page-preloader-curtains-fast-and-no",
+    "lesson": "Keep initial page preloader curtains fast and non-blocking",
+    "fix": "Cap intro curtains at <= 800ms or trigger reveal on DOMContentLoaded so mobile first-paint never stalls on a solid curtain.",
+    "area": "motion",
+    "scopes": [
+      "global"
+    ],
+    "origin": "user-correction",
+    "timesReinforced": 1,
+    "createdAt": "2026-12-29T19:12:17.310Z",
+    "updatedAt": "2026-12-29T19:12:17.310Z"
+  },
+  {
+    "id": "lesson-keep-mobile-hero-primary-cta-and-focal-imagery-v",
+    "lesson": "Keep mobile hero primary CTA and focal imagery visible within the 844px fold",
+    "fix": "Tighten mobile hero spacing and place a compact focal media crop above or beside copy so the primary action is never pushed below the first mobile screen.",
+    "area": "layout",
+    "scopes": [
+      "global"
+    ],
+    "origin": "user-correction",
+    "timesReinforced": 1,
+    "createdAt": "2026-12-29T19:12:17.362Z",
+    "updatedAt": "2026-12-29T19:12:17.362Z"
+  },
+  {
+    "id": "lesson-enforce-strict-max-2-font-families-per-page-plus",
+    "lesson": "Enforce strict max 2 font families per page (plus optional mono for code/data)",
+    "fix": "Limit display + body to 2 font families total (or 1 variable family + 1 mono). Never mix 3+ display/editorial/sans families (e.g. Bricolage + Fraunces + Instrument Sans + DM Mono).",
+    "area": "typography",
+    "scopes": [
+      "global"
+    ],
+    "origin": "user-correction",
+    "timesReinforced": 1,
+    "createdAt": "2026-12-29T19:17:56.942Z",
+    "updatedAt": "2026-12-29T19:17:56.942Z"
+  },
+  {
+    "id": "lesson-build-focused-single-idea-heroes-without-clutter",
+    "lesson": "Build focused single-idea heroes without clutter stacking",
+    "fix": "Pick one hero format (full-width tucked title + cutout overlap, bottom monumental wordmark with darkened scrim + monospace details, or 3-second single-subject opening). Never stack eyebrow + mixed sans/italic-serif headline + dual CTAs + search bar + floating corner card in one hero.",
+    "area": "layout",
+    "scopes": [
+      "global"
+    ],
+    "origin": "user-correction",
+    "timesReinforced": 1,
+    "createdAt": "2026-12-29T19:17:57.008Z",
+    "updatedAt": "2026-12-29T19:17:57.008Z"
+  },
+  {
+    "id": "lesson-apply-the-60-30-10-color-role-rule-on-every-layo",
+    "lesson": "Apply the 60-30-10 color role rule on every layout",
+    "fix": "Give every color a job: 60% dominant background canvas, 30% content/surface on top, 10% key highlight/accent only.",
+    "area": "color",
+    "scopes": [
+      "global"
+    ],
+    "origin": "user-correction",
+    "timesReinforced": 1,
+    "createdAt": "2026-12-29T23:03:29.186Z",
+    "updatedAt": "2026-12-29T23:03:29.186Z"
+  },
+  {
+    "id": "lesson-break-predictable-boxed-heroes-with-subject-type",
+    "lesson": "Break predictable boxed heroes with subject-type depth",
+    "fix": "Cross the headline plane with the focal subject (never parked), repeat anchor words behind floating cutouts, scale titles behind silhouettes, stack display text to fill sky/negative space, split portraits into grids, or mask media inside monumental letters.",
+    "area": "layout",
+    "scopes": [
+      "global"
+    ],
+    "origin": "user-correction",
+    "timesReinforced": 1,
+    "createdAt": "2026-12-29T23:03:29.240Z",
+    "updatedAt": "2026-12-29T23:03:29.240Z"
+  },
+  {
+    "id": "lesson-use-physical-asymmetric-high-craft-ui-transition",
+    "lesson": "Use physical, asymmetric high-craft UI transitions",
+    "fix": "Toasts leave faster than they arrive; dark mode wipes radially from toggle; digits roll as odometers; checkmarks draw via stroke-dashoffset; avatars fan out or lift neighbours; drag lifts card and parts siblings; delete collapses row cleanly.",
+    "area": "motion",
+    "scopes": [
+      "global"
+    ],
+    "origin": "user-correction",
+    "timesReinforced": 1,
+    "createdAt": "2026-12-29T23:03:29.299Z",
+    "updatedAt": "2026-12-29T23:03:29.299Z"
+  }
+]

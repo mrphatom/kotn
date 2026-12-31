@@ -1,0 +1,547 @@
+{
+  "slug": "stabyl.com",
+  "url": "https://stabyl.com",
+  "hostname": "stabyl.com",
+  "title": "Stabyl | Liquidity, On Demand",
+  "description": "Stabyl is financial infrastructure that gives institutions programmatic access to FX liquidity and connected settlement across high-growth markets.",
+  "capturedAt": "2026-12-07T14:50:52.210Z",
+  "updatedAt": "2026-12-07T14:51:31.573Z",
+  "captureDirs": [
+    "/tmp/sitecraft-stabyl.com-1796655030635"
+  ],
+  "thumbnails": {
+    "desktop": "/home/boxd/.sitecraft/vault/thumbs/stabyl.com-desktop.png",
+    "mobile": "/home/boxd/.sitecraft/vault/thumbs/stabyl.com-mobile.png"
+  },
+  "category": "fintech",
+  "subcategories": [
+    "saas"
+  ],
+  "rating": 4,
+  "favorite": false,
+  "mode": "light",
+  "tags": [
+    "b2b-infra",
+    "css-motion-transforms",
+    "fintech",
+    "framer",
+    "framer-motion",
+    "fx-liquidity",
+    "institutional",
+    "light",
+    "micro-interactions",
+    "minimal",
+    "monochrome",
+    "oversized-editorial-type"
+  ],
+  "vibe": "Institutional FX & liquidity infrastructure built in Framer with calm monochrome polarity (#FFFFFF / #000000 / #1C1C1C), Host Grotesk display type, and disciplined cobalt/orange accents",
+  "strengths": [
+    "4 measured hover/transition states"
+  ],
+  "notes": [
+    "Framer-built institutional FX liquidity & settlement site with clean monochrome hierarchy (#000, #1C1C1C, #5E5E5E on #FFF/#F9F9F9)",
+    "Host Grotesk 500 display scale (72px H1 -> 60px H2 -> 48px H3 -> 36px H4) paired with Inter body copy",
+    "Restrained pill CTA hover states (#F0F0F0 -> #E4E4E4) and structured institutional value-prop cadence"
+  ],
+  "stack": {
+    "libraries": [
+      "Framer Motion",
+      "CSS / Motion Transforms"
+    ],
+    "frameworkPayloads": [
+      "Framer"
+    ],
+    "scrollHeight": 7764,
+    "wordCount": 458,
+    "canvasCount": 0,
+    "svgCount": 35,
+    "videoCount": 0
+  },
+  "design": {
+    "pageBackground": "#FFFFFF",
+    "pageText": "#000000",
+    "cssVariables": {},
+    "colors": [
+      {
+        "hex": "#000000",
+        "oklch": "oklch(0 0 0)",
+        "roles": [
+          "text",
+          "background"
+        ],
+        "count": 440
+      },
+      {
+        "hex": "#0000EE",
+        "oklch": "oklch(0.429 0.2973 264.1)",
+        "roles": [
+          "text"
+        ],
+        "count": 49
+      },
+      {
+        "hex": "#FFFFFF",
+        "oklch": "oklch(1 0 0)",
+        "roles": [
+          "background",
+          "text"
+        ],
+        "count": 18
+      },
+      {
+        "hex": "#1C1C1C",
+        "oklch": "oklch(0.2264 0 0)",
+        "roles": [
+          "text"
+        ],
+        "count": 17
+      },
+      {
+        "hex": "#5E5E5E",
+        "oklch": "oklch(0.4819 0 0)",
+        "roles": [
+          "text"
+        ],
+        "count": 16
+      },
+      {
+        "hex": "#22242A",
+        "oklch": "oklch(0.2608 0.0116 270.9)",
+        "roles": [
+          "text"
+        ],
+        "count": 8
+      },
+      {
+        "hex": "#B5B5B5",
+        "oklch": "oklch(0.7731 0 0)",
+        "roles": [
+          "text"
+        ],
+        "count": 4
+      },
+      {
+        "hex": "#F0F0F0",
+        "oklch": "oklch(0.9551 0 0)",
+        "roles": [
+          "background"
+        ],
+        "count": 3
+      },
+      {
+        "hex": "#F9F9F9",
+        "oklch": "oklch(0.9821 0 0)",
+        "roles": [
+          "background"
+        ],
+        "count": 3
+      },
+      {
+        "hex": "#444444",
+        "oklch": "oklch(0.3867 0 0)",
+        "roles": [
+          "text"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#EEEEEE",
+        "oklch": "oklch(0.9491 0 0)",
+        "roles": [
+          "background"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#0835D0",
+        "oklch": "oklch(0.4347 0.237 264.3)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#121212",
+        "oklch": "oklch(0.1822 0 0)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#FF5B23",
+        "oklch": "oklch(0.6837 0.2094 37.4)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      }
+    ],
+    "gradients": [],
+    "radii": [
+      {
+        "value": "8px",
+        "count": 12
+      },
+      {
+        "value": "1000px",
+        "count": 7
+      },
+      {
+        "value": "2px",
+        "count": 6
+      },
+      {
+        "value": "24px",
+        "count": 3
+      },
+      {
+        "value": "4px",
+        "count": 2
+      },
+      {
+        "value": "14px",
+        "count": 2
+      },
+      {
+        "value": "100px",
+        "count": 2
+      },
+      {
+        "value": "6px",
+        "count": 1
+      }
+    ],
+    "shadows": [
+      {
+        "value": "rgba(0, 0, 0, 0.05) 0px 0px 0px 1px inset",
+        "count": 2
+      }
+    ],
+    "spacingScale": [
+      {
+        "value": "8px",
+        "count": 17
+      },
+      {
+        "value": "32px",
+        "count": 17
+      },
+      {
+        "value": "20px",
+        "count": 16
+      },
+      {
+        "value": "12px",
+        "count": 11
+      },
+      {
+        "value": "10px",
+        "count": 9
+      },
+      {
+        "value": "16px",
+        "count": 9
+      },
+      {
+        "value": "14px",
+        "count": 9
+      },
+      {
+        "value": "24px",
+        "count": 9
+      },
+      {
+        "value": "80px",
+        "count": 9
+      },
+      {
+        "value": "4px",
+        "count": 8
+      },
+      {
+        "value": "64px",
+        "count": 5
+      },
+      {
+        "value": "6px",
+        "count": 5
+      },
+      {
+        "value": "40px",
+        "count": 4
+      },
+      {
+        "value": "168px",
+        "count": 4
+      },
+      {
+        "value": "200px",
+        "count": 4
+      },
+      {
+        "value": "160px",
+        "count": 3
+      }
+    ],
+    "breakpointsDetected": [
+      809,
+      810,
+      1199,
+      1279,
+      1280
+    ],
+    "easingsAndDurations": {
+      "easings": [],
+      "durations": []
+    }
+  },
+  "typography": {
+    "displayFont": "Host Grotesk",
+    "bodyFont": "Host Grotesk",
+    "monoFont": "Fragment Mono",
+    "loadedFontsCount": 50,
+    "licensedHostWarnings": [],
+    "scale": [
+      {
+        "tag": "h1",
+        "fontFamily": "\"Host Grotesk\", \"Host Grotesk Placeholder\", sans-serif",
+        "fontSize": "72px",
+        "fontWeight": "500",
+        "lineHeight": "86px",
+        "letterSpacing": "normal",
+        "sample": "Liquidity, On Demand."
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "\"Host Grotesk\", \"Host Grotesk Placeholder\", sans-serif",
+        "fontSize": "60px",
+        "fontWeight": "500",
+        "lineHeight": "72px",
+        "letterSpacing": "-0.5px",
+        "sample": "Liquidity, On Demand."
+      },
+      {
+        "tag": "h3",
+        "fontFamily": "\"Host Grotesk\", \"Host Grotesk Placeholder\", sans-serif",
+        "fontSize": "48px",
+        "fontWeight": "500",
+        "lineHeight": "58px",
+        "letterSpacing": "-0.5px",
+        "sample": "One infrastructure layer for liquidity,FX, and settlement"
+      },
+      {
+        "tag": "h4",
+        "fontFamily": "\"Host Grotesk\", \"Host Grotesk Placeholder\", sans-serif",
+        "fontSize": "36px",
+        "fontWeight": "500",
+        "lineHeight": "44px",
+        "letterSpacing": "1px",
+        "sample": "Access liquidity in one place"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Host Grotesk\", \"Host Grotesk Placeholder\", sans-serif",
+        "fontSize": "27px",
+        "fontWeight": "400",
+        "lineHeight": "32.4px",
+        "letterSpacing": "-1.35px",
+        "sample": "stabyl"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Inter, \"Inter Placeholder\", sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "sample": "About us"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Host Grotesk\", \"Host Grotesk Placeholder\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "sample": "Request Access"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Inter, \"Inter Placeholder\", sans-serif",
+        "fontSize": "20px",
+        "fontWeight": "400",
+        "lineHeight": "28px",
+        "letterSpacing": "0.4px",
+        "sample": "Stabyl gives institutions programmatic access to FX liquidit"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Inter, \"Inter Placeholder\", sans-serif",
+        "fontSize": "18px",
+        "fontWeight": "400",
+        "lineHeight": "26px",
+        "letterSpacing": "normal",
+        "sample": "Moving money across high-growth markets often means multiple"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "sans-serif",
+        "fontSize": "12px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "sample": "stabyl"
+      },
+      {
+        "tag": "button",
+        "fontFamily": "Inter, \"Inter Placeholder\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "sample": "Cookie settings"
+      }
+    ]
+  },
+  "layout": {
+    "heroPattern": "oversized-editorial-type",
+    "sectionCount": 0,
+    "sections": [],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Liquidity, On Demand."
+      },
+      {
+        "level": 3,
+        "text": "One infrastructure layer for liquidity,FX, and settlement"
+      },
+      {
+        "level": 4,
+        "text": "Access liquidity in one place"
+      },
+      {
+        "level": 4,
+        "text": "Settle faster and free up capital"
+      },
+      {
+        "level": 4,
+        "text": "Consistent execution at any volume"
+      },
+      {
+        "level": 4,
+        "text": "Control and visibility on every transaction"
+      },
+      {
+        "level": 3,
+        "text": "Built for institutions that move money across markets"
+      },
+      {
+        "level": 5,
+        "text": "Financial Institutions"
+      },
+      {
+        "level": 5,
+        "text": "Large businesses"
+      },
+      {
+        "level": 3,
+        "text": "\"Our belief is simple: liquidity should behave like infrastructure, always available, transparently priced, and callable by API.\""
+      },
+      {
+        "level": 6,
+        "text": "Zach Schwartzman"
+      },
+      {
+        "level": 2,
+        "text": "Liquidity, On Demand."
+      }
+    ],
+    "landmarks": [],
+    "inlineSvgCount": 35
+  },
+  "motion": {
+    "lenisDetected": false,
+    "lenisOptions": null,
+    "pinSpacerCount": 0,
+    "gsapPlugins": [],
+    "gsapEasings": [],
+    "gsapDurations": [
+      1
+    ],
+    "scrollTriggerConfigs": [],
+    "gsapCallsCount": 0,
+    "keyframes": [
+      {
+        "name": "__framer-editorbar-spinner-spin",
+        "body": "@keyframes __framer-editorbar-spinner-spin { \n  100% { transform: rotate(360deg); }\n}"
+      }
+    ],
+    "scrollMotionHighlights": [],
+    "rafSampleCount": 0,
+    "interactions": [
+      {
+        "selector": "a.framer-Oob7b.framer-1dee6lr",
+        "tag": "a",
+        "text": "stabyl",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.framer-3SnjN.framer-y7git",
+        "tag": "a",
+        "text": "About us",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.framer-kB9rv.framer-ab6p08",
+        "tag": "a",
+        "text": "Request Access",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {
+          "backgroundColor": {
+            "before": "rgb(240, 240, 240)",
+            "after": "rgb(228, 228, 228)"
+          }
+        }
+      },
+      {
+        "selector": "a.framer-kB9rv.framer-ab6p08",
+        "tag": "a",
+        "text": "See how Stabyl works",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {
+          "backgroundColor": {
+            "before": "rgb(240, 240, 240)",
+            "after": "rgb(228, 228, 228)"
+          }
+        }
+      }
+    ]
+  },
+  "webgl": {
+    "enginesDetected": [],
+    "contextsCount": 0,
+    "totalDrawCalls": 0,
+    "customShaderCount": 0,
+    "activeShaderCount": 0,
+    "postProcessingPasses": [],
+    "threeMaterials": [],
+    "shaderUniformNames": [],
+    "sampleUniforms": [],
+    "sceneSummary": [],
+    "gpuStats": {
+      "totalFboPasses": 0,
+      "totalInstancedDraws": 0,
+      "maxInstanceCount": 0,
+      "totalUploadedBufferKb": 0,
+      "gpuTexturesCount": 0
+    }
+  }
+}

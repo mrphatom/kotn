@@ -1,0 +1,679 @@
+{
+  "slug": "landgoedvanmaurik.nl--kaart",
+  "url": "https://landgoedvanmaurik.nl/kaart",
+  "hostname": "landgoedvanmaurik.nl",
+  "title": "De kaart · De Maurikse Plas",
+  "description": "Verken Rijnbandijk 28 en 42 op de kaart van de Maurikse Plas.",
+  "capturedAt": "2026-12-22T13:25:55.049Z",
+  "updatedAt": "2026-12-22T13:34:32.630Z",
+  "captureDirs": [
+    "/tmp/sitecraft-landgoedvanmaurik.nl-1797945875849"
+  ],
+  "thumbnails": {},
+  "category": "real-estate",
+  "subcategories": [
+    "interactive-map",
+    "property-discovery"
+  ],
+  "rating": 4,
+  "favorite": false,
+  "mode": "light",
+  "tags": [
+    "css-motion-transforms",
+    "gsap",
+    "interactive-discovery",
+    "light",
+    "parcel-explorer",
+    "post-processing",
+    "property-map",
+    "webgl-kinetic-display",
+    "webgl-three-js"
+  ],
+  "vibe": "Quiet map-first property discovery with selectable areas and a clear route to detail.",
+  "strengths": [
+    "GSAP choreography (ScrollTrigger)",
+    "Post-processing: RenderPass / ShaderPass"
+  ],
+  "notes": [
+    "Use selectable map markers to connect place discovery to listings; map is not a literal GIS reproduction.",
+    "Observed live Three.js scene at roughly 2.85M triangles and 4,549 draws; use a small custom shader instead."
+  ],
+  "stack": {
+    "libraries": [
+      "WebGL / Three.js",
+      "CSS / Motion Transforms",
+      "GSAP"
+    ],
+    "frameworkPayloads": [],
+    "scrollHeight": 900,
+    "wordCount": 161,
+    "canvasCount": 1,
+    "svgCount": 5,
+    "videoCount": 0
+  },
+  "design": {
+    "pageBackground": "#F5F3EA",
+    "pageText": "#1D3030",
+    "cssVariables": {
+      "--panel-w": "min(480px, 40vw)",
+      "--gutter": "clamp(16px, 4.63vw, 80px)"
+    },
+    "colors": [
+      {
+        "hex": "#1D3030",
+        "oklch": "oklch(0.2929 0.0247 195.9)",
+        "roles": [
+          "text",
+          "background"
+        ],
+        "count": 101
+      },
+      {
+        "hex": "#FFFFFF",
+        "oklch": "oklch(1 0 0)",
+        "roles": [
+          "text",
+          "background"
+        ],
+        "count": 90
+      },
+      {
+        "hex": "#F5F3EA",
+        "oklch": "oklch(0.9632 0.0121 96.4)",
+        "roles": [
+          "background",
+          "text"
+        ],
+        "count": 28
+      },
+      {
+        "hex": "#000000",
+        "oklch": "oklch(0 0 0)",
+        "roles": [
+          "text",
+          "background"
+        ],
+        "count": 21
+      },
+      {
+        "hex": "#1C1812",
+        "oklch": "oklch(0.2116 0.013 77.9)",
+        "roles": [
+          "background"
+        ],
+        "count": 4
+      },
+      {
+        "hex": "#1F395F",
+        "oklch": "oklch(0.3442 0.0743 257.9)",
+        "roles": [
+          "background"
+        ],
+        "count": 3
+      },
+      {
+        "hex": "#344E3C",
+        "oklch": "oklch(0.3971 0.0439 153.8)",
+        "roles": [
+          "background"
+        ],
+        "count": 3
+      },
+      {
+        "hex": "#6D665B",
+        "oklch": "oklch(0.5134 0.0191 79.3)",
+        "roles": [
+          "text"
+        ],
+        "count": 3
+      },
+      {
+        "hex": "#A7554A",
+        "oklch": "oklch(0.5462 0.1101 29)",
+        "roles": [
+          "background"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#D9CBB6",
+        "oklch": "oklch(0.8479 0.0325 78.1)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#FBF6EA",
+        "oklch": "oklch(0.9738 0.0167 88)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#A77C3F",
+        "oklch": "oklch(0.6163 0.0948 74)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#F6F3EA",
+        "oklch": "oklch(0.964 0.0123 91.5)",
+        "roles": [
+          "text"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#F5F2EB",
+        "oklch": "oklch(0.9615 0.0098 87.5)",
+        "roles": [
+          "border"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#F5F4EA",
+        "oklch": "oklch(0.9652 0.0133 102)",
+        "roles": [
+          "text"
+        ],
+        "count": 1
+      }
+    ],
+    "gradients": [],
+    "radii": [
+      {
+        "value": "3.35544e+07px",
+        "count": 10
+      },
+      {
+        "value": "24px",
+        "count": 6
+      },
+      {
+        "value": "37.5px",
+        "count": 4
+      },
+      {
+        "value": "40px",
+        "count": 1
+      },
+      {
+        "value": "30px",
+        "count": 1
+      }
+    ],
+    "shadows": [
+      {
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(251, 246, 234, 0.85) 0px 0px 0px 2px, rgba(0, 0, 0, 0.5) 0px 6px 24px -8px",
+        "count": 2
+      },
+      {
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(251, 246, 234, 0.5) 0px 0px 0px 1px, rgba(20, 16, 10, 0.55) 0px 30px 80px -30px",
+        "count": 1
+      },
+      {
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(245, 243, 234, 0.55) 0px 0px 0px 1px",
+        "count": 1
+      },
+      {
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(20, 16, 10, 0.55) 0px 30px 80px -30px",
+        "count": 1
+      }
+    ],
+    "spacingScale": [
+      {
+        "value": "10px",
+        "count": 7
+      },
+      {
+        "value": "16px",
+        "count": 6
+      },
+      {
+        "value": "5px",
+        "count": 6
+      },
+      {
+        "value": "8px",
+        "count": 4
+      },
+      {
+        "value": "6px",
+        "count": 4
+      },
+      {
+        "value": "8.5px",
+        "count": 4
+      },
+      {
+        "value": "12px",
+        "count": 3
+      },
+      {
+        "value": "32px",
+        "count": 3
+      },
+      {
+        "value": "3px",
+        "count": 2
+      },
+      {
+        "value": "28px",
+        "count": 2
+      },
+      {
+        "value": "20px",
+        "count": 2
+      },
+      {
+        "value": "24px",
+        "count": 2
+      },
+      {
+        "value": "66.672px",
+        "count": 1
+      },
+      {
+        "value": "4px",
+        "count": 1
+      }
+    ],
+    "breakpointsDetected": [
+      900
+    ],
+    "easingsAndDurations": {
+      "easings": [
+        {
+          "value": "cubic-bezier(0.625, 0.05, 0, 1)",
+          "count": 71
+        },
+        {
+          "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+          "count": 15
+        },
+        {
+          "value": "cubic-bezier(0.4, 0, 0.2, 1)",
+          "count": 5
+        },
+        {
+          "value": "cubic-bezier(0.19, 1, 0.22, 1)",
+          "count": 4
+        },
+        {
+          "value": "cubic-bezier(0.22, 1, 0.36, 1), cubic-bezier(0.22, 1, 0.36, 1), cubic-bezier(0.22, 1, 0.36, 1)",
+          "count": 3
+        },
+        {
+          "value": "ease, ease, cubic-bezier(0.22, 1, 0.36, 1)",
+          "count": 2
+        },
+        {
+          "value": "cubic-bezier(0.76, 0, 0.24, 1)",
+          "count": 1
+        }
+      ],
+      "durations": [
+        {
+          "value": "0.6s",
+          "count": 71
+        },
+        {
+          "value": "0.5s",
+          "count": 8
+        },
+        {
+          "value": "0.3s",
+          "count": 7
+        },
+        {
+          "value": "0.8s",
+          "count": 3
+        },
+        {
+          "value": "0.15s",
+          "count": 3
+        },
+        {
+          "value": "1.2s",
+          "count": 2
+        },
+        {
+          "value": "0.3s, 0.3s, 0.3s",
+          "count": 2
+        },
+        {
+          "value": "0.45s",
+          "count": 2
+        },
+        {
+          "value": "0.8s, 0.8s, 0.6s",
+          "count": 2
+        },
+        {
+          "value": "1s, 1.6s, 1s",
+          "count": 1
+        }
+      ]
+    }
+  },
+  "typography": {
+    "displayFont": "Instrument Serif",
+    "bodyFont": "Google Sans",
+    "monoFont": null,
+    "loadedFontsCount": 32,
+    "licensedHostWarnings": [],
+    "scale": [
+      {
+        "tag": "h1",
+        "fontFamily": "\"Instrument Serif\", \"Instrument Serif Fallback\", Georgia, serif",
+        "fontSize": "74.88px",
+        "fontWeight": "400",
+        "lineHeight": "73.3824px",
+        "letterSpacing": "1.4976px",
+        "sample": "Ontdek. Zie. Ontwikkel."
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "\"Instrument Serif\", \"Instrument Serif Fallback\", Georgia, serif",
+        "fontSize": "30px",
+        "fontWeight": "400",
+        "lineHeight": "30px",
+        "letterSpacing": "normal",
+        "sample": "Even over cookies"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Google Sans\", system-ui, sans-serif",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "lineHeight": "16px",
+        "letterSpacing": "1.95px",
+        "sample": "Landgoed van Maurik"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Google Sans\", system-ui, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "lineHeight": "26px",
+        "letterSpacing": "normal",
+        "sample": "Een landgoed, een villa aan het strand, paarden of gasten. Z"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Google Sans\", system-ui, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "500",
+        "lineHeight": "normal",
+        "letterSpacing": "1.6px",
+        "sample": "Sleep om te verschuiven · rechtermuisknop om te draaien · sc"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Google Sans\", system-ui, sans-serif",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "sample": "We meten graag hoe de site gebruikt wordt en welke advertent"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "\"Google Sans\", system-ui, sans-serif",
+        "fontSize": "12px",
+        "fontWeight": "500",
+        "lineHeight": "12px",
+        "letterSpacing": "1.8px",
+        "sample": "Perceel 28Perceel 28"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "\"Google Sans\", system-ui, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "sample": "Meer informatieMeer informatie"
+      },
+      {
+        "tag": "button",
+        "fontFamily": "\"Google Sans\", system-ui, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "sample": "Rijnbandijk 28Water20,5 ha"
+      },
+      {
+        "tag": "button",
+        "fontFamily": "\"Google Sans\", system-ui, sans-serif",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "sample": "28Rijnbandijk 28"
+      },
+      {
+        "tag": "button",
+        "fontFamily": "\"Google Sans\", system-ui, sans-serif",
+        "fontSize": "12px",
+        "fontWeight": "500",
+        "lineHeight": "normal",
+        "letterSpacing": "1.44px",
+        "sample": "Sluit kaart"
+      },
+      {
+        "tag": "nav",
+        "fontFamily": "\"Google Sans\", system-ui, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "sample": "Perceel 28Perceel 28Perceel 42Perceel 42Het AnkerHet AnkerHe"
+      }
+    ]
+  },
+  "layout": {
+    "heroPattern": "webgl-kinetic-display",
+    "sectionCount": 2,
+    "sections": [
+      {
+        "index": 0,
+        "tag": "div",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1425,
+          "height": 900
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "Ontdek. Zie. Ontwikkel."
+      },
+      {
+        "index": 1,
+        "tag": "header",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1425,
+          "height": 113
+        },
+        "display": "grid",
+        "position": "absolute",
+        "heading": ""
+      }
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Ontdek. Zie. Ontwikkel."
+      },
+      {
+        "level": 2,
+        "text": "Even over cookies"
+      }
+    ],
+    "landmarks": [
+      {
+        "tag": "main",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "header",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "nav",
+        "role": "",
+        "ariaLabel": "Hoofdmenu"
+      },
+      {
+        "tag": "nav",
+        "role": "",
+        "ariaLabel": "Percelen"
+      }
+    ],
+    "inlineSvgCount": 5
+  },
+  "motion": {
+    "lenisDetected": false,
+    "lenisOptions": null,
+    "pinSpacerCount": 0,
+    "gsapPlugins": [
+      "ScrollTrigger"
+    ],
+    "gsapEasings": [
+      "none",
+      "power3"
+    ],
+    "gsapDurations": [],
+    "scrollTriggerConfigs": [],
+    "gsapCallsCount": 0,
+    "keyframes": [
+      {
+        "name": "mask-in",
+        "body": "@keyframes mask-in { \n  0% { transform: var(--mask-from); }\n}"
+      },
+      {
+        "name": "mask-counter-in",
+        "body": "@keyframes mask-counter-in { \n  0% { transform: var(--mask-counter); }\n}"
+      },
+      {
+        "name": "mask-out",
+        "body": "@keyframes mask-out { \n  100% { transform: var(--mask-from); }\n}"
+      },
+      {
+        "name": "mask-counter-out",
+        "body": "@keyframes mask-counter-out { \n  100% { transform: var(--mask-counter); }\n}"
+      },
+      {
+        "name": "hero-wipe",
+        "body": "@keyframes hero-wipe { \n  0% { transform: translateX(calc(var(--dir) * 100%)); }\n}"
+      },
+      {
+        "name": "hero-wipe-counter",
+        "body": "@keyframes hero-wipe-counter { \n  0% { transform: translateX(calc(var(--dir) * -100%)); }\n}"
+      },
+      {
+        "name": "hero-settle",
+        "body": "@keyframes hero-settle { \n  0% { transform: scale(1.18); }\n}"
+      },
+      {
+        "name": "line-in",
+        "body": "@keyframes line-in { \n  0% { transform: translateY(105%); }\n}"
+      },
+      {
+        "name": "reveal-in",
+        "body": "@keyframes reveal-in { \n  0% { opacity: 0; transform: translateY(18px); }\n}"
+      },
+      {
+        "name": "fade-in",
+        "body": "@keyframes fade-in { \n  0% { opacity: 0; }\n}"
+      },
+      {
+        "name": "fade-out",
+        "body": "@keyframes fade-out { \n  100% { opacity: 0; }\n}"
+      },
+      {
+        "name": "scroll-cue",
+        "body": "@keyframes scroll-cue { \n  0% { transform: translateY(-100%); }\n  55%, 100% { transform: translateY(200%); }\n}"
+      },
+      {
+        "name": "dot-pulse",
+        "body": "@keyframes dot-pulse { \n  0% { opacity: 0.8; transform: scale(0.8); }\n  100% { opacity: 0; transform: scale(1.35); }\n}"
+      },
+      {
+        "name": "cloud-drift",
+        "body": "@keyframes cloud-drift { \n  0% { transform: translate(-60vw); }\n  100% { transform: translate(110vw); }\n}"
+      },
+      {
+        "name": "draw",
+        "body": "@keyframes draw { \n  0% { stroke-dashoffset: 1px; }\n}"
+      },
+      {
+        "name": "marquee",
+        "body": "@keyframes marquee { \n  100% { transform: translate(-50%); }\n}"
+      }
+    ],
+    "scrollMotionHighlights": [],
+    "rafSampleCount": 0,
+    "interactions": []
+  },
+  "webgl": {
+    "enginesDetected": [],
+    "contextsCount": 0,
+    "totalDrawCalls": 0,
+    "customShaderCount": 0,
+    "activeShaderCount": 0,
+    "postProcessingPasses": [
+      "RenderPass / ShaderPass"
+    ],
+    "threeMaterials": [
+      "MeshMatcapMaterial",
+      "MeshPhysicalMaterial",
+      "MeshStandardMaterial",
+      "PointsMaterial",
+      "RawShaderMaterial",
+      "ShaderMaterial",
+      "onBeforeCompile"
+    ],
+    "shaderUniformNames": [
+      "uBox28",
+      "uBox42",
+      "uCanopy",
+      "uCloudBox",
+      "uCloudDrift",
+      "uCloudMap",
+      "uCloudStrength",
+      "uCloudTime",
+      "uClouds",
+      "uDeep",
+      "uDetail28",
+      "uDetail42",
+      "uFocus",
+      "uGlint",
+      "uInner",
+      "uInnerMargin",
+      "uMask",
+      "uMeterUv",
+      "uOuterMask",
+      "uPlot",
+      "uShallow",
+      "uSky",
+      "uSun",
+      "uTime"
+    ],
+    "sampleUniforms": [],
+    "sceneSummary": []
+  }
+}

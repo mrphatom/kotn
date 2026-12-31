@@ -1,0 +1,1235 @@
+{
+  "slug": "helius.dev",
+  "url": "https://helius.dev/",
+  "hostname": "helius.dev",
+  "title": "Helius: Solana's Leading RPC and API Platform",
+  "description": "Solana RPCs, APIs, gRPC, webhooks, and dedicated infrastructure to build and ship crypto apps, fast. Get started for free in 1 click.",
+  "capturedAt": "2026-12-06T22:17:54.368Z",
+  "updatedAt": "2026-12-06T22:17:54.371Z",
+  "captureDirs": [
+    "/tmp/sitecraft-helius.dev-1796595396543"
+  ],
+  "thumbnails": {
+    "desktop": "/home/boxd/.sitecraft/vault/thumbs/helius.dev-desktop.png"
+  },
+  "category": "devtools",
+  "rating": 5,
+  "favorite": true,
+  "mode": "dark",
+  "tags": [
+    "custom-shaders",
+    "dark",
+    "devtools",
+    "gradients",
+    "high-budget",
+    "micro-interactions",
+    "rpc",
+    "solana",
+    "telemetry",
+    "three-js",
+    "webgl",
+    "webgl-kinetic-display",
+    "webgl-three-js"
+  ],
+  "vibe": "high-precision solana developer infrastructure",
+  "strengths": [
+    "Three.js 3D scene (8 custom shaders)",
+    "1 layered CSS gradient(s)",
+    "12 measured hover/transition states"
+  ],
+  "notes": [
+    "Solana RPC & Yellowstone gRPC developer infrastructure; crisp monospaced telemetry, dark editorial contrast, clean structured cards"
+  ],
+  "stack": {
+    "libraries": [
+      "WebGL / Three.js",
+      "Three.js"
+    ],
+    "frameworkPayloads": [],
+    "scrollHeight": 9461,
+    "wordCount": 1812,
+    "canvasCount": 5,
+    "svgCount": 150,
+    "videoCount": 0
+  },
+  "design": {
+    "pageBackground": "#000000",
+    "pageText": "#FAFAFA",
+    "cssVariables": {
+      "--font-geist-sans": "\"Geist Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, Arial, sans-serif",
+      "--font-geist-mono": "\"Geist Mono\", ui-monospace, SFMono-Regular, \"Roboto Mono\", Menlo, Monaco, monospace",
+      "--font-lausanne": "\"TWK Lausanne Pan\", var(--font-geist-sans)",
+      "--primary-lightest": "#ff664d",
+      "--primary-lighter": "#ea4e33",
+      "--primary-light": "#e84125",
+      "--primary-dark": "#32120d",
+      "--primary-darker": "#32120d",
+      "--primary-darkest": "#220c08",
+      "--gray-50": "#fafafa",
+      "--gray-100": "#f4f4f5",
+      "--gray-200": "#e3e3e8",
+      "--gray-300": "#d3d3d9",
+      "--gray-400": "#9f9fac",
+      "--gray-500": "#7d7d8c",
+      "--gray-600": "#50505d",
+      "--gray-700": "#3e3e47",
+      "--gray-800": "#26262b",
+      "--gray-900": "#17171c",
+      "--gray-950": "#111113",
+      "--gray-1000": "#09090b",
+      "--gray-1100": "#000",
+      "--background": "0 0% 100%",
+      "--foreground": "222.2 84% 4.9%",
+      "--card": "240 5% 96%",
+      "--card-foreground": "222.2 84% 4.9%",
+      "--popover": "0 0% 100%",
+      "--popover-foreground": "222.2 84% 4.9%",
+      "--primary": "222.2 47.4% 11.2%",
+      "--primary-foreground": "210 40% 98%",
+      "--secondary": "210 40% 96.1%",
+      "--secondary-foreground": "222.2 47.4% 11.2%",
+      "--muted": "210 40% 96.1%",
+      "--muted-foreground": "215.4 16.3% 46.9%",
+      "--accent": "210 40% 96.1%",
+      "--accent-foreground": "222.2 47.4% 11.2%",
+      "--destructive": "0 84.2% 60.2%",
+      "--destructive-foreground": "210 40% 98%",
+      "--border": "240 6% 90%",
+      "--input": "214.3 31.8% 91.4%",
+      "--ring": "222.2 84% 4.9%",
+      "--radius": ".75rem",
+      "--info": "217 82% 8%",
+      "--success": "148 92% 6%",
+      "--warning": "42 63% 56%",
+      "--error": "12 75% 9%",
+      "--shiki-foreground": "#f8f8f2",
+      "--shiki-background": "#17171c",
+      "--shiki-token-constant": "#f8f8f2",
+      "--shiki-token-string": "#f1fa8c",
+      "--shiki-token-comment": "#6272a4",
+      "--shiki-token-keyword": "#de489e",
+      "--shiki-token-parameter": "#f8f8f2",
+      "--shiki-token-function": "#54bc32",
+      "--shiki-token-string-expression": "#f1fa8c",
+      "--shiki-token-punctuation": "#f8f8f2",
+      "--shiki-token-link": "#f8f8f2",
+      "--prose-body": "var(--gray-900)",
+      "--prose-headings": "var(--gray-900)",
+      "--prose-links": "var(--primary-light)",
+      "--prose-bold": "hsl(var(--foreground))",
+      "--prose-counters": "hsl(var(--foreground))",
+      "--prose-bullets": "hsl(var(--foreground))",
+      "--prose-hr": "hsl(var(--foreground))",
+      "--prose-quotes": "hsl(var(--foreground))",
+      "--prose-quote-borders": "hsl(var(--border))",
+      "--prose-captions": "hsl(var(--foreground))",
+      "--prose-code": "var(--gray-900)",
+      "--prose-pre-code": "hsl(var(--card-foreground))",
+      "--prose-pre-bg": "hsl(var(--card))",
+      "--prose-th-borders": "hsl(var(--border))",
+      "--prose-td-borders": "hsl(var(--border))",
+      "--sidebar-background": "0 0% 98%",
+      "--sidebar-foreground": "240 5.3% 26.1%",
+      "--sidebar-primary": "240 5.9% 10%",
+      "--sidebar-primary-foreground": "0 0% 98%",
+      "--sidebar-accent": "240 4.8% 95.9%",
+      "--sidebar-accent-foreground": "240 5.9% 10%",
+      "--sidebar-border": "220 13% 91%",
+      "--sidebar-ring": "217.2 91.2% 59.8%"
+    },
+    "colors": [
+      {
+        "hex": "#FAFAFA",
+        "oklch": "oklch(0.9851 0 0)",
+        "roles": [
+          "text"
+        ],
+        "count": 505
+      },
+      {
+        "hex": "#FF664D",
+        "oklch": "oklch(0.7006 0.1915 31.6)",
+        "roles": [
+          "text"
+        ],
+        "count": 152
+      },
+      {
+        "hex": "#D3D3D9",
+        "oklch": "oklch(0.8686 0.0082 286.2)",
+        "roles": [
+          "text"
+        ],
+        "count": 87
+      },
+      {
+        "hex": "#9F9FAC",
+        "oklch": "oklch(0.7066 0.0188 285.9)",
+        "roles": [
+          "text"
+        ],
+        "count": 51
+      },
+      {
+        "hex": "#7D7D8C",
+        "oklch": "oklch(0.5948 0.0226 285.7)",
+        "roles": [
+          "text"
+        ],
+        "count": 41
+      },
+      {
+        "hex": "#F4F4F5",
+        "oklch": "oklch(0.9674 0.0013 286.4)",
+        "roles": [
+          "text"
+        ],
+        "count": 37
+      },
+      {
+        "hex": "#E84326",
+        "oklch": "oklch(0.621 0.2061 32.3)",
+        "roles": [
+          "background",
+          "text"
+        ],
+        "count": 29
+      },
+      {
+        "hex": "#FFFFFF",
+        "oklch": "oklch(1 0 0)",
+        "roles": [
+          "text",
+          "background",
+          "border"
+        ],
+        "count": 28
+      },
+      {
+        "hex": "#EA4E33",
+        "oklch": "oklch(0.6368 0.1968 32.2)",
+        "roles": [
+          "text"
+        ],
+        "count": 19
+      },
+      {
+        "hex": "#000000",
+        "oklch": "oklch(0 0 0)",
+        "roles": [
+          "background"
+        ],
+        "count": 9
+      },
+      {
+        "hex": "#17171C",
+        "oklch": "oklch(0.2069 0.0098 285.5)",
+        "roles": [
+          "background"
+        ],
+        "count": 6
+      },
+      {
+        "hex": "#3E3E47",
+        "oklch": "oklch(0.3673 0.0153 285.6)",
+        "roles": [
+          "border"
+        ],
+        "count": 3
+      },
+      {
+        "hex": "#26262B",
+        "oklch": "oklch(0.2707 0.0092 285.8)",
+        "roles": [
+          "background"
+        ],
+        "count": 3
+      },
+      {
+        "hex": "#0F0F0F",
+        "oklch": "oklch(0.1684 0 0)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#0E0E11",
+        "oklch": "oklch(0.1652 0.0062 285.7)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#1B1B22",
+        "oklch": "oklch(0.2253 0.0135 285.3)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      }
+    ],
+    "gradients": [
+      {
+        "value": "image-set(url(\"https://www.helius.dev/illustrations/dflowimage.webp\") 1dppx type(\"image/webp\"), url(\"https://www.helius.dev/illustrations/dflowimage.png\") 1dppx type(\"image/png\")), linear-gradient(rgba(27, 27, 34, 0) 25.",
+        "count": 1
+      }
+    ],
+    "radii": [
+      {
+        "value": "10px",
+        "count": 71
+      },
+      {
+        "value": "9999px",
+        "count": 24
+      },
+      {
+        "value": "12px",
+        "count": 12
+      },
+      {
+        "value": "20px 20px 24px 24px",
+        "count": 1
+      },
+      {
+        "value": "6px",
+        "count": 1
+      }
+    ],
+    "shadows": [
+      {
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 10px 15px -3px, rgba(0, 0, 0, 0.1) 0px 4px 6px -4px",
+        "count": 1
+      },
+      {
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.3) 0px 1px 2px 0px, rgba(0, 0, 0, 0.15) 0px 2px 6px 2px",
+        "count": 1
+      }
+    ],
+    "spacingScale": [
+      {
+        "value": "8px",
+        "count": 145
+      },
+      {
+        "value": "12px",
+        "count": 116
+      },
+      {
+        "value": "16px",
+        "count": 19
+      },
+      {
+        "value": "normal 12px",
+        "count": 18
+      },
+      {
+        "value": "10px",
+        "count": 18
+      },
+      {
+        "value": "24px",
+        "count": 14
+      },
+      {
+        "value": "32px",
+        "count": 11
+      },
+      {
+        "value": "1px",
+        "count": 10
+      },
+      {
+        "value": "16px 8px",
+        "count": 7
+      },
+      {
+        "value": "1.6px",
+        "count": 5
+      },
+      {
+        "value": "2px",
+        "count": 5
+      },
+      {
+        "value": "4px",
+        "count": 4
+      },
+      {
+        "value": "normal 8px",
+        "count": 4
+      },
+      {
+        "value": "5px",
+        "count": 2
+      },
+      {
+        "value": "normal 36px",
+        "count": 1
+      },
+      {
+        "value": "72px",
+        "count": 1
+      }
+    ],
+    "breakpointsDetected": [
+      390,
+      768,
+      1024,
+      1440
+    ],
+    "easingsAndDurations": {
+      "easings": [
+        {
+          "value": "cubic-bezier(0.4, 0, 0.2, 1)",
+          "count": 62
+        }
+      ],
+      "durations": [
+        {
+          "value": "0.15s",
+          "count": 58
+        },
+        {
+          "value": "0.3s",
+          "count": 3
+        },
+        {
+          "value": "0.2s",
+          "count": 1
+        }
+      ]
+    }
+  },
+  "typography": {
+    "displayFont": "TWK Lausanne Pan",
+    "bodyFont": "Geist Sans",
+    "monoFont": "Geist Mono",
+    "loadedFontsCount": 4,
+    "licensedHostWarnings": [],
+    "scale": [
+      {
+        "tag": "h1",
+        "fontFamily": "\"TWK Lausanne Pan\", \"Geist Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, Arial, sans-serif",
+        "fontSize": "56px",
+        "fontWeight": "450",
+        "lineHeight": "56px",
+        "letterSpacing": "-1.4px",
+        "sample": "The engine behind Solana's best teams, traders, and tinkerer"
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "\"TWK Lausanne Pan\", \"Geist Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, Arial, sans-serif",
+        "fontSize": "48px",
+        "fontWeight": "450",
+        "lineHeight": "52px",
+        "letterSpacing": "-1.2px",
+        "sample": "The API for Internet Markets"
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "\"TWK Lausanne Pan\", \"Geist Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, Arial, sans-serif",
+        "fontSize": "36px",
+        "fontWeight": "450",
+        "lineHeight": "40px",
+        "letterSpacing": "normal",
+        "sample": "LaserStream"
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "\"TWK Lausanne Pan\", \"Geist Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, Arial, sans-serif",
+        "fontSize": "52px",
+        "fontWeight": "450",
+        "lineHeight": "56px",
+        "letterSpacing": "normal",
+        "sample": "Enterprise-gradeinfrastructure and reliability"
+      },
+      {
+        "tag": "h3",
+        "fontFamily": "\"TWK Lausanne Pan\", \"Geist Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, Arial, sans-serif",
+        "fontSize": "18px",
+        "fontWeight": "700",
+        "lineHeight": "22.5px",
+        "letterSpacing": "normal",
+        "sample": "How DFlow Uses LaserStreamto Quote Solana's Best Prices"
+      },
+      {
+        "tag": "h3",
+        "fontFamily": "\"TWK Lausanne Pan\", \"Geist Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "22px",
+        "letterSpacing": "-0.32px",
+        "sample": "LaserStream WebSockets"
+      },
+      {
+        "tag": "h3",
+        "fontFamily": "\"TWK Lausanne Pan\", \"Geist Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, Arial, sans-serif",
+        "fontSize": "18px",
+        "fontWeight": "500",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "sample": "Tailored solutions just for you"
+      },
+      {
+        "tag": "h4",
+        "fontFamily": "\"TWK Lausanne Pan\", \"Geist Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, Arial, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "letterSpacing": "1px",
+        "sample": "TRADING"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Geist Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "sample": "Convert milliseconds into PnL"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "\"Geist Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, Arial, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "sample": "NEW: Solana Privacy Rings are now live on mainnet"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "\"Geist Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, Arial, sans-serif",
+        "fontSize": "13px",
+        "fontWeight": "500",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "sample": "Read more"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "\"Geist Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "sample": "Helius"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "\"Geist Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "22px",
+        "letterSpacing": "normal",
+        "sample": "Docs"
+      },
+      {
+        "tag": "button",
+        "fontFamily": "\"Geist Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "22px",
+        "letterSpacing": "normal",
+        "sample": "Dismiss"
+      },
+      {
+        "tag": "button",
+        "fontFamily": "\"Geist Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "sample": "Products"
+      },
+      {
+        "tag": "nav",
+        "fontFamily": "\"Geist Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "sample": "HeliusDocsSign InOpen main menuProducts Solutions Use casesT"
+      }
+    ]
+  },
+  "layout": {
+    "heroPattern": "webgl-kinetic-display",
+    "sectionCount": 2,
+    "sections": [
+      {
+        "index": 0,
+        "tag": "header",
+        "id": "",
+        "rect": {
+          "x": 80,
+          "y": 44,
+          "width": 1280,
+          "height": 72
+        },
+        "display": "block",
+        "position": "static",
+        "heading": "How DFlow Uses LaserStreamto Quote Solana's Best Prices"
+      },
+      {
+        "index": 1,
+        "tag": "footer",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 8534,
+          "width": 1440,
+          "height": 927
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "Product"
+      }
+    ],
+    "headings": [
+      {
+        "level": 3,
+        "text": "How DFlow Uses LaserStreamto Quote Solana's Best Prices"
+      },
+      {
+        "level": 1,
+        "text": "The engine behind Solana's best teams, traders, and tinkerers."
+      },
+      {
+        "level": 2,
+        "text": "The API for Internet Markets"
+      },
+      {
+        "level": 2,
+        "text": "LaserStream"
+      },
+      {
+        "level": 3,
+        "text": "LaserStream WebSockets"
+      },
+      {
+        "level": 3,
+        "text": "LaserStream WebSockets"
+      },
+      {
+        "level": 2,
+        "text": "Sender"
+      },
+      {
+        "level": 3,
+        "text": "Preconfirmations (Preconfs)"
+      },
+      {
+        "level": 3,
+        "text": "Preconfirmations (Preconfs)"
+      },
+      {
+        "level": 2,
+        "text": "Solana RPCs"
+      },
+      {
+        "level": 3,
+        "text": "Benchmark Solana RPC Providers"
+      },
+      {
+        "level": 3,
+        "text": "Benchmark Solana RPC Providers"
+      },
+      {
+        "level": 2,
+        "text": "Enterprise-gradeinfrastructure and reliability"
+      },
+      {
+        "level": 3,
+        "text": "Tailored solutions just for you"
+      },
+      {
+        "level": 3,
+        "text": "SOC Compliant"
+      },
+      {
+        "level": 2,
+        "text": "Solutions for any business"
+      },
+      {
+        "level": 3,
+        "text": "Traders & Market Makers"
+      },
+      {
+        "level": 3,
+        "text": "Crypto Exchanges"
+      },
+      {
+        "level": 3,
+        "text": "Searchers"
+      },
+      {
+        "level": 3,
+        "text": "Wallets"
+      }
+    ],
+    "landmarks": [
+      {
+        "tag": "header",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "nav",
+        "role": "",
+        "ariaLabel": "Global"
+      },
+      {
+        "tag": "nav",
+        "role": "",
+        "ariaLabel": "Language"
+      },
+      {
+        "tag": "main",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "footer",
+        "role": "",
+        "ariaLabel": ""
+      }
+    ],
+    "inlineSvgCount": 40
+  },
+  "motion": {
+    "lenisDetected": false,
+    "lenisOptions": null,
+    "pinSpacerCount": 0,
+    "gsapPlugins": [],
+    "gsapEasings": [],
+    "gsapDurations": [],
+    "scrollTriggerConfigs": [],
+    "gsapCallsCount": 0,
+    "keyframes": [
+      {
+        "name": "marquee",
+        "body": "@keyframes marquee { \n  0% { transform: translate(0px); }\n  100% { transform: translate(-100%); }\n}"
+      },
+      {
+        "name": "pulse",
+        "body": "@keyframes pulse { \n  50% { opacity: 0.5; }\n}"
+      },
+      {
+        "name": "pulse-glow",
+        "body": "@keyframes pulse-glow { \n  0%, 100% { opacity: 0.4; transform: scale(1); }\n  50% { opacity: 1; transform: scale(1.05); }\n}"
+      },
+      {
+        "name": "slow-blink",
+        "body": "@keyframes slow-blink { \n  0%, 100% { opacity: 1; }\n  50% { opacity: 0.3; }\n}"
+      },
+      {
+        "name": "slow-rotate",
+        "body": "@keyframes slow-rotate { \n  0% { transform: rotate(0deg); }\n  100% { transform: rotate(360deg); }\n}"
+      },
+      {
+        "name": "spin",
+        "body": "@keyframes spin { \n  100% { transform: rotate(360deg); }\n}"
+      },
+      {
+        "name": "enter",
+        "body": "@keyframes enter { \n  0% { opacity: var(--tw-enter-opacity,1); transform: translate3d(var(--tw-enter-translate-x,0), var(--tw-enter-translate-y,0), 0) scale3d(var(--tw-enter-scale,1), var(--tw-enter-scale,1), var(--tw-enter-scale,1)) rotate(var(--tw-enter-rotate,0)); }\n}"
+      },
+      {
+        "name": "exit",
+        "body": "@keyframes exit { \n  100% { opacity: var(--tw-exit-opacity,1); transform: translate3d(var(--tw-exit-translate-x,0), var(--tw-exit-translate-y,0), 0) scale3d(var(--tw-exit-scale,1), var(--tw-exit-scale,1), var(--tw-exit-scale,1)) rotate(var(--tw-exit-rotate,0)); }\n}"
+      },
+      {
+        "name": "glow-btn",
+        "body": "@keyframes glow-btn { \n  0%, 100% { box-shadow: rgba(234, 78, 51, 0.4) 0px 0px 8px, rgba(234, 78, 51, 0.15) 0px 0px 20px; }\n  50% { box-shadow: rgba(234, 78, 51, 0.6) 0px 0px 16px, rgba(234, 78, 51, 0.25) 0px 0px 40px; }\n}"
+      },
+      {
+        "name": "toc-on",
+        "body": "@keyframes toc-on { \n  0%, 100% { color: hsl(var(--primary)); font-weight: 500; }\n}"
+      },
+      {
+        "name": "toc-off",
+        "body": "@keyframes toc-off { \n  0%, 100% { color: var(--gray-500); font-weight: 400; }\n}"
+      },
+      {
+        "name": "solana-backdrop-float",
+        "body": "@keyframes solana-backdrop-float { \n  0%, 100% { transform: translate(0px, 0px); }\n  50% { transform: translateY(-10px); }\n}"
+      },
+      {
+        "name": "solana-backdrop-sheen",
+        "body": "@keyframes solana-backdrop-sheen { \n  0% { transform: translate(0px); }\n  60%, 100% { transform: translate(1050px); }\n}"
+      },
+      {
+        "name": "solana-backdrop-trace",
+        "body": "@keyframes solana-backdrop-trace { \n  100% { stroke-dashoffset: -1000px; }\n}"
+      },
+      {
+        "name": "cta-orbit",
+        "body": "@keyframes cta-orbit { \n  100% { transform: rotate(calc(var(--orbit-from,0deg) + 360deg)); }\n}"
+      },
+      {
+        "name": "cta-mark",
+        "body": "@keyframes cta-mark { \n  100% { transform: rotate(360deg); }\n}"
+      }
+    ],
+    "scrollMotionHighlights": [
+      {
+        "scrollPct": 17,
+        "changedCount": 1,
+        "samples": [
+          {
+            "selector": "div.absolute.top-0",
+            "transformBefore": "none",
+            "transformAfter": "none",
+            "opacityBefore": "0",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 33,
+        "changedCount": 2,
+        "samples": [
+          {
+            "selector": "div.absolute.top-0",
+            "transformBefore": "none",
+            "transformAfter": "none",
+            "opacityBefore": "1",
+            "opacityAfter": "0"
+          },
+          {
+            "selector": "div.absolute.top-0",
+            "transformBefore": "none",
+            "transformAfter": "none",
+            "opacityBefore": "0",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 50,
+        "changedCount": 2,
+        "samples": [
+          {
+            "selector": "div.absolute.top-0",
+            "transformBefore": "none",
+            "transformAfter": "none",
+            "opacityBefore": "1",
+            "opacityAfter": "0"
+          },
+          {
+            "selector": "div.absolute.top-0",
+            "transformBefore": "none",
+            "transformAfter": "none",
+            "opacityBefore": "0",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 67,
+        "changedCount": 1,
+        "samples": [
+          {
+            "selector": "div.absolute.top-0",
+            "transformBefore": "none",
+            "transformAfter": "none",
+            "opacityBefore": "1",
+            "opacityAfter": "0"
+          }
+        ]
+      }
+    ],
+    "rafSampleCount": 0,
+    "interactions": [
+      {
+        "selector": "a.inline-flex.items-center",
+        "tag": "a",
+        "text": "Read more",
+        "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "pointer",
+        "changes": {
+          "backgroundColor": {
+            "before": "rgba(0, 0, 0, 0)",
+            "after": "rgba(255, 255, 255, 0.2)"
+          }
+        }
+      },
+      {
+        "selector": "button#banner-dismiss.inline-flex.items-center",
+        "tag": "button",
+        "text": "Dismiss",
+        "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "pointer",
+        "changes": {
+          "backgroundColor": {
+            "before": "rgba(0, 0, 0, 0)",
+            "after": "rgba(255, 255, 255, 0.2)"
+          }
+        }
+      },
+      {
+        "selector": "a",
+        "tag": "a",
+        "text": "Helius",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button.group.text-gray-400",
+        "tag": "button",
+        "text": "Products",
+        "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(159, 159, 172)",
+            "after": "rgb(250, 250, 250)"
+          }
+        }
+      },
+      {
+        "selector": "button.group.text-gray-400",
+        "tag": "button",
+        "text": "Solutions",
+        "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(159, 159, 172)",
+            "after": "rgb(250, 250, 250)"
+          }
+        }
+      },
+      {
+        "selector": "button.group.text-gray-400",
+        "tag": "button",
+        "text": "Resources",
+        "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(159, 159, 172)",
+            "after": "rgb(250, 250, 250)"
+          }
+        }
+      },
+      {
+        "selector": "a.group.text-gray-400",
+        "tag": "a",
+        "text": "Pricing",
+        "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(159, 159, 172)",
+            "after": "rgb(250, 250, 250)"
+          }
+        }
+      },
+      {
+        "selector": "a.group.text-gray-400",
+        "tag": "a",
+        "text": "Stake",
+        "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(159, 159, 172)",
+            "after": "rgb(250, 250, 250)"
+          }
+        }
+      },
+      {
+        "selector": "a.flex.items-center",
+        "tag": "a",
+        "text": "English",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.flex.items-center",
+        "tag": "a",
+        "text": "中文",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.flex.items-center",
+        "tag": "a",
+        "text": "日本語",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.flex.items-center",
+        "tag": "a",
+        "text": "Português (Brasil)",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      }
+    ]
+  },
+  "webgl": {
+    "enginesDetected": [
+      "Three.js"
+    ],
+    "contextsCount": 2,
+    "totalDrawCalls": 186,
+    "customShaderCount": 8,
+    "activeShaderCount": 10,
+    "postProcessingPasses": [],
+    "threeMaterials": [],
+    "shaderUniformNames": [],
+    "sampleUniforms": [
+      {
+        "name": "image",
+        "setter": "uniform1i",
+        "sampleValue": 0
+      },
+      {
+        "name": "projectionMatrix",
+        "setter": "uniformMatrix4fv",
+        "sampleValue": [
+          false,
+          {
+            "0": 0.0003600000054575503,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0.0003600000054575503,
+            "6": 0,
+            "7": 0,
+            "8": 0,
+            "9": 0,
+            "10": -0.000009999999747378752,
+            "11": 0,
+            "12": 0,
+            "13": 0,
+            "14": 0,
+            "15": 1
+          }
+        ]
+      },
+      {
+        "name": "cameraPosition",
+        "setter": "uniform3f",
+        "sampleValue": [
+          0,
+          0,
+          1000
+        ]
+      },
+      {
+        "name": "isOrthographic",
+        "setter": "uniform1i",
+        "sampleValue": true
+      },
+      {
+        "name": "viewMatrix",
+        "setter": "uniformMatrix4fv",
+        "sampleValue": [
+          false,
+          {
+            "0": 0.0003600000054575503,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0.0003600000054575503,
+            "6": 0,
+            "7": 0,
+            "8": 0,
+            "9": 0,
+            "10": -0.000009999999747378752,
+            "11": 0,
+            "12": 0,
+            "13": 0,
+            "14": 0,
+            "15": 1
+          }
+        ]
+      },
+      {
+        "name": "frameIndex",
+        "setter": "uniform1i",
+        "sampleValue": 14
+      },
+      {
+        "name": "resolution",
+        "setter": "uniform2f",
+        "sampleValue": [
+          1000,
+          1000
+        ]
+      },
+      {
+        "name": "previousModelViewMatrix",
+        "setter": "uniformMatrix4fv",
+        "sampleValue": [
+          false,
+          {
+            "0": 0.0003600000054575503,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0.0003600000054575503,
+            "6": 0,
+            "7": 0,
+            "8": 0,
+            "9": 0,
+            "10": -0.000009999999747378752,
+            "11": 0,
+            "12": 0,
+            "13": 0,
+            "14": 0,
+            "15": 1
+          }
+        ]
+      },
+      {
+        "name": "previousProjectionMatrix",
+        "setter": "uniformMatrix4fv",
+        "sampleValue": [
+          false,
+          {
+            "0": 0.0003600000054575503,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0.0003600000054575503,
+            "6": 0,
+            "7": 0,
+            "8": 0,
+            "9": 0,
+            "10": -0.000009999999747378752,
+            "11": 0,
+            "12": 0,
+            "13": 0,
+            "14": 0,
+            "15": 1
+          }
+        ]
+      },
+      {
+        "name": "aoEnabled",
+        "setter": "uniform1i",
+        "sampleValue": false
+      },
+      {
+        "name": "nodeU3",
+        "setter": "uniform1i",
+        "sampleValue": true
+      },
+      {
+        "name": "nodeU10",
+        "setter": "uniform1i",
+        "sampleValue": false
+      },
+      {
+        "name": "nodeU18",
+        "setter": "uniform1i",
+        "sampleValue": false
+      },
+      {
+        "name": "nodeU22",
+        "setter": "uniform1i",
+        "sampleValue": false
+      },
+      {
+        "name": "hemisphereLights[0].direction",
+        "setter": "uniform3f",
+        "sampleValue": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "name": "hemisphereLights[0].skyColor",
+        "setter": "uniform3f",
+        "sampleValue": [
+          1.95,
+          1.95,
+          1.95
+        ]
+      },
+      {
+        "name": "hemisphereLights[0].groundColor",
+        "setter": "uniform3f",
+        "sampleValue": [
+          1.201,
+          1.201,
+          1.201
+        ]
+      },
+      {
+        "name": "ambientLightColor",
+        "setter": "uniform3fv",
+        "sampleValue": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "lightProbe[0]",
+        "setter": "uniform3fv",
+        "sampleValue": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "nodeU0",
+        "setter": "uniform3f",
+        "sampleValue": [
+          0.329,
+          0.329,
+          0.357
+        ]
+      }
+    ],
+    "sceneSummary": [
+      {
+        "canvasSize": "unknown",
+        "totalMeshes": 2,
+        "totalTriangles": 12640,
+        "lightsCount": 1
+      },
+      {
+        "canvasSize": "unknown",
+        "totalMeshes": 1,
+        "totalTriangles": 1,
+        "lightsCount": 0
+      },
+      {
+        "canvasSize": "unknown",
+        "totalMeshes": 1,
+        "totalTriangles": 1,
+        "lightsCount": 0
+      }
+    ],
+    "gpuStats": {
+      "totalFboPasses": 129,
+      "totalInstancedDraws": 0,
+      "maxInstanceCount": 0,
+      "totalUploadedBufferKb": 325.7,
+      "gpuTexturesCount": 16
+    },
+    "gltfPath": "/tmp/sitecraft-helius.dev-1796595396543/models/scene/scene.gltf"
+  }
+}

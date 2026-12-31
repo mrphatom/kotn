@@ -1,0 +1,1094 @@
+{
+  "slug": "becketts-hotel",
+  "url": "local://home/boxd/becketts-hotel",
+  "hostname": "home",
+  "title": "Hotel Beckett’s — Your Literary Base in Asaba",
+  "description": "Beckett’s Hotel Asaba: 14 serene boutique rooms (₦50k–₦80k), Asaba’s only hotel library, restaurant & bar open to non-lodgers, and an on-site barbing salon — 2 minutes from Asaba International Airport.",
+  "capturedAt": "2026-12-06T20:00:27.765Z",
+  "updatedAt": "2026-12-06T22:04:40.909Z",
+  "captureDirs": [
+    "/tmp/sitecraft-127.0.0.1-1796587173590"
+  ],
+  "thumbnails": {
+    "desktop": "/home/boxd/.sitecraft/vault/thumbs/becketts-hotel-desktop.png",
+    "mobile": "/home/boxd/.sitecraft/vault/thumbs/becketts-hotel-mobile.png"
+  },
+  "category": "hospitality",
+  "rating": 5,
+  "favorite": true,
+  "mode": "light",
+  "tags": [
+    "booking",
+    "css-motion-transforms",
+    "custom-shaders",
+    "editorial",
+    "gradients",
+    "gsap",
+    "hospitality",
+    "hotel",
+    "lenis",
+    "lenis-smooth-scroll",
+    "light",
+    "luxury",
+    "micro-interactions",
+    "three-js",
+    "webgl",
+    "webgl-kinetic-display",
+    "webgl-three-js"
+  ],
+  "vibe": "Boutique luxury hotel & dining editorial experience",
+  "strengths": [
+    "WebGL 3D scene (4 custom shaders)",
+    "GSAP choreography (tweens)",
+    "Lenis smooth-scroll inertia",
+    "3 layered CSS gradient(s)",
+    "8 measured hover/transition states"
+  ],
+  "notes": [
+    "Local folder reference: /home/boxd/becketts-hotel"
+  ],
+  "stack": {
+    "libraries": [
+      "Lenis",
+      "WebGL / Three.js",
+      "CSS / Motion Transforms",
+      "GSAP",
+      "Three.js"
+    ],
+    "frameworkPayloads": [
+      "React (Fiber root)"
+    ],
+    "scrollHeight": 10782,
+    "wordCount": 808,
+    "canvasCount": 1,
+    "svgCount": 31,
+    "videoCount": 0
+  },
+  "design": {
+    "pageBackground": "#F0F0F0",
+    "pageText": "#111111",
+    "cssVariables": {
+      "--swiper-theme-color": "#007aff",
+      "--brand-white": "#fff",
+      "--brand-black": "#111",
+      "--brand-grey-light": "#f0f0f0",
+      "--brand-pink": "#de527d",
+      "--brand-yellow": "#e5bf48",
+      "--brand-blue": "#8cbdd3",
+      "--fluid-radius": ".5rem",
+      "--pill-radius": "10rem"
+    },
+    "colors": [
+      {
+        "hex": "#111111",
+        "oklch": "oklch(0.1776 0 0)",
+        "roles": [
+          "text",
+          "background",
+          "border"
+        ],
+        "count": 203
+      },
+      {
+        "hex": "#FFFFFF",
+        "oklch": "oklch(1 0 0)",
+        "roles": [
+          "background",
+          "text",
+          "border"
+        ],
+        "count": 174
+      },
+      {
+        "hex": "#E5BF48",
+        "oklch": "oklch(0.8168 0.1405 91)",
+        "roles": [
+          "text",
+          "background"
+        ],
+        "count": 65
+      },
+      {
+        "hex": "#F0F0F0",
+        "oklch": "oklch(0.9551 0 0)",
+        "roles": [
+          "background",
+          "text"
+        ],
+        "count": 33
+      },
+      {
+        "hex": "#F3EFE6",
+        "oklch": "oklch(0.9528 0.0127 86.8)",
+        "roles": [
+          "text"
+        ],
+        "count": 29
+      },
+      {
+        "hex": "#DE527D",
+        "oklch": "oklch(0.6361 0.1776 4.7)",
+        "roles": [
+          "background",
+          "text"
+        ],
+        "count": 17
+      },
+      {
+        "hex": "#1D1D1D",
+        "oklch": "oklch(0.2308 0 0)",
+        "roles": [
+          "background"
+        ],
+        "count": 6
+      },
+      {
+        "hex": "#0F0D0B",
+        "oklch": "oklch(0.1607 0.0054 67.4)",
+        "roles": [
+          "text"
+        ],
+        "count": 5
+      },
+      {
+        "hex": "#1B1B1B",
+        "oklch": "oklch(0.2221 0 0)",
+        "roles": [
+          "background"
+        ],
+        "count": 4
+      },
+      {
+        "hex": "#171411",
+        "oklch": "oklch(0.1937 0.0077 67.3)",
+        "roles": [
+          "text"
+        ],
+        "count": 4
+      },
+      {
+        "hex": "#8CBDD3",
+        "oklch": "oklch(0.7714 0.0604 227.4)",
+        "roles": [
+          "text",
+          "background"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#143B34",
+        "oklch": "oklch(0.3221 0.0458 179.6)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#D4A857",
+        "oklch": "oklch(0.7556 0.1119 81)",
+        "roles": [
+          "text"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#7A3B28",
+        "oklch": "oklch(0.4299 0.0932 37.5)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#F0C778",
+        "oklch": "oklch(0.8487 0.1082 82.8)",
+        "roles": [
+          "text"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#8B2635",
+        "oklch": "oklch(0.4316 0.1353 16.6)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#EAE4D7",
+        "oklch": "oklch(0.92 0.0186 86.1)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#7A531E",
+        "oklch": "oklch(0.4746 0.0854 71)",
+        "roles": [
+          "text"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#1F2A30",
+        "oklch": "oklch(0.2773 0.0188 232.2)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#C99A4E",
+        "oklch": "oklch(0.7153 0.1092 77.5)",
+        "roles": [
+          "text"
+        ],
+        "count": 1
+      }
+    ],
+    "gradients": [
+      {
+        "value": "linear-gradient(to top, oklab(0 0 0 / 0.85) 0%, oklab(0 0 0 / 0.2) 50%, rgba(0, 0, 0, 0) 100%)",
+        "count": 6
+      },
+      {
+        "value": "linear-gradient(to top, oklab(0.177638 -2.23517e-8 0 / 0.9) 0%, oklab(0.177638 -2.23517e-8 0 / 0.2) 50%, rgba(0, 0, 0, 0) 100%)",
+        "count": 4
+      },
+      {
+        "value": "linear-gradient(oklab(0.177638 -2.23517e-8 0 / 0.8) 0%, oklab(0.177638 -2.23517e-8 0 / 0.35) 50%, rgba(0, 0, 0, 0) 100%)",
+        "count": 1
+      }
+    ],
+    "radii": [
+      {
+        "value": "3.35544e+07px",
+        "count": 40
+      },
+      {
+        "value": "12px",
+        "count": 24
+      },
+      {
+        "value": "16px",
+        "count": 7
+      },
+      {
+        "value": "8px",
+        "count": 4
+      },
+      {
+        "value": "9999px",
+        "count": 4
+      },
+      {
+        "value": "32px",
+        "count": 1
+      },
+      {
+        "value": "24px",
+        "count": 1
+      }
+    ],
+    "shadows": [
+      {
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.1) 0px 1px 2px -1px",
+        "count": 8
+      },
+      {
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.25) 0px 25px 50px -12px",
+        "count": 4
+      },
+      {
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(17, 17, 17) 0px 0px 0px 3px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+        "count": 1
+      },
+      {
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 20px 25px -5px, rgba(0, 0, 0, 0.1) 0px 8px 10px -6px",
+        "count": 1
+      }
+    ],
+    "spacingScale": [
+      {
+        "value": "16px",
+        "count": 39
+      },
+      {
+        "value": "32px",
+        "count": 23
+      },
+      {
+        "value": "12px",
+        "count": 21
+      },
+      {
+        "value": "24px",
+        "count": 19
+      },
+      {
+        "value": "6px",
+        "count": 16
+      },
+      {
+        "value": "8px",
+        "count": 15
+      },
+      {
+        "value": "4px",
+        "count": 14
+      },
+      {
+        "value": "14px",
+        "count": 12
+      },
+      {
+        "value": "10px",
+        "count": 7
+      },
+      {
+        "value": "28px",
+        "count": 6
+      },
+      {
+        "value": "2px",
+        "count": 5
+      },
+      {
+        "value": "144px",
+        "count": 5
+      },
+      {
+        "value": "20px",
+        "count": 4
+      },
+      {
+        "value": "64px",
+        "count": 3
+      },
+      {
+        "value": "56px",
+        "count": 2
+      },
+      {
+        "value": "40px",
+        "count": 2
+      }
+    ],
+    "breakpointsDetected": [
+      390,
+      768,
+      1024,
+      1440
+    ],
+    "easingsAndDurations": {
+      "easings": [
+        {
+          "value": "cubic-bezier(0.4, 0, 0.2, 1)",
+          "count": 35
+        },
+        {
+          "value": "cubic-bezier(0.22, 1, 0.36, 1), cubic-bezier(0.22, 1, 0.36, 1)",
+          "count": 9
+        },
+        {
+          "value": "cubic-bezier(0, 0, 0.2, 1)",
+          "count": 1
+        }
+      ],
+      "durations": [
+        {
+          "value": "0.15s",
+          "count": 19
+        },
+        {
+          "value": "0.7s",
+          "count": 10
+        },
+        {
+          "value": "0.45s, 0.45s",
+          "count": 9
+        },
+        {
+          "value": "0.3s",
+          "count": 4
+        },
+        {
+          "value": "0.5s",
+          "count": 3
+        }
+      ]
+    }
+  },
+  "typography": {
+    "displayFont": "Titan One",
+    "bodyFont": "Newsreader",
+    "monoFont": null,
+    "loadedFontsCount": 34,
+    "licensedHostWarnings": [],
+    "scale": [
+      {
+        "tag": "h1",
+        "fontFamily": "\"Titan One\", Impact, sans-serif",
+        "fontSize": "72px",
+        "fontWeight": "400",
+        "lineHeight": "60.48px",
+        "letterSpacing": "-1.44px",
+        "sample": "YOUR LITERARY BASE IN THE HEART OF ASABA"
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "Newsreader, Georgia, serif",
+        "fontSize": "42.4px",
+        "fontWeight": "300",
+        "lineHeight": "51.728px",
+        "letterSpacing": "normal",
+        "sample": "Beckett’s Hotel Asaba is your literary boutique sanctuary in"
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "\"Titan One\", Impact, sans-serif",
+        "fontSize": "172.8px",
+        "fontWeight": "400",
+        "lineHeight": "145.152px",
+        "letterSpacing": "-3.456px",
+        "sample": "ROOMS &SUITES"
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "\"Titan One\", Impact, sans-serif",
+        "fontSize": "158.4px",
+        "fontWeight": "400",
+        "lineHeight": "133.056px",
+        "letterSpacing": "-3.168px",
+        "sample": "GROOM &CHILL"
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "\"Titan One\", Impact, sans-serif",
+        "fontSize": "96px",
+        "fontWeight": "400",
+        "lineHeight": "80.64px",
+        "letterSpacing": "-1.92px",
+        "sample": "2 MINS TORUNWAY"
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "\"Titan One\", Impact, sans-serif",
+        "fontSize": "60px",
+        "fontWeight": "400",
+        "lineHeight": "50.4px",
+        "letterSpacing": "-1.2px",
+        "sample": "GUEST NOTES"
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "\"Titan One\", Impact, sans-serif",
+        "fontSize": "128px",
+        "fontWeight": "400",
+        "lineHeight": "107.52px",
+        "letterSpacing": "-2.56px",
+        "sample": "BOOK NOW"
+      },
+      {
+        "tag": "h3",
+        "fontFamily": "\"Titan One\", Impact, sans-serif",
+        "fontSize": "48px",
+        "fontWeight": "400",
+        "lineHeight": "40.32px",
+        "letterSpacing": "-0.96px",
+        "sample": "Executive Room"
+      },
+      {
+        "tag": "h4",
+        "fontFamily": "\"Titan One\", Impact, sans-serif",
+        "fontSize": "24px",
+        "fontWeight": "400",
+        "lineHeight": "20.16px",
+        "letterSpacing": "-0.48px",
+        "sample": "Arrow of God"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Newsreader, Georgia, serif",
+        "fontSize": "24px",
+        "fontWeight": "300",
+        "lineHeight": "32px",
+        "letterSpacing": "normal",
+        "sample": "*14 boutique rooms · 2 mins from Asaba Airport"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Plus Jakarta Sans\", Arial, sans-serif",
+        "fontSize": "12px",
+        "fontWeight": "800",
+        "lineHeight": "16px",
+        "letterSpacing": "3.12px",
+        "sample": "Welcome to the Hotel"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Newsreader, Georgia, serif",
+        "fontSize": "27.2px",
+        "fontWeight": "300",
+        "lineHeight": "44.2px",
+        "letterSpacing": "normal",
+        "sample": "We invite you to experience Asaba quietly and memorably. Wit"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Newsreader, Georgia, serif",
+        "fontSize": "20px",
+        "fontWeight": "300",
+        "lineHeight": "32.5px",
+        "letterSpacing": "normal",
+        "sample": "All rooms include complimentary breakfast, high-speed Wi-Fi,"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Plus Jakarta Sans\", Arial, sans-serif",
+        "fontSize": "12px",
+        "fontWeight": "700",
+        "lineHeight": "16px",
+        "letterSpacing": "2.16px",
+        "sample": "Up to 2 Guests · 40 m² · Click for Amenities & Photos"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "\"Plus Jakarta Sans\", Arial, sans-serif",
+        "fontSize": "12px",
+        "fontWeight": "800",
+        "lineHeight": "16px",
+        "letterSpacing": "1.92px",
+        "sample": "Open Google Maps (6M68+VR Asaba)"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "\"Plus Jakarta Sans\", Arial, sans-serif",
+        "fontSize": "12px",
+        "fontWeight": "700",
+        "lineHeight": "16px",
+        "letterSpacing": "1.68px",
+        "sample": "+234 707 000 1107"
+      }
+    ]
+  },
+  "layout": {
+    "heroPattern": "webgl-kinetic-display",
+    "sectionCount": 2,
+    "sections": [
+      {
+        "index": 0,
+        "tag": "header",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 80
+        },
+        "display": "block",
+        "position": "fixed",
+        "heading": ""
+      },
+      {
+        "index": 1,
+        "tag": "footer",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 10025,
+          "width": 1440,
+          "height": 757
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": ""
+      }
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "YOUR LITERARY BASE IN THE HEART OF ASABA"
+      },
+      {
+        "level": 2,
+        "text": "Beckett’s Hotel Asaba is your literary boutique sanctuary in Delta State: 14 serene rooms, Asaba’s only hotel library, a restaurant & bar op"
+      },
+      {
+        "level": 2,
+        "text": "ROOMS &SUITES"
+      },
+      {
+        "level": 3,
+        "text": "Executive Room"
+      },
+      {
+        "level": 3,
+        "text": "VIP Suite"
+      },
+      {
+        "level": 3,
+        "text": "Deluxe Room"
+      },
+      {
+        "level": 3,
+        "text": "Deluxe Plus"
+      },
+      {
+        "level": 2,
+        "text": "READ &DINE"
+      },
+      {
+        "level": 3,
+        "text": "THE BECKETT’S LIBRARY"
+      },
+      {
+        "level": 4,
+        "text": "Arrow of God"
+      },
+      {
+        "level": 2,
+        "text": "GROOM &CHILL"
+      },
+      {
+        "level": 2,
+        "text": "2 MINS TORUNWAY"
+      },
+      {
+        "level": 2,
+        "text": "GUEST NOTES"
+      },
+      {
+        "level": 2,
+        "text": "BOOK NOW"
+      }
+    ],
+    "landmarks": [
+      {
+        "tag": "header",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "footer",
+        "role": "",
+        "ariaLabel": ""
+      }
+    ],
+    "inlineSvgCount": 31
+  },
+  "motion": {
+    "lenisDetected": true,
+    "lenisOptions": null,
+    "pinSpacerCount": 0,
+    "gsapPlugins": [],
+    "gsapEasings": [],
+    "gsapDurations": [],
+    "scrollTriggerConfigs": [],
+    "gsapCallsCount": 0,
+    "keyframes": [
+      {
+        "name": "swiper-preloader-spin",
+        "body": "@keyframes swiper-preloader-spin { \n  0% { transform: rotate(0deg); }\n  100% { transform: rotate(360deg); }\n}"
+      }
+    ],
+    "scrollMotionHighlights": [
+      {
+        "scrollPct": 17,
+        "changedCount": 6,
+        "samples": [
+          {
+            "selector": "div.reveal-up.overflow-hidden",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 0.2533)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacityBefore": "0.9942",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.reveal-up.overflow-hidden",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 44)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacityBefore": "0",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.reveal-up.mt-10",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 44)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacityBefore": "0",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "p.reveal-up.font-editorial",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 0.2533)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacityBefore": "0.9942",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 33,
+        "changedCount": 5,
+        "samples": [
+          {
+            "selector": "span.mega-scrub-left.block",
+            "transformBefore": "matrix(1, 0, 0, 1, -68.8, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, 68.8, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "span.mega-scrub-right.block",
+            "transformBefore": "matrix(1, 0, 0, 1, 68.8, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, -68.8, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.reveal-up.mx-auto",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 44)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacityBefore": "0",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "span.mega-scrub-left.block",
+            "transformBefore": "matrix(1, 0, 0, 1, -66, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, -35.8103, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 50,
+        "changedCount": 6,
+        "samples": [
+          {
+            "selector": "span.mega-scrub-left.block",
+            "transformBefore": "matrix(1, 0, 0, 1, -35.8103, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, 66, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "span.mega-scrub-right.block",
+            "transformBefore": "matrix(1, 0, 0, 1, 54.1266, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, -66, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.reveal-up.overflow-hidden",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 44)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacityBefore": "0",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.reveal-up.overflow-hidden",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 44)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacityBefore": "0",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 67,
+        "changedCount": 9,
+        "samples": [
+          {
+            "selector": "span.mega-scrub-left.block",
+            "transformBefore": "matrix(1, 0, 0, 1, -66, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, 66, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "span.mega-scrub-right.block",
+            "transformBefore": "matrix(1, 0, 0, 1, 66, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, -64.8503, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "p.reveal-up.font-editorial",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 44)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacityBefore": "0",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.reveal-up.mt-8",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 44)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacityBefore": "0",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 83,
+        "changedCount": 5,
+        "samples": [
+          {
+            "selector": "span.mega-scrub-right.block",
+            "transformBefore": "matrix(1, 0, 0, 1, -64.8503, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, -66, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "img.parallax-img.h-[120%]",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, -64.8013)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 69.9557)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "span.mega-scrub-left.block",
+            "transformBefore": "matrix(1, 0, 0, 1, -36.451, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, 39.6, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "span.mega-scrub-right.block",
+            "transformBefore": "matrix(1, 0, 0, 1, 39.6, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, -39.6, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 100,
+        "changedCount": 4,
+        "samples": [
+          {
+            "selector": "img.parallax-img.h-[120%]",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 69.9557)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 85.3378)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "img.stamp-photo-rotate.h-64",
+            "transformBefore": "matrix(0.966239, -0.257647, 0.257647, 0.966239, 0, 0)",
+            "transformAfter": "matrix(0.965926, -0.258819, 0.258819, 0.965926, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "img.parallax-img.h-[120%]",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, -53.0288)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 45.055)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.footer-wordmark-rise",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 173.25)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      }
+    ],
+    "rafSampleCount": 0,
+    "interactions": [
+      {
+        "selector": "button.cursor-pointer.inline-flex",
+        "tag": "button",
+        "text": "Menu",
+        "transition": "0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button.cursor-pointer.rounded-full",
+        "tag": "button",
+        "text": "ROOMS",
+        "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), outline-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-from 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-via 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-to 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button.cursor-pointer.rounded-full",
+        "tag": "button",
+        "text": "LIBRARY",
+        "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), outline-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-from 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-via 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-to 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button.cursor-pointer.mx-2",
+        "tag": "button",
+        "text": "HotelBECKETT’S",
+        "transition": "color 0.3s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.3s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.3s cubic-bezier(0.4, 0, 0.2, 1), outline-color 0.3s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.3s cubic-bezier(0.4, 0, 0.2, 1), fill 0.3s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.3s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-from 0.3s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-via 0.3s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-to 0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button.cursor-pointer.rounded-full",
+        "tag": "button",
+        "text": "BAR & SALON",
+        "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), outline-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-from 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-via 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-to 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button.cursor-pointer.rounded-full",
+        "tag": "button",
+        "text": "ASABA",
+        "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), outline-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-from 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-via 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-to 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button.cursor-pointer.rounded-full",
+        "tag": "button",
+        "text": "BookBook Now",
+        "transition": "0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button.hero-sticker.cursor-pointer",
+        "tag": "button",
+        "text": "Best priceguaranteeMore Information",
+        "transition": "transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), translate 0.3s cubic-bezier(0.4, 0, 0.2, 1), scale 0.3s cubic-bezier(0.4, 0, 0.2, 1), rotate 0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "pointer",
+        "changes": {}
+      }
+    ]
+  },
+  "webgl": {
+    "enginesDetected": [],
+    "contextsCount": 1,
+    "totalDrawCalls": 3674,
+    "customShaderCount": 4,
+    "activeShaderCount": 4,
+    "postProcessingPasses": [],
+    "threeMaterials": [],
+    "shaderUniformNames": [],
+    "sampleUniforms": [
+      {
+        "name": "uTime",
+        "setter": "uniform1f",
+        "sampleValue": 44.257
+      },
+      {
+        "name": "uVelocity",
+        "setter": "uniform1f",
+        "sampleValue": 0.92
+      },
+      {
+        "name": "uMouse",
+        "setter": "uniform2f",
+        "sampleValue": [
+          0.312,
+          0.832
+        ]
+      },
+      {
+        "name": "uResolution",
+        "setter": "uniform2f",
+        "sampleValue": [
+          1440,
+          900
+        ]
+      },
+      {
+        "name": "uImageSize",
+        "setter": "uniform2f",
+        "sampleValue": [
+          900,
+          550
+        ]
+      },
+      {
+        "name": "uTexture",
+        "setter": "uniform1i",
+        "sampleValue": 0
+      },
+      {
+        "name": "projectionMatrix",
+        "setter": "uniformMatrix4fv",
+        "sampleValue": [
+          false,
+          {
+            "0": 0.9997454285621643,
+            "1": 0,
+            "2": 0.02256167307496071,
+            "3": 0,
+            "4": 0,
+            "5": 1,
+            "6": 0,
+            "7": 0,
+            "8": -0.02256167307496071,
+            "9": 0,
+            "10": 0.9997454285621643,
+            "11": 0,
+            "12": 0,
+            "13": 0,
+            "14": -5,
+            "15": 1
+          }
+        ]
+      },
+      {
+        "name": "uTime",
+        "setter": "uniform1f",
+        "sampleValue": 44.257
+      },
+      {
+        "name": "uPixelRatio",
+        "setter": "uniform1f",
+        "sampleValue": 1
+      },
+      {
+        "name": "modelViewMatrix",
+        "setter": "uniformMatrix4fv",
+        "sampleValue": [
+          false,
+          {
+            "0": 0.9997454285621643,
+            "1": 0,
+            "2": 0.02256167307496071,
+            "3": 0,
+            "4": 0,
+            "5": 1,
+            "6": 0,
+            "7": 0,
+            "8": -0.02256167307496071,
+            "9": 0,
+            "10": 0.9997454285621643,
+            "11": 0,
+            "12": 0,
+            "13": 0,
+            "14": -5,
+            "15": 1
+          }
+        ]
+      }
+    ],
+    "sceneSummary": [
+      {
+        "canvasSize": "unknown",
+        "totalMeshes": 1,
+        "totalTriangles": 2,
+        "lightsCount": 0
+      }
+    ],
+    "gltfPath": "/tmp/sitecraft-127.0.0.1-1796587173590/models/scene/scene.gltf"
+  },
+  "subcategories": [
+    "editorial"
+  ]
+}

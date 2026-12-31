@@ -1,0 +1,90 @@
+{
+  "slug": "landgoedvanmaurik.nl--perceel-28",
+  "url": "https://landgoedvanmaurik.nl/perceel/28",
+  "hostname": "landgoedvanmaurik.nl",
+  "title": "Rijnbandijk 28 · De Maurikse Plas",
+  "description": "Een landgoed aan de Maurikse Plas, met een eigen oever en ruim elf hectare water voor de deur.",
+  "capturedAt": "2026-12-22T13:26:19.256Z",
+  "updatedAt": "2026-12-22T13:26:19.256Z",
+  "captureDirs": [
+    "/tmp/sitecraft-landgoedvanmaurik.nl-1797945976491"
+  ],
+  "thumbnails": {},
+  "category": "general",
+  "subcategories": [],
+  "rating": 3,
+  "favorite": false,
+  "mode": "unknown",
+  "tags": [
+    "webgl-interactive-hero"
+  ],
+  "vibe": "",
+  "strengths": [],
+  "notes": [],
+  "stack": {
+    "libraries": [],
+    "frameworkPayloads": [],
+    "scrollHeight": 16960,
+    "wordCount": 1406,
+    "canvasCount": 1,
+    "svgCount": 9,
+    "videoCount": 0
+  },
+  "design": {
+    "pageBackground": null,
+    "pageText": null,
+    "cssVariables": {},
+    "colors": [],
+    "gradients": [],
+    "radii": [],
+    "shadows": [],
+    "spacingScale": [],
+    "breakpointsDetected": [],
+    "easingsAndDurations": {
+      "easings": [],
+      "durations": []
+    }
+  },
+  "typography": {
+    "displayFont": null,
+    "bodyFont": null,
+    "monoFont": null,
+    "loadedFontsCount": 0,
+    "licensedHostWarnings": [],
+    "scale": []
+  },
+  "layout": {
+    "heroPattern": "webgl-interactive-hero",
+    "sectionCount": 0,
+    "sections": [],
+    "headings": [],
+    "landmarks": [],
+    "inlineSvgCount": 0
+  },
+  "motion": {
+    "lenisDetected": false,
+    "lenisOptions": null,
+    "pinSpacerCount": 0,
+    "gsapPlugins": [],
+    "gsapEasings": [],
+    "gsapDurations": [],
+    "scrollTriggerConfigs": [],
+    "gsapCallsCount": 0,
+    "keyframes": [],
+    "scrollMotionHighlights": [],
+    "rafSampleCount": 0,
+    "interactions": []
+  },
+  "webgl": {
+    "enginesDetected": [],
+    "contextsCount": 0,
+    "totalDrawCalls": 0,
+    "customShaderCount": 0,
+    "activeShaderCount": 0,
+    "postProcessingPasses": [],
+    "threeMaterials": [],
+    "shaderUniformNames": [],
+    "sampleUniforms": [],
+    "sceneSummary": []
+  }
+}

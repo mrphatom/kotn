@@ -1,0 +1,1197 @@
+{
+  "slug": "yaas-energy.com",
+  "url": "https://yaas-energy.com",
+  "hostname": "yaas-energy.com",
+  "title": "YAAS Energy — Zero-Sugar Energy Drink in 5 Bold Flavors",
+  "description": "YAAS — zero-sugar, 5-calorie energy drink in 5 bold flavors: Citrus Lemon, Blueberry Rush, Wild Strawberry, Solar Orange, Green Apple. No crash.",
+  "capturedAt": "2026-12-07T18:50:08.667Z",
+  "updatedAt": "2026-12-07T18:52:51.057Z",
+  "captureDirs": [
+    "/tmp/sitecraft-yaas-energy.com-1796669374581"
+  ],
+  "thumbnails": {
+    "desktop": "/home/boxd/.sitecraft/vault/thumbs/yaas-energy.com-desktop.png"
+  },
+  "category": "food",
+  "subcategories": [
+    "ecommerce"
+  ],
+  "rating": 5,
+  "favorite": true,
+  "mode": "dark",
+  "tags": [
+    "3d-carousel",
+    "beverage-cpg",
+    "css-motion-transforms",
+    "dark",
+    "food",
+    "gltf-3d",
+    "gradients",
+    "gsap",
+    "lenis",
+    "lenis-smooth-scroll",
+    "micro-interactions",
+    "pin-spacers",
+    "react",
+    "scroll-choreography",
+    "scrolltrigger",
+    "three-js",
+    "threejs",
+    "webgl",
+    "webgl-interactive-hero",
+    "webgl-three-js"
+  ],
+  "vibe": "High-energy 3D beverage CPG storefront in React + Three.js (~156k-tri 3D cans, live glTF) + Lenis + 5 GSAP pinned sections, 3D arc-card carousel, Soledago display type, and 5-flavor color system",
+  "strengths": [
+    "Three.js 3D scene (0 custom shaders)",
+    "GSAP choreography (ScrollSmoother, ScrollTrigger)",
+    "Lenis smooth-scroll inertia",
+    "7 layered CSS gradient(s)",
+    "9 measured hover/transition states"
+  ],
+  "notes": [
+    "React + Lenis + GSAP (5 pin spacers, ScrollSmoother, ScrollTrigger) + active Three.js WebGL2 3D beverage can scene (1,368 draw calls, 15 meshes, ~156,000 tris, 4 lights, live scene.gltf exported)",
+    "3D matrix3d arc-card carousel + pinned scenario/advantage card decks across 20,100px scroll with 3 live rAF tracks",
+    "Soledago 82px display + Bounded UI typography paired with 5 vivid flavor accents (#E53A6B pink, #0085C6 blue, #F18221 orange, #75BD38 green, #EFCC04 yellow) on crisp white/charcoal"
+  ],
+  "stack": {
+    "libraries": [
+      "GSAP",
+      "ScrollTrigger",
+      "Lenis",
+      "WebGL / Three.js",
+      "CSS / Motion Transforms",
+      "Three.js"
+    ],
+    "frameworkPayloads": [
+      "React (Fiber root)"
+    ],
+    "scrollHeight": 20100,
+    "wordCount": 467,
+    "canvasCount": 0,
+    "svgCount": 0,
+    "videoCount": 0
+  },
+  "design": {
+    "pageBackground": "#0B0A09",
+    "pageText": "#FFFFFF",
+    "cssVariables": {
+      "--asset-bg-texture": "url('/textures/bg-texture.webp')",
+      "--font-display": "\"Soledago\", \"Arial Narrow\", system-ui, -apple-system, sans-serif",
+      "--font-body": "\"Helvetica Neue\", Arial, system-ui, -apple-system, sans-serif",
+      "--font-beiruti": "\"Bounded\", \"Helvetica Neue\", Arial, system-ui, -apple-system, sans-serif",
+      "--ui-scale": "1",
+      "--ink": "#ffffff",
+      "--ink-soft": "rgba(255, 255, 255, .85)",
+      "--ink-on-light": "#212121",
+      "--ink-on-light-soft": "rgba(33, 33, 33, .72)",
+      "--block-gap": "calc(120px * var(--ui-scale))",
+      "--heading-gap": "50px",
+      "--block-heading": "clamp(30px, 4.17vw, calc(80px * var(--ui-scale)))",
+      "--text-body": "calc(16px * var(--ui-scale))",
+      "--text-body-sm": "calc(14px * var(--ui-scale))",
+      "--content-gutter": "30px",
+      "--content-inline": "var(--content-gutter)",
+      "--paper": "#fdfaf1",
+      "--bg-color": "#f3d118"
+    },
+    "colors": [
+      {
+        "hex": "#FFFFFF",
+        "oklch": "oklch(1 0 0)",
+        "roles": [
+          "text",
+          "background",
+          "border"
+        ],
+        "count": 208
+      },
+      {
+        "hex": "#212121",
+        "oklch": "oklch(0.2478 0 0)",
+        "roles": [
+          "text",
+          "background",
+          "border"
+        ],
+        "count": 109
+      },
+      {
+        "hex": "#E53A6B",
+        "oklch": "oklch(0.6187 0.2073 9.1)",
+        "roles": [
+          "background",
+          "text"
+        ],
+        "count": 11
+      },
+      {
+        "hex": "#D9D9D9",
+        "oklch": "oklch(0.8853 0 0)",
+        "roles": [
+          "background"
+        ],
+        "count": 10
+      },
+      {
+        "hex": "#E43A6C",
+        "oklch": "oklch(0.6173 0.2066 8.6)",
+        "roles": [
+          "text"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#0085C6",
+        "oklch": "oklch(0.5893 0.1371 240.9)",
+        "roles": [
+          "text"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#F18221",
+        "oklch": "oklch(0.7169 0.1675 54.8)",
+        "roles": [
+          "text"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#75BD38",
+        "oklch": "oklch(0.7248 0.1791 133.8)",
+        "roles": [
+          "text"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#EFCC04",
+        "oklch": "oklch(0.8496 0.1745 96.5)",
+        "roles": [
+          "text"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#F0A3B4",
+        "oklch": "oklch(0.7949 0.0934 4.9)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      }
+    ],
+    "gradients": [
+      {
+        "value": "linear-gradient(160deg, rgb(229, 58, 107) 0%, rgb(168, 25, 75) 100%)",
+        "count": 2
+      },
+      {
+        "value": "linear-gradient(160deg, rgb(0, 133, 198) 0%, rgb(0, 81, 122) 100%)",
+        "count": 2
+      },
+      {
+        "value": "radial-gradient(circle, rgba(255, 255, 255, 0.55), rgba(255, 255, 255, 0.22) 38%, rgba(255, 255, 255, 0) 68%)",
+        "count": 1
+      },
+      {
+        "value": "linear-gradient(160deg, rgb(223, 200, 33) 0%, rgb(185, 154, 0) 100%)",
+        "count": 1
+      },
+      {
+        "value": "linear-gradient(160deg, rgb(220, 105, 1) 0%, rgb(184, 90, 13) 100%)",
+        "count": 1
+      },
+      {
+        "value": "linear-gradient(160deg, rgb(130, 191, 36) 0%, rgb(14, 110, 69) 100%)",
+        "count": 1
+      },
+      {
+        "value": "radial-gradient(60% 55% at 8% 18%, rgb(188, 198, 242), rgba(188, 198, 242, 0) 70%), radial-gradient(55% 50% at 88% 22%, rgb(244, 118, 74), rgba(244, 118, 74, 0) 72%), radial-gradient(65% 55% at 92% 92%, rgb(249, 178, 60)",
+        "count": 1
+      }
+    ],
+    "radii": [
+      {
+        "value": "20px",
+        "count": 21
+      },
+      {
+        "value": "100px",
+        "count": 13
+      },
+      {
+        "value": "10px",
+        "count": 4
+      },
+      {
+        "value": "720px 720px 0px 0px",
+        "count": 2
+      },
+      {
+        "value": "20.4894px",
+        "count": 1
+      },
+      {
+        "value": "50%",
+        "count": 1
+      }
+    ],
+    "shadows": [
+      {
+        "value": "rgba(20, 10, 20, 0.18) 0px 12px 32px 0px",
+        "count": 1
+      }
+    ],
+    "spacingScale": [
+      {
+        "value": "25.6117px",
+        "count": 24
+      },
+      {
+        "value": "20px",
+        "count": 15
+      },
+      {
+        "value": "27.648px",
+        "count": 10
+      },
+      {
+        "value": "20.4894px",
+        "count": 8
+      },
+      {
+        "value": "8.19574px",
+        "count": 8
+      },
+      {
+        "value": "100px",
+        "count": 8
+      },
+      {
+        "value": "8px",
+        "count": 7
+      },
+      {
+        "value": "122.936px",
+        "count": 4
+      },
+      {
+        "value": "24px",
+        "count": 3
+      },
+      {
+        "value": "14.3426px",
+        "count": 2
+      },
+      {
+        "value": "1px",
+        "count": 2
+      },
+      {
+        "value": "6px",
+        "count": 2
+      },
+      {
+        "value": "15px",
+        "count": 2
+      },
+      {
+        "value": "54px",
+        "count": 2
+      },
+      {
+        "value": "10.2447px",
+        "count": 1
+      },
+      {
+        "value": "10px",
+        "count": 1
+      }
+    ],
+    "breakpointsDetected": [
+      599,
+      639,
+      640,
+      959,
+      960,
+      1023,
+      1199,
+      1200
+    ],
+    "easingsAndDurations": {
+      "easings": [
+        {
+          "value": "ease",
+          "count": 19
+        },
+        {
+          "value": "ease, ease",
+          "count": 18
+        },
+        {
+          "value": "ease, ease, ease",
+          "count": 12
+        },
+        {
+          "value": "cubic-bezier(0.22, 1, 0.36, 1), cubic-bezier(0.22, 1, 0.36, 1)",
+          "count": 2
+        },
+        {
+          "value": "cubic-bezier(0.22, 1, 0.36, 1), cubic-bezier(0.22, 1, 0.36, 1), ease, ease, ease",
+          "count": 1
+        }
+      ],
+      "durations": [
+        {
+          "value": "0.25s, 0.2s",
+          "count": 16
+        },
+        {
+          "value": "0.2s, 0.2s, 0.2s",
+          "count": 12
+        },
+        {
+          "value": "0.3s",
+          "count": 8
+        },
+        {
+          "value": "0.2s",
+          "count": 8
+        },
+        {
+          "value": "0.65s, 0.65s",
+          "count": 2
+        },
+        {
+          "value": "0.2s, 0.2s",
+          "count": 2
+        },
+        {
+          "value": "0.9s",
+          "count": 1
+        },
+        {
+          "value": "0.6s",
+          "count": 1
+        },
+        {
+          "value": "0.5s",
+          "count": 1
+        },
+        {
+          "value": "0.65s, 0.65s, 0.2s, 0.2s, 0.2s",
+          "count": 1
+        }
+      ]
+    }
+  },
+  "typography": {
+    "displayFont": "Helvetica Neue",
+    "bodyFont": "Bounded",
+    "monoFont": null,
+    "loadedFontsCount": 3,
+    "licensedHostWarnings": [],
+    "scale": [
+      {
+        "tag": "h1",
+        "fontFamily": "\"Helvetica Neue\", Arial, system-ui, -apple-system, sans-serif",
+        "fontSize": "32px",
+        "fontWeight": "700",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "sample": "YAAS. That feeling when everything just hits different."
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "Soledago, \"Arial Narrow\", system-ui, -apple-system, sans-serif",
+        "fontSize": "81.9574px",
+        "fontWeight": "400",
+        "lineHeight": "81.9574px",
+        "letterSpacing": "normal",
+        "sample": "5 Flavors. 1 Energy."
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "Soledago, \"Arial Narrow\", system-ui, -apple-system, sans-serif",
+        "fontSize": "60.048px",
+        "fontWeight": "400",
+        "lineHeight": "66.0528px",
+        "letterSpacing": "-1.5012px",
+        "sample": "This isn't about hyping you up. It's about staying locked in"
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "Soledago, \"Arial Narrow\", system-ui, -apple-system, sans-serif",
+        "fontSize": "24px",
+        "fontWeight": "400",
+        "lineHeight": "26.4px",
+        "letterSpacing": "-0.6px",
+        "sample": "Not For Everyone.For Our People."
+      },
+      {
+        "tag": "h3",
+        "fontFamily": "Soledago, \"Arial Narrow\", system-ui, -apple-system, sans-serif",
+        "fontSize": "40.9787px",
+        "fontWeight": "400",
+        "lineHeight": "45.0766px",
+        "letterSpacing": "-0.819574px",
+        "sample": "Hanging with the squad till sunrise"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Bounded, \"Helvetica Neue\", Arial, system-ui, -apple-system, sans-serif",
+        "fontSize": "16.3915px",
+        "fontWeight": "500",
+        "lineHeight": "20.4894px",
+        "letterSpacing": "-0.163915px",
+        "sample": "Yes, we use cookies. Sugar-free."
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Bounded, \"Helvetica Neue\", Arial, system-ui, -apple-system, sans-serif",
+        "fontSize": "12.2936px",
+        "fontWeight": "500",
+        "lineHeight": "18.4404px",
+        "letterSpacing": "normal",
+        "sample": "Google Analytics cookies show us how the site performs. No a"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Bounded, \"Helvetica Neue\", Arial, system-ui, -apple-system, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "22.4px",
+        "letterSpacing": "-0.4px",
+        "sample": "Zero-sugar energy for people who move at their own speed. Fl"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "Bounded, \"Helvetica Neue\", Arial, system-ui, -apple-system, sans-serif",
+        "fontSize": "12.2936px",
+        "fontWeight": "500",
+        "lineHeight": "18.4404px",
+        "letterSpacing": "normal",
+        "sample": "Privacy Policy"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "\"Helvetica Neue\", Arial, system-ui, -apple-system, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "sample": "YAAS"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "Bounded, \"Helvetica Neue\", Arial, system-ui, -apple-system, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "normal",
+        "letterSpacing": "-0.2px",
+        "sample": "Flavors"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "Bounded, \"Helvetica Neue\", Arial, system-ui, -apple-system, sans-serif",
+        "fontSize": "16.3915px",
+        "fontWeight": "500",
+        "lineHeight": "normal",
+        "letterSpacing": "-0.2px",
+        "sample": "partnership@yaas-energy.com→"
+      },
+      {
+        "tag": "button",
+        "fontFamily": "Bounded, \"Helvetica Neue\", Arial, system-ui, -apple-system, sans-serif",
+        "fontSize": "13.3181px",
+        "fontWeight": "500",
+        "lineHeight": "15.9817px",
+        "letterSpacing": "normal",
+        "sample": "Cool, got it"
+      },
+      {
+        "tag": "button",
+        "fontFamily": "\"Helvetica Neue\", Arial, system-ui, -apple-system, sans-serif",
+        "fontSize": "13.3333px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "sample": "Is this an energy drink or a soda?"
+      },
+      {
+        "tag": "nav",
+        "fontFamily": "\"Helvetica Neue\", Arial, system-ui, -apple-system, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "sample": "FlavorsAbout usFAQContacts"
+      }
+    ]
+  },
+  "layout": {
+    "heroPattern": "webgl-interactive-hero",
+    "sectionCount": 1,
+    "sections": [
+      {
+        "index": 0,
+        "tag": "footer",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 18300,
+          "width": 1440,
+          "height": 900
+        },
+        "display": "flex",
+        "position": "relative",
+        "heading": ""
+      }
+    ],
+    "headings": [
+      {
+        "level": 2,
+        "text": "5 Flavors. 1 Energy."
+      },
+      {
+        "level": 1,
+        "text": "YAAS. That feeling when everything just hits different."
+      },
+      {
+        "level": 2,
+        "text": "This isn't about hyping you up. It's about staying locked in to your own thing."
+      },
+      {
+        "level": 3,
+        "text": "Hanging with the squad till sunrise"
+      },
+      {
+        "level": 3,
+        "text": "Hanging with the squad till sunrise"
+      },
+      {
+        "level": 3,
+        "text": "Late-night gaming session"
+      },
+      {
+        "level": 3,
+        "text": "Road trip / festival run"
+      },
+      {
+        "level": 3,
+        "text": "Workout, gym session"
+      },
+      {
+        "level": 3,
+        "text": "Lecture/class that won't end"
+      },
+      {
+        "level": 2,
+        "text": "Why YAAS Beats Whatever's Sitting in Your Fridge Right Now"
+      },
+      {
+        "level": 3,
+        "text": "Zero Sugar"
+      },
+      {
+        "level": 3,
+        "text": "Real Ingredients"
+      },
+      {
+        "level": 3,
+        "text": "Energy, No Crash"
+      },
+      {
+        "level": 3,
+        "text": "Only 5 Calories"
+      },
+      {
+        "level": 3,
+        "text": "Grab-and-Go Size"
+      },
+      {
+        "level": 2,
+        "text": "Questions You're Gonna Ask Anyway"
+      },
+      {
+        "level": 2,
+        "text": "Not For Everyone.For Our People."
+      },
+      {
+        "level": 2,
+        "text": "Questions, ideas, partnership pitches — hit us up, we'll figure it out"
+      }
+    ],
+    "landmarks": [
+      {
+        "tag": "nav",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "footer",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "nav",
+        "role": "",
+        "ariaLabel": "Site"
+      }
+    ],
+    "inlineSvgCount": 0
+  },
+  "motion": {
+    "lenisDetected": true,
+    "lenisOptions": null,
+    "pinSpacerCount": 5,
+    "gsapPlugins": [
+      "ScrollSmoother",
+      "ScrollTrigger"
+    ],
+    "gsapEasings": [
+      "expo",
+      "none",
+      "power1.in",
+      "power2.inOut",
+      "power2.out",
+      "power3.in",
+      "power3.out",
+      "power4",
+      "sine.inOut"
+    ],
+    "gsapDurations": [
+      1,
+      1.15
+    ],
+    "scrollTriggerConfigs": [],
+    "gsapCallsCount": 0,
+    "keyframes": [
+      {
+        "name": "flavor-name-in",
+        "body": "@keyframes flavor-name-in { \n  0% { opacity: 0; transform: translate(-50%, 10px); }\n  100% { opacity: 1; transform: translate(-50%); }\n}"
+      },
+      {
+        "name": "pl",
+        "body": "@keyframes pl { \n  100% { transform: translate3d(-50%, 0px, 0px); }\n}"
+      }
+    ],
+    "scrollMotionHighlights": [
+      {
+        "scrollPct": 25,
+        "changedCount": 7,
+        "samples": [
+          {
+            "selector": "article.screen2-arc-card",
+            "transformBefore": "matrix(1, 0, 0, 1, -143.273, -102.391)",
+            "transformAfter": "matrix3d(-1.12389, -0.129504, -0.951057, 0.0012648, 0, 1, 0, 0, 1.41664, 0.0420784, 0.309017, -0.00041096, -324.634, -29.3399, 536.473, 0.286548)",
+            "opacityBefore": "0",
+            "opacityAfter": "0"
+          },
+          {
+            "selector": "article.screen2-arc-card",
+            "transformBefore": "matrix(1, 0, 0, 1, -143.273, -102.391)",
+            "transformAfter": "matrix3d(-0.107977, -0.101193, -0.743145, 0.000988303, 0, 1, 0, 0, 1.44286, 0.0911146, 0.669131, -0.000889872, -433.285, -56.4213, 337.591, 0.55104)",
+            "opacityBefore": "0",
+            "opacityAfter": "0"
+          },
+          {
+            "selector": "article.screen2-arc-card",
+            "transformBefore": "matrix(1, 0, 0, 1, -143.273, -102.391)",
+            "transformAfter": "matrix3d(0.669262, -0.0553848, -0.406737, 0.000540916, 0, 1, 0, 0, 0.955407, 0.124396, 0.913545, -0.00121492, -366.005, -82.9819, 142.535, 0.810444)",
+            "opacityBefore": "0",
+            "opacityAfter": "0"
+          },
+          {
+            "selector": "article.screen2-arc-card.is-centre",
+            "transformBefore": "matrix(1, 0, 0, 1, -143.273, -102.391)",
+            "transformAfter": "matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0.240337, 0.174485, 1, -0.00132989, -180.719, -131.202, 0, 1)",
+            "opacityBefore": "0",
+            "opacityAfter": "0"
+          }
+        ]
+      },
+      {
+        "scrollPct": 50,
+        "changedCount": 16,
+        "samples": [
+          {
+            "selector": "section.screen2-arc",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 3060)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.screen2-headline",
+            "transformBefore": "none",
+            "transformAfter": "none",
+            "opacityBefore": "1",
+            "opacityAfter": "0"
+          },
+          {
+            "selector": "article.screen2-arc-card",
+            "transformBefore": "matrix3d(-1.12389, -0.129504, -0.951057, 0.0012648, 0, 1, 0, 0, 1.41664, 0.0420784, 0.309017, -0.00041096, -324.634, -29.3399, 536.473, 0.286548)",
+            "transformAfter": "matrix3d(-1.12389, -0.129504, -0.951057, 0.0012648, 0, 1, 0, 0, 1.41664, 0.0420784, 0.309017, -0.00041096, -324.634, -29.3399, 536.473, 0.286548)",
+            "opacityBefore": "0.111111",
+            "opacityAfter": "0"
+          },
+          {
+            "selector": "article.screen2-arc-card",
+            "transformBefore": "matrix3d(-0.107977, -0.101193, -0.743145, 0.000988303, 0, 1, 0, 0, 1.44286, 0.0911146, 0.669131, -0.000889872, -433.285, -56.4213, 337.591, 0.55104)",
+            "transformAfter": "matrix3d(-0.107977, -0.101193, -0.743145, 0.000988303, 0, 1, 0, 0, 1.44286, 0.0911146, 0.669131, -0.000889872, -433.285, -56.4213, 337.591, 0.55104)",
+            "opacityBefore": "1",
+            "opacityAfter": "0"
+          }
+        ]
+      },
+      {
+        "scrollPct": 75,
+        "changedCount": 12,
+        "samples": [
+          {
+            "selector": "section.scenario-cards-iso",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 4500)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.advantages-pin",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 1980)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "article.advantage-card",
+            "transformBefore": "matrix(1, 0, 0, 1, -215.133, -222.352)",
+            "transformAfter": "matrix(0.839809, -0.542881, 0.542881, 0.839809, -2098.94, 673.648)",
+            "opacityBefore": "1",
+            "opacityAfter": "0"
+          },
+          {
+            "selector": "article.advantage-card",
+            "transformBefore": "matrix(0.989475, 0.144702, -0.144702, 0.989475, 255.82, -166.352)",
+            "transformAfter": "matrix(0.9088, -0.417233, 0.417233, 0.9088, -1627.99, 281.648)",
+            "opacityBefore": "0.7",
+            "opacityAfter": "0"
+          }
+        ]
+      },
+      {
+        "scrollPct": 100,
+        "changedCount": 8,
+        "samples": [
+          {
+            "selector": "div.about-brand-pin",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 4410)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "h2.about-brand-heading",
+            "transformBefore": "none",
+            "transformAfter": "none",
+            "opacityBefore": "0.6797",
+            "opacityAfter": "0"
+          },
+          {
+            "selector": "p.about-brand-text.about-brand-text-lead",
+            "transformBefore": "matrix(1, 0, 0, 1, -394.428, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacityBefore": "0",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.about-brand-card",
+            "transformBefore": "matrix(0.968766, -0.247976, 0.207881, 0.979029, -950.897, -304.403)",
+            "transformAfter": "matrix(0.993413, 0.11459, -0.155706, 0.98867, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      }
+    ],
+    "rafSampleCount": 3,
+    "interactions": [
+      {
+        "selector": "button.cookie-banner-btn.cookie-banner-btn-accept",
+        "tag": "button",
+        "text": "Cool, got it",
+        "transition": "background 0.2s, color 0.2s, border-color 0.2s",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button.cookie-banner-btn.cookie-banner-btn-decline",
+        "tag": "button",
+        "text": "No thanks",
+        "transition": "background 0.2s, color 0.2s, border-color 0.2s",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(33, 33, 33)",
+            "after": "rgb(211, 211, 211)"
+          },
+          "backgroundColor": {
+            "before": "rgba(0, 0, 0, 0)",
+            "after": "rgba(33, 33, 33, 0.804)"
+          }
+        }
+      },
+      {
+        "selector": "a.hero-logo-home",
+        "tag": "a",
+        "text": "YAAS",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button.arrow.arrow-left",
+        "tag": "button",
+        "text": "",
+        "transition": "transform 0.2s, opacity 0.2s",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button.arrow.arrow-right",
+        "tag": "button",
+        "text": "",
+        "transition": "transform 0.2s, opacity 0.2s",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.hero-pill",
+        "tag": "a",
+        "text": "Flavors",
+        "transition": "background 0.2s, border-color 0.2s, color 0.2s",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(255, 255, 255)",
+            "after": "rgb(127, 127, 127)"
+          },
+          "backgroundColor": {
+            "before": "rgba(217, 217, 217, 0.05)",
+            "after": "rgba(254, 254, 254, 0.596)"
+          }
+        }
+      },
+      {
+        "selector": "a.hero-pill",
+        "tag": "a",
+        "text": "About us",
+        "transition": "background 0.2s, border-color 0.2s, color 0.2s",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(255, 255, 255)",
+            "after": "rgb(98, 98, 98)"
+          },
+          "backgroundColor": {
+            "before": "rgba(217, 217, 217, 0.05)",
+            "after": "rgba(254, 254, 254, 0.72)"
+          }
+        }
+      },
+      {
+        "selector": "a.hero-pill",
+        "tag": "a",
+        "text": "FAQ",
+        "transition": "background 0.2s, border-color 0.2s, color 0.2s",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(255, 255, 255)",
+            "after": "rgb(33, 33, 33)"
+          },
+          "backgroundColor": {
+            "before": "rgba(217, 217, 217, 0.05)",
+            "after": "rgb(255, 255, 255)"
+          }
+        }
+      },
+      {
+        "selector": "a.hero-pill.hero-nav-right",
+        "tag": "a",
+        "text": "Contacts",
+        "transition": "background 0.2s, border-color 0.2s, color 0.2s",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(255, 255, 255)",
+            "after": "rgb(42, 42, 42)"
+          },
+          "backgroundColor": {
+            "before": "rgba(217, 217, 217, 0.05)",
+            "after": "rgba(255, 255, 255, 0.96)"
+          }
+        }
+      }
+    ]
+  },
+  "webgl": {
+    "enginesDetected": [
+      "Three.js"
+    ],
+    "contextsCount": 2,
+    "totalDrawCalls": 1368,
+    "customShaderCount": 0,
+    "activeShaderCount": 4,
+    "postProcessingPasses": [],
+    "threeMaterials": [
+      "MeshMatcapMaterial",
+      "MeshPhysicalMaterial",
+      "MeshStandardMaterial",
+      "PointsMaterial",
+      "RawShaderMaterial",
+      "ShaderMaterial",
+      "onBeforeCompile"
+    ],
+    "shaderUniformNames": [],
+    "sampleUniforms": [
+      {
+        "name": "projectionMatrix",
+        "setter": "uniformMatrix4fv",
+        "sampleValue": [
+          false,
+          {
+            "0": 0.5443942546844482,
+            "1": 0.9801080226898193,
+            "2": 0.14114925265312195,
+            "3": 0,
+            "4": -0.9681806564331055,
+            "5": 0.5606366395950317,
+            "6": -0.15878549218177795,
+            "7": 0,
+            "8": -0.2077525556087494,
+            "9": -0.04443898797035217,
+            "10": 1.1098486185073853,
+            "11": 0,
+            "12": 1.7899999618530273,
+            "13": -0.05000000074505806,
+            "14": -3.799999952316284,
+            "15": 1
+          }
+        ]
+      },
+      {
+        "name": "isOrthographic",
+        "setter": "uniform1i",
+        "sampleValue": false
+      },
+      {
+        "name": "toneMappingExposure",
+        "setter": "uniform1f",
+        "sampleValue": 1
+      },
+      {
+        "name": "directionalLights[0].direction",
+        "setter": "uniform3f",
+        "sampleValue": [
+          0.504,
+          0.458,
+          0.733
+        ]
+      },
+      {
+        "name": "directionalLights[0].color",
+        "setter": "uniform3f",
+        "sampleValue": [
+          0.55,
+          0.55,
+          0.55
+        ]
+      },
+      {
+        "name": "directionalLights[1].direction",
+        "setter": "uniform3f",
+        "sampleValue": [
+          -0.628,
+          0.262,
+          0.733
+        ]
+      },
+      {
+        "name": "directionalLights[1].color",
+        "setter": "uniform3f",
+        "sampleValue": [
+          0.5,
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "name": "directionalLights[2].direction",
+        "setter": "uniform3f",
+        "sampleValue": [
+          0,
+          0.962,
+          0.275
+        ]
+      },
+      {
+        "name": "directionalLights[2].color",
+        "setter": "uniform3f",
+        "sampleValue": [
+          0.3,
+          0.3,
+          0.3
+        ]
+      },
+      {
+        "name": "hemisphereLights[0].direction",
+        "setter": "uniform3f",
+        "sampleValue": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "name": "hemisphereLights[0].skyColor",
+        "setter": "uniform3f",
+        "sampleValue": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "hemisphereLights[0].groundColor",
+        "setter": "uniform3f",
+        "sampleValue": [
+          0.776,
+          0.776,
+          0.807
+        ]
+      },
+      {
+        "name": "diffuse",
+        "setter": "uniform3f",
+        "sampleValue": [
+          0.716,
+          0.716,
+          0.753
+        ]
+      },
+      {
+        "name": "emissive",
+        "setter": "uniform3f",
+        "sampleValue": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "roughness",
+        "setter": "uniform1f",
+        "sampleValue": 0.26
+      },
+      {
+        "name": "metalness",
+        "setter": "uniform1f",
+        "sampleValue": 0.45
+      },
+      {
+        "name": "opacity",
+        "setter": "uniform1f",
+        "sampleValue": 1
+      },
+      {
+        "name": "ambientLightColor",
+        "setter": "uniform3fv",
+        "sampleValue": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "modelViewMatrix",
+        "setter": "uniformMatrix4fv",
+        "sampleValue": [
+          false,
+          {
+            "0": 0.5443942546844482,
+            "1": 0.9801080226898193,
+            "2": 0.14114925265312195,
+            "3": 0,
+            "4": -0.9681806564331055,
+            "5": 0.5606366395950317,
+            "6": -0.15878549218177795,
+            "7": 0,
+            "8": -0.2077525556087494,
+            "9": -0.04443898797035217,
+            "10": 1.1098486185073853,
+            "11": 0,
+            "12": 1.7899999618530273,
+            "13": -0.05000000074505806,
+            "14": -3.799999952316284,
+            "15": 1
+          }
+        ]
+      },
+      {
+        "name": "projectionMatrix",
+        "setter": "uniformMatrix4fv",
+        "sampleValue": [
+          false,
+          {
+            "0": 0.5443942546844482,
+            "1": 0.9801080226898193,
+            "2": 0.14114925265312195,
+            "3": 0,
+            "4": -0.9681806564331055,
+            "5": 0.5606366395950317,
+            "6": -0.15878549218177795,
+            "7": 0,
+            "8": -0.2077525556087494,
+            "9": -0.04443898797035217,
+            "10": 1.1098486185073853,
+            "11": 0,
+            "12": 1.7899999618530273,
+            "13": -0.05000000074505806,
+            "14": -3.799999952316284,
+            "15": 1
+          }
+        ]
+      }
+    ],
+    "sceneSummary": [
+      {
+        "canvasSize": "1440x900",
+        "totalMeshes": 15,
+        "totalTriangles": 156000,
+        "lightsCount": 4,
+        "camera": {
+          "type": "PerspectiveCamera",
+          "fov": 30,
+          "near": 0.1,
+          "far": 1000,
+          "position": [
+            0,
+            0,
+            3.6
+          ]
+        }
+      }
+    ],
+    "gpuStats": {
+      "totalFboPasses": 0,
+      "totalInstancedDraws": 0,
+      "maxInstanceCount": 0,
+      "totalUploadedBufferKb": 975,
+      "gpuTexturesCount": 0
+    },
+    "gltfPath": "/tmp/sitecraft-yaas-energy.com-1796669374581/models/scene/scene.gltf"
+  }
+}

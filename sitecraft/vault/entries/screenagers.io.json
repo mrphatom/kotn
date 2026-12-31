@@ -1,0 +1,1256 @@
+{
+  "slug": "screenagers.io",
+  "url": "https://screenagers.io/",
+  "hostname": "screenagers.io",
+  "title": "Screenagers | Multidisciplinary Creative Studio",
+  "description": "Screenagers is an award-winning multidisciplinary creative studio based in Jakarta, Indonesia. Our work spans interactive websites, real-time 3D, motion design, and immersive experiences.",
+  "capturedAt": "2026-12-06T20:39:39.337Z",
+  "updatedAt": "2026-12-06T22:04:40.914Z",
+  "captureDirs": [
+    "/tmp/sitecraft-screenagers.io-1796589407496"
+  ],
+  "thumbnails": {
+    "desktop": "/home/boxd/.sitecraft/vault/thumbs/screenagers.io-desktop.png"
+  },
+  "category": "studio",
+  "rating": 5,
+  "favorite": true,
+  "mode": "dark",
+  "tags": [
+    "awwwards",
+    "css-motion-transforms",
+    "custom-shaders",
+    "dark",
+    "futuristic",
+    "gradients",
+    "gsap",
+    "kinetic",
+    "lenis",
+    "lenis-smooth-scroll",
+    "micro-interactions",
+    "scroll-choreography",
+    "three-js",
+    "webgl",
+    "webgl-interactive-hero",
+    "webgl-three-js"
+  ],
+  "vibe": "Awwwards WebGL kinetic agency experience",
+  "strengths": [
+    "Three.js 3D scene (373 custom shaders)",
+    "GSAP choreography (ScrollTrigger)",
+    "Lenis smooth-scroll inertia",
+    "4 layered CSS gradient(s)",
+    "12 measured hover/transition states"
+  ],
+  "notes": [],
+  "stack": {
+    "libraries": [
+      "Lenis",
+      "WebGL / Three.js",
+      "CSS / Motion Transforms",
+      "GSAP",
+      "Three.js"
+    ],
+    "frameworkPayloads": [
+      "Nuxt (__NUXT__)"
+    ],
+    "scrollHeight": 11610,
+    "wordCount": 240,
+    "canvasCount": 6,
+    "svgCount": 19,
+    "videoCount": 0
+  },
+  "design": {
+    "pageBackground": "#000000",
+    "pageText": "#000000",
+    "cssVariables": {
+      "--sw-gutter": "32px",
+      "--sw-margin": "var(--sw-gutter)",
+      "--sw-col": "calc(8.33333vw - var(--sw-gutter)*2/12)",
+      "--sw-hud": "96px",
+      "--ca": "0",
+      "--sw-cell": "round(nearest, calc(var(--sw-col)*3/24 - .66667px), 1px)",
+      "--sw-chapters-w": "clamp(232px, calc(var(--sw-col)*2), 300px)",
+      "--sw-chapters-bottom": "24px",
+      "--sw-chapters-head": "60px",
+      "--sw-ink": "#050505",
+      "--sw-signal": "#8ef58a",
+      "--font-dot": "\"Doto\", var(--font-telemetry)",
+      "--t-xl": "clamp(48px, 7vw, 150px)",
+      "--t-l": "clamp(32px, min(5vw, 9svh), 150px)",
+      "--t-m": "clamp(24px, 2.8vw, 54px)",
+      "--t-s": "clamp(17px, 1.9vw, 30px)",
+      "--t-lead": "clamp(15px, 1.2vw, 21px)",
+      "--t-body": "clamp(14px, 1.1vw, 18px)",
+      "--t-small": "clamp(13px, .95vw, 16px)",
+      "--t-label": "clamp(11px, .72vw, 13px)",
+      "--t-micro": "clamp(9px, .66vw, 11px)",
+      "--t-index": "clamp(11px, .84vw, 14px)",
+      "--t-numeral": "clamp(56px, 6.4vw, 120px)"
+    },
+    "colors": [
+      {
+        "hex": "#F4F4F6",
+        "oklch": "oklch(0.9677 0.0027 286.4)",
+        "roles": [
+          "text",
+          "background"
+        ],
+        "count": 496
+      },
+      {
+        "hex": "#E3E935",
+        "oklch": "oklch(0.9006 0.1856 111.6)",
+        "roles": [
+          "background",
+          "text",
+          "border"
+        ],
+        "count": 94
+      },
+      {
+        "hex": "#000000",
+        "oklch": "oklch(0 0 0)",
+        "roles": [
+          "text",
+          "background",
+          "border"
+        ],
+        "count": 78
+      },
+      {
+        "hex": "#8C909B",
+        "oklch": "oklch(0.6536 0.0169 269.9)",
+        "roles": [
+          "text",
+          "background"
+        ],
+        "count": 67
+      },
+      {
+        "hex": "#FFFFFF",
+        "oklch": "oklch(1 0 0)",
+        "roles": [
+          "background",
+          "text",
+          "border"
+        ],
+        "count": 29
+      },
+      {
+        "hex": "#767B86",
+        "oklch": "oklch(0.5824 0.0178 266.2)",
+        "roles": [
+          "text"
+        ],
+        "count": 12
+      },
+      {
+        "hex": "#0A0A0B",
+        "oklch": "oklch(0.1452 0.0021 286.1)",
+        "roles": [
+          "background"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#FF5500",
+        "oklch": "oklch(0.6759 0.2175 38.8)",
+        "roles": [
+          "border"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#050505",
+        "oklch": "oklch(0.1149 0 0)",
+        "roles": [
+          "text"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#040507",
+        "oklch": "oklch(0.1144 0.0069 261)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#050506",
+        "oklch": "oklch(0.1156 0.0032 285.9)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      }
+    ],
+    "gradients": [
+      {
+        "value": "linear-gradient(90deg, rgba(227, 233, 53, 0.35), rgb(227, 233, 53) 28%)",
+        "count": 1
+      },
+      {
+        "value": "repeating-linear-gradient(rgba(0, 0, 0, 0) 0px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0.4) 2px, rgba(0, 0, 0, 0.4) 3px), none",
+        "count": 1
+      },
+      {
+        "value": "repeating-linear-gradient(to right, rgba(255, 255, 255, 0.004) 0px, rgba(255, 255, 255, 0.004) 1px, rgba(0, 0, 0, 0) 1px, rgba(0, 0, 0, 0) 342px)",
+        "count": 1
+      },
+      {
+        "value": "repeating-linear-gradient(rgba(0, 0, 0, 0) 0px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0.16) 0px, rgba(0, 0, 0, 0.16) 3px), linear-gradient(rgb(0, 0, 0), rgba(0, 0, 0, 0.97) 30%, rgba(0, 0, 0, 0.82) 38%, rgba(0, 0, 0, 0.34)",
+        "count": 1
+      }
+    ],
+    "radii": [
+      {
+        "value": "50%",
+        "count": 1
+      }
+    ],
+    "shadows": [
+      {
+        "value": "rgba(244, 244, 246, 0.75) 0px 0px 0px 1px inset",
+        "count": 2
+      },
+      {
+        "value": "rgba(227, 233, 53, 0.4) 0px 0px 10px 0px",
+        "count": 1
+      },
+      {
+        "value": "rgba(227, 233, 53, 0.55) 0px 0px 10px 0px",
+        "count": 1
+      }
+    ],
+    "spacingScale": [
+      {
+        "value": "14px",
+        "count": 8
+      },
+      {
+        "value": "6.6px",
+        "count": 6
+      },
+      {
+        "value": "10px",
+        "count": 5
+      },
+      {
+        "value": "7px",
+        "count": 4
+      },
+      {
+        "value": "3px",
+        "count": 4
+      },
+      {
+        "value": "12.96px",
+        "count": 4
+      },
+      {
+        "value": "6.75px",
+        "count": 4
+      },
+      {
+        "value": "7.62048px",
+        "count": 4
+      },
+      {
+        "value": "12px",
+        "count": 3
+      },
+      {
+        "value": "2px",
+        "count": 2
+      },
+      {
+        "value": "3px 8px",
+        "count": 2
+      },
+      {
+        "value": "8px",
+        "count": 2
+      },
+      {
+        "value": "4px",
+        "count": 1
+      },
+      {
+        "value": "5.76px",
+        "count": 1
+      },
+      {
+        "value": "99px",
+        "count": 1
+      },
+      {
+        "value": "106.56px",
+        "count": 1
+      }
+    ],
+    "breakpointsDetected": [
+      390,
+      768,
+      1024,
+      1440
+    ],
+    "easingsAndDurations": {
+      "easings": [
+        {
+          "value": "ease",
+          "count": 29
+        },
+        {
+          "value": "ease, cubic-bezier(0.2, 0.8, 0.2, 1)",
+          "count": 5
+        },
+        {
+          "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+          "count": 4
+        },
+        {
+          "value": "ease, ease, ease",
+          "count": 2
+        },
+        {
+          "value": "cubic-bezier(0.2, 0.8, 0.2, 1), ease",
+          "count": 2
+        },
+        {
+          "value": "cubic-bezier(0.65, 0, 0.35, 1)",
+          "count": 1
+        },
+        {
+          "value": "ease, cubic-bezier(0.2, 0.8, 0.2, 1), steps(16)",
+          "count": 1
+        },
+        {
+          "value": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+          "count": 1
+        }
+      ],
+      "durations": [
+        {
+          "value": "0.25s",
+          "count": 17
+        },
+        {
+          "value": "0.3s",
+          "count": 7
+        },
+        {
+          "value": "0.6s",
+          "count": 3
+        },
+        {
+          "value": "0.35s",
+          "count": 3
+        },
+        {
+          "value": "0.3s, 0.4s",
+          "count": 2
+        },
+        {
+          "value": "0.18s, 0.18s, 0.18s",
+          "count": 2
+        },
+        {
+          "value": "0.35s, 0.25s",
+          "count": 2
+        },
+        {
+          "value": "0.9s",
+          "count": 1
+        },
+        {
+          "value": "1.8s",
+          "count": 1
+        },
+        {
+          "value": "0.3s, 0.5s",
+          "count": 1
+        }
+      ]
+    }
+  },
+  "typography": {
+    "displayFont": "Inter",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono",
+    "loadedFontsCount": 19,
+    "licensedHostWarnings": [],
+    "scale": [
+      {
+        "tag": "h1",
+        "fontFamily": "Inter, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "sample": "Screenagers — Digital studio merging art, design, and techno"
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "Inter, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "sample": "Multidisciplinary creative studio"
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "\"Stretch Pro\", sans-serif",
+        "fontSize": "41.8369px",
+        "fontWeight": "400",
+        "lineHeight": "41.8369px",
+        "letterSpacing": "normal",
+        "sample": "WeareWeareWeareWeare"
+      },
+      {
+        "tag": "h3",
+        "fontFamily": "\"Stretch Pro\", sans-serif",
+        "fontSize": "42.39px",
+        "fontWeight": "400",
+        "lineHeight": "39.8466px",
+        "letterSpacing": "-1.2717px",
+        "sample": "DigitalCrafting"
+      },
+      {
+        "tag": "h3",
+        "fontFamily": "\"Stretch Pro\", sans-serif",
+        "fontSize": "32.1582px",
+        "fontWeight": "400",
+        "lineHeight": "33.4445px",
+        "letterSpacing": "normal",
+        "sample": "DigitalCrafting"
+      },
+      {
+        "tag": "h3",
+        "fontFamily": "\"Stretch Pro\", sans-serif",
+        "fontSize": "18.7357px",
+        "fontWeight": "400",
+        "lineHeight": "20.9839px",
+        "letterSpacing": "normal",
+        "sample": "Jakarta"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Inter, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "sample": "We design and build interactive products, brand sites, immer"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"JetBrains Mono\", \"Kode Mono\", ui-monospace, monospace",
+        "fontSize": "10.5px",
+        "fontWeight": "400",
+        "lineHeight": "12.6px",
+        "letterSpacing": "1.47px",
+        "sample": "Tap to see more"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Inter, sans-serif",
+        "fontSize": "11px",
+        "fontWeight": "600",
+        "lineHeight": "12.65px",
+        "letterSpacing": "0.66px",
+        "sample": "Hold tointeract"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Stretch Pro\", sans-serif",
+        "fontSize": "18px",
+        "fontWeight": "400",
+        "lineHeight": "19.44px",
+        "letterSpacing": "-0.54px",
+        "sample": "Jakarta"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Inter, sans-serif",
+        "fontSize": "12.5px",
+        "fontWeight": "400",
+        "lineHeight": "18.125px",
+        "letterSpacing": "normal",
+        "sample": "Mission control. Ideas get loud here, then they get shipped."
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"JetBrains Mono\", \"Kode Mono\", ui-monospace, monospace",
+        "fontSize": "9.504px",
+        "fontWeight": "400",
+        "lineHeight": "13.3056px",
+        "letterSpacing": "0.4752px",
+        "sample": "Sheet01 / 04"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Inter, sans-serif",
+        "fontSize": "13.68px",
+        "fontWeight": "400",
+        "lineHeight": "22.572px",
+        "letterSpacing": "normal",
+        "sample": "Interface design, engineered with precision. The surface peo"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "\"JetBrains Mono\", \"Kode Mono\", ui-monospace, monospace",
+        "fontSize": "11px",
+        "fontWeight": "400",
+        "lineHeight": "15.4px",
+        "letterSpacing": "0.55px",
+        "sample": "Home"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "Inter, sans-serif",
+        "fontSize": "14.112px",
+        "fontWeight": "400",
+        "lineHeight": "17.64px",
+        "letterSpacing": "normal",
+        "sample": "Home"
+      },
+      {
+        "tag": "button",
+        "fontFamily": "\"JetBrains Mono\", \"Kode Mono\", ui-monospace, monospace",
+        "fontSize": "11px",
+        "fontWeight": "400",
+        "lineHeight": "15.4px",
+        "letterSpacing": "0.55px",
+        "sample": "Audio"
+      }
+    ]
+  },
+  "layout": {
+    "heroPattern": "webgl-interactive-hero",
+    "sectionCount": 2,
+    "sections": [
+      {
+        "index": 0,
+        "tag": "header",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 900
+        },
+        "display": "flex",
+        "position": "absolute",
+        "heading": "WeareWeareWeareWeare"
+      },
+      {
+        "index": 1,
+        "tag": "footer",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 321
+        },
+        "display": "block",
+        "position": "fixed",
+        "heading": ""
+      }
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Screenagers — Digital studio merging art, design, and technology"
+      },
+      {
+        "level": 2,
+        "text": "Multidisciplinary creative studio"
+      },
+      {
+        "level": 3,
+        "text": "DigitalCrafting"
+      },
+      {
+        "level": 2,
+        "text": "WeareWeareWeareWeare"
+      },
+      {
+        "level": 3,
+        "text": "DigitalCrafting"
+      },
+      {
+        "level": 3,
+        "text": "3D & MotionDesign"
+      },
+      {
+        "level": 3,
+        "text": "ImmersiveExperience"
+      },
+      {
+        "level": 3,
+        "text": "EmergingTechnologies"
+      },
+      {
+        "level": 3,
+        "text": "Jakarta"
+      },
+      {
+        "level": 3,
+        "text": "Bandar Seri Begawan"
+      }
+    ],
+    "landmarks": [
+      {
+        "tag": "nav",
+        "role": "",
+        "ariaLabel": "Pages"
+      },
+      {
+        "tag": "aside",
+        "role": "",
+        "ariaLabel": "Chamber levels"
+      },
+      {
+        "tag": "aside",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "section",
+        "role": "",
+        "ariaLabel": "Selected works"
+      },
+      {
+        "tag": "header",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "aside",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "footer",
+        "role": "",
+        "ariaLabel": "Footer"
+      },
+      {
+        "tag": "nav",
+        "role": "",
+        "ariaLabel": "Footer"
+      }
+    ],
+    "inlineSvgCount": 19
+  },
+  "motion": {
+    "lenisDetected": true,
+    "lenisOptions": null,
+    "pinSpacerCount": 0,
+    "gsapPlugins": [
+      "ScrollTrigger"
+    ],
+    "gsapEasings": [
+      "expo.out",
+      "none"
+    ],
+    "gsapDurations": [
+      1.05,
+      1.6
+    ],
+    "scrollTriggerConfigs": [
+      "scrollTrigger:{trigger:o,start:n[0],end:n[1],scrub:.6}",
+      "scrollTrigger:{trigger:o,start:c[0],end:c[1],scrub:.6}",
+      "scrollTrigger:{trigger:t,start:r[0],end:r[1],scrub:.6}",
+      "scrollTrigger:{trigger:t,start:s[0],end:s[1],scrub:.6}",
+      "scrollTrigger:{trigger:_,start:()=>G(_)-m()*.98,end:()=>v(G(_)-m()*.5),scrub:.6}"
+    ],
+    "gsapCallsCount": 0,
+    "keyframes": [
+      {
+        "name": "bn-run-a",
+        "body": "@keyframes bn-run-a { \n  2.597% { transform: translate(0%, -36%) rotate(0deg) scale(0.4) translate(10.141%, -2.951%); }\n  2.621% { transform: translate(0.576%, -35.995%) rotate(0.92deg) scale(0.4) translate(10.141%, -2.951%); }\n  2.693% { transform: translate(2.292%, -35.927%) rotate(3.65deg) scale(0.4) translate(10.141%, -2.951%); }\n  2.811% { transform: translate(5.102%, -35.637%) rotate(8.15deg) scale(0.4) translate(10.141%, -2.951%); }\n  2.978% { transform: translate(8.902%, -34.882%) rotate(14.32deg) scale(0.4) translate(10.141%, -2.951%); }\n  3.192% { transform: translate(13.51%, -33.369%) rotate(22.04deg) scale(0.4) translate(10.141%, -2.951%); }\n  3.453% { transform: translate(18.635%, -30.802%) rotate(31.17deg) scale(0.4) translate(10.141%, -2.951%); }\n  3.763% { transform: translate(23.875%, -26.944%) rotate(41.54deg) scale(0.4) translate(10.141%, -2.951%); }\n  4.119% { transform: translate(28.737%, -21.683%) rotate(52.96deg) scale(0.4) translate(10.141%, -2.951%); }\n  4.524% { transform: translate(32.69%, -15.079%) rotate(65.24deg) scale(0.4) translate(10.141%, -2.951%); }\n  4.975% { transform: translate(35.233%, -7.389%) rotate(78.16deg) scale(0.4) translate(10.141%, -2.951%); }\n  5.475% { transform: translate(35.987%, 0.952%) rotate(91.51deg) scale(0.4) translate(10.141%, -2.951%); }\n  6.022% { transform: translate(34.755%, 9.387%) rotate(105.11deg) scale(0.4) tran"
+      },
+      {
+        "name": "bn-run-b",
+        "body": "@keyframes bn-run-b { \n  2.597% { transform: translate(0%, 36%) rotate(0deg) scale(0.4) translate(-9.762%, 2.951%); }\n  2.621% { transform: translate(-0.576%, 35.995%) rotate(0.92deg) scale(0.4) translate(-9.762%, 2.951%); }\n  2.693% { transform: translate(-2.292%, 35.927%) rotate(3.65deg) scale(0.4) translate(-9.762%, 2.951%); }\n  2.811% { transform: translate(-5.102%, 35.637%) rotate(8.15deg) scale(0.4) translate(-9.762%, 2.951%); }\n  2.978% { transform: translate(-8.902%, 34.882%) rotate(14.32deg) scale(0.4) translate(-9.762%, 2.951%); }\n  3.192% { transform: translate(-13.51%, 33.369%) rotate(22.04deg) scale(0.4) translate(-9.762%, 2.951%); }\n  3.453% { transform: translate(-18.635%, 30.802%) rotate(31.17deg) scale(0.4) translate(-9.762%, 2.951%); }\n  3.763% { transform: translate(-23.875%, 26.944%) rotate(41.54deg) scale(0.4) translate(-9.762%, 2.951%); }\n  4.119% { transform: translate(-28.737%, 21.683%) rotate(52.96deg) scale(0.4) translate(-9.762%, 2.951%); }\n  4.524% { transform: translate(-32.69%, 15.079%) rotate(65.24deg) scale(0.4) translate(-9.762%, 2.951%); }\n  4.975% { transform: translate(-35.233%, 7.389%) rotate(78.16deg) scale(0.4) translate(-9.762%, 2.951%); }\n  5.475% { transform: translate(-35.987%, -0.952%) rotate(91.51deg) scale(0.4) translate(-9.762%, 2.951%); }\n  6.022% { transform: translate(-34.755%, -9.387%) rotate(105.11deg) scale(0.4) translate(-9."
+      },
+      {
+        "name": "bn-ones",
+        "body": "@keyframes bn-ones { \n  2.597% { transform: translateY(0%); animation-timing-function: step-end; }\n  2.675% { transform: translateY(-10%); animation-timing-function: step-end; }\n  2.754% { transform: translateY(-20%); animation-timing-function: step-end; }\n  2.834% { transform: translateY(-30%); animation-timing-function: step-end; }\n  2.915% { transform: translateY(-40%); animation-timing-function: step-end; }\n  2.997% { transform: translateY(-50%); animation-timing-function: step-end; }\n  3.079% { transform: translateY(-60%); animation-timing-function: step-end; }\n  3.163% { transform: translateY(-70%); animation-timing-function: step-end; }\n  3.247% { transform: translateY(-80%); animation-timing-function: step-end; }\n  3.333% { transform: translateY(-90%); animation-timing-function: step-end; }\n  3.419% { transform: translateY(0%); animation-timing-function: step-end; }\n  3.507% { transform: translateY(-10%); animation-timing-function: step-end; }\n  3.596% { transform: translateY(-20%); animation-timing-function: step-end; }\n  3.686% { transform: translateY(-30%); animation-timing-function: step-end; }\n  3.777% { transform: translateY(-40%); animation-timing-function: step-end; }\n  3.869% { transform: translateY(-50%); animation-timing-function: step-end; }\n  3.962% { transform: translateY(-60%); animation-timing-function: step-end; }\n  4.057% { transform: translateY(-70%);"
+      },
+      {
+        "name": "bn-tens",
+        "body": "@keyframes bn-tens { \n  2.597% { transform: translateY(0%); animation-timing-function: step-end; }\n  3.419% { transform: translateY(-10%); animation-timing-function: step-end; }\n  4.348% { transform: translateY(-20%); animation-timing-function: step-end; }\n  5.416% { transform: translateY(-30%); animation-timing-function: step-end; }\n  6.673% { transform: translateY(-40%); animation-timing-function: step-end; }\n  8.198% { transform: translateY(-50%); animation-timing-function: step-end; }\n  10.141% { transform: translateY(-60%); animation-timing-function: step-end; }\n  12.817% { transform: translateY(-70%); animation-timing-function: step-end; }\n  17.147% { transform: translateY(-80%); animation-timing-function: step-end; }\n  29.945% { transform: translateY(-90%); animation-timing-function: step-end; }\n  100% { transform: translateY(-90%); }\n}"
+      },
+      {
+        "name": "bn-ones-wk",
+        "body": "@keyframes bn-ones-wk { \n  2.597% { transform: translateY(0%); }\n  2.673% { transform: translateY(0%); }\n  2.675% { transform: translateY(-10%); }\n  2.752% { transform: translateY(-10%); }\n  2.754% { transform: translateY(-20%); }\n  2.832% { transform: translateY(-20%); }\n  2.834% { transform: translateY(-30%); }\n  2.913% { transform: translateY(-30%); }\n  2.915% { transform: translateY(-40%); }\n  2.995% { transform: translateY(-40%); }\n  2.997% { transform: translateY(-50%); }\n  3.077% { transform: translateY(-50%); }\n  3.079% { transform: translateY(-60%); }\n  3.161% { transform: translateY(-60%); }\n  3.163% { transform: translateY(-70%); }\n  3.245% { transform: translateY(-70%); }\n  3.247% { transform: translateY(-80%); }\n  3.331% { transform: translateY(-80%); }\n  3.333% { transform: translateY(-90%); }\n  3.417% { transform: translateY(-90%); }\n  3.419% { transform: translateY(0%); }\n  3.505% { transform: translateY(0%); }\n  3.507% { transform: translateY(-10%); }\n  3.594% { transform: translateY(-10%); }\n  3.596% { transform: translateY(-20%); }\n  3.684% { transform: translateY(-20%); }\n  3.686% { transform: translateY(-30%); }\n  3.775% { transform: translateY(-30%); }\n  3.777% { transform: translateY(-40%); }\n  3.867% { transform: translateY(-40%); }\n  3.869% { transform: translateY(-50%); }\n  3.96% { transform: translateY(-50%); }\n  3.962% { transform: translateY(-60%); "
+      },
+      {
+        "name": "bn-tens-wk",
+        "body": "@keyframes bn-tens-wk { \n  2.597% { transform: translateY(0%); }\n  3.417% { transform: translateY(0%); }\n  3.419% { transform: translateY(-10%); }\n  4.346% { transform: translateY(-10%); }\n  4.348% { transform: translateY(-20%); }\n  5.414% { transform: translateY(-20%); }\n  5.416% { transform: translateY(-30%); }\n  6.671% { transform: translateY(-30%); }\n  6.673% { transform: translateY(-40%); }\n  8.196% { transform: translateY(-40%); }\n  8.198% { transform: translateY(-50%); }\n  10.139% { transform: translateY(-50%); }\n  10.141% { transform: translateY(-60%); }\n  12.815% { transform: translateY(-60%); }\n  12.817% { transform: translateY(-70%); }\n  17.145% { transform: translateY(-70%); }\n  17.147% { transform: translateY(-80%); }\n  29.943% { transform: translateY(-80%); }\n  29.945% { transform: translateY(-90%); }\n  100% { transform: translateY(-90%); }\n}"
+      },
+      {
+        "name": "bn-pen",
+        "body": "@keyframes bn-pen { \n  0% { transform: rotate(0deg); animation-timing-function: step-end; }\n  2.788% { transform: rotate(3deg); animation-timing-function: step-end; }\n  2.918% { transform: rotate(6deg); animation-timing-function: step-end; }\n  3.051% { transform: rotate(9deg); animation-timing-function: step-end; }\n  3.186% { transform: rotate(12deg); animation-timing-function: step-end; }\n  3.323% { transform: rotate(15deg); animation-timing-function: step-end; }\n  3.464% { transform: rotate(18deg); animation-timing-function: step-end; }\n  3.607% { transform: rotate(21deg); animation-timing-function: step-end; }\n  3.753% { transform: rotate(24deg); animation-timing-function: step-end; }\n  3.902% { transform: rotate(27deg); animation-timing-function: step-end; }\n  4.054% { transform: rotate(30deg); animation-timing-function: step-end; }\n  4.21% { transform: rotate(33deg); animation-timing-function: step-end; }\n  4.369% { transform: rotate(36deg); animation-timing-function: step-end; }\n  4.532% { transform: rotate(39deg); animation-timing-function: step-end; }\n  4.698% { transform: rotate(42deg); animation-timing-function: step-end; }\n  4.869% { transform: rotate(45deg); animation-timing-function: step-end; }\n  5.043% { transform: rotate(48deg); animation-timing-function: step-end; }\n  5.222% { transform: rotate(51deg); animation-timing-function: step-end; }\n  5.406% { transform"
+      },
+      {
+        "name": "sn-run-8b2bfdd3",
+        "body": "@keyframes sn-run-8b2bfdd3 { \n  100% { transform: translateX(calc(var(--sn-p)*-1)); }\n}"
+      },
+      {
+        "name": "fr-cut-in-a4ba0877",
+        "body": "@keyframes fr-cut-in-a4ba0877 { \n  0% { opacity: 0; }\n  100% { opacity: 1; }\n}"
+      },
+      {
+        "name": "fr-cut-glow-a4ba0877",
+        "body": "@keyframes fr-cut-glow-a4ba0877 { \n  0% { filter: drop-shadow(rgba(227, 233, 53, 0.9) 0px 0px 11px); }\n  100% { filter: drop-shadow(rgba(227, 233, 53, 0.4) 0px 0px 5px); }\n}"
+      },
+      {
+        "name": "ct-in-a4ba0877",
+        "body": "@keyframes ct-in-a4ba0877 { \n  0% { opacity: 0; transform: translateY(6px); }\n}"
+      },
+      {
+        "name": "sw-tagbtn-run-5c50964a",
+        "body": "@keyframes sw-tagbtn-run-5c50964a { \n  0% { animation-timing-function: cubic-bezier(0.7, 0, 0.2, 1); transform: none; }\n  58%, 100% { transform: translate(calc(var(--rx)*var(--run)),calc(var(--ry)*var(--run))); }\n}"
+      },
+      {
+        "name": "brief-chev-ready-98027e85",
+        "body": "@keyframes brief-chev-ready-98027e85 { \n  50% { opacity: 0.6; }\n}"
+      },
+      {
+        "name": "brief-flicker-98027e85",
+        "body": "@keyframes brief-flicker-98027e85 { \n  0% { opacity: 0; }\n  20% { opacity: 0.8; }\n  35% { opacity: 0.1; }\n  55% { opacity: 1; }\n  70% { opacity: 0.35; }\n  85% { opacity: 1; }\n}"
+      },
+      {
+        "name": "brief-wipe-98027e85",
+        "body": "@keyframes brief-wipe-98027e85 { \n  0% { clip-path: inset(0px 100% 0px 0px); }\n  100% { clip-path: inset(0px); }\n}"
+      },
+      {
+        "name": "brief-rise-98027e85",
+        "body": "@keyframes brief-rise-98027e85 { \n  0% { clip-path: inset(0px 0px 105%); translate: 0px 105%; }\n  100% { clip-path: inset(0px); translate: 0px; }\n}"
+      }
+    ],
+    "scrollMotionHighlights": [],
+    "rafSampleCount": 5,
+    "interactions": [
+      {
+        "selector": "a.fr-brand",
+        "tag": "a",
+        "text": "",
+        "transition": "opacity 0.3s",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button.cta.is-reticle",
+        "tag": "button",
+        "text": "Audio",
+        "transition": "color 0.25s",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.is-active.fr-item",
+        "tag": "a",
+        "text": "Home",
+        "transition": "color 0.25s",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.fr-item",
+        "tag": "a",
+        "text": "About",
+        "transition": "color 0.25s",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.fr-item",
+        "tag": "a",
+        "text": "Work",
+        "transition": "color 0.25s",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.fr-item",
+        "tag": "a",
+        "text": "Playground",
+        "transition": "color 0.25s",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.fr-item",
+        "tag": "a",
+        "text": "Contact",
+        "transition": "color 0.25s",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button",
+        "tag": "button",
+        "text": "01 Home",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button",
+        "tag": "button",
+        "text": "02 About",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button",
+        "tag": "button",
+        "text": "06 Team",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button",
+        "tag": "button",
+        "text": "05 Services",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button",
+        "tag": "button",
+        "text": "04 Selected works",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      }
+    ]
+  },
+  "webgl": {
+    "enginesDetected": [
+      "Three.js"
+    ],
+    "contextsCount": 4,
+    "totalDrawCalls": 1424,
+    "customShaderCount": 373,
+    "activeShaderCount": 265,
+    "postProcessingPasses": [],
+    "threeMaterials": [
+      "MeshPhysicalMaterial"
+    ],
+    "shaderUniformNames": [
+      "uGlitchIntensity",
+      "uHoloIntensity",
+      "uLogoTexture",
+      "uNoiseTexture",
+      "uResolution",
+      "uTime"
+    ],
+    "sampleUniforms": [
+      {
+        "name": "projectionMatrix",
+        "setter": "uniformMatrix4fv",
+        "sampleValue": [
+          false,
+          {
+            "0": 1,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 1,
+            "6": 0,
+            "7": 0,
+            "8": 0,
+            "9": 0,
+            "10": 1,
+            "11": 0,
+            "12": 0,
+            "13": 0,
+            "14": 0,
+            "15": 1
+          }
+        ]
+      },
+      {
+        "name": "size",
+        "setter": "uniform1f",
+        "sampleValue": 1.4
+      },
+      {
+        "name": "diffuse",
+        "setter": "uniform3f",
+        "sampleValue": [
+          0.347,
+          0.456,
+          0.578
+        ]
+      },
+      {
+        "name": "opacity",
+        "setter": "uniform1f",
+        "sampleValue": 0.45
+      },
+      {
+        "name": "modelViewMatrix",
+        "setter": "uniformMatrix4fv",
+        "sampleValue": [
+          false,
+          {
+            "0": 1,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 1,
+            "6": 0,
+            "7": 0,
+            "8": 0,
+            "9": 0,
+            "10": 1,
+            "11": 0,
+            "12": 0,
+            "13": 0,
+            "14": 0,
+            "15": 1
+          }
+        ]
+      },
+      {
+        "name": "projectionMatrix",
+        "setter": "uniformMatrix4fv",
+        "sampleValue": [
+          false,
+          {
+            "0": 1,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 1,
+            "6": 0,
+            "7": 0,
+            "8": 0,
+            "9": 0,
+            "10": 1,
+            "11": 0,
+            "12": 0,
+            "13": 0,
+            "14": 0,
+            "15": 1
+          }
+        ]
+      },
+      {
+        "name": "uK",
+        "setter": "uniform1f",
+        "sampleValue": 0
+      },
+      {
+        "name": "uTime",
+        "setter": "uniform1f",
+        "sampleValue": 0
+      },
+      {
+        "name": "uPx",
+        "setter": "uniform1f",
+        "sampleValue": 1
+      },
+      {
+        "name": "uScan",
+        "setter": "uniform1f",
+        "sampleValue": 1.3
+      },
+      {
+        "name": "uLine",
+        "setter": "uniform3f",
+        "sampleValue": [
+          0.584,
+          0.672,
+          0.768
+        ]
+      },
+      {
+        "name": "uAccent",
+        "setter": "uniform3f",
+        "sampleValue": [
+          0.768,
+          0.815,
+          0.036
+        ]
+      },
+      {
+        "name": "modelViewMatrix",
+        "setter": "uniformMatrix4fv",
+        "sampleValue": [
+          false,
+          {
+            "0": 1,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 1,
+            "6": 0,
+            "7": 0,
+            "8": 0,
+            "9": 0,
+            "10": 1,
+            "11": 0,
+            "12": 0,
+            "13": 0,
+            "14": 0,
+            "15": 1
+          }
+        ]
+      },
+      {
+        "name": "projectionMatrix",
+        "setter": "uniformMatrix4fv",
+        "sampleValue": [
+          false,
+          {
+            "0": 1,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 1,
+            "6": 0,
+            "7": 0,
+            "8": 0,
+            "9": 0,
+            "10": 1,
+            "11": 0,
+            "12": 0,
+            "13": 0,
+            "14": 0,
+            "15": 1
+          }
+        ]
+      },
+      {
+        "name": "defaultColor",
+        "setter": "uniform3f",
+        "sampleValue": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "defaultOpacity",
+        "setter": "uniform1f",
+        "sampleValue": 0
+      },
+      {
+        "name": "luminosityThreshold",
+        "setter": "uniform1f",
+        "sampleValue": 0.18
+      },
+      {
+        "name": "smoothWidth",
+        "setter": "uniform1f",
+        "sampleValue": 0.01
+      },
+      {
+        "name": "tDiffuse",
+        "setter": "uniform1i",
+        "sampleValue": 0
+      },
+      {
+        "name": "modelViewMatrix",
+        "setter": "uniformMatrix4fv",
+        "sampleValue": [
+          false,
+          {
+            "0": 1,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 1,
+            "6": 0,
+            "7": 0,
+            "8": 0,
+            "9": 0,
+            "10": 1,
+            "11": 0,
+            "12": 0,
+            "13": 0,
+            "14": 0,
+            "15": 1
+          }
+        ]
+      }
+    ],
+    "sceneSummary": [
+      {
+        "canvasSize": "unknown",
+        "totalMeshes": 0,
+        "totalTriangles": 0,
+        "lightsCount": 0,
+        "camera": {
+          "type": "OrthographicCamera",
+          "near": 0,
+          "far": 1,
+          "position": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "canvasSize": "unknown",
+        "totalMeshes": 60,
+        "totalTriangles": 529520,
+        "lightsCount": 4,
+        "camera": {
+          "type": "OrthographicCamera",
+          "near": 0,
+          "far": 1,
+          "position": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "canvasSize": "unknown",
+        "totalMeshes": 0,
+        "totalTriangles": 0,
+        "lightsCount": 0,
+        "camera": {
+          "type": "OrthographicCamera",
+          "near": 0,
+          "far": 1,
+          "position": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "canvasSize": "unknown",
+        "totalMeshes": 0,
+        "totalTriangles": 0,
+        "lightsCount": 0,
+        "camera": {
+          "type": "OrthographicCamera",
+          "near": 0,
+          "far": 1,
+          "position": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "canvasSize": "unknown",
+        "totalMeshes": 60,
+        "totalTriangles": 411758,
+        "lightsCount": 0,
+        "camera": {
+          "type": "OrthographicCamera",
+          "near": 0,
+          "far": 1,
+          "position": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "canvasSize": "unknown",
+        "totalMeshes": 26,
+        "totalTriangles": 21674,
+        "lightsCount": 6,
+        "camera": {
+          "type": "OrthographicCamera",
+          "near": 0,
+          "far": 1,
+          "position": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "canvasSize": "unknown",
+        "totalMeshes": 60,
+        "totalTriangles": 4146,
+        "lightsCount": 0,
+        "camera": {
+          "type": "OrthographicCamera",
+          "near": 0,
+          "far": 1,
+          "position": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "canvasSize": "unknown",
+        "totalMeshes": 6,
+        "totalTriangles": 12,
+        "lightsCount": 0,
+        "camera": {
+          "type": "OrthographicCamera",
+          "near": 0,
+          "far": 1,
+          "position": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "canvasSize": "unknown",
+        "totalMeshes": 0,
+        "totalTriangles": 0,
+        "lightsCount": 0,
+        "camera": {
+          "type": "OrthographicCamera",
+          "near": 0,
+          "far": 1,
+          "position": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    ],
+    "gpuStats": {
+      "totalFboPasses": 1042,
+      "totalInstancedDraws": 312,
+      "maxInstanceCount": 1400,
+      "totalUploadedBufferKb": 54722.7,
+      "gpuTexturesCount": 29
+    },
+    "gltfPath": "/tmp/sitecraft-screenagers.io-1796589407496/models/scene/scene.gltf"
+  },
+  "subcategories": [
+    "portfolio"
+  ]
+}

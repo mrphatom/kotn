@@ -1,0 +1,1669 @@
+{
+  "compiledAt": "2026-12-31T02:47:42.506Z",
+  "totals": {
+    "humanSites": 51,
+    "scrollTriggersMined": 77,
+    "interactionsMined": 368,
+    "cssVarsMined": 1236,
+    "easingsMined": 180,
+    "webglUniformsMined": 193,
+    "customShadersMined": 888,
+    "sectionsMined": 221,
+    "effectsLibrary": 61,
+    "craftPrinciples": 19,
+    "freeLibraries": 14,
+    "activeLedgerRules": 39,
+    "stagingLedgerRules": 2,
+    "demotedLedgerRules": 2
+  },
+  "motionGrammar": {
+    "scrollTriggerByKind": {
+      "parallax-scrub": {
+        "count": 6,
+        "samples": [
+          {
+            "start": "top bottom",
+            "end": "bottom top",
+            "scrub": "true",
+            "pin": false,
+            "toggleActions": null,
+            "once": false,
+            "kind": "parallax-scrub",
+            "sourceSlug": "floema.com--en",
+            "raw": "scrollTrigger:{trigger:i.value,start:`top bottom`,end:`bottom top`,scrub:!0}"
+          },
+          {
+            "start": "top bottom",
+            "end": "bottom top",
+            "scrub": ".5",
+            "pin": false,
+            "toggleActions": null,
+            "once": false,
+            "kind": "parallax-scrub",
+            "sourceSlug": "jeskojets.com",
+            "raw": "scrollTrigger:{trigger:t,start:\"top bottom\",end:\"bottom top\",scrub:.5}"
+          },
+          {
+            "start": "top bottom",
+            "end": "bottom top",
+            "scrub": "true",
+            "pin": false,
+            "toggleActions": null,
+            "once": false,
+            "kind": "parallax-scrub",
+            "sourceSlug": "jeskojets.com",
+            "raw": "scrollTrigger:{trigger:\".about-w\",start:\"top bottom\",end:\"bottom top\",scrub:!0}"
+          },
+          {
+            "start": "top bottom",
+            "end": "bottom top",
+            "scrub": "true",
+            "pin": false,
+            "toggleActions": null,
+            "once": false,
+            "kind": "parallax-scrub",
+            "sourceSlug": "larevoltosa.es",
+            "raw": "scrollTrigger:{trigger:this.nodeInDOM,start:\"top bottom\",end:\"bottom top\",scrub:!0}"
+          },
+          {
+            "start": "top bottom",
+            "end": "bottom top",
+            "scrub": "1",
+            "pin": false,
+            "toggleActions": null,
+            "once": false,
+            "kind": "parallax-scrub",
+            "sourceSlug": "larevoltosa.es",
+            "raw": "scrollTrigger:{trigger:this.marqueeList,start:\"top bottom\",end:\"bottom top\",scrub:1}"
+          },
+          {
+            "start": "top bottom",
+            "end": "bottom top",
+            "scrub": "1.5",
+            "pin": false,
+            "toggleActions": null,
+            "once": false,
+            "kind": "parallax-scrub",
+            "sourceSlug": "noth.in",
+            "raw": "scrollTrigger:{trigger:n,start:\"top bottom\",end:\"bottom top\",scrub:1.5}"
+          }
+        ]
+      },
+      "pinned-track": {
+        "count": 1,
+        "samples": [
+          {
+            "start": "top top",
+            "end": "bottom top",
+            "scrub": "true",
+            "pin": true,
+            "toggleActions": null,
+            "once": false,
+            "kind": "pinned-track",
+            "sourceSlug": "larevoltosa.es",
+            "raw": "scrollTrigger:{trigger:this.nodeInDOM,start:\"top top\",end:\"bottom top\",pin:!0,scrub:!0}"
+          }
+        ]
+      },
+      "scroll-progress": {
+        "count": 41,
+        "samples": [
+          {
+            "start": null,
+            "end": null,
+            "scrub": "true",
+            "pin": false,
+            "toggleActions": null,
+            "once": false,
+            "kind": "scroll-progress",
+            "sourceSlug": "aardvarkbookclub.com",
+            "raw": "scrollTrigger: { trigger: wrap, start: startTrigger, end: endTrigger, scrub: true }"
+          },
+          {
+            "start": "-40% bottom",
+            "end": "60% top",
+            "scrub": "0.5",
+            "pin": false,
+            "toggleActions": null,
+            "once": false,
+            "kind": "scroll-progress",
+            "sourceSlug": "aardvarkbookclub.com",
+            "raw": "scrollTrigger: { trigger: element, start: '-40% bottom', end: '60% top', scrub: 0.5 }"
+          },
+          {
+            "start": "clamp(top bottom)",
+            "end": "clamp(top top)",
+            "scrub": "0.2",
+            "pin": false,
+            "toggleActions": null,
+            "once": false,
+            "kind": "scroll-progress",
+            "sourceSlug": "aardvarkbookclub.com",
+            "raw": "scrollTrigger: { trigger: el, start: \"clamp(top bottom)\", end: \"clamp(top top)\", scrub: 0.2, }"
+          },
+          {
+            "start": "top 30%",
+            "end": "top top",
+            "scrub": "true",
+            "pin": false,
+            "toggleActions": null,
+            "once": false,
+            "kind": "scroll-progress",
+            "sourceSlug": "catskills-showcase.pages.dev",
+            "raw": "scrollTrigger:{trigger:r,start:\"top 30%\",end:\"top top\",scrub:!0}"
+          },
+          {
+            "start": "top 50%",
+            "end": "top 0%",
+            "scrub": "true",
+            "pin": false,
+            "toggleActions": null,
+            "once": false,
+            "kind": "scroll-progress",
+            "sourceSlug": "catskills-showcase.pages.dev",
+            "raw": "scrollTrigger:{trigger:r,start:\"top 50%\",end:\"top 0%\",scrub:!0}"
+          },
+          {
+            "start": "top 85%",
+            "end": "bottom center",
+            "scrub": "true",
+            "pin": false,
+            "toggleActions": null,
+            "once": false,
+            "kind": "scroll-progress",
+            "sourceSlug": "fruitful.com",
+            "raw": "scrollTrigger:{trigger:o,start:\"top 85%\",end:\"bottom center\",scrub:!0}"
+          }
+        ]
+      },
+      "reveal-once": {
+        "count": 26,
+        "samples": [
+          {
+            "start": "top 72%",
+            "end": null,
+            "scrub": null,
+            "pin": false,
+            "toggleActions": null,
+            "once": true,
+            "kind": "reveal-once",
+            "sourceSlug": "aardvarkbookclub.com",
+            "raw": "scrollTrigger: { trigger: element, start: \"top 72%\", once: true, }"
+          },
+          {
+            "start": "top 25%",
+            "end": null,
+            "scrub": null,
+            "pin": false,
+            "toggleActions": null,
+            "once": true,
+            "kind": "reveal-once",
+            "sourceSlug": "aardvarkbookclub.com",
+            "raw": "scrollTrigger: { trigger: element, start: \"top 25%\", once: true, }"
+          },
+          {
+            "start": "top 85%",
+            "end": null,
+            "scrub": null,
+            "pin": false,
+            "toggleActions": null,
+            "once": true,
+            "kind": "reveal-once",
+            "sourceSlug": "aardvarkbookclub.com",
+            "raw": "scrollTrigger: { trigger: element, start: \"top 85%\", once: true, }"
+          },
+          {
+            "start": "top 95%",
+            "end": null,
+            "scrub": null,
+            "pin": false,
+            "toggleActions": null,
+            "once": false,
+            "kind": "reveal-once",
+            "sourceSlug": "aardvarkbookclub.com",
+            "raw": "scrollTrigger: { trigger: element, start: \"top 95%\", }"
+          },
+          {
+            "start": "top 85%",
+            "end": null,
+            "scrub": null,
+            "pin": false,
+            "toggleActions": "play none none none",
+            "once": false,
+            "kind": "reveal-once",
+            "sourceSlug": "catskills-showcase.pages.dev",
+            "raw": "scrollTrigger:{trigger:r,start:\"top 85%\",toggleActions:\"play none none none\"}"
+          },
+          {
+            "start": null,
+            "end": null,
+            "scrub": null,
+            "pin": false,
+            "toggleActions": "play none none none",
+            "once": true,
+            "kind": "reveal-once",
+            "sourceSlug": "floema.com--en",
+            "raw": "scrollTrigger:{trigger:t,start:n,toggleActions:`play none none none`,once:!0,revert:!1}"
+          }
+        ]
+      },
+      "reveal-reversible": {
+        "count": 3,
+        "samples": [
+          {
+            "start": "top 80%",
+            "end": "bottom bottom",
+            "scrub": null,
+            "pin": false,
+            "toggleActions": "play none none reverse",
+            "once": false,
+            "kind": "reveal-reversible",
+            "sourceSlug": "aardvarkbookclub.com",
+            "raw": "scrollTrigger: { trigger: trigger, start: \"top 80%\", // trigger kommt unten in den Viewport end: \"bottom bottom\", toggleActions: \"play none none reverse\", }"
+          },
+          {
+            "start": null,
+            "end": "top 50%",
+            "scrub": null,
+            "pin": false,
+            "toggleActions": "play none none reverse",
+            "once": false,
+            "kind": "reveal-reversible",
+            "sourceSlug": "labs.phatom.dev",
+            "raw": "scrollTrigger:{trigger:t.current,start:window.innerWidth<768?\"top 100%\":\"top 80%\",end:\"top 50%\",toggleActions:\"play none none reverse\"}"
+          },
+          {
+            "start": "top 70%",
+            "end": null,
+            "scrub": null,
+            "pin": false,
+            "toggleActions": "play none none reverse",
+            "once": false,
+            "kind": "reveal-reversible",
+            "sourceSlug": "larevoltosa.es",
+            "raw": "scrollTrigger:{trigger:this.nodeInDOM,start:\"top 70%\",toggleActions:\"play none none reverse\"}"
+          }
+        ]
+      }
+    },
+    "scrollCouplingMeasured": {},
+    "topStartAnchors": [
+      {
+        "value": "top bottom",
+        "count": 17
+      },
+      {
+        "value": "top top",
+        "count": 13
+      },
+      {
+        "value": "top 85%",
+        "count": 6
+      },
+      {
+        "value": "top 95%",
+        "count": 5
+      },
+      {
+        "value": "top center",
+        "count": 5
+      },
+      {
+        "value": "top 80%",
+        "count": 3
+      },
+      {
+        "value": "top 88%",
+        "count": 2
+      },
+      {
+        "value": "-40% bottom",
+        "count": 1
+      }
+    ],
+    "topEndAnchors": [
+      {
+        "value": "bottom top",
+        "count": 13
+      },
+      {
+        "value": "bottom bottom",
+        "count": 9
+      },
+      {
+        "value": "top top",
+        "count": 4
+      },
+      {
+        "value": "top bottom",
+        "count": 4
+      },
+      {
+        "value": "center center",
+        "count": 3
+      },
+      {
+        "value": "bottom center",
+        "count": 2
+      },
+      {
+        "value": "85% bottom",
+        "count": 2
+      },
+      {
+        "value": "bottom 30%",
+        "count": 2
+      }
+    ],
+    "topToggleActions": [
+      {
+        "value": "play none none none",
+        "count": 11
+      },
+      {
+        "value": "play none none reverse",
+        "count": 3
+      }
+    ],
+    "scrubPatterns": [
+      {
+        "value": "true",
+        "count": 22
+      },
+      {
+        "value": ".6",
+        "count": 7
+      },
+      {
+        "value": "1",
+        "count": 4
+      },
+      {
+        "value": "3",
+        "count": 3
+      },
+      {
+        "value": "1.2",
+        "count": 2
+      },
+      {
+        "value": "1.5",
+        "count": 2
+      }
+    ],
+    "topGsapPlugins": [
+      {
+        "value": "ScrollTrigger",
+        "count": 22
+      },
+      {
+        "value": "ScrollSmoother",
+        "count": 18
+      },
+      {
+        "value": "CustomEase",
+        "count": 10
+      },
+      {
+        "value": "SplitText",
+        "count": 10
+      },
+      {
+        "value": "MotionPathPlugin",
+        "count": 2
+      },
+      {
+        "value": "Draggable",
+        "count": 1
+      },
+      {
+        "value": "Observer",
+        "count": 1
+      }
+    ],
+    "topGsapEasings": [
+      {
+        "value": "none",
+        "count": 18
+      },
+      {
+        "value": "power2.out",
+        "count": 15
+      },
+      {
+        "value": "expo",
+        "count": 13
+      },
+      {
+        "value": "power4",
+        "count": 13
+      },
+      {
+        "value": "power2.in",
+        "count": 10
+      },
+      {
+        "value": "power2.inOut",
+        "count": 10
+      },
+      {
+        "value": "power3.out",
+        "count": 10
+      },
+      {
+        "value": "power1.inOut",
+        "count": 7
+      },
+      {
+        "value": "expo.out",
+        "count": 5
+      },
+      {
+        "value": "sine.inOut",
+        "count": 5
+      }
+    ],
+    "medianDurationSec": 1.23,
+    "lenisLerpRange": {
+      "min": 0.09,
+      "median": 0.09,
+      "max": 0.09
+    }
+  },
+  "microInteractionGrammar": {
+    "topTransitions": [
+      {
+        "property": "all",
+        "durationSec": null,
+        "easing": null,
+        "count": 179
+      },
+      {
+        "property": "color",
+        "durationSec": 0.15,
+        "easing": null,
+        "count": 25
+      },
+      {
+        "property": "background",
+        "durationSec": 0.2,
+        "easing": null,
+        "count": 14
+      },
+      {
+        "property": "color",
+        "durationSec": 0.25,
+        "easing": null,
+        "count": 13
+      },
+      {
+        "property": "color",
+        "durationSec": 0.2,
+        "easing": null,
+        "count": 13
+      },
+      {
+        "property": "opacity",
+        "durationSec": 0.2,
+        "easing": null,
+        "count": 10
+      },
+      {
+        "property": "scale",
+        "durationSec": 0.15,
+        "easing": null,
+        "count": 9
+      },
+      {
+        "property": "color",
+        "durationSec": 0.35,
+        "easing": null,
+        "count": 9
+      },
+      {
+        "property": "0.3s",
+        "durationSec": 0.3,
+        "easing": null,
+        "count": 7
+      },
+      {
+        "property": "color",
+        "durationSec": 0.3,
+        "easing": null,
+        "count": 7
+      },
+      {
+        "property": "background-color",
+        "durationSec": 0.15,
+        "easing": null,
+        "count": 6
+      },
+      {
+        "property": "transform",
+        "durationSec": 0.2,
+        "easing": null,
+        "count": 6
+      }
+    ],
+    "topCubicBeziers": [
+      {
+        "value": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "count": 390
+      },
+      {
+        "value": "cubic-bezier(0.23, 1, 0.32, 1)",
+        "count": 19
+      },
+      {
+        "value": "cubic-bezier(0.8, 0.05, 0.2, 0.95)",
+        "count": 15
+      },
+      {
+        "value": "cubic-bezier(0.165, 0.84, 0.44, 1)",
+        "count": 10
+      },
+      {
+        "value": "cubic-bezier(0.22, 0.31, 0, 1)",
+        "count": 5
+      },
+      {
+        "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "count": 5
+      },
+      {
+        "value": "cubic-bezier(0.175, 0.885, 0.32, 1.275)",
+        "count": 4
+      },
+      {
+        "value": "cubic-bezier(1, 0.007, 1, 0.007)",
+        "count": 2
+      }
+    ],
+    "medianHoverDurationSec": 0.2
+  },
+  "webglGrammar": {
+    "topUniforms": [
+      {
+        "value": "uTime",
+        "count": 4
+      },
+      {
+        "value": "uResolution",
+        "count": 3
+      },
+      {
+        "value": "uRes",
+        "count": 2
+      },
+      {
+        "value": "uBorderRadius",
+        "count": 2
+      },
+      {
+        "value": "uColor",
+        "count": 2
+      },
+      {
+        "value": "uDistortion",
+        "count": 2
+      },
+      {
+        "value": "uAlignEarly",
+        "count": 1
+      },
+      {
+        "value": "uAlpha",
+        "count": 1
+      },
+      {
+        "value": "uCenter",
+        "count": 1
+      },
+      {
+        "value": "uClip",
+        "count": 1
+      },
+      {
+        "value": "uCoverCrop",
+        "count": 1
+      },
+      {
+        "value": "uDepthColor",
+        "count": 1
+      },
+      {
+        "value": "uDist",
+        "count": 1
+      },
+      {
+        "value": "uDpr",
+        "count": 1
+      }
+    ],
+    "topPostProcessing": [
+      {
+        "value": "RenderPass / ShaderPass",
+        "count": 8
+      },
+      {
+        "value": "EffectComposer",
+        "count": 2
+      }
+    ],
+    "topEngines": [
+      {
+        "value": "Three.js",
+        "count": 14
+      },
+      {
+        "value": "Raw WebGL / Custom Renderer",
+        "count": 9
+      }
+    ]
+  },
+  "layoutGrammar": {
+    "sectionHeightStats": {
+      "min": 80,
+      "p25": 598,
+      "median": 892,
+      "p75": 1160,
+      "max": 5769
+    },
+    "displayModes": [
+      {
+        "value": "block",
+        "count": 223
+      },
+      {
+        "value": "flex",
+        "count": 50
+      },
+      {
+        "value": "none",
+        "count": 9
+      },
+      {
+        "value": "grid",
+        "count": 3
+      }
+    ],
+    "topSpacingTokens": [
+      {
+        "value": "12px",
+        "count": 36
+      },
+      {
+        "value": "16px",
+        "count": 35
+      },
+      {
+        "value": "20px",
+        "count": 35
+      },
+      {
+        "value": "8px",
+        "count": 32
+      },
+      {
+        "value": "24px",
+        "count": 31
+      },
+      {
+        "value": "10px",
+        "count": 28
+      },
+      {
+        "value": "6px",
+        "count": 24
+      },
+      {
+        "value": "4px",
+        "count": 22
+      },
+      {
+        "value": "32px",
+        "count": 21
+      },
+      {
+        "value": "14px",
+        "count": 18
+      }
+    ],
+    "topRadiusTokens": [
+      {
+        "value": "50%",
+        "count": 23
+      },
+      {
+        "value": "12px",
+        "count": 22
+      },
+      {
+        "value": "16px",
+        "count": 14
+      },
+      {
+        "value": "8px",
+        "count": 14
+      },
+      {
+        "value": "24px",
+        "count": 10
+      },
+      {
+        "value": "20px",
+        "count": 10
+      },
+      {
+        "value": "999px",
+        "count": 10
+      },
+      {
+        "value": "6px",
+        "count": 9
+      }
+    ],
+    "designSystemTokenPrefixes": [
+      {
+        "prefix": "--color",
+        "count": 139
+      },
+      {
+        "prefix": "--font",
+        "count": 52
+      },
+      {
+        "prefix": "--rpv",
+        "count": 50
+      },
+      {
+        "prefix": "--wp",
+        "count": 47
+      },
+      {
+        "prefix": "--size",
+        "count": 41
+      },
+      {
+        "prefix": "--rgb",
+        "count": 40
+      },
+      {
+        "prefix": "--space",
+        "count": 34
+      },
+      {
+        "prefix": "--ease",
+        "count": 32
+      },
+      {
+        "prefix": "--fl",
+        "count": 30
+      },
+      {
+        "prefix": "--text",
+        "count": 25
+      },
+      {
+        "prefix": "--radius",
+        "count": 21
+      },
+      {
+        "prefix": "--primary",
+        "count": 21
+      }
+    ]
+  },
+  "byCategory": {
+    "ecommerce": {
+      "siteCount": 7,
+      "motionRecipes": [
+        {
+          "start": "top 80%",
+          "end": "bottom bottom",
+          "scrub": null,
+          "pin": false,
+          "toggleActions": "play none none reverse",
+          "once": false,
+          "kind": "reveal-reversible",
+          "sourceSlug": "aardvarkbookclub.com",
+          "raw": "scrollTrigger: { trigger: trigger, start: \"top 80%\", // trigger kommt unten in den Viewport end: \"bottom bottom\", toggleActions: \"play none none reverse\", }"
+        },
+        {
+          "start": null,
+          "end": null,
+          "scrub": "true",
+          "pin": false,
+          "toggleActions": null,
+          "once": false,
+          "kind": "scroll-progress",
+          "sourceSlug": "aardvarkbookclub.com",
+          "raw": "scrollTrigger: { trigger: wrap, start: startTrigger, end: endTrigger, scrub: true }"
+        },
+        {
+          "start": "-40% bottom",
+          "end": "60% top",
+          "scrub": "0.5",
+          "pin": false,
+          "toggleActions": null,
+          "once": false,
+          "kind": "scroll-progress",
+          "sourceSlug": "aardvarkbookclub.com",
+          "raw": "scrollTrigger: { trigger: element, start: '-40% bottom', end: '60% top', scrub: 0.5 }"
+        },
+        {
+          "start": "top 72%",
+          "end": null,
+          "scrub": null,
+          "pin": false,
+          "toggleActions": null,
+          "once": true,
+          "kind": "reveal-once",
+          "sourceSlug": "aardvarkbookclub.com",
+          "raw": "scrollTrigger: { trigger: element, start: \"top 72%\", once: true, }"
+        },
+        {
+          "start": "top 25%",
+          "end": null,
+          "scrub": null,
+          "pin": false,
+          "toggleActions": null,
+          "once": true,
+          "kind": "reveal-once",
+          "sourceSlug": "aardvarkbookclub.com",
+          "raw": "scrollTrigger: { trigger: element, start: \"top 25%\", once: true, }"
+        }
+      ],
+      "topEasings": [
+        "none",
+        "power2.out",
+        "expo",
+        "power4",
+        "expo.out",
+        "power1.inOut"
+      ],
+      "topPlugins": [
+        "ScrollTrigger",
+        "SplitText",
+        "ScrollSmoother",
+        "CustomEase",
+        "Draggable",
+        "MotionPathPlugin"
+      ],
+      "recommendedEffects": [
+        "fx-3d-product-flip",
+        "fx-object-click-momentum",
+        "fx-carousel-depth",
+        "fx-rising-lines"
+      ],
+      "craftPrincipleIds": [
+        "principle-pick-a-hero",
+        "principle-strip-clutter-scale-type",
+        "principle-dont-shrink-rearrange",
+        "principle-hero-depth-cutout-nav",
+        "principle-tucked-title-depth-overlap",
+        "principle-fewer-alignment-lines",
+        "principle-eased-gradients-tinted-shadows",
+        "principle-vibe-coded-app-polish",
+        "principle-three-second-opening",
+        "principle-eight-section-narrative",
+        "principle-native-web-platform-first",
+        "principle-plain-b2-action-copy",
+        "principle-60-30-10-color-roles",
+        "principle-poster-depth-composition",
+        "principle-flagship-continuity-and-audio",
+        "principle-avoid-layout-thrash-and-mobile-weight"
+      ],
+      "topUniforms": [],
+      "medianSectionHeightPx": 872,
+      "webglRate": 0.43
+    },
+    "fintech": {
+      "siteCount": 12,
+      "motionRecipes": [
+        {
+          "start": "top 95%",
+          "end": "top 60%",
+          "scrub": null,
+          "pin": false,
+          "toggleActions": null,
+          "once": false,
+          "kind": "reveal-once",
+          "sourceSlug": "fruitful.com",
+          "raw": "scrollTrigger:{trigger:r,start:\"top 95%\",end:\"top 60%\"}"
+        },
+        {
+          "start": "top 85%",
+          "end": "bottom center",
+          "scrub": "true",
+          "pin": false,
+          "toggleActions": null,
+          "once": false,
+          "kind": "scroll-progress",
+          "sourceSlug": "fruitful.com",
+          "raw": "scrollTrigger:{trigger:o,start:\"top 85%\",end:\"bottom center\",scrub:!0}"
+        },
+        {
+          "start": "top 65%",
+          "end": "top top",
+          "scrub": "1",
+          "pin": false,
+          "toggleActions": null,
+          "once": false,
+          "kind": "scroll-progress",
+          "sourceSlug": "fruitful.com",
+          "raw": "scrollTrigger:{trigger:a,start:\"top 65%\",end:\"top top\",scrub:1}"
+        },
+        {
+          "start": "top center",
+          "end": "top bottom",
+          "scrub": null,
+          "pin": false,
+          "toggleActions": null,
+          "once": false,
+          "kind": "reveal-once",
+          "sourceSlug": "fruitful.com",
+          "raw": "scrollTrigger:{trigger:t,start:\"top center\",end:\"top bottom\",onEnter:()=>Ms(e,1)}"
+        },
+        {
+          "start": "top center",
+          "end": "top bottom",
+          "scrub": null,
+          "pin": false,
+          "toggleActions": null,
+          "once": false,
+          "kind": "reveal-once",
+          "sourceSlug": "fruitful.com",
+          "raw": "scrollTrigger:{trigger:t,start:\"top center\",end:\"top bottom\",onEnter:()=>Ms(e,.15)}"
+        }
+      ],
+      "topEasings": [
+        "expo.inOut",
+        "expo.out",
+        "none",
+        "power2.in",
+        "power2.out",
+        "power3.out"
+      ],
+      "topPlugins": [
+        "CustomEase",
+        "ScrollSmoother",
+        "ScrollTrigger"
+      ],
+      "recommendedEffects": [
+        "fx-number-odometer",
+        "fx-number-pop-in",
+        "fx-scroll-video",
+        "fx-circle-reveal"
+      ],
+      "craftPrincipleIds": [
+        "principle-pick-a-hero",
+        "principle-ditch-bloated-sidebar",
+        "principle-dont-shrink-rearrange",
+        "principle-fewer-alignment-lines",
+        "principle-eased-gradients-tinted-shadows",
+        "principle-vibe-coded-app-polish",
+        "principle-three-second-opening",
+        "principle-eight-section-narrative",
+        "principle-native-web-platform-first",
+        "principle-plain-b2-action-copy",
+        "principle-60-30-10-color-roles",
+        "principle-flagship-continuity-and-audio",
+        "principle-avoid-layout-thrash-and-mobile-weight"
+      ],
+      "topUniforms": [],
+      "medianSectionHeightPx": 763,
+      "webglRate": 0.33
+    },
+    "food": {
+      "siteCount": 5,
+      "motionRecipes": [
+        {
+          "start": "top 60%",
+          "end": null,
+          "scrub": null,
+          "pin": false,
+          "toggleActions": null,
+          "once": false,
+          "kind": "reveal-once",
+          "sourceSlug": "larevoltosa.es",
+          "raw": "scrollTrigger:{trigger:this.nodeInDOM,start:\"top 60%\"}"
+        },
+        {
+          "start": "top center",
+          "end": null,
+          "scrub": null,
+          "pin": false,
+          "toggleActions": null,
+          "once": false,
+          "kind": "reveal-once",
+          "sourceSlug": "larevoltosa.es",
+          "raw": "scrollTrigger:{trigger:this.nodeInDOM,start:\"top center\"}"
+        },
+        {
+          "start": "top bottom",
+          "end": "bottom top",
+          "scrub": "true",
+          "pin": false,
+          "toggleActions": null,
+          "once": false,
+          "kind": "parallax-scrub",
+          "sourceSlug": "larevoltosa.es",
+          "raw": "scrollTrigger:{trigger:this.nodeInDOM,start:\"top bottom\",end:\"bottom top\",scrub:!0}"
+        },
+        {
+          "start": "top top",
+          "end": "bottom top",
+          "scrub": "true",
+          "pin": true,
+          "toggleActions": null,
+          "once": false,
+          "kind": "pinned-track",
+          "sourceSlug": "larevoltosa.es",
+          "raw": "scrollTrigger:{trigger:this.nodeInDOM,start:\"top top\",end:\"bottom top\",pin:!0,scrub:!0}"
+        },
+        {
+          "start": "top center",
+          "end": null,
+          "scrub": null,
+          "pin": false,
+          "toggleActions": null,
+          "once": false,
+          "kind": "reveal-once",
+          "sourceSlug": "larevoltosa.es",
+          "raw": "scrollTrigger:{trigger:this.nodeInDOM,start:\"top center\",refreshPriority:-1}"
+        }
+      ],
+      "topEasings": [
+        "expo",
+        "none",
+        "power4",
+        "power2.out",
+        "power2.inOut",
+        "power3.out"
+      ],
+      "topPlugins": [
+        "ScrollSmoother",
+        "ScrollTrigger",
+        "CustomEase",
+        "SplitText"
+      ],
+      "recommendedEffects": [
+        "fx-brushstroke-transition",
+        "fx-film-grain",
+        "fx-rising-lines",
+        "fx-parallax-layers"
+      ],
+      "craftPrincipleIds": [
+        "principle-pick-a-hero",
+        "principle-strip-clutter-scale-type",
+        "principle-dont-shrink-rearrange",
+        "principle-tucked-title-depth-overlap",
+        "principle-fewer-alignment-lines",
+        "principle-eased-gradients-tinted-shadows",
+        "principle-vibe-coded-app-polish",
+        "principle-three-second-opening",
+        "principle-native-web-platform-first",
+        "principle-plain-b2-action-copy",
+        "principle-60-30-10-color-roles",
+        "principle-poster-depth-composition",
+        "principle-flagship-continuity-and-audio",
+        "principle-avoid-layout-thrash-and-mobile-weight"
+      ],
+      "topUniforms": [],
+      "medianSectionHeightPx": 609,
+      "webglRate": 0.4
+    },
+    "studio": {
+      "siteCount": 10,
+      "motionRecipes": [
+        {
+          "start": "top 95%",
+          "end": null,
+          "scrub": null,
+          "pin": false,
+          "toggleActions": "play none none none",
+          "once": false,
+          "kind": "reveal-once",
+          "sourceSlug": "grandecharte.co",
+          "raw": "scrollTrigger:{trigger:r?.current||a,start:\"top 95%\",toggleActions:\"play none none none\"}"
+        },
+        {
+          "start": "top 85%",
+          "end": null,
+          "scrub": null,
+          "pin": false,
+          "toggleActions": "play none none none",
+          "once": false,
+          "kind": "reveal-once",
+          "sourceSlug": "labs.phatom.dev",
+          "raw": "scrollTrigger:{trigger:u,start:\"top 85%\",toggleActions:\"play none none none\"}"
+        },
+        {
+          "start": "top 82%",
+          "end": "bottom 30%",
+          "scrub": null,
+          "pin": false,
+          "toggleActions": "play none none none",
+          "once": false,
+          "kind": "reveal-once",
+          "sourceSlug": "labs.phatom.dev",
+          "raw": "scrollTrigger:{trigger:u,start:\"top 82%\",end:\"bottom 30%\",toggleActions:\"play none none none\"}"
+        },
+        {
+          "start": "top 85%",
+          "end": "bottom 30%",
+          "scrub": null,
+          "pin": false,
+          "toggleActions": "play none none none",
+          "once": false,
+          "kind": "reveal-once",
+          "sourceSlug": "labs.phatom.dev",
+          "raw": "scrollTrigger:{trigger:u,start:\"top 85%\",end:\"bottom 30%\",toggleActions:\"play none none none\"}"
+        },
+        {
+          "start": "top 100%",
+          "end": "bottom top",
+          "scrub": ".15",
+          "pin": false,
+          "toggleActions": null,
+          "once": false,
+          "kind": "scroll-progress",
+          "sourceSlug": "labs.phatom.dev",
+          "raw": "scrollTrigger:{trigger:i,start:\"top 100%\",end:\"bottom top\",scrub:.15}"
+        }
+      ],
+      "topEasings": [
+        "none",
+        "power2.out",
+        "expo",
+        "power2.in",
+        "power2.inOut",
+        "power3.out"
+      ],
+      "topPlugins": [
+        "ScrollTrigger",
+        "ScrollSmoother",
+        "SplitText",
+        "CustomEase",
+        "MotionPathPlugin"
+      ],
+      "recommendedEffects": [
+        "fx-liquid-cursor-reveal",
+        "fx-grain-dissolve-reveal",
+        "fx-link-preview",
+        "fx-dark-mode-wipe"
+      ],
+      "craftPrincipleIds": [
+        "principle-pick-a-hero",
+        "principle-strip-clutter-scale-type",
+        "principle-dont-shrink-rearrange",
+        "principle-tucked-title-depth-overlap",
+        "principle-full-width-bottom-wordmark",
+        "principle-fewer-alignment-lines",
+        "principle-eased-gradients-tinted-shadows",
+        "principle-vibe-coded-app-polish",
+        "principle-three-second-opening",
+        "principle-eight-section-narrative",
+        "principle-native-web-platform-first",
+        "principle-plain-b2-action-copy",
+        "principle-60-30-10-color-roles",
+        "principle-poster-depth-composition",
+        "principle-flagship-continuity-and-audio",
+        "principle-avoid-layout-thrash-and-mobile-weight"
+      ],
+      "topUniforms": [
+        "uResolution",
+        "uBorderRadius",
+        "uColor",
+        "uDistortion",
+        "uTime",
+        "uBlurEnabled",
+        "uBlurModulationMax",
+        "uBlurModulationMin"
+      ],
+      "medianSectionHeightPx": 892,
+      "webglRate": 0.7
+    },
+    "hospitality": {
+      "siteCount": 2,
+      "motionRecipes": [
+        {
+          "start": "top bottom",
+          "end": "bottom top",
+          "scrub": ".5",
+          "pin": false,
+          "toggleActions": null,
+          "once": false,
+          "kind": "parallax-scrub",
+          "sourceSlug": "jeskojets.com",
+          "raw": "scrollTrigger:{trigger:t,start:\"top bottom\",end:\"bottom top\",scrub:.5}"
+        },
+        {
+          "start": "top top",
+          "end": "bottom bottom",
+          "scrub": "true",
+          "pin": false,
+          "toggleActions": null,
+          "once": false,
+          "kind": "scroll-progress",
+          "sourceSlug": "jeskojets.com",
+          "raw": "scrollTrigger:{trigger:\".hero_scroll-area\",start:\"top top\",end:\"bottom bottom\",scrub:!0}"
+        },
+        {
+          "start": "top bottom",
+          "end": "bottom bottom",
+          "scrub": "true",
+          "pin": false,
+          "toggleActions": null,
+          "once": false,
+          "kind": "scroll-progress",
+          "sourceSlug": "jeskojets.com",
+          "raw": "scrollTrigger:{trigger:\".globe-bot-w\",start:\"top bottom\",end:\"bottom bottom\",scrub:!0}"
+        },
+        {
+          "start": "top bottom",
+          "end": "bottom top",
+          "scrub": "true",
+          "pin": false,
+          "toggleActions": null,
+          "once": false,
+          "kind": "parallax-scrub",
+          "sourceSlug": "jeskojets.com",
+          "raw": "scrollTrigger:{trigger:\".about-w\",start:\"top bottom\",end:\"bottom top\",scrub:!0}"
+        },
+        {
+          "start": "top top",
+          "end": "center center",
+          "scrub": "true",
+          "pin": false,
+          "toggleActions": null,
+          "once": false,
+          "kind": "scroll-progress",
+          "sourceSlug": "jeskojets.com",
+          "raw": "scrollTrigger:{trigger:\".jet_scroll-area\",start:\"top top\",end:\"center center\",scrub:!0}"
+        }
+      ],
+      "topEasings": [
+        "elastic.out(1, 0.3)",
+        "expo",
+        "none",
+        "power4",
+        "power4.out"
+      ],
+      "topPlugins": [
+        "CustomEase",
+        "ScrollSmoother",
+        "ScrollTrigger",
+        "SplitText"
+      ],
+      "recommendedEffects": [
+        "fx-3d-page-flythrough",
+        "fx-parallax-layers",
+        "fx-carousel-depth",
+        "fx-hero-zoom"
+      ],
+      "craftPrincipleIds": [
+        "principle-pick-a-hero",
+        "principle-show-dont-chart",
+        "principle-dont-shrink-rearrange",
+        "principle-hero-depth-cutout-nav",
+        "principle-tucked-title-depth-overlap",
+        "principle-full-width-bottom-wordmark",
+        "principle-fewer-alignment-lines",
+        "principle-eased-gradients-tinted-shadows",
+        "principle-vibe-coded-app-polish",
+        "principle-three-second-opening",
+        "principle-eight-section-narrative",
+        "principle-native-web-platform-first",
+        "principle-plain-b2-action-copy",
+        "principle-60-30-10-color-roles",
+        "principle-poster-depth-composition",
+        "principle-flagship-continuity-and-audio",
+        "principle-avoid-layout-thrash-and-mobile-weight"
+      ],
+      "topUniforms": [],
+      "medianSectionHeightPx": 418.5,
+      "webglRate": 1
+    },
+    "ai": {
+      "siteCount": 1,
+      "motionRecipes": [],
+      "topEasings": [],
+      "topPlugins": [],
+      "recommendedEffects": [
+        "fx-particle-assembly",
+        "fx-text-decode",
+        "fx-organic-edge-glow",
+        "fx-skeleton-reveal"
+      ],
+      "craftPrincipleIds": [
+        "principle-pick-a-hero",
+        "principle-show-dont-chart",
+        "principle-dont-shrink-rearrange",
+        "principle-fewer-alignment-lines",
+        "principle-eased-gradients-tinted-shadows",
+        "principle-vibe-coded-app-polish",
+        "principle-three-second-opening",
+        "principle-eight-section-narrative",
+        "principle-native-web-platform-first",
+        "principle-plain-b2-action-copy",
+        "principle-60-30-10-color-roles",
+        "principle-flagship-continuity-and-audio",
+        "principle-avoid-layout-thrash-and-mobile-weight"
+      ],
+      "topUniforms": [],
+      "medianSectionHeightPx": null,
+      "webglRate": 0
+    },
+    "portfolio": {
+      "siteCount": 3,
+      "motionRecipes": [],
+      "topEasings": [],
+      "topPlugins": [
+        "CustomEase",
+        "ScrollSmoother",
+        "ScrollTrigger"
+      ],
+      "recommendedEffects": [
+        "fx-liquid-cursor-reveal",
+        "fx-link-preview",
+        "fx-sticky-titles",
+        "fx-logo-menu"
+      ],
+      "craftPrincipleIds": [
+        "principle-pick-a-hero",
+        "principle-dont-shrink-rearrange",
+        "principle-tucked-title-depth-overlap",
+        "principle-full-width-bottom-wordmark",
+        "principle-fewer-alignment-lines",
+        "principle-eased-gradients-tinted-shadows",
+        "principle-vibe-coded-app-polish",
+        "principle-three-second-opening",
+        "principle-eight-section-narrative",
+        "principle-native-web-platform-first",
+        "principle-plain-b2-action-copy",
+        "principle-60-30-10-color-roles",
+        "principle-poster-depth-composition",
+        "principle-flagship-continuity-and-audio",
+        "principle-avoid-layout-thrash-and-mobile-weight"
+      ],
+      "topUniforms": [
+        "uRes",
+        "uAlignEarly",
+        "uAlpha",
+        "uCenter",
+        "uClip",
+        "uCoverCrop",
+        "uDepthColor",
+        "uDist"
+      ],
+      "medianSectionHeightPx": 1635.5,
+      "webglRate": 1
+    },
+    "devtools": {
+      "siteCount": 2,
+      "motionRecipes": [],
+      "topEasings": [],
+      "topPlugins": [
+        "ScrollSmoother",
+        "ScrollTrigger"
+      ],
+      "recommendedEffects": [
+        "fx-agentic-build",
+        "fx-text-decode",
+        "fx-scroll-video",
+        "fx-dark-mode-wipe"
+      ],
+      "craftPrincipleIds": [
+        "principle-pick-a-hero",
+        "principle-show-dont-chart",
+        "principle-dont-shrink-rearrange",
+        "principle-fewer-alignment-lines",
+        "principle-eased-gradients-tinted-shadows",
+        "principle-vibe-coded-app-polish",
+        "principle-three-second-opening",
+        "principle-eight-section-narrative",
+        "principle-native-web-platform-first",
+        "principle-plain-b2-action-copy",
+        "principle-60-30-10-color-roles",
+        "principle-flagship-continuity-and-audio",
+        "principle-avoid-layout-thrash-and-mobile-weight"
+      ],
+      "topUniforms": [],
+      "medianSectionHeightPx": 824.5,
+      "webglRate": 1
+    },
+    "general": {
+      "siteCount": 2,
+      "motionRecipes": [],
+      "topEasings": [],
+      "topPlugins": [],
+      "recommendedEffects": [
+        "fx-parallax-layers",
+        "fx-rising-lines",
+        "fx-hero-zoom",
+        "fx-circle-reveal"
+      ],
+      "craftPrincipleIds": [
+        "principle-pick-a-hero",
+        "principle-dont-shrink-rearrange",
+        "principle-fewer-alignment-lines",
+        "principle-eased-gradients-tinted-shadows",
+        "principle-vibe-coded-app-polish",
+        "principle-three-second-opening",
+        "principle-native-web-platform-first",
+        "principle-plain-b2-action-copy",
+        "principle-60-30-10-color-roles",
+        "principle-flagship-continuity-and-audio",
+        "principle-avoid-layout-thrash-and-mobile-weight"
+      ],
+      "topUniforms": [],
+      "medianSectionHeightPx": 1243,
+      "webglRate": 0
+    },
+    "real-estate": {
+      "siteCount": 2,
+      "motionRecipes": [],
+      "topEasings": [
+        "none",
+        "power3"
+      ],
+      "topPlugins": [
+        "ScrollTrigger"
+      ],
+      "recommendedEffects": [
+        "fx-parallax-layers",
+        "fx-hero-zoom",
+        "fx-circle-reveal",
+        "fx-sticky-titles"
+      ],
+      "craftPrincipleIds": [
+        "principle-pick-a-hero",
+        "principle-show-dont-chart",
+        "principle-dont-shrink-rearrange",
+        "principle-hero-depth-cutout-nav",
+        "principle-full-width-bottom-wordmark",
+        "principle-fewer-alignment-lines",
+        "principle-eased-gradients-tinted-shadows",
+        "principle-vibe-coded-app-polish",
+        "principle-three-second-opening",
+        "principle-eight-section-narrative",
+        "principle-native-web-platform-first",
+        "principle-plain-b2-action-copy",
+        "principle-60-30-10-color-roles",
+        "principle-poster-depth-composition",
+        "principle-flagship-continuity-and-audio",
+        "principle-avoid-layout-thrash-and-mobile-weight"
+      ],
+      "topUniforms": [
+        "uBox28",
+        "uBox42",
+        "uCanopy",
+        "uCloudBox",
+        "uCloudDrift",
+        "uCloudMap",
+        "uCloudStrength",
+        "uCloudTime"
+      ],
+      "medianSectionHeightPx": 900,
+      "webglRate": 0.5
+    },
+    "saas": {
+      "siteCount": 1,
+      "motionRecipes": [],
+      "topEasings": [],
+      "topPlugins": [
+        "CustomEase",
+        "ScrollSmoother",
+        "ScrollTrigger"
+      ],
+      "recommendedEffects": [
+        "fx-parallax-layers",
+        "fx-rising-lines",
+        "fx-hero-zoom",
+        "fx-circle-reveal"
+      ],
+      "craftPrincipleIds": [
+        "principle-pick-a-hero",
+        "principle-show-dont-chart",
+        "principle-ditch-bloated-sidebar",
+        "principle-dont-shrink-rearrange",
+        "principle-fewer-alignment-lines",
+        "principle-eased-gradients-tinted-shadows",
+        "principle-vibe-coded-app-polish",
+        "principle-three-second-opening",
+        "principle-eight-section-narrative",
+        "principle-native-web-platform-first",
+        "principle-plain-b2-action-copy",
+        "principle-60-30-10-color-roles",
+        "principle-flagship-continuity-and-audio",
+        "principle-avoid-layout-thrash-and-mobile-weight"
+      ],
+      "topUniforms": [],
+      "medianSectionHeightPx": 900,
+      "webglRate": 1
+    },
+    "gaming": {
+      "siteCount": 1,
+      "motionRecipes": [],
+      "topEasings": [],
+      "topPlugins": [],
+      "recommendedEffects": [
+        "fx-parallax-layers",
+        "fx-rising-lines",
+        "fx-hero-zoom",
+        "fx-circle-reveal"
+      ],
+      "craftPrincipleIds": [
+        "principle-pick-a-hero",
+        "principle-dont-shrink-rearrange",
+        "principle-fewer-alignment-lines",
+        "principle-eased-gradients-tinted-shadows",
+        "principle-vibe-coded-app-polish",
+        "principle-three-second-opening",
+        "principle-native-web-platform-first",
+        "principle-plain-b2-action-copy",
+        "principle-60-30-10-color-roles",
+        "principle-flagship-continuity-and-audio",
+        "principle-avoid-layout-thrash-and-mobile-weight"
+      ],
+      "topUniforms": [],
+      "medianSectionHeightPx": null,
+      "webglRate": 1
+    },
+    "editorial": {
+      "siteCount": 1,
+      "motionRecipes": [],
+      "topEasings": [
+        "power2.in",
+        "power2.inOut",
+        "power2.out",
+        "power3.in",
+        "power3.out"
+      ],
+      "topPlugins": [],
+      "recommendedEffects": [
+        "fx-rising-lines",
+        "fx-film-grain",
+        "fx-sticky-titles",
+        "fx-curved-text"
+      ],
+      "craftPrincipleIds": [
+        "principle-pick-a-hero",
+        "principle-strip-clutter-scale-type",
+        "principle-dont-shrink-rearrange",
+        "principle-tucked-title-depth-overlap",
+        "principle-fewer-alignment-lines",
+        "principle-eased-gradients-tinted-shadows",
+        "principle-vibe-coded-app-polish",
+        "principle-three-second-opening",
+        "principle-native-web-platform-first",
+        "principle-plain-b2-action-copy",
+        "principle-60-30-10-color-roles",
+        "principle-poster-depth-composition",
+        "principle-flagship-continuity-and-audio",
+        "principle-avoid-layout-thrash-and-mobile-weight"
+      ],
+      "topUniforms": [],
+      "medianSectionHeightPx": 1275,
+      "webglRate": 1
+    },
+    "climate": {
+      "siteCount": 1,
+      "motionRecipes": [],
+      "topEasings": [],
+      "topPlugins": [],
+      "recommendedEffects": [
+        "fx-parallax-layers",
+        "fx-rising-lines",
+        "fx-hero-zoom",
+        "fx-circle-reveal"
+      ],
+      "craftPrincipleIds": [
+        "principle-pick-a-hero",
+        "principle-dont-shrink-rearrange",
+        "principle-fewer-alignment-lines",
+        "principle-eased-gradients-tinted-shadows",
+        "principle-vibe-coded-app-polish",
+        "principle-three-second-opening",
+        "principle-native-web-platform-first",
+        "principle-plain-b2-action-copy",
+        "principle-60-30-10-color-roles",
+        "principle-flagship-continuity-and-audio",
+        "principle-avoid-layout-thrash-and-mobile-weight"
+      ],
+      "topUniforms": [],
+      "medianSectionHeightPx": 869,
+      "webglRate": 0
+    },
+    "web3": {
+      "siteCount": 1,
+      "motionRecipes": [],
+      "topEasings": [],
+      "topPlugins": [],
+      "recommendedEffects": [
+        "fx-particle-assembly",
+        "fx-hyperspace-tunnel",
+        "fx-number-odometer",
+        "fx-text-decode"
+      ],
+      "craftPrincipleIds": [
+        "principle-pick-a-hero",
+        "principle-dont-shrink-rearrange",
+        "principle-fewer-alignment-lines",
+        "principle-eased-gradients-tinted-shadows",
+        "principle-vibe-coded-app-polish",
+        "principle-three-second-opening",
+        "principle-native-web-platform-first",
+        "principle-plain-b2-action-copy",
+        "principle-60-30-10-color-roles",
+        "principle-flagship-continuity-and-audio",
+        "principle-avoid-layout-thrash-and-mobile-weight"
+      ],
+      "topUniforms": [],
+      "medianSectionHeightPx": null,
+      "webglRate": 0
+    }
+  }
+}

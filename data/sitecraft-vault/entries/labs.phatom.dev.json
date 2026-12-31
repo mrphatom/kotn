@@ -1,0 +1,1190 @@
+{
+  "slug": "labs.phatom.dev",
+  "url": "https://labs.phatom.dev/",
+  "hostname": "labs.phatom.dev",
+  "title": "Phatom Labs | Conversion-Focused Web Design & Interactive Builds",
+  "description": "Phatom Labs is a founder-led web design studio crafting fast, conversion-focused websites, targeted site upgrades, design systems, and interactive React & WebGL builds for US & global teams.",
+  "capturedAt": "2026-12-06T19:37:24.604Z",
+  "updatedAt": "2026-12-06T22:04:40.912Z",
+  "captureDirs": [
+    "/tmp/sitecraft-labs.phatom.dev-1796585833257",
+    "/tmp/sitecraft-labs.phatom.dev-1796587709414"
+  ],
+  "thumbnails": {
+    "desktop": "/home/boxd/.sitecraft/vault/thumbs/labs.phatom.dev-desktop.png"
+  },
+  "category": "studio",
+  "rating": 5,
+  "favorite": true,
+  "mode": "light",
+  "tags": [
+    "acid-lime",
+    "awwwards-tier",
+    "creative-studio",
+    "css-motion-transforms",
+    "custom-shaders",
+    "gradients",
+    "gsap",
+    "kinetic-display",
+    "lenis",
+    "lenis-smooth-scroll",
+    "light",
+    "micro-interactions",
+    "scroll-choreography",
+    "three-js",
+    "webgl",
+    "webgl-kinetic-display",
+    "webgl-three-js"
+  ],
+  "vibe": "High-craft WebGL engineering lab with chalk/obsidian contrast and acid lime accents",
+  "strengths": [
+    "Three.js 3D scene (16 custom shaders)",
+    "GSAP choreography (ScrollSmoother, ScrollTrigger, SplitText)",
+    "Lenis smooth-scroll inertia",
+    "2 layered CSS gradient(s)",
+    "4 measured hover/transition states"
+  ],
+  "notes": [
+    "11-mesh R3F scene + ScrollTrigger scrub + Lenis"
+  ],
+  "stack": {
+    "libraries": [
+      "Lenis",
+      "WebGL / Three.js",
+      "CSS / Motion Transforms",
+      "GSAP",
+      "Three.js"
+    ],
+    "frameworkPayloads": [
+      "React (Fiber root)"
+    ],
+    "scrollHeight": 14142,
+    "wordCount": 576,
+    "canvasCount": 13,
+    "svgCount": 17,
+    "videoCount": 0
+  },
+  "design": {
+    "pageBackground": "#F2F3EE",
+    "pageText": "#0E100D",
+    "cssVariables": {
+      "--font-bebas-neue": "\"Bebas Neue\", sans-serif",
+      "--font-inter-tight": "\"Inter Tight\", sans-serif",
+      "--font-plus-jakarta": "\"Plus Jakarta Sans\", sans-serif"
+    },
+    "colors": [
+      {
+        "hex": "#0E100D",
+        "oklch": "oklch(0.1695 0.0069 135)",
+        "roles": [
+          "text",
+          "background"
+        ],
+        "count": 606
+      },
+      {
+        "hex": "#FFFFFF",
+        "oklch": "oklch(1 0 0)",
+        "roles": [
+          "background",
+          "text",
+          "border"
+        ],
+        "count": 333
+      },
+      {
+        "hex": "#000000",
+        "oklch": "oklch(0 0 0)",
+        "roles": [
+          "text",
+          "background"
+        ],
+        "count": 250
+      },
+      {
+        "hex": "#9AE600",
+        "oklch": "oklch(0.8426 0.2256 129.6)",
+        "roles": [
+          "background",
+          "text",
+          "border"
+        ],
+        "count": 66
+      },
+      {
+        "hex": "#BBFD6A",
+        "oklch": "oklch(0.9207 0.1892 129.8)",
+        "roles": [
+          "background",
+          "text"
+        ],
+        "count": 27
+      },
+      {
+        "hex": "#A3E635",
+        "oklch": "oklch(0.8493 0.2073 128.8)",
+        "roles": [
+          "background"
+        ],
+        "count": 20
+      },
+      {
+        "hex": "#71717B",
+        "oklch": "oklch(0.552 0.0153 285.9)",
+        "roles": [
+          "text",
+          "background"
+        ],
+        "count": 12
+      },
+      {
+        "hex": "#52525C",
+        "oklch": "oklch(0.4422 0.0162 285.7)",
+        "roles": [
+          "text"
+        ],
+        "count": 7
+      },
+      {
+        "hex": "#1B1B1B",
+        "oklch": "oklch(0.2221 0 0)",
+        "roles": [
+          "text",
+          "background"
+        ],
+        "count": 7
+      },
+      {
+        "hex": "#E4E4E7",
+        "oklch": "oklch(0.9197 0.004 286.3)",
+        "roles": [
+          "border"
+        ],
+        "count": 6
+      },
+      {
+        "hex": "#3F3F47",
+        "oklch": "oklch(0.3707 0.0136 285.7)",
+        "roles": [
+          "text"
+        ],
+        "count": 5
+      },
+      {
+        "hex": "#18181B",
+        "oklch": "oklch(0.2103 0.0059 285.9)",
+        "roles": [
+          "text"
+        ],
+        "count": 4
+      },
+      {
+        "hex": "#090909",
+        "oklch": "oklch(0.1398 0 0)",
+        "roles": [
+          "background"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#9F9FA9",
+        "oklch": "oklch(0.7057 0.0144 286)",
+        "roles": [
+          "text"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#F2F3EE",
+        "oklch": "oklch(0.962 0.0067 115.7)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#50505A",
+        "oklch": "oklch(0.4349 0.0163 285.7)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#5EA500",
+        "oklch": "oklch(0.6493 0.1841 133.3)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#70707C",
+        "oklch": "oklch(0.5493 0.0185 285.8)",
+        "roles": [
+          "border"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#ECEEE7",
+        "oklch": "oklch(0.9456 0.0095 119.6)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      }
+    ],
+    "gradients": [
+      {
+        "value": "linear-gradient(135deg, rgba(187, 253, 106, 0.45) 0%, rgba(255, 255, 255, 0.16) 50%, rgba(187, 253, 106, 0.45) 100%)",
+        "count": 1
+      },
+      {
+        "value": "linear-gradient(135deg, rgba(187, 253, 106, 0.35) 0%, rgba(255, 255, 255, 0.16) 50%, rgba(187, 253, 106, 0.35) 100%)",
+        "count": 1
+      }
+    ],
+    "radii": [
+      {
+        "value": "3.35544e+07px",
+        "count": 96
+      },
+      {
+        "value": "7.2px",
+        "count": 24
+      },
+      {
+        "value": "12px",
+        "count": 6
+      },
+      {
+        "value": "4px",
+        "count": 4
+      },
+      {
+        "value": "14.4px",
+        "count": 4
+      },
+      {
+        "value": "5px",
+        "count": 1
+      },
+      {
+        "value": "8px",
+        "count": 1
+      }
+    ],
+    "shadows": [
+      {
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 10px 15px -3px, rgba(0, 0, 0, 0.1) 0px 4px 6px -4px",
+        "count": 6
+      },
+      {
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.65) 0px 18px 40px -14px",
+        "count": 1
+      }
+    ],
+    "spacingScale": [
+      {
+        "value": "8px",
+        "count": 20
+      },
+      {
+        "value": "24px",
+        "count": 19
+      },
+      {
+        "value": "16px",
+        "count": 17
+      },
+      {
+        "value": "1px",
+        "count": 16
+      },
+      {
+        "value": "40px",
+        "count": 12
+      },
+      {
+        "value": "12px",
+        "count": 11
+      },
+      {
+        "value": "20px",
+        "count": 9
+      },
+      {
+        "value": "43.2px",
+        "count": 6
+      },
+      {
+        "value": "6px",
+        "count": 6
+      },
+      {
+        "value": "10px",
+        "count": 4
+      },
+      {
+        "value": "180px",
+        "count": 2
+      },
+      {
+        "value": "27px",
+        "count": 1
+      },
+      {
+        "value": "18px",
+        "count": 1
+      },
+      {
+        "value": "100.8px",
+        "count": 1
+      },
+      {
+        "value": "31.68px",
+        "count": 1
+      },
+      {
+        "value": "20.16px",
+        "count": 1
+      }
+    ],
+    "breakpointsDetected": [
+      390,
+      768,
+      1024,
+      1440
+    ],
+    "easingsAndDurations": {
+      "easings": [
+        {
+          "value": "ease-in-out",
+          "count": 34
+        },
+        {
+          "value": "cubic-bezier(0.4, 0, 0.2, 1)",
+          "count": 25
+        },
+        {
+          "value": "cubic-bezier(0, 0, 0.2, 1)",
+          "count": 3
+        }
+      ],
+      "durations": [
+        {
+          "value": "0.2s",
+          "count": 24
+        },
+        {
+          "value": "0.15s",
+          "count": 16
+        },
+        {
+          "value": "0.4s",
+          "count": 9
+        },
+        {
+          "value": "0.3s",
+          "count": 6
+        },
+        {
+          "value": "0.8s",
+          "count": 6
+        },
+        {
+          "value": "0.1s",
+          "count": 1
+        }
+      ]
+    }
+  },
+  "typography": {
+    "displayFont": "Bebas Neue",
+    "bodyFont": "Inter Tight",
+    "monoFont": null,
+    "loadedFontsCount": 5,
+    "licensedHostWarnings": [],
+    "scale": [
+      {
+        "tag": "h1",
+        "fontFamily": "\"Bebas Neue\", sans-serif",
+        "fontSize": "103.68px",
+        "fontWeight": "600",
+        "lineHeight": "97.4592px",
+        "letterSpacing": "normal",
+        "sample": "Sharp Websites Engineered To Win Clients."
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "\"Bebas Neue\", sans-serif",
+        "fontSize": "144px",
+        "fontWeight": "600",
+        "lineHeight": "144px",
+        "letterSpacing": "normal",
+        "sample": "WHAT WE ENGINEER"
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "\"Bebas Neue\", sans-serif",
+        "fontSize": "115.2px",
+        "fontWeight": "600",
+        "lineHeight": "115.2px",
+        "letterSpacing": "normal",
+        "sample": "HOW WE SHIPWITHOUT BLOAT"
+      },
+      {
+        "tag": "h3",
+        "fontFamily": "\"Bebas Neue\", sans-serif",
+        "fontSize": "28.8px",
+        "fontWeight": "600",
+        "lineHeight": "43.2px",
+        "letterSpacing": "normal",
+        "sample": "Conversion Sites"
+      },
+      {
+        "tag": "h3",
+        "fontFamily": "\"Bebas Neue\", sans-serif",
+        "fontSize": "21.6px",
+        "fontWeight": "600",
+        "lineHeight": "32.4px",
+        "letterSpacing": "1.08px",
+        "sample": "01 · Audit"
+      },
+      {
+        "tag": "h4",
+        "fontFamily": "\"Bebas Neue\", sans-serif",
+        "fontSize": "24px",
+        "fontWeight": "400",
+        "lineHeight": "32px",
+        "letterSpacing": "0.6px",
+        "sample": "Local Service & Trades"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Inter Tight\", sans-serif",
+        "fontSize": "14.4px",
+        "fontWeight": "400",
+        "lineHeight": "21.6px",
+        "letterSpacing": "0.72px",
+        "sample": "Founder-Led Studio"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Bebas Neue\", sans-serif",
+        "fontSize": "21.6px",
+        "fontWeight": "400",
+        "lineHeight": "32.4px",
+        "letterSpacing": "normal",
+        "sample": "ONLINE"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Inter Tight\", sans-serif",
+        "fontSize": "17.568px",
+        "fontWeight": "500",
+        "lineHeight": "24.156px",
+        "letterSpacing": "normal",
+        "sample": "Phatom Labs is a founder-led web design studio"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Bebas Neue\", sans-serif",
+        "fontSize": "23.04px",
+        "fontWeight": "400",
+        "lineHeight": "23.04px",
+        "letterSpacing": "normal",
+        "sample": "60FPS"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "\"Inter Tight\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "sample": "Start a Fit CallStart a Fit Call"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "\"Inter Tight\", sans-serif",
+        "fontSize": "12px",
+        "fontWeight": "400",
+        "lineHeight": "16px",
+        "letterSpacing": "1.92px",
+        "sample": "hello@phatom.dev"
+      },
+      {
+        "tag": "button",
+        "fontFamily": "\"Bebas Neue\", sans-serif",
+        "fontSize": "21.6px",
+        "fontWeight": "600",
+        "lineHeight": "32.4px",
+        "letterSpacing": "0.54px",
+        "sample": "Start a Fit CallStart a Fit Call"
+      },
+      {
+        "tag": "button",
+        "fontFamily": "\"Inter Tight\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "sample": "MENU01HERO02SERVICES03PROCESS04WORK05PHATOM06CONTACT"
+      },
+      {
+        "tag": "nav",
+        "fontFamily": "\"Inter Tight\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "sample": "MENU01HERO02SERVICES03PROCESS04WORK05PHATOM06CONTACTPhatomPh"
+      }
+    ]
+  },
+  "layout": {
+    "heroPattern": "webgl-kinetic-display",
+    "sectionCount": 7,
+    "sections": [
+      {
+        "index": 0,
+        "tag": "div",
+        "id": "",
+        "rect": {
+          "x": 1405,
+          "y": 360,
+          "width": 6,
+          "height": 180
+        },
+        "display": "block",
+        "position": "fixed",
+        "heading": ""
+      },
+      {
+        "index": 1,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 2232
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "Sharp Websites Engineered To Win Clients."
+      },
+      {
+        "index": 2,
+        "tag": "header",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 69
+        },
+        "display": "flex",
+        "position": "absolute",
+        "heading": ""
+      },
+      {
+        "index": 3,
+        "tag": "section",
+        "id": "process",
+        "rect": {
+          "x": 0,
+          "y": 2232,
+          "width": 1440,
+          "height": 2126
+        },
+        "display": "block",
+        "position": "static",
+        "heading": "HOW WE SHIPWITHOUT BLOAT"
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "id": "work",
+        "rect": {
+          "x": 0,
+          "y": 4088,
+          "width": 1440,
+          "height": 3326
+        },
+        "display": "block",
+        "position": "static",
+        "heading": "SELECTED BUILDS"
+      },
+      {
+        "index": 5,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 7100,
+          "width": 1440,
+          "height": 7042
+        },
+        "display": "block",
+        "position": "static",
+        "heading": "Engineered to convert"
+      },
+      {
+        "index": 6,
+        "tag": "footer",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 13608,
+          "width": 1440,
+          "height": 534
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": ""
+      }
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Sharp Websites Engineered To Win Clients."
+      },
+      {
+        "level": 2,
+        "text": "WHAT WE ENGINEER"
+      },
+      {
+        "level": 3,
+        "text": "Conversion Sites"
+      },
+      {
+        "level": 3,
+        "text": "React & WebGL"
+      },
+      {
+        "level": 3,
+        "text": "Design Systems"
+      },
+      {
+        "level": 3,
+        "text": "Storefronts"
+      },
+      {
+        "level": 2,
+        "text": "HOW WE SHIPWITHOUT BLOAT"
+      },
+      {
+        "level": 3,
+        "text": "01 · Audit"
+      },
+      {
+        "level": 3,
+        "text": "02 · Blueprint"
+      },
+      {
+        "level": 3,
+        "text": "03 · Prototype"
+      },
+      {
+        "level": 3,
+        "text": "04 · Engineer"
+      },
+      {
+        "level": 3,
+        "text": "05 · Ship"
+      },
+      {
+        "level": 3,
+        "text": "06 · Optimize"
+      },
+      {
+        "level": 2,
+        "text": "SELECTED BUILDS"
+      },
+      {
+        "level": 3,
+        "text": "Gadgets Store"
+      },
+      {
+        "level": 3,
+        "text": "Haywhy Showroom"
+      },
+      {
+        "level": 3,
+        "text": "Orbit Utility"
+      },
+      {
+        "level": 3,
+        "text": "Phatom Studio"
+      },
+      {
+        "level": 2,
+        "text": "Ready to outgrow a template website?"
+      },
+      {
+        "level": 2,
+        "text": "Engineered to convert"
+      }
+    ],
+    "landmarks": [
+      {
+        "tag": "main",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "header",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "footer",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "nav",
+        "role": "",
+        "ariaLabel": "Primary navigation"
+      }
+    ],
+    "inlineSvgCount": 17
+  },
+  "motion": {
+    "lenisDetected": true,
+    "lenisOptions": {
+      "wrapper": "ref: <Window>",
+      "content": "ref: <Node>",
+      "eventsTarget": "ref: <Window>",
+      "smoothWheel": true,
+      "syncTouch": false,
+      "syncTouchLerp": 0.075,
+      "touchInertiaExponent": 1.7,
+      "lerp": 0.085,
+      "infinite": false,
+      "gestureOrientation": "vertical",
+      "orientation": "vertical",
+      "touchMultiplier": 1.8,
+      "wheelMultiplier": 0.95,
+      "autoResize": true,
+      "overscroll": true,
+      "autoRaf": false,
+      "anchors": false,
+      "autoToggle": false,
+      "allowNestedScroll": false,
+      "naiveDimensions": false,
+      "stopInertiaOnNavigate": false,
+      "respectReducedMotion": true
+    },
+    "pinSpacerCount": 0,
+    "gsapPlugins": [
+      "ScrollSmoother",
+      "ScrollTrigger",
+      "SplitText"
+    ],
+    "gsapEasings": [
+      "back.out(1.7)",
+      "expo",
+      "none",
+      "power1.inOut",
+      "power2.in",
+      "power2.inOut",
+      "power2.out",
+      "power3.inOut",
+      "power3.out",
+      "power4"
+    ],
+    "gsapDurations": [
+      1,
+      2,
+      2.2
+    ],
+    "scrollTriggerConfigs": [
+      "scrollTrigger:{trigger:u,start:\"top 85%\",toggleActions:\"play none none none\"}",
+      "scrollTrigger:{trigger:u,start:\"top 82%\",end:\"bottom 30%\",toggleActions:\"play none none none\"}",
+      "scrollTrigger:{trigger:u,start:\"top 85%\",end:\"bottom 30%\",toggleActions:\"play none none none\"}",
+      "scrollTrigger:{trigger:i,start:\"top 100%\",end:\"bottom top\",scrub:.15}",
+      "scrollTrigger:{trigger:n,start:\"top top\",end:\"bottom bottom\",scrub:.2}",
+      "scrollTrigger:{trigger:t.current,start:window.innerWidth<768?\"top 100%\":\"top 80%\",end:\"top 50%\",toggleActions:\"play none none reverse\"}"
+    ],
+    "gsapCallsCount": 0,
+    "keyframes": [
+      {
+        "name": "cursor-blink",
+        "body": "@keyframes cursor-blink { \n  0%, 50% { opacity: 1; }\n  51%, 100% { opacity: 0; }\n}"
+      },
+      {
+        "name": "ping",
+        "body": "@keyframes ping { \n  75%, 100% { opacity: 0; transform: scale(2); }\n}"
+      }
+    ],
+    "scrollMotionHighlights": [],
+    "rafSampleCount": 0,
+    "interactions": [
+      {
+        "selector": "a.block.w-full",
+        "tag": "a",
+        "text": "HomeHome",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button.group.flex",
+        "tag": "button",
+        "text": "MENU01HERO02SERVICES03PROCESS04WORK05PHA",
+        "transition": "color 0.2s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.2s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.2s cubic-bezier(0.4, 0, 0.2, 1), outline-color 0.2s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.2s cubic-bezier(0.4, 0, 0.2, 1), fill 0.2s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.2s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-from 0.2s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-via 0.2s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-to 0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "pointer",
+        "changes": {
+          "backgroundColor": {
+            "before": "rgba(0, 0, 0, 0)",
+            "after": "oklab(0.999994 0.0000455678 0.0000200868 / 0.04)"
+          }
+        }
+      },
+      {
+        "selector": "a.flex.items-center",
+        "tag": "a",
+        "text": "PhatomPhatom",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.group/cta.relative",
+        "tag": "a",
+        "text": "Book a CallBook a Call",
+        "transition": "transform 0.2s cubic-bezier(0.4, 0, 0.2, 1), translate 0.2s cubic-bezier(0.4, 0, 0.2, 1), scale 0.2s cubic-bezier(0.4, 0, 0.2, 1), rotate 0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "pointer",
+        "changes": {}
+      }
+    ]
+  },
+  "webgl": {
+    "enginesDetected": [
+      "Three.js"
+    ],
+    "contextsCount": 6,
+    "totalDrawCalls": 476,
+    "customShaderCount": 16,
+    "activeShaderCount": 16,
+    "postProcessingPasses": [],
+    "threeMaterials": [
+      "MeshMatcapMaterial",
+      "MeshPhysicalMaterial",
+      "MeshStandardMaterial",
+      "PointsMaterial",
+      "RawShaderMaterial",
+      "ShaderMaterial",
+      "onBeforeCompile"
+    ],
+    "shaderUniformNames": [
+      "uBorderRadius",
+      "uDepthMap",
+      "uDistortion",
+      "uEmissionColor",
+      "uEmissionMultiplier",
+      "uEnterBlur",
+      "uFrequency",
+      "uGlowStrength",
+      "uHitPoint",
+      "uMouse",
+      "uResolution",
+      "uReveal",
+      "uStrength",
+      "uTexture",
+      "uTextureResolution",
+      "uTime",
+      "uWaveProgress"
+    ],
+    "sampleUniforms": [
+      {
+        "name": "envMap",
+        "setter": "uniform1i",
+        "sampleValue": 0
+      },
+      {
+        "name": "samples",
+        "setter": "uniform1i",
+        "sampleValue": 8
+      },
+      {
+        "name": "latitudinal",
+        "setter": "uniform1i",
+        "sampleValue": false
+      },
+      {
+        "name": "dTheta",
+        "setter": "uniform1f",
+        "sampleValue": 0.105
+      },
+      {
+        "name": "mipInt",
+        "setter": "uniform1f",
+        "sampleValue": -2
+      },
+      {
+        "name": "poleAxis",
+        "setter": "uniform3f",
+        "sampleValue": [
+          -1.618,
+          0.618,
+          0
+        ]
+      },
+      {
+        "name": "weights[0]",
+        "setter": "uniform1fv",
+        "sampleValue": [
+          0.168,
+          0.154,
+          0.118,
+          0.076
+        ]
+      },
+      {
+        "name": "envMap",
+        "setter": "uniform1i",
+        "sampleValue": 0
+      },
+      {
+        "name": "projectionMatrix",
+        "setter": "uniformMatrix4fv",
+        "sampleValue": [
+          false,
+          {
+            "0": -0.8893758058547974,
+            "1": 0.06087995693087578,
+            "2": -0.3562363088130951,
+            "3": 0,
+            "4": -6.661337998858429e-18,
+            "5": 0.9462808966636658,
+            "6": 0.16171720623970032,
+            "7": 0,
+            "8": 0.3614009916782379,
+            "9": 0.14982017874717712,
+            "10": -0.8766659498214722,
+            "11": 0,
+            "12": 0,
+            "13": 0,
+            "14": 0,
+            "15": 1
+          }
+        ]
+      },
+      {
+        "name": "viewMatrix",
+        "setter": "uniformMatrix4fv",
+        "sampleValue": [
+          false,
+          {
+            "0": -0.8893758058547974,
+            "1": 0.06087995693087578,
+            "2": -0.3562363088130951,
+            "3": 0,
+            "4": -6.661337998858429e-18,
+            "5": 0.9462808966636658,
+            "6": 0.16171720623970032,
+            "7": 0,
+            "8": 0.3614009916782379,
+            "9": 0.14982017874717712,
+            "10": -0.8766659498214722,
+            "11": 0,
+            "12": 0,
+            "13": 0,
+            "14": 0,
+            "15": 1
+          }
+        ]
+      },
+      {
+        "name": "isOrthographic",
+        "setter": "uniform1i",
+        "sampleValue": false
+      },
+      {
+        "name": "toneMappingExposure",
+        "setter": "uniform1f",
+        "sampleValue": 1
+      },
+      {
+        "name": "directionalLights[0].direction",
+        "setter": "uniform3f",
+        "sampleValue": [
+          0.667,
+          0.667,
+          0.333
+        ]
+      },
+      {
+        "name": "directionalLights[0].color",
+        "setter": "uniform3f",
+        "sampleValue": [
+          1.15,
+          1.15,
+          1.15
+        ]
+      },
+      {
+        "name": "directionalLights[1].direction",
+        "setter": "uniform3f",
+        "sampleValue": [
+          -0.743,
+          -0.557,
+          0.371
+        ]
+      },
+      {
+        "name": "directionalLights[1].color",
+        "setter": "uniform3f",
+        "sampleValue": [
+          0.224,
+          0.442,
+          0.065
+        ]
+      },
+      {
+        "name": "diffuse",
+        "setter": "uniform3f",
+        "sampleValue": [
+          0.381,
+          0.871,
+          0.008
+        ]
+      },
+      {
+        "name": "emissive",
+        "setter": "uniform3f",
+        "sampleValue": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "roughness",
+        "setter": "uniform1f",
+        "sampleValue": 0.16
+      },
+      {
+        "name": "metalness",
+        "setter": "uniform1f",
+        "sampleValue": 0.22
+      }
+    ],
+    "sceneSummary": [
+      {
+        "canvasSize": "374x374",
+        "totalMeshes": 3,
+        "totalTriangles": 712,
+        "lightsCount": 2,
+        "camera": {
+          "type": "PerspectiveCamera",
+          "fov": 45,
+          "near": 0.1,
+          "far": 1000,
+          "position": [
+            0,
+            0,
+            5
+          ]
+        }
+      },
+      {
+        "canvasSize": "504x360",
+        "totalMeshes": 1,
+        "totalTriangles": 2,
+        "lightsCount": 0,
+        "camera": {
+          "type": "OrthographicCamera",
+          "near": 0.1,
+          "far": 1000,
+          "position": [
+            0,
+            0,
+            5
+          ]
+        }
+      },
+      {
+        "canvasSize": "504x360",
+        "totalMeshes": 1,
+        "totalTriangles": 2,
+        "lightsCount": 0,
+        "camera": {
+          "type": "OrthographicCamera",
+          "near": 0.1,
+          "far": 1000,
+          "position": [
+            0,
+            0,
+            5
+          ]
+        }
+      },
+      {
+        "canvasSize": "504x360",
+        "totalMeshes": 1,
+        "totalTriangles": 2,
+        "lightsCount": 0,
+        "camera": {
+          "type": "OrthographicCamera",
+          "near": 0.1,
+          "far": 1000,
+          "position": [
+            0,
+            0,
+            5
+          ]
+        }
+      },
+      {
+        "canvasSize": "504x360",
+        "totalMeshes": 1,
+        "totalTriangles": 2,
+        "lightsCount": 0,
+        "camera": {
+          "type": "OrthographicCamera",
+          "near": 0.1,
+          "far": 1000,
+          "position": [
+            0,
+            0,
+            5
+          ]
+        }
+      },
+      {
+        "canvasSize": "1440x900",
+        "totalMeshes": 4,
+        "totalTriangles": 714,
+        "lightsCount": 4,
+        "camera": {
+          "type": "PerspectiveCamera",
+          "fov": 50,
+          "near": 0.1,
+          "far": 1000,
+          "position": [
+            0,
+            0,
+            5
+          ]
+        }
+      }
+    ],
+    "gpuStats": {
+      "totalFboPasses": 23,
+      "totalInstancedDraws": 0,
+      "maxInstanceCount": 0,
+      "totalUploadedBufferKb": 76.6,
+      "gpuTexturesCount": 2
+    },
+    "gltfPath": "/tmp/sitecraft-labs.phatom.dev-1796585833257/models/scene/scene.gltf"
+  },
+  "subcategories": [
+    "devtools"
+  ]
+}

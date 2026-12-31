@@ -1,0 +1,592 @@
+{
+  "slug": "atlascard.com",
+  "url": "https://atlascard.com",
+  "hostname": "atlascard.com",
+  "title": "Atlas Card",
+  "description": "Atlas is an invite-only charge card that unlocks access to exclusive dining and travel experiences.",
+  "capturedAt": "2026-12-07T15:06:54.395Z",
+  "updatedAt": "2026-12-07T15:07:11.132Z",
+  "captureDirs": [
+    "/tmp/sitecraft-atlascard.com-1796655953246"
+  ],
+  "thumbnails": {
+    "desktop": "/home/boxd/.sitecraft/vault/thumbs/atlascard.com-desktop.png",
+    "mobile": "/home/boxd/.sitecraft/vault/thumbs/atlascard.com-mobile.png"
+  },
+  "category": "fintech",
+  "subcategories": [
+    "ecommerce"
+  ],
+  "rating": 4,
+  "favorite": false,
+  "mode": "dark",
+  "tags": [
+    "cinematic-scroll",
+    "css-motion-transforms",
+    "dark",
+    "dark-mode",
+    "fintech",
+    "full-bleed-video-hero",
+    "glassmorphism",
+    "gradients",
+    "luxury-card",
+    "micro-interactions",
+    "spring-physics",
+    "svelte",
+    "video-showcase"
+  ],
+  "vibe": "Cinematic obsidian-black luxury metal card showcase in Svelte with 8 embedded videos, Sequel Sans Headline type, glassmorphic floating nav, and CSS linear() spring micro-interactions",
+  "strengths": [
+    "5 layered CSS gradient(s)",
+    "6 measured hover/transition states"
+  ],
+  "notes": [
+    "Svelte ultra-long cinematic scroll (35,626px) luxury card showcase with 8 embedded videos and true-black (#000000) / #0F0F0F / #F8F8F8 surfaces",
+    "Sequel Sans Headline typography with 22 custom easing CSS variables and modern CSS linear() spring bounce curves (0.9s overshoot)",
+    "Glassmorphic floating action pill (rgba(255,255,255,0.08) -> rgba(0,0,0,0.32) on hover) and scroll-linked label opacity reveals"
+  ],
+  "stack": {
+    "libraries": [
+      "CSS / Motion Transforms"
+    ],
+    "frameworkPayloads": [],
+    "scrollHeight": 35626,
+    "wordCount": 1767,
+    "canvasCount": 0,
+    "svgCount": 46,
+    "videoCount": 8
+  },
+  "design": {
+    "pageBackground": "#000000",
+    "pageText": "#F8F8F8",
+    "cssVariables": {
+      "--ease-in-quad": "cubic-bezier(.55, .085, .68, .53)",
+      "--ease-in-cubic": "cubic-bezier(.55, .055, .675, .19)",
+      "--ease-in-quart": "cubic-bezier(.895, .03, .685, .22)",
+      "--ease-in-quint": "cubic-bezier(.755, .05, .855, .06)",
+      "--ease-in-expo": "cubic-bezier(.95, .05, .795, .035)",
+      "--ease-in-circ": "cubic-bezier(.6, .04, .98, .335)",
+      "--ease-out-quad": "cubic-bezier(.25, .46, .45, .94)",
+      "--ease-out-cubic": "cubic-bezier(.215, .61, .355, 1)",
+      "--ease-out-quart": "cubic-bezier(.165, .84, .44, 1)",
+      "--ease-out-quint": "cubic-bezier(.23, 1, .32, 1)",
+      "--ease-out-expo": "cubic-bezier(.19, 1, .22, 1)",
+      "--ease-out-circ": "cubic-bezier(.075, .82, .165, 1)",
+      "--ease-in-out-quad": "cubic-bezier(.455, .03, .515, .955)",
+      "--ease-in-out-cubic": "cubic-bezier(.645, .045, .355, 1)",
+      "--ease-in-out-quart": "cubic-bezier(.77, 0, .175, 1)",
+      "--ease-in-out-quint": "cubic-bezier(.86, 0, .07, 1)",
+      "--ease-in-out-expo": "cubic-bezier(1, 0, 0, 1)",
+      "--ease-in-out-circ": "cubic-bezier(.785, .135, .15, .86)",
+      "--variable-margin": "96px",
+      "--variable-width": "400px",
+      "--progress-bar-width": "3rem",
+      "--progress-bar-loader-width": "var(--progress-bar-width)"
+    },
+    "colors": [
+      {
+        "hex": "#000000",
+        "oklch": "oklch(0 0 0)",
+        "roles": [
+          "background",
+          "text"
+        ],
+        "count": 1179
+      },
+      {
+        "hex": "#F8F8F8",
+        "oklch": "oklch(0.9791 0 0)",
+        "roles": [
+          "text"
+        ],
+        "count": 145
+      },
+      {
+        "hex": "#001391",
+        "oklch": "oklch(0.3121 0.1953 264.2)",
+        "roles": [
+          "text"
+        ],
+        "count": 53
+      },
+      {
+        "hex": "#FFFFFF",
+        "oklch": "oklch(1 0 0)",
+        "roles": [
+          "background",
+          "border",
+          "text"
+        ],
+        "count": 23
+      },
+      {
+        "hex": "#808080",
+        "oklch": "oklch(0.5999 0 0)",
+        "roles": [
+          "text"
+        ],
+        "count": 14
+      },
+      {
+        "hex": "#0F0F0F",
+        "oklch": "oklch(0.1684 0 0)",
+        "roles": [
+          "text"
+        ],
+        "count": 6
+      },
+      {
+        "hex": "#272727",
+        "oklch": "oklch(0.2727 0 0)",
+        "roles": [
+          "background"
+        ],
+        "count": 4
+      },
+      {
+        "hex": "#FAFAFA",
+        "oklch": "oklch(0.9851 0 0)",
+        "roles": [
+          "text"
+        ],
+        "count": 3
+      },
+      {
+        "hex": "#1E1E1E",
+        "oklch": "oklch(0.235 0 0)",
+        "roles": [
+          "background"
+        ],
+        "count": 2
+      }
+    ],
+    "gradients": [
+      {
+        "value": "linear-gradient(173deg, rgb(255, 255, 255) -54.74%, rgba(255, 255, 255, 0) 230.93%)",
+        "count": 3
+      },
+      {
+        "value": "linear-gradient(oklch(0.8861 0.0112 63.34), oklch(0.5759 0.0275 83.37))",
+        "count": 2
+      },
+      {
+        "value": "linear-gradient(90deg, rgba(255, 255, 255, 0.6), rgb(255, 255, 255))",
+        "count": 1
+      },
+      {
+        "value": "linear-gradient(in oklab, rgb(20, 20, 20) 0%, rgb(0, 0, 0) 100%)",
+        "count": 1
+      },
+      {
+        "value": "linear-gradient(rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0.09))",
+        "count": 1
+      }
+    ],
+    "radii": [
+      {
+        "value": "1440px",
+        "count": 3
+      },
+      {
+        "value": "0px 0px 24px 24px",
+        "count": 3
+      },
+      {
+        "value": "8px",
+        "count": 3
+      },
+      {
+        "value": "4px",
+        "count": 2
+      },
+      {
+        "value": "24px",
+        "count": 2
+      },
+      {
+        "value": "16px",
+        "count": 1
+      },
+      {
+        "value": "12px",
+        "count": 1
+      },
+      {
+        "value": "18px",
+        "count": 1
+      },
+      {
+        "value": "48px",
+        "count": 1
+      },
+      {
+        "value": "100%",
+        "count": 1
+      }
+    ],
+    "shadows": [
+      {
+        "value": "rgba(0, 0, 0, 0.16) 0px 4px 64px 0px",
+        "count": 1
+      }
+    ],
+    "spacingScale": [
+      {
+        "value": "32px",
+        "count": 10
+      },
+      {
+        "value": "8px",
+        "count": 8
+      },
+      {
+        "value": "16px",
+        "count": 7
+      },
+      {
+        "value": "2px",
+        "count": 4
+      },
+      {
+        "value": "3px",
+        "count": 3
+      },
+      {
+        "value": "normal 60px",
+        "count": 3
+      },
+      {
+        "value": "18px",
+        "count": 1
+      },
+      {
+        "value": "176px",
+        "count": 1
+      },
+      {
+        "value": "24px",
+        "count": 1
+      },
+      {
+        "value": "12px",
+        "count": 1
+      },
+      {
+        "value": "104px",
+        "count": 1
+      },
+      {
+        "value": "20px",
+        "count": 1
+      }
+    ],
+    "breakpointsDetected": [
+      390,
+      768,
+      1024,
+      1440
+    ],
+    "easingsAndDurations": {
+      "easings": [
+        {
+          "value": "ease-in-out",
+          "count": 9
+        },
+        {
+          "value": "cubic-bezier(0.4, 0, 0.2, 1)",
+          "count": 5
+        },
+        {
+          "value": "cubic-bezier(0.28, 1.1, 0.74, 1), cubic-bezier(0.59, 0.41, 0.68, 0.49)",
+          "count": 4
+        },
+        {
+          "value": "cubic-bezier(0.4, 0, 0.2, 1), cubic-bezier(0.4, 0, 0.2, 1), cubic-bezier(0.4, 0, 0.2, 1), cubic-bezier(0.4, 0, 0.2, 1)",
+          "count": 3
+        },
+        {
+          "value": "linear",
+          "count": 2
+        },
+        {
+          "value": "ease-in-out, ease-in-out, ease-in-out",
+          "count": 1
+        },
+        {
+          "value": "ease-in-out, ease-in-out, ease-in-out, ease-in-out",
+          "count": 1
+        }
+      ],
+      "durations": [
+        {
+          "value": "0.15s",
+          "count": 5
+        },
+        {
+          "value": "0.15s, 0.15s, 0.15s, 0.15s",
+          "count": 4
+        },
+        {
+          "value": "0.75s, 0.75s",
+          "count": 4
+        },
+        {
+          "value": "0.12s",
+          "count": 3
+        },
+        {
+          "value": "0.5s",
+          "count": 3
+        },
+        {
+          "value": "0.3s",
+          "count": 3
+        },
+        {
+          "value": "0.15s, 0.15s, 0.15s",
+          "count": 1
+        },
+        {
+          "value": "4s",
+          "count": 1
+        },
+        {
+          "value": "0.2s",
+          "count": 1
+        }
+      ]
+    }
+  },
+  "typography": {
+    "displayFont": null,
+    "bodyFont": null,
+    "monoFont": "ApercuMono Pro Medium",
+    "loadedFontsCount": 10,
+    "licensedHostWarnings": [],
+    "scale": [
+      {
+        "tag": "a",
+        "fontFamily": "\"Sequel Sans Headline\"",
+        "fontSize": "15px",
+        "fontWeight": "700",
+        "lineHeight": "19px",
+        "letterSpacing": "normal",
+        "sample": "Join the Waitlist"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "\"Sequel Sans Headline Book\", \"Sequel Sans Book\", system-ui, -apple-system, BlinkMacSystemFont, Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "23px",
+        "fontWeight": "400",
+        "lineHeight": "27px",
+        "letterSpacing": "normal",
+        "sample": "Join the Waitlist –>"
+      },
+      {
+        "tag": "button",
+        "fontFamily": "\"Sequel Sans Headline Book\", \"Sequel Sans Book\", system-ui, -apple-system, BlinkMacSystemFont, Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "23px",
+        "fontWeight": "400",
+        "lineHeight": "27px",
+        "letterSpacing": "normal",
+        "sample": "Learn More About Atlas Hotels"
+      }
+    ]
+  },
+  "layout": {
+    "heroPattern": "full-bleed-video-hero",
+    "sectionCount": 1,
+    "sections": [
+      {
+        "index": 0,
+        "tag": "footer",
+        "id": "",
+        "rect": {
+          "x": 343,
+          "y": 34328,
+          "width": 744,
+          "height": 1170
+        },
+        "display": "block",
+        "position": "static",
+        "heading": ""
+      }
+    ],
+    "headings": [],
+    "landmarks": [
+      {
+        "tag": "footer",
+        "role": "",
+        "ariaLabel": ""
+      }
+    ],
+    "inlineSvgCount": 40
+  },
+  "motion": {
+    "lenisDetected": false,
+    "lenisOptions": null,
+    "pinSpacerCount": 0,
+    "gsapPlugins": [],
+    "gsapEasings": [],
+    "gsapDurations": [],
+    "scrollTriggerConfigs": [],
+    "gsapCallsCount": 0,
+    "keyframes": [
+      {
+        "name": "fadeAndSlideIn",
+        "body": "@keyframes fadeAndSlideIn { \n  0% { opacity: 0; transform: translateY(50px); }\n  100% { opacity: 1; transform: translateY(0px); }\n}"
+      },
+      {
+        "name": "fadeOut",
+        "body": "@keyframes fadeOut { \n  0% { opacity: 1; }\n  100% { opacity: 0; }\n}"
+      },
+      {
+        "name": "svelte-1m07cwu-fadeIn",
+        "body": "@keyframes svelte-1m07cwu-fadeIn { \n  0% { opacity: 0; }\n  100% { opacity: 1; }\n}"
+      },
+      {
+        "name": "svelte-1m07cwu-fadeOut",
+        "body": "@keyframes svelte-1m07cwu-fadeOut { \n  0% { opacity: 1; }\n  100% { opacity: 0; }\n}"
+      },
+      {
+        "name": "svelte-1m07cwu-slideUp",
+        "body": "@keyframes svelte-1m07cwu-slideUp { \n  0% { opacity: 0; transform: translateY(600px); }\n  100% { opacity: 1; transform: translateY(0px); }\n}"
+      },
+      {
+        "name": "svelte-1b7qs3r-animate-in",
+        "body": "@keyframes svelte-1b7qs3r-animate-in { \n  0% { opacity: 0; scale: 0; }\n  80% { scale: 1.03; }\n  100% { opacity: 1; scale: 1; }\n}"
+      },
+      {
+        "name": "svelte-13a6lhw-progress",
+        "body": "@keyframes svelte-13a6lhw-progress { \n  0% { width: 0px; }\n  100% { width: 100%; }\n}"
+      },
+      {
+        "name": "svelte-13a6lhw-bounce-up",
+        "body": "@keyframes svelte-13a6lhw-bounce-up { \n  0% { transform: translateY(0px); }\n  10% { transform: translateY(-0.375rem); }\n  20% { transform: translateY(0.125rem); }\n  30% { transform: translateY(0px); }\n}"
+      },
+      {
+        "name": "svelte-13a6lhw-bounce-down",
+        "body": "@keyframes svelte-13a6lhw-bounce-down { \n  0% { transform: translateY(0px); }\n  10% { transform: translateY(0.375rem); }\n  20% { transform: translateY(-0.0625rem); }\n  30% { transform: translateY(0px); }\n}"
+      },
+      {
+        "name": "svelte-13a6lhw-indeterminate",
+        "body": "@keyframes svelte-13a6lhw-indeterminate { \n  0%, 35% { translate: calc(var(--progress-bar-width) * -1); }\n  65%, 100% { translate: var(--progress-bar-width); }\n}"
+      }
+    ],
+    "scrollMotionHighlights": [
+      {
+        "scrollPct": 13,
+        "changedCount": 2,
+        "samples": [
+          {
+            "selector": "div.font-tech-footer.relative",
+            "transformBefore": "none",
+            "transformAfter": "none",
+            "opacityBefore": "1",
+            "opacityAfter": "0"
+          },
+          {
+            "selector": "div.label.svelte-9fn5fc",
+            "transformBefore": "none",
+            "transformAfter": "none",
+            "opacityBefore": "0",
+            "opacityAfter": "0.569408"
+          }
+        ]
+      },
+      {
+        "scrollPct": 25,
+        "changedCount": 1,
+        "samples": [
+          {
+            "selector": "div.label.svelte-9fn5fc",
+            "transformBefore": "none",
+            "transformAfter": "none",
+            "opacityBefore": "0.569408",
+            "opacityAfter": "0"
+          }
+        ]
+      }
+    ],
+    "rafSampleCount": 2,
+    "interactions": [
+      {
+        "selector": "div.glass.svelte-1waic3d",
+        "tag": "div",
+        "text": "Join the Waitlist Sign In",
+        "transition": "background-color 0.15s ease-in-out, border-radius 0.15s ease-in-out, box-shadow 0.15s ease-in-out",
+        "cursor": "pointer",
+        "changes": {
+          "backgroundColor": {
+            "before": "rgba(255, 255, 255, 0.08)",
+            "after": "rgba(0, 0, 0, 0.32)"
+          }
+        }
+      },
+      {
+        "selector": "a.text-primary-100.relative",
+        "tag": "a",
+        "text": "",
+        "transition": "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.btn.primary",
+        "tag": "a",
+        "text": "Join the Waitlist",
+        "transition": "background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), color 0.15s cubic-bezier(0.4, 0, 0.2, 1), filter 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.btn.secondary",
+        "tag": "a",
+        "text": "Sign In",
+        "transition": "background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), color 0.15s cubic-bezier(0.4, 0, 0.2, 1), filter 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button.close-btn.svelte-1waic3d",
+        "tag": "button",
+        "text": "",
+        "transition": "color 0.15s ease-in-out",
+        "cursor": "default",
+        "changes": {}
+      },
+      {
+        "selector": "a.intro-icon.enter",
+        "tag": "a",
+        "text": "",
+        "transition": "0.9s linear(0 0%, 0.007 1.1%, 0.029 2.2%, 0.118 4.65%, 0.234 7.1%, 0.625 14.4%, 0.735 16.74%, 0.826 19.08%, 0.902 21.42%, 0.962 23.76%, 1.008 26.1%, 1.041 28.7%, 1.055 30.3%, 1.064 32.2%, 1.069 34.1%, 1.07 36%, 1.061 40.5%, 1.015 53.4%, 1.006 57.4%, 0.999 61.6%, 0.995 71.2%, 1 100%)",
+        "cursor": "pointer",
+        "changes": {
+          "transform": {
+            "before": "matrix(1, 0, 0, 1, 0, 0)",
+            "after": "matrix(1, 0, 0, 1, 0, 4.27823)"
+          }
+        }
+      }
+    ]
+  },
+  "webgl": {
+    "enginesDetected": [],
+    "contextsCount": 0,
+    "totalDrawCalls": 0,
+    "customShaderCount": 0,
+    "activeShaderCount": 0,
+    "postProcessingPasses": [],
+    "threeMaterials": [],
+    "shaderUniformNames": [],
+    "sampleUniforms": [],
+    "sceneSummary": [],
+    "gpuStats": {
+      "totalFboPasses": 0,
+      "totalInstancedDraws": 0,
+      "maxInstanceCount": 0,
+      "totalUploadedBufferKb": 0,
+      "gpuTexturesCount": 0
+    }
+  }
+}

@@ -1,0 +1,1024 @@
+{
+  "slug": "doomscalise.com",
+  "url": "https://doomscalise.com/",
+  "hostname": "doomscalise.com",
+  "title": "doomscalise ✺",
+  "description": "Domenico Scalise: design, sviluppo e intelligenza artificiale. Design, codice e intelligenza artificiale. Dal primo schizzo al push in produzione, da una sola persona.",
+  "capturedAt": "2026-12-06T20:41:26.257Z",
+  "updatedAt": "2026-12-06T22:04:40.916Z",
+  "captureDirs": [
+    "/tmp/sitecraft-doomscalise.com-1796589579343"
+  ],
+  "thumbnails": {
+    "desktop": "/home/boxd/.sitecraft/vault/thumbs/doomscalise.com-desktop.png"
+  },
+  "category": "portfolio",
+  "rating": 5,
+  "favorite": true,
+  "mode": "dark",
+  "tags": [
+    "awwwards",
+    "css-motion-transforms",
+    "custom-shaders",
+    "dark",
+    "gradients",
+    "illustration",
+    "micro-interactions",
+    "raw-webgl-custom-renderer",
+    "technology",
+    "webgl",
+    "webgl-kinetic-display",
+    "webgl-three-js"
+  ],
+  "vibe": "Awwwards WebGL illustrative technology showcase",
+  "strengths": [
+    "Raw WebGL / Custom Renderer 3D scene (8 custom shaders)",
+    "2 layered CSS gradient(s)",
+    "8 measured hover/transition states"
+  ],
+  "notes": [],
+  "stack": {
+    "libraries": [
+      "WebGL / Three.js",
+      "CSS / Motion Transforms",
+      "Raw WebGL / Custom Renderer"
+    ],
+    "frameworkPayloads": [],
+    "scrollHeight": 34015,
+    "wordCount": 923,
+    "canvasCount": 9,
+    "svgCount": 4,
+    "videoCount": 0
+  },
+  "design": {
+    "pageBackground": "#000000",
+    "pageText": "#EDEDED",
+    "cssVariables": {
+      "--bg": "#000",
+      "--fg": "#ededed",
+      "--mute": "#7d7d7d",
+      "--dim": "#2c2c2c",
+      "--line": "rgba(237,237,237,.14)",
+      "--paper": "#f1f1ef",
+      "--ink": "#0b0b0b",
+      "--inkmute": "#6b6b6b",
+      "--inkline": "rgba(11,11,11,.14)",
+      "--font": "'Geist',system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif",
+      "--gl": "max(16px,env(safe-area-inset-left,0px))",
+      "--gr": "max(16px,env(safe-area-inset-right,0px))",
+      "--pad": "clamp(16px,3.2vw,48px)"
+    },
+    "colors": [
+      {
+        "hex": "#EDEDED",
+        "oklch": "oklch(0.9461 0 0)",
+        "roles": [
+          "text",
+          "background",
+          "border"
+        ],
+        "count": 217
+      },
+      {
+        "hex": "#7D7D7D",
+        "oklch": "oklch(0.5897 0 0)",
+        "roles": [
+          "text"
+        ],
+        "count": 53
+      },
+      {
+        "hex": "#0B0B0B",
+        "oklch": "oklch(0.1496 0 0)",
+        "roles": [
+          "text",
+          "border",
+          "background"
+        ],
+        "count": 47
+      },
+      {
+        "hex": "#C4C4BF",
+        "oklch": "oklch(0.8189 0.0069 106.6)",
+        "roles": [
+          "text"
+        ],
+        "count": 44
+      },
+      {
+        "hex": "#FFFFFF",
+        "oklch": "oklch(1 0 0)",
+        "roles": [
+          "text",
+          "background"
+        ],
+        "count": 43
+      },
+      {
+        "hex": "#151515",
+        "oklch": "oklch(0.1957 0 0)",
+        "roles": [
+          "text"
+        ],
+        "count": 40
+      },
+      {
+        "hex": "#2C2C2C",
+        "oklch": "oklch(0.2931 0 0)",
+        "roles": [
+          "text"
+        ],
+        "count": 32
+      },
+      {
+        "hex": "#000000",
+        "oklch": "oklch(0 0 0)",
+        "roles": [
+          "background",
+          "text",
+          "border"
+        ],
+        "count": 20
+      },
+      {
+        "hex": "#6B6B6B",
+        "oklch": "oklch(0.5278 0 0)",
+        "roles": [
+          "text"
+        ],
+        "count": 17
+      },
+      {
+        "hex": "#5B5953",
+        "oklch": "oklch(0.4639 0.0098 91.6)",
+        "roles": [
+          "text"
+        ],
+        "count": 10
+      },
+      {
+        "hex": "#7A776F",
+        "oklch": "oklch(0.5695 0.0126 89.8)",
+        "roles": [
+          "text"
+        ],
+        "count": 10
+      },
+      {
+        "hex": "#BDBDBD",
+        "oklch": "oklch(0.7984 0 0)",
+        "roles": [
+          "text"
+        ],
+        "count": 7
+      },
+      {
+        "hex": "#F1F1EF",
+        "oklch": "oklch(0.9576 0.0027 106.4)",
+        "roles": [
+          "background"
+        ],
+        "count": 4
+      },
+      {
+        "hex": "#1D1D1D",
+        "oklch": "oklch(0.2308 0 0)",
+        "roles": [
+          "background"
+        ],
+        "count": 4
+      },
+      {
+        "hex": "#3D3D3D",
+        "oklch": "oklch(0.36 0 0)",
+        "roles": [
+          "text"
+        ],
+        "count": 3
+      },
+      {
+        "hex": "#9A9A9A",
+        "oklch": "oklch(0.6862 0 0)",
+        "roles": [
+          "text"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#BDBDB8",
+        "oklch": "oklch(0.7969 0.0069 106.6)",
+        "roles": [
+          "text"
+        ],
+        "count": 1
+      }
+    ],
+    "gradients": [
+      {
+        "value": "radial-gradient(circle, rgba(0, 0, 0, 0.07) 0.6px, rgba(0, 0, 0, 0) 0.9px), linear-gradient(rgb(239, 237, 229), rgb(230, 227, 217))",
+        "count": 10
+      },
+      {
+        "value": "linear-gradient(100deg, rgba(0, 0, 0, 0) 30%, rgba(255, 255, 255, 0.08) 50%, rgba(0, 0, 0, 0) 70%)",
+        "count": 4
+      }
+    ],
+    "radii": [
+      {
+        "value": "999px",
+        "count": 11
+      },
+      {
+        "value": "1px",
+        "count": 9
+      },
+      {
+        "value": "3px",
+        "count": 4
+      },
+      {
+        "value": "50%",
+        "count": 2
+      },
+      {
+        "value": "14px",
+        "count": 2
+      },
+      {
+        "value": "16px",
+        "count": 1
+      }
+    ],
+    "shadows": [
+      {
+        "value": "rgba(0, 0, 0, 0.8) 0px 18px 40px -18px",
+        "count": 10
+      },
+      {
+        "value": "rgba(237, 237, 237, 0.14) 0px 0px 0px 1px inset",
+        "count": 7
+      },
+      {
+        "value": "rgba(237, 237, 237, 0.14) 0px 0px 0px 1px",
+        "count": 1
+      },
+      {
+        "value": "rgba(237, 237, 237, 0.14) 0px 0px 0px 1px, rgb(0, 0, 0) 0px 30px 60px -20px",
+        "count": 1
+      }
+    ],
+    "spacingScale": [
+      {
+        "value": "22px",
+        "count": 21
+      },
+      {
+        "value": "10px",
+        "count": 19
+      },
+      {
+        "value": "8px",
+        "count": 18
+      },
+      {
+        "value": "46.08px",
+        "count": 17
+      },
+      {
+        "value": "20px",
+        "count": 12
+      },
+      {
+        "value": "12px",
+        "count": 12
+      },
+      {
+        "value": "26px",
+        "count": 10
+      },
+      {
+        "value": "18px",
+        "count": 9
+      },
+      {
+        "value": "2px",
+        "count": 7
+      },
+      {
+        "value": "6px",
+        "count": 7
+      },
+      {
+        "value": "4px 18px",
+        "count": 3
+      },
+      {
+        "value": "24px",
+        "count": 2
+      },
+      {
+        "value": "30px",
+        "count": 2
+      },
+      {
+        "value": "14px",
+        "count": 2
+      },
+      {
+        "value": "2.5px",
+        "count": 2
+      },
+      {
+        "value": "160px",
+        "count": 2
+      }
+    ],
+    "breakpointsDetected": [
+      360,
+      400,
+      600,
+      900
+    ],
+    "easingsAndDurations": {
+      "easings": [
+        {
+          "value": "ease",
+          "count": 105
+        },
+        {
+          "value": "cubic-bezier(0.2, 0.7, 0.1, 1), ease, ease",
+          "count": 11
+        },
+        {
+          "value": "cubic-bezier(0.2, 0.7, 0.1, 1), ease",
+          "count": 10
+        },
+        {
+          "value": "cubic-bezier(0.2, 0.7, 0.1, 1)",
+          "count": 2
+        },
+        {
+          "value": "ease, ease, ease, ease, ease, ease",
+          "count": 1
+        }
+      ],
+      "durations": [
+        {
+          "value": "0.45s",
+          "count": 45
+        },
+        {
+          "value": "0.35s",
+          "count": 41
+        },
+        {
+          "value": "0.45s, 0.35s, 0.35s",
+          "count": 11
+        },
+        {
+          "value": "0.25s, 0.5s",
+          "count": 10
+        },
+        {
+          "value": "0.3s",
+          "count": 9
+        },
+        {
+          "value": "0.2s",
+          "count": 6
+        },
+        {
+          "value": "0.5s",
+          "count": 5
+        },
+        {
+          "value": "0.6s",
+          "count": 1
+        },
+        {
+          "value": "0.3s, 0.3s, 0.3s, 0.3s, 0.3s, 0.3s",
+          "count": 1
+        }
+      ]
+    }
+  },
+  "typography": {
+    "displayFont": "Geist",
+    "bodyFont": "Geist",
+    "monoFont": null,
+    "loadedFontsCount": 5,
+    "licensedHostWarnings": [],
+    "scale": [
+      {
+        "tag": "h1",
+        "fontFamily": "Geist, system-ui, -apple-system, \"Segoe UI\", Helvetica, Arial, sans-serif",
+        "fontSize": "149.76px",
+        "fontWeight": "500",
+        "lineHeight": "128.794px",
+        "letterSpacing": "-8.9856px",
+        "sample": "think. design. build."
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "Geist, system-ui, -apple-system, \"Segoe UI\", Helvetica, Arial, sans-serif",
+        "fontSize": "66.24px",
+        "fontWeight": "500",
+        "lineHeight": "62.928px",
+        "letterSpacing": "-3.312px",
+        "sample": "From first sketch to production push."
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "Geist, system-ui, -apple-system, \"Segoe UI\", Helvetica, Arial, sans-serif",
+        "fontSize": "100.8px",
+        "fontWeight": "500",
+        "lineHeight": "95.76px",
+        "letterSpacing": "-5.04px",
+        "sample": "Something big"
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "Geist, system-ui, -apple-system, \"Segoe UI\", Helvetica, Arial, sans-serif",
+        "fontSize": "103.68px",
+        "fontWeight": "500",
+        "lineHeight": "91.2384px",
+        "letterSpacing": "-6.7392px",
+        "sample": "Fewer meetings. More results."
+      },
+      {
+        "tag": "h3",
+        "fontFamily": "Geist, system-ui, -apple-system, \"Segoe UI\", Helvetica, Arial, sans-serif",
+        "fontSize": "34.56px",
+        "fontWeight": "500",
+        "lineHeight": "37.3248px",
+        "letterSpacing": "-1.3824px",
+        "sample": "The AI/ML football prediction engine of Gambla.ai, developed"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Geist, system-ui, -apple-system, \"Segoe UI\", Helvetica, Arial, sans-serif",
+        "fontSize": "66.24px",
+        "fontWeight": "500",
+        "lineHeight": "66.24px",
+        "letterSpacing": "-2.9808px",
+        "sample": "Follow the white rabbit."
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Geist, system-ui, -apple-system, \"Segoe UI\", Helvetica, Arial, sans-serif",
+        "fontSize": "12px",
+        "fontWeight": "500",
+        "lineHeight": "16.8px",
+        "letterSpacing": "1.44px",
+        "sample": "Domenico Scalise — AI & Software Developer"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Geist, system-ui, -apple-system, \"Segoe UI\", Helvetica, Arial, sans-serif",
+        "fontSize": "18px",
+        "fontWeight": "400",
+        "lineHeight": "27.9px",
+        "letterSpacing": "-0.17px",
+        "sample": "Design, code and artificial intelligence. From first sketch "
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Geist, system-ui, -apple-system, \"Segoe UI\", Helvetica, Arial, sans-serif",
+        "fontSize": "77.76px",
+        "fontWeight": "500",
+        "lineHeight": "79.3152px",
+        "letterSpacing": "-3.888px",
+        "sample": "Approach"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Geist, system-ui, -apple-system, \"Segoe UI\", Helvetica, Arial, sans-serif",
+        "fontSize": "60.48px",
+        "fontWeight": "500",
+        "lineHeight": "61.6896px",
+        "letterSpacing": "-2.7216px",
+        "sample": "An eye observes reality."
+      },
+      {
+        "tag": "a",
+        "fontFamily": "Geist, system-ui, -apple-system, \"Segoe UI\", Helvetica, Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "600",
+        "lineHeight": "16px",
+        "letterSpacing": "-0.48px",
+        "sample": "doomscalise"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "Geist, system-ui, -apple-system, \"Segoe UI\", Helvetica, Arial, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "14px",
+        "letterSpacing": "-0.17px",
+        "sample": "Services"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "Geist, system-ui, -apple-system, \"Segoe UI\", Helvetica, Arial, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "lineHeight": "14px",
+        "letterSpacing": "-0.14px",
+        "sample": "Start a project"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "Geist, system-ui, -apple-system, \"Segoe UI\", Helvetica, Arial, sans-serif",
+        "fontSize": "15px",
+        "fontWeight": "500",
+        "lineHeight": "15px",
+        "letterSpacing": "-0.15px",
+        "sample": "Start a project →"
+      },
+      {
+        "tag": "button",
+        "fontFamily": "Arial",
+        "fontSize": "13.3333px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "sample": "Sound"
+      },
+      {
+        "tag": "button",
+        "fontFamily": "Geist, system-ui, -apple-system, \"Segoe UI\", Helvetica, Arial, sans-serif",
+        "fontSize": "13px",
+        "fontWeight": "500",
+        "lineHeight": "13px",
+        "letterSpacing": "1.04px",
+        "sample": "IT"
+      }
+    ]
+  },
+  "layout": {
+    "heroPattern": "webgl-kinetic-display",
+    "sectionCount": 13,
+    "sections": [
+      {
+        "index": 0,
+        "tag": "header",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 74
+        },
+        "display": "block",
+        "position": "fixed",
+        "heading": ""
+      },
+      {
+        "index": 1,
+        "tag": "section",
+        "id": "top",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 3060
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "think. design. build."
+      },
+      {
+        "index": 2,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 3060,
+          "width": 1440,
+          "height": 1027
+        },
+        "display": "block",
+        "position": "static",
+        "heading": ""
+      },
+      {
+        "index": 3,
+        "tag": "section",
+        "id": "occhio",
+        "rect": {
+          "x": 0,
+          "y": 4087,
+          "width": 1440,
+          "height": 3960
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": ""
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "id": "servizi",
+        "rect": {
+          "x": 0,
+          "y": 8047,
+          "width": 1440,
+          "height": 3420
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "From first sketch to production push."
+      },
+      {
+        "index": 5,
+        "tag": "section",
+        "id": "opere",
+        "rect": {
+          "x": 0,
+          "y": 11467,
+          "width": 1440,
+          "height": 6300
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": ""
+      },
+      {
+        "index": 6,
+        "tag": "section",
+        "id": "lavori",
+        "rect": {
+          "x": 0,
+          "y": 17767,
+          "width": 1440,
+          "height": 1887
+        },
+        "display": "block",
+        "position": "static",
+        "heading": "The AI/ML football prediction engine of Gambla.ai, developed for Vector S.R.L."
+      },
+      {
+        "index": 7,
+        "tag": "section",
+        "id": "in-arrivo",
+        "rect": {
+          "x": 0,
+          "y": 19654,
+          "width": 1440,
+          "height": 1384
+        },
+        "display": "block",
+        "position": "static",
+        "heading": "Something big"
+      },
+      {
+        "index": 8,
+        "tag": "section",
+        "id": "universi",
+        "rect": {
+          "x": 0,
+          "y": 21039,
+          "width": 1440,
+          "height": 9450
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": ""
+      },
+      {
+        "index": 9,
+        "tag": "section",
+        "id": "voci",
+        "rect": {
+          "x": 0,
+          "y": 30489,
+          "width": 1440,
+          "height": 2250
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "Fewer meetings. More results."
+      },
+      {
+        "index": 10,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 32739,
+          "width": 1440,
+          "height": 493
+        },
+        "display": "block",
+        "position": "static",
+        "heading": ""
+      },
+      {
+        "index": 11,
+        "tag": "section",
+        "id": "contatti",
+        "rect": {
+          "x": 0,
+          "y": 33231,
+          "width": 1440,
+          "height": 711
+        },
+        "display": "block",
+        "position": "static",
+        "heading": ""
+      },
+      {
+        "index": 12,
+        "tag": "footer",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 33942,
+          "width": 1440,
+          "height": 73
+        },
+        "display": "block",
+        "position": "static",
+        "heading": ""
+      }
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "think. design. build."
+      },
+      {
+        "level": 2,
+        "text": "From first sketch to production push."
+      },
+      {
+        "level": 3,
+        "text": "The AI/ML football prediction engine of Gambla.ai, developed for Vector S.R.L."
+      },
+      {
+        "level": 2,
+        "text": "Something big"
+      },
+      {
+        "level": 2,
+        "text": "Fewer meetings. More results."
+      }
+    ],
+    "landmarks": [
+      {
+        "tag": "header",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "nav",
+        "role": "",
+        "ariaLabel": "Sections"
+      },
+      {
+        "tag": "main",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "section",
+        "role": "",
+        "ariaLabel": "Introduction"
+      },
+      {
+        "tag": "section",
+        "role": "",
+        "ariaLabel": "Approach"
+      },
+      {
+        "tag": "section",
+        "role": "",
+        "ariaLabel": "The observer"
+      },
+      {
+        "tag": "section",
+        "role": "",
+        "ariaLabel": "Services"
+      },
+      {
+        "tag": "section",
+        "role": "",
+        "ariaLabel": "Work on Behance"
+      },
+      {
+        "tag": "section",
+        "role": "",
+        "ariaLabel": "Work"
+      },
+      {
+        "tag": "section",
+        "role": "",
+        "ariaLabel": "Project under construction"
+      },
+      {
+        "tag": "section",
+        "role": "",
+        "ariaLabel": "The white hole"
+      },
+      {
+        "tag": "section",
+        "role": "",
+        "ariaLabel": "Clients"
+      },
+      {
+        "tag": "section",
+        "role": "",
+        "ariaLabel": "In numbers"
+      },
+      {
+        "tag": "section",
+        "role": "",
+        "ariaLabel": "Contact"
+      },
+      {
+        "tag": "footer",
+        "role": "",
+        "ariaLabel": ""
+      }
+    ],
+    "inlineSvgCount": 4
+  },
+  "motion": {
+    "lenisDetected": false,
+    "lenisOptions": null,
+    "pinSpacerCount": 0,
+    "gsapPlugins": [],
+    "gsapEasings": [],
+    "gsapDurations": [],
+    "scrollTriggerConfigs": [],
+    "gsapCallsCount": 0,
+    "keyframes": [
+      {
+        "name": "snd",
+        "body": "@keyframes snd { \n  0%, 100% { height: 4px; }\n  50% { height: 15px; }\n}"
+      },
+      {
+        "name": "rise",
+        "body": "@keyframes rise { \n  0% { opacity: 0; filter: blur(14px); transform: translateY(0.18em); }\n}"
+      },
+      {
+        "name": "sheen",
+        "body": "@keyframes sheen { \n  0% { background-position: 120% 0px; }\n  100% { background-position: -80% 0px; }\n}"
+      }
+    ],
+    "scrollMotionHighlights": [],
+    "rafSampleCount": 1,
+    "interactions": [
+      {
+        "selector": "a.logo",
+        "tag": "a",
+        "text": "doomscalise",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.ul",
+        "tag": "a",
+        "text": "Services",
+        "transition": "opacity 0.2s",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.ul",
+        "tag": "a",
+        "text": "Work",
+        "transition": "opacity 0.2s",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.ul",
+        "tag": "a",
+        "text": "Coming soon",
+        "transition": "opacity 0.2s",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.ul",
+        "tag": "a",
+        "text": "Contact",
+        "transition": "opacity 0.2s",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button#snd.snd",
+        "tag": "button",
+        "text": "Sound",
+        "transition": "opacity 0.2s",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button#lang.lang",
+        "tag": "button",
+        "text": "IT",
+        "transition": "opacity 0.2s",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.btn",
+        "tag": "a",
+        "text": "Start a project",
+        "transition": "transform 0.45s cubic-bezier(0.2, 0.7, 0.1, 1), color 0.35s, box-shadow 0.35s",
+        "cursor": "pointer",
+        "changes": {
+          "transform": {
+            "before": "none",
+            "after": "matrix(1, 0, 0, 1, 0, 0)"
+          },
+          "boxShadow": {
+            "before": "none",
+            "after": "rgba(0, 0, 0, 0) 0px 0px 0px 0px inset"
+          }
+        }
+      }
+    ]
+  },
+  "webgl": {
+    "enginesDetected": [
+      "Raw WebGL / Custom Renderer"
+    ],
+    "contextsCount": 4,
+    "totalDrawCalls": 72,
+    "customShaderCount": 8,
+    "activeShaderCount": 2,
+    "postProcessingPasses": [],
+    "threeMaterials": [],
+    "shaderUniformNames": [],
+    "sampleUniforms": [
+      {
+        "name": "uAtlas",
+        "setter": "uniform1i",
+        "sampleValue": 0
+      },
+      {
+        "name": "uO",
+        "setter": "uniform1i",
+        "sampleValue": 1
+      },
+      {
+        "name": "uI",
+        "setter": "uniform1i",
+        "sampleValue": 2
+      },
+      {
+        "name": "uRes",
+        "setter": "uniform2f",
+        "sampleValue": [
+          864,
+          540
+        ]
+      },
+      {
+        "name": "uShift",
+        "setter": "uniform2f",
+        "sampleValue": [
+          0.058,
+          0.014
+        ]
+      },
+      {
+        "name": "uTime",
+        "setter": "uniform1f",
+        "sampleValue": 41.274
+      },
+      {
+        "name": "uDist",
+        "setter": "uniform1f",
+        "sampleValue": 22.754
+      },
+      {
+        "name": "uTilt",
+        "setter": "uniform1f",
+        "sampleValue": 0.144
+      },
+      {
+        "name": "uZoom",
+        "setter": "uniform1f",
+        "sampleValue": 1.568
+      }
+    ],
+    "sceneSummary": [],
+    "gpuStats": {
+      "totalFboPasses": 0,
+      "totalInstancedDraws": 0,
+      "maxInstanceCount": 0,
+      "totalUploadedBufferKb": 0.1,
+      "gpuTexturesCount": 11
+    }
+  },
+  "subcategories": [
+    "studio",
+    "gaming"
+  ]
+}

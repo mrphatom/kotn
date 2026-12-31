@@ -1,0 +1,1243 @@
+{
+  "slug": "metic.studio--en",
+  "url": "https://metic.studio/en",
+  "hostname": "metic.studio",
+  "title": "metic. Web & digital agency, Upper Austria",
+  "description": "Web and digital agency from St. Georgen am Walde, Upper Austria: websites, online shops, software and brands. Design and code by one person, at a fixed price.",
+  "capturedAt": "2026-12-07T18:56:44.299Z",
+  "updatedAt": "2026-12-07T19:02:28.566Z",
+  "captureDirs": [
+    "/tmp/sitecraft-metic.studio-1796669774370"
+  ],
+  "thumbnails": {
+    "desktop": "/home/boxd/.sitecraft/vault/thumbs/metic.studio--en-desktop.png"
+  },
+  "category": "studio",
+  "subcategories": [
+    "portfolio"
+  ],
+  "rating": 5,
+  "favorite": true,
+  "mode": "light",
+  "tags": [
+    "bricolage-grotesque",
+    "css-motion-transforms",
+    "custom-shaders",
+    "design-engineer",
+    "gradients",
+    "gsap",
+    "light",
+    "micro-interactions",
+    "post-processing",
+    "scroll-choreography",
+    "scrolltrigger",
+    "studio",
+    "swiss-grid",
+    "three-js",
+    "threejs",
+    "webgl",
+    "webgl-kinetic-display",
+    "webgl-three-js",
+    "xray-mode"
+  ],
+  "vibe": "Craft-obsessed Austrian solo studio pairing Bricolage Grotesque + Space Grotesk + IBM Plex Mono on #F4F4F2/#121214/#FF3E3E with an interactive X-ray mode, Three.js WebGL2, and GSAP scroll choreography",
+  "strengths": [
+    "Three.js 3D scene (8 custom shaders)",
+    "GSAP choreography (CustomEase, MotionPathPlugin, ScrollSmoother, ScrollTrigger)",
+    "4 layered CSS gradient(s)",
+    "8 measured hover/transition states",
+    "Post-processing: RenderPass / ShaderPass"
+  ],
+  "notes": [
+    "Precision Austrian design & software studio with Three.js WebGL2 + RenderPass/ShaderPass + GSAP (CustomEase, MotionPathPlugin, ScrollSmoother, ScrollTrigger, 5 live rAF tracks)",
+    "Bricolage Grotesque 103.7px H1 (-3.63px tracking) + Space Grotesk body + IBM Plex Mono telemetry on architectural #F4F4F2 paper, #121214 ink, and #FF3E3E signal red",
+    "Interactive 'X-ray' construction toggle, hold-anywhere 0/15 easter-egg hunt, and scroll-linked scale-ruler thumb indicator"
+  ],
+  "stack": {
+    "libraries": [
+      "WebGL / Three.js",
+      "CSS / Motion Transforms",
+      "GSAP",
+      "Three.js"
+    ],
+    "frameworkPayloads": [],
+    "scrollHeight": 8576,
+    "wordCount": 723,
+    "canvasCount": 3,
+    "svgCount": 28,
+    "videoCount": 0
+  },
+  "design": {
+    "pageBackground": "#F4F4F2",
+    "pageText": "#121214",
+    "cssVariables": {},
+    "colors": [
+      {
+        "hex": "#121214",
+        "oklch": "oklch(0.1831 0.004 286)",
+        "roles": [
+          "text",
+          "background",
+          "border"
+        ],
+        "count": 635
+      },
+      {
+        "hex": "#62626A",
+        "oklch": "oklch(0.4989 0.0126 285.9)",
+        "roles": [
+          "text",
+          "background",
+          "border"
+        ],
+        "count": 402
+      },
+      {
+        "hex": "#F4F4F2",
+        "oklch": "oklch(0.9666 0.0026 106.4)",
+        "roles": [
+          "background",
+          "text"
+        ],
+        "count": 81
+      },
+      {
+        "hex": "#4A4A50",
+        "oklch": "oklch(0.4113 0.0099 286)",
+        "roles": [
+          "text"
+        ],
+        "count": 80
+      },
+      {
+        "hex": "#FF3E3E",
+        "oklch": "oklch(0.6579 0.2284 26.2)",
+        "roles": [
+          "text",
+          "background",
+          "border"
+        ],
+        "count": 45
+      },
+      {
+        "hex": "#E9E9E6",
+        "oklch": "oklch(0.9332 0.004 106.5)",
+        "roles": [
+          "background"
+        ],
+        "count": 14
+      },
+      {
+        "hex": "#FFFFFF",
+        "oklch": "oklch(1 0 0)",
+        "roles": [
+          "text"
+        ],
+        "count": 9
+      },
+      {
+        "hex": "#F5F5F2",
+        "oklch": "oklch(0.9693 0.004 106.5)",
+        "roles": [
+          "border",
+          "background"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#C62828",
+        "oklch": "oklch(0.5386 0.1937 26.7)",
+        "roles": [
+          "text"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#F5E9E7",
+        "oklch": "oklch(0.9429 0.0134 28.9)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      }
+    ],
+    "gradients": [
+      {
+        "value": "linear-gradient(to top, rgb(244, 244, 242) 0%, oklab(0.96659 -0.000706047 0.0025602 / 0.7) 50%, rgba(0, 0, 0, 0) 100%)",
+        "count": 7
+      },
+      {
+        "value": "radial-gradient(110px, rgba(255, 255, 255, 0.16), rgba(0, 0, 0, 0) 60%)",
+        "count": 2
+      },
+      {
+        "value": "radial-gradient(110px, color(srgb 0.0705882 0.0705882 0.0784314 / 0.07), rgba(0, 0, 0, 0) 60%)",
+        "count": 2
+      },
+      {
+        "value": "repeating-linear-gradient(rgba(18, 18, 20, 0.12) 0px, rgba(18, 18, 20, 0.12) 1px, rgba(0, 0, 0, 0) 1px, rgba(0, 0, 0, 0) 8px), repeating-linear-gradient(rgba(18, 18, 20, 0.12) 0px, rgba(18, 18, 20, 0.12) 1px, rgba(0, 0, ",
+        "count": 1
+      }
+    ],
+    "radii": [
+      {
+        "value": "50%",
+        "count": 34
+      },
+      {
+        "value": "999px",
+        "count": 27
+      },
+      {
+        "value": "3.35544e+07px",
+        "count": 24
+      },
+      {
+        "value": "12px",
+        "count": 14
+      },
+      {
+        "value": "3px",
+        "count": 6
+      },
+      {
+        "value": "1px",
+        "count": 4
+      },
+      {
+        "value": "4px",
+        "count": 1
+      }
+    ],
+    "shadows": [
+      {
+        "value": "rgb(255, 62, 62) 0px 0px 0px 1px, color(srgb 0.956863 0.956863 0.94902 / 0.85) 0px 0px 0px 5px, rgba(18, 18, 20, 0.12) 0px 0px 0px 6px, rgba(0, 0, 0, 0.45) 0px 24px 50px -18px",
+        "count": 6
+      },
+      {
+        "value": "rgba(18, 18, 20, 0.12) 0px 0px 0px 1px",
+        "count": 6
+      },
+      {
+        "value": "rgb(244, 244, 242) 0px 0px 0px 3px",
+        "count": 1
+      },
+      {
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.25) 0px 10px 30px -12px",
+        "count": 1
+      }
+    ],
+    "spacingScale": [
+      {
+        "value": "4px",
+        "count": 121
+      },
+      {
+        "value": "6px",
+        "count": 27
+      },
+      {
+        "value": "12px",
+        "count": 19
+      },
+      {
+        "value": "9.6px",
+        "count": 18
+      },
+      {
+        "value": "8px",
+        "count": 16
+      },
+      {
+        "value": "28px",
+        "count": 14
+      },
+      {
+        "value": "20px",
+        "count": 13
+      },
+      {
+        "value": "72px",
+        "count": 9
+      },
+      {
+        "value": "24px",
+        "count": 9
+      },
+      {
+        "value": "16px",
+        "count": 8
+      },
+      {
+        "value": "40px",
+        "count": 8
+      },
+      {
+        "value": "2px",
+        "count": 7
+      },
+      {
+        "value": "8px 20px",
+        "count": 7
+      },
+      {
+        "value": "3px",
+        "count": 6
+      },
+      {
+        "value": "14px",
+        "count": 4
+      },
+      {
+        "value": "32px",
+        "count": 4
+      }
+    ],
+    "breakpointsDetected": [
+      390,
+      768,
+      1024,
+      1440
+    ],
+    "easingsAndDurations": {
+      "easings": [
+        {
+          "value": "cubic-bezier(0.23, 1, 0.32, 1)",
+          "count": 131
+        },
+        {
+          "value": "cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, 1)",
+          "count": 129
+        },
+        {
+          "value": "cubic-bezier(0.4, 0, 0.2, 1)",
+          "count": 16
+        },
+        {
+          "value": "cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, 1)",
+          "count": 6
+        },
+        {
+          "value": "ease, cubic-bezier(0.23, 1, 0.32, 1)",
+          "count": 1
+        },
+        {
+          "value": "ease",
+          "count": 1
+        }
+      ],
+      "durations": [
+        {
+          "value": "0.35s, 0.35s",
+          "count": 116
+        },
+        {
+          "value": "0.3s",
+          "count": 26
+        },
+        {
+          "value": "0.2s",
+          "count": 26
+        },
+        {
+          "value": "0.45s",
+          "count": 25
+        },
+        {
+          "value": "0.35s",
+          "count": 24
+        },
+        {
+          "value": "0.7s",
+          "count": 22
+        },
+        {
+          "value": "0.5s",
+          "count": 19
+        },
+        {
+          "value": "0.25s, 0.35s",
+          "count": 6
+        },
+        {
+          "value": "0.3s, 0.3s",
+          "count": 4
+        },
+        {
+          "value": "0.4s",
+          "count": 4
+        }
+      ]
+    }
+  },
+  "typography": {
+    "displayFont": "Bricolage Grotesque",
+    "bodyFont": "Space Grotesk",
+    "monoFont": "IBM Plex Mono",
+    "loadedFontsCount": 32,
+    "licensedHostWarnings": [],
+    "scale": [
+      {
+        "tag": "h1",
+        "fontFamily": "\"Bricolage Grotesque\", \"Bricolage Grotesque Fallback\", \"Bricolage Grotesque\", system-ui, sans-serif",
+        "fontSize": "103.68px",
+        "fontWeight": "500",
+        "lineHeight": "99.5328px",
+        "letterSpacing": "-3.6288px",
+        "sample": "Take a closer look."
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "\"Bricolage Grotesque\", \"Bricolage Grotesque Fallback\", \"Bricolage Grotesque\", system-ui, sans-serif",
+        "fontSize": "64px",
+        "fontWeight": "500",
+        "lineHeight": "65.28px",
+        "letterSpacing": "-1.92px",
+        "sample": "From a line to a button."
+      },
+      {
+        "tag": "h3",
+        "fontFamily": "\"Bricolage Grotesque\", \"Bricolage Grotesque Fallback\", \"Bricolage Grotesque\", system-ui, sans-serif",
+        "fontSize": "34px",
+        "fontWeight": "500",
+        "lineHeight": "38.08px",
+        "letterSpacing": "-0.68px",
+        "sample": "A line."
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Space Grotesk\", \"Space Grotesk Fallback\", \"Space Grotesk\", system-ui, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "sample": "St. Georgen am Walde, Upper Austria"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"IBM Plex Mono\", \"IBM Plex Mono Fallback\", \"IBM Plex Mono\", ui-monospace, monospace",
+        "fontSize": "11px",
+        "fontWeight": "400",
+        "lineHeight": "15.7143px",
+        "letterSpacing": "normal",
+        "sample": "0/15 found · Press and hold anywhere on the page."
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Space Grotesk\", \"Space Grotesk Fallback\", \"Space Grotesk\", system-ui, sans-serif",
+        "fontSize": "22px",
+        "fontWeight": "400",
+        "lineHeight": "33px",
+        "letterSpacing": "normal",
+        "sample": "Design and software studio from Upper Austria. One person, b"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Space Grotesk\", \"Space Grotesk Fallback\", \"Space Grotesk\", system-ui, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "lineHeight": "26.35px",
+        "letterSpacing": "normal",
+        "sample": "Every project starts with guides. Where things belong is mea"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "\"Space Grotesk\", \"Space Grotesk Fallback\", \"Space Grotesk\", system-ui, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "21.7px",
+        "letterSpacing": "normal",
+        "sample": "Skip to content"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "\"Space Grotesk\", \"Space Grotesk Fallback\", \"Space Grotesk\", system-ui, sans-serif",
+        "fontSize": "22px",
+        "fontWeight": "400",
+        "lineHeight": "22px",
+        "letterSpacing": "normal",
+        "sample": "metic."
+      },
+      {
+        "tag": "a",
+        "fontFamily": "\"Space Grotesk\", \"Space Grotesk Fallback\", \"Space Grotesk\", system-ui, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "lineHeight": "14px",
+        "letterSpacing": "normal",
+        "sample": "Start a project"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "\"Space Grotesk\", \"Space Grotesk Fallback\", \"Space Grotesk\", system-ui, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "lineHeight": "26.35px",
+        "letterSpacing": "normal",
+        "sample": "Work5 projects"
+      },
+      {
+        "tag": "button",
+        "fontFamily": "\"Space Grotesk\", \"Space Grotesk Fallback\", \"Space Grotesk\", system-ui, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "lineHeight": "14px",
+        "letterSpacing": "normal",
+        "sample": "X-ray"
+      },
+      {
+        "tag": "button",
+        "fontFamily": "\"Space Grotesk\", \"Space Grotesk Fallback\", \"Space Grotesk\", system-ui, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "lineHeight": "26.35px",
+        "letterSpacing": "normal",
+        "sample": "Websites"
+      },
+      {
+        "tag": "nav",
+        "fontFamily": "\"Space Grotesk\", \"Space Grotesk Fallback\", \"Space Grotesk\", system-ui, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "lineHeight": "26.35px",
+        "letterSpacing": "normal",
+        "sample": "Work5 projectsServices7 servicesStudioThe person behind itJo"
+      }
+    ]
+  },
+  "layout": {
+    "heroPattern": "webgl-kinetic-display",
+    "sectionCount": 9,
+    "sections": [
+      {
+        "index": 0,
+        "tag": "header",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 72
+        },
+        "display": "block",
+        "position": "fixed",
+        "heading": ""
+      },
+      {
+        "index": 1,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 900
+        },
+        "display": "flex",
+        "position": "relative",
+        "heading": "Take a closer look."
+      },
+      {
+        "index": 2,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 900,
+          "width": 1440,
+          "height": 1087
+        },
+        "display": "block",
+        "position": "static",
+        "heading": "From a line to a button."
+      },
+      {
+        "index": 3,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 1987,
+          "width": 1440,
+          "height": 910
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "I build websites and software that land in the first moment and hold up in the s"
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 2896,
+          "width": 1440,
+          "height": 1124
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "Everything your business needs online. From one person."
+      },
+      {
+        "index": 5,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 4020,
+          "width": 1440,
+          "height": 2033
+        },
+        "display": "block",
+        "position": "static",
+        "heading": "Selected work."
+      },
+      {
+        "index": 6,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 6053,
+          "width": 1440,
+          "height": 857
+        },
+        "display": "block",
+        "position": "static",
+        "heading": "From the journal."
+      },
+      {
+        "index": 7,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 6910,
+          "width": 1440,
+          "height": 954
+        },
+        "display": "block",
+        "position": "static",
+        "heading": "Tell me about your project."
+      },
+      {
+        "index": 8,
+        "tag": "footer",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 7976,
+          "width": 1440,
+          "height": 600
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": ""
+      }
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Take a closer look."
+      },
+      {
+        "level": 2,
+        "text": "From a line to a button."
+      },
+      {
+        "level": 3,
+        "text": "A line."
+      },
+      {
+        "level": 3,
+        "text": "A grid."
+      },
+      {
+        "level": 3,
+        "text": "A layout."
+      },
+      {
+        "level": 3,
+        "text": "A typeface."
+      },
+      {
+        "level": 3,
+        "text": "A colour."
+      },
+      {
+        "level": 3,
+        "text": "A line of code."
+      },
+      {
+        "level": 3,
+        "text": "Online."
+      },
+      {
+        "level": 3,
+        "text": "Your turn."
+      },
+      {
+        "level": 2,
+        "text": "I build websites and software that land in the first moment and hold up in the second. Impact on the outside, clean construction underneath."
+      },
+      {
+        "level": 3,
+        "text": "No site builder."
+      },
+      {
+        "level": 3,
+        "text": "Code by hand."
+      },
+      {
+        "level": 3,
+        "text": "Built for the day after tomorrow."
+      },
+      {
+        "level": 3,
+        "text": "One number, one face."
+      },
+      {
+        "level": 2,
+        "text": "Everything your business needs online. From one person."
+      },
+      {
+        "level": 3,
+        "text": "Websites"
+      },
+      {
+        "level": 3,
+        "text": "Custom software & apps"
+      },
+      {
+        "level": 3,
+        "text": "Brand & logo"
+      },
+      {
+        "level": 3,
+        "text": "AI assistants"
+      }
+    ],
+    "landmarks": [
+      {
+        "tag": "header",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "nav",
+        "role": "",
+        "ariaLabel": "Chapters"
+      },
+      {
+        "tag": "main",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "section",
+        "role": "",
+        "ariaLabel": "From a line to a button."
+      },
+      {
+        "tag": "footer",
+        "role": "",
+        "ariaLabel": ""
+      }
+    ],
+    "inlineSvgCount": 28
+  },
+  "motion": {
+    "lenisDetected": false,
+    "lenisOptions": null,
+    "pinSpacerCount": 0,
+    "gsapPlugins": [
+      "CustomEase",
+      "MotionPathPlugin",
+      "ScrollSmoother",
+      "ScrollTrigger"
+    ],
+    "gsapEasings": [
+      "back.out(2)",
+      "back.out(2.6)",
+      "back.out(3)",
+      "expo",
+      "none",
+      "power1.inOut",
+      "power2.in",
+      "power2.inOut",
+      "power2.out",
+      "power3.in",
+      "power3.inOut",
+      "power3.out",
+      "power4",
+      "steps(12)"
+    ],
+    "gsapDurations": [
+      1.1,
+      1.4
+    ],
+    "scrollTriggerConfigs": [
+      "scrollTrigger:{trigger:e,start:\"top top\",end:\"bottom bottom\",scrub:.6}",
+      "scrollTrigger:{trigger:e,start:\"top 85%\",end:\"top 5%\",scrub:!0}",
+      "scrollTrigger:{trigger:a[t+1],start:\"top bottom\",end:\"top top+=96\",scrub:!0}",
+      "scrollTrigger:{trigger:t??a,start:\"top 80%\",end:e?\"center 42%\":\"top 12%\",scrub:.7}"
+    ],
+    "gsapCallsCount": 0,
+    "keyframes": [
+      {
+        "name": "spin",
+        "body": "@keyframes spin { \n  100% { transform: rotate(360deg); }\n}"
+      },
+      {
+        "name": "ping",
+        "body": "@keyframes ping { \n  75%, 100% { opacity: 0; transform: scale(2); }\n}"
+      }
+    ],
+    "scrollMotionHighlights": [
+      {
+        "scrollPct": 25,
+        "changedCount": 9,
+        "samples": [
+          {
+            "selector": "header.nav.fixed",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, -8.3037)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -82.8)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "span",
+            "transformBefore": "matrix(0, 0, 0, 1, 0, 0)",
+            "transformAfter": "matrix(0.25, 0, 0, 1, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "span.scale-label",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 191)",
+            "opacityBefore": "1",
+            "opacityAfter": "0"
+          },
+          {
+            "selector": "div.scale-thumb",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 199)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 50,
+        "changedCount": 5,
+        "samples": [
+          {
+            "selector": "span",
+            "transformBefore": "matrix(0.25, 0, 0, 1, 0, 0)",
+            "transformAfter": "matrix(0.5, 0, 0, 1, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "span.scale-label",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 191)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 390)",
+            "opacityBefore": "0",
+            "opacityAfter": "0"
+          },
+          {
+            "selector": "div.scale-thumb",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 199)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 398)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "canvas.pointer-events-none.fixed",
+            "transformBefore": "matrix(1, 0, 0, 1, 558.376, 288)",
+            "transformAfter": "matrix(1, 0, 0, 1, 558, 288)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 75,
+        "changedCount": 3,
+        "samples": [
+          {
+            "selector": "span",
+            "transformBefore": "matrix(0.5, 0, 0, 1, 0, 0)",
+            "transformAfter": "matrix(0.75, 0, 0, 1, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "span.scale-label",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 390)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 589)",
+            "opacityBefore": "0",
+            "opacityAfter": "0"
+          },
+          {
+            "selector": "div.scale-thumb",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 398)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 597)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 100,
+        "changedCount": 3,
+        "samples": [
+          {
+            "selector": "span",
+            "transformBefore": "matrix(0.75, 0, 0, 1, 0, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "span.scale-label",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 589)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 780)",
+            "opacityBefore": "0",
+            "opacityAfter": "0"
+          },
+          {
+            "selector": "div.scale-thumb",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 597)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 796)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      }
+    ],
+    "rafSampleCount": 5,
+    "interactions": [
+      {
+        "selector": "a.flex.h-11",
+        "tag": "a",
+        "text": "metic.",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button.nav-item.w-11",
+        "tag": "button",
+        "text": "",
+        "transition": "color 0.3s cubic-bezier(0.23, 1, 0.32, 1), background-color 0.3s cubic-bezier(0.23, 1, 0.32, 1)",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button.nav-item.gap-2",
+        "tag": "button",
+        "text": "X-ray",
+        "transition": "color 0.3s cubic-bezier(0.23, 1, 0.32, 1), background-color 0.3s cubic-bezier(0.23, 1, 0.32, 1)",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.nav-item.text-ink",
+        "tag": "a",
+        "text": "Start a project",
+        "transition": "color 0.3s cubic-bezier(0.23, 1, 0.32, 1), background-color 0.3s cubic-bezier(0.23, 1, 0.32, 1)",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button.nav-item.w-11",
+        "tag": "button",
+        "text": "Menu",
+        "transition": "color 0.3s cubic-bezier(0.23, 1, 0.32, 1), background-color 0.3s cubic-bezier(0.23, 1, 0.32, 1)",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.btn.btn-primary",
+        "tag": "a",
+        "text": "Start a project",
+        "transition": "transform 0.16s cubic-bezier(0.23, 1, 0.32, 1), background-color 0.25s cubic-bezier(0.23, 1, 0.32, 1), color 0.25s cubic-bezier(0.23, 1, 0.32, 1), border-color 0.25s cubic-bezier(0.23, 1, 0.32, 1)",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.btn.btn-secondary",
+        "tag": "a",
+        "text": "See the work",
+        "transition": "transform 0.16s cubic-bezier(0.23, 1, 0.32, 1), background-color 0.25s cubic-bezier(0.23, 1, 0.32, 1), color 0.25s cubic-bezier(0.23, 1, 0.32, 1), border-color 0.25s cubic-bezier(0.23, 1, 0.32, 1)",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button.hud-pill",
+        "tag": "button",
+        "text": "0/15found",
+        "transition": "border-color 0.3s, transform 0.4s cubic-bezier(0.23, 1, 0.32, 1)",
+        "cursor": "pointer",
+        "changes": {
+          "borderColor": {
+            "before": "rgba(18, 18, 20, 0.12)",
+            "after": "rgba(18, 18, 20, 0.992)"
+          }
+        }
+      }
+    ]
+  },
+  "webgl": {
+    "enginesDetected": [
+      "Three.js"
+    ],
+    "contextsCount": 2,
+    "totalDrawCalls": 4415,
+    "customShaderCount": 8,
+    "activeShaderCount": 20,
+    "postProcessingPasses": [
+      "RenderPass / ShaderPass"
+    ],
+    "threeMaterials": [
+      "MeshMatcapMaterial",
+      "MeshPhysicalMaterial",
+      "MeshStandardMaterial",
+      "PointsMaterial",
+      "RawShaderMaterial",
+      "ShaderMaterial",
+      "onBeforeCompile"
+    ],
+    "shaderUniformNames": [],
+    "sampleUniforms": [
+      {
+        "name": "projectionMatrix",
+        "setter": "uniformMatrix4fv",
+        "sampleValue": [
+          false,
+          {
+            "0": 0.5208509564399719,
+            "1": 0.33047741651535034,
+            "2": 0,
+            "3": 0,
+            "4": -0.33047741651535034,
+            "5": 0.5208509564399719,
+            "6": 0,
+            "7": 0,
+            "8": 0,
+            "9": 0,
+            "10": 0.6168476343154907,
+            "11": 0,
+            "12": 2.0513062477111816,
+            "13": -0.22871133685112,
+            "14": 0,
+            "15": 1
+          }
+        ]
+      },
+      {
+        "name": "diffuse",
+        "setter": "uniform3f",
+        "sampleValue": [
+          1.002,
+          1.086,
+          1.22
+        ]
+      },
+      {
+        "name": "opacity",
+        "setter": "uniform1f",
+        "sampleValue": 1
+      },
+      {
+        "name": "modelViewMatrix",
+        "setter": "uniformMatrix4fv",
+        "sampleValue": [
+          false,
+          {
+            "0": 0.5208509564399719,
+            "1": 0.33047741651535034,
+            "2": 0,
+            "3": 0,
+            "4": -0.33047741651535034,
+            "5": 0.5208509564399719,
+            "6": 0,
+            "7": 0,
+            "8": 0,
+            "9": 0,
+            "10": 0.6168476343154907,
+            "11": 0,
+            "12": 2.0513062477111816,
+            "13": -0.22871133685112,
+            "14": 0,
+            "15": 1
+          }
+        ]
+      },
+      {
+        "name": "flipEnvMap",
+        "setter": "uniform1f",
+        "sampleValue": 1
+      },
+      {
+        "name": "envMap",
+        "setter": "uniform1i",
+        "sampleValue": 0
+      },
+      {
+        "name": "roughness",
+        "setter": "uniform1f",
+        "sampleValue": 0
+      },
+      {
+        "name": "mipInt",
+        "setter": "uniform1f",
+        "sampleValue": -2
+      },
+      {
+        "name": "envMap",
+        "setter": "uniform1i",
+        "sampleValue": 0
+      },
+      {
+        "name": "projectionMatrix",
+        "setter": "uniformMatrix4fv",
+        "sampleValue": [
+          false,
+          {
+            "0": 0.5208509564399719,
+            "1": 0.33047741651535034,
+            "2": 0,
+            "3": 0,
+            "4": -0.33047741651535034,
+            "5": 0.5208509564399719,
+            "6": 0,
+            "7": 0,
+            "8": 0,
+            "9": 0,
+            "10": 0.6168476343154907,
+            "11": 0,
+            "12": 2.0513062477111816,
+            "13": -0.22871133685112,
+            "14": 0,
+            "15": 1
+          }
+        ]
+      },
+      {
+        "name": "viewMatrix",
+        "setter": "uniformMatrix4fv",
+        "sampleValue": [
+          false,
+          {
+            "0": 0.5208509564399719,
+            "1": 0.33047741651535034,
+            "2": 0,
+            "3": 0,
+            "4": -0.33047741651535034,
+            "5": 0.5208509564399719,
+            "6": 0,
+            "7": 0,
+            "8": 0,
+            "9": 0,
+            "10": 0.6168476343154907,
+            "11": 0,
+            "12": 2.0513062477111816,
+            "13": -0.22871133685112,
+            "14": 0,
+            "15": 1
+          }
+        ]
+      },
+      {
+        "name": "isOrthographic",
+        "setter": "uniform1i",
+        "sampleValue": false
+      },
+      {
+        "name": "toneMappingExposure",
+        "setter": "uniform1f",
+        "sampleValue": 1
+      },
+      {
+        "name": "diffuse",
+        "setter": "uniform3f",
+        "sampleValue": [
+          0.023,
+          0.024,
+          0.03
+        ]
+      },
+      {
+        "name": "emissive",
+        "setter": "uniform3f",
+        "sampleValue": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "roughness",
+        "setter": "uniform1f",
+        "sampleValue": 0.36
+      },
+      {
+        "name": "metalness",
+        "setter": "uniform1f",
+        "sampleValue": 1
+      },
+      {
+        "name": "opacity",
+        "setter": "uniform1f",
+        "sampleValue": 1
+      },
+      {
+        "name": "ior",
+        "setter": "uniform1f",
+        "sampleValue": 1.5
+      },
+      {
+        "name": "specularIntensity",
+        "setter": "uniform1f",
+        "sampleValue": 1
+      }
+    ],
+    "sceneSummary": [
+      {
+        "canvasSize": "1440x900",
+        "totalMeshes": 23,
+        "totalTriangles": 16340,
+        "lightsCount": 1,
+        "camera": {
+          "type": "PerspectiveCamera",
+          "fov": 30,
+          "near": 0.1,
+          "far": 1000,
+          "position": [
+            0,
+            0,
+            7
+          ]
+        }
+      },
+      {
+        "canvasSize": "unknown",
+        "totalMeshes": 10,
+        "totalTriangles": 272,
+        "lightsCount": 0
+      }
+    ],
+    "gpuStats": {
+      "totalFboPasses": 41,
+      "totalInstancedDraws": 189,
+      "maxInstanceCount": 72,
+      "totalUploadedBufferKb": 474.5,
+      "gpuTexturesCount": 8
+    },
+    "gltfPath": "/tmp/sitecraft-metic.studio-1796669774370/models/scene/scene.gltf"
+  }
+}

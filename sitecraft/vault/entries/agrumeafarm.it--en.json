@@ -1,0 +1,910 @@
+{
+  "slug": "agrumeafarm.it--en",
+  "url": "https://www.agrumeafarm.it/en",
+  "hostname": "www.agrumeafarm.it",
+  "title": "Agrumea Farm | Jams, pestos and flavours of Sicily",
+  "description": "Agrumea Farm transforms Sicilian citrus fruits, other fruits and produce into artisanal jams, pestos and preserves with an authentic flavour",
+  "capturedAt": "2026-12-07T19:03:29.851Z",
+  "updatedAt": "2026-12-07T19:05:14.604Z",
+  "captureDirs": [
+    "/tmp/sitecraft-www.agrumeafarm.it-1796670185110"
+  ],
+  "thumbnails": {
+    "desktop": "/home/boxd/.sitecraft/vault/thumbs/agrumeafarm.it--en-desktop.png"
+  },
+  "category": "food",
+  "subcategories": [
+    "ecommerce"
+  ],
+  "rating": 5,
+  "favorite": true,
+  "mode": "light",
+  "tags": [
+    "artisan-cpg",
+    "css-motion-transforms",
+    "custom-shaders",
+    "food",
+    "gltf-3d",
+    "gsap",
+    "jar-slider",
+    "lenis",
+    "lenis-smooth-scroll",
+    "light",
+    "micro-interactions",
+    "nuxt",
+    "scrolltrigger",
+    "three-js",
+    "threejs",
+    "webgl",
+    "webgl-interactive-hero",
+    "webgl-three-js"
+  ],
+  "vibe": "Sunlit Sicilian artisan food DTC in Nuxt + Lenis + GSAP + Three.js featuring a wheel-driven rotating jar slider, custom WebGL2 shader, and cream/wine/blood-orange (#FDF3EB / #762530 / #E94E1B) palette",
+  "strengths": [
+    "Three.js 3D scene (1 custom shaders)",
+    "GSAP choreography (CustomEase, ScrollSmoother, ScrollTrigger)",
+    "Lenis smooth-scroll inertia",
+    "6 measured hover/transition states"
+  ],
+  "notes": [
+    "Nuxt + Lenis + GSAP (CustomEase, ScrollSmoother, ScrollTrigger, 10 live rAF tracks) + active Three.js WebGL2 jar scene (519 draw calls, 1,763-line active custom fragment shader, live scene.gltf exported)",
+    "Sicilian citrus & wine palette (--color-white #FDF3EB, --color-border #762530, --color-orange #E94E1B, --color-yellow #F39200) with wheel-driven rotating jar slider (10 tracked items)",
+    "Note: Typekit ivystyle-sans/ivymode flagged in licensedHostWarnings — substitute an open-license editorial serif/sans pair in original builds"
+  ],
+  "stack": {
+    "libraries": [
+      "Lenis",
+      "WebGL / Three.js",
+      "CSS / Motion Transforms",
+      "GSAP",
+      "Three.js"
+    ],
+    "frameworkPayloads": [
+      "Nuxt (__NUXT__)"
+    ],
+    "scrollHeight": 900,
+    "wordCount": 46,
+    "canvasCount": 10,
+    "svgCount": 3,
+    "videoCount": 0
+  },
+  "design": {
+    "pageBackground": "#FDF3EB",
+    "pageText": "#762530",
+    "cssVariables": {
+      "--color-orange": "#e94e1b",
+      "--color-border": "#762530",
+      "--color-white": "#fdf3eb",
+      "--color-yellow": "#f39200",
+      "--border-round": "15px",
+      "--container-padding": "clamp(30px,2vw,40px)",
+      "--grid-columns": "12",
+      "--grid-gap-x": "clamp(12px,1.45vw,30px)",
+      "--grid-gap-y": "0",
+      "--header-offset": "clamp(20px,2vw,30px)",
+      "--header-logo-width": "clamp(126px,10vw,152px)",
+      "--header-pad-y": "30px",
+      "--header-brand-width": "135px",
+      "--header-safe-top": "calc(var(--header-pad-y) + var(--header-brand-width)*130/151)",
+      "--font-sans": "\"ivystyle-sans\",\"Avenir Next\",\"Helvetica Neue\",Helvetica,Arial,sans-serif",
+      "--font-serif": "\"ivymode\",\"Iowan Old Style\",\"Palatino Linotype\",\"Book Antiqua\",Palatino,serif",
+      "--text-small": ".875rem",
+      "--text-base": "1rem",
+      "--text-medium": "clamp(1.125rem, calc(1.085rem + .165vw) ,1.25rem)",
+      "--text-large": "2rem",
+      "--text-hero": "clamp(4.1rem, calc(2.65rem + 5.95vw) ,999999px)",
+      "--text-display": "clamp(4rem, calc(2.9rem + 11vw) ,999999px)",
+      "--line-height-s": "1",
+      "--line-height-m": "1.3",
+      "--space-s": "2.5rem",
+      "--space-xs": "3.75rem",
+      "--space-l": "6.25rem",
+      "--space-xl": "clamp(6rem,calc(var(--space-l)*2),999999px)",
+      "--page-transition-duration": "1.8s",
+      "--page-cover-duration": ".9s",
+      "--page-lift-duration": "975ms",
+      "--page-jar-exit-duration": ".42s",
+      "--page-jar-fade-duration": ".35s",
+      "--ease-premium": "cubic-bezier(.645,.045,.355,1)",
+      "--ease-soft": "cubic-bezier(.22,1,.36,1)",
+      "--ease-out-expo": "cubic-bezier(.16,1,.3,1)",
+      "--ease-don-expo": "cubic-bezier(.19,1,.22,1)",
+      "--ease-don-power": "cubic-bezier(.165,.84,.44,1)",
+      "--app-height": "100svh",
+      "--ph-jar-scale-from": "1.25",
+      "--ph-jar-w": "clamp(380px,24vw,99999px)",
+      "--ph-jar-h": "calc(var(--ph-jar-w)*1013/630)",
+      "--ph-jar-peek": ".3",
+      "--ph-jar-bottom": "calc((1 - var(--ph-jar-peek))*var(--ph-jar-h)*-1)"
+    },
+    "colors": [
+      {
+        "hex": "#762530",
+        "oklch": "oklch(0.3918 0.113 16.1)",
+        "roles": [
+          "text",
+          "border",
+          "background"
+        ],
+        "count": 121
+      },
+      {
+        "hex": "#E94E1B",
+        "oklch": "oklch(0.6334 0.1998 36.8)",
+        "roles": [
+          "background",
+          "border",
+          "text"
+        ],
+        "count": 15
+      },
+      {
+        "hex": "#FDF3EB",
+        "oklch": "oklch(0.9698 0.0152 61.3)",
+        "roles": [
+          "background",
+          "text"
+        ],
+        "count": 8
+      },
+      {
+        "hex": "#FFFFFF",
+        "oklch": "oklch(1 0 0)",
+        "roles": [
+          "background"
+        ],
+        "count": 2
+      }
+    ],
+    "gradients": [],
+    "radii": [
+      {
+        "value": "50%",
+        "count": 3
+      },
+      {
+        "value": "1px",
+        "count": 2
+      },
+      {
+        "value": "0px 0px 15px",
+        "count": 1
+      },
+      {
+        "value": "999px",
+        "count": 1
+      },
+      {
+        "value": "14px",
+        "count": 1
+      },
+      {
+        "value": "500px",
+        "count": 1
+      }
+    ],
+    "shadows": [],
+    "spacingScale": [
+      {
+        "value": "30px",
+        "count": 2
+      },
+      {
+        "value": "0.5px",
+        "count": 2
+      },
+      {
+        "value": "1px",
+        "count": 2
+      },
+      {
+        "value": "10px",
+        "count": 2
+      },
+      {
+        "value": "12px",
+        "count": 1
+      },
+      {
+        "value": "20px",
+        "count": 1
+      },
+      {
+        "value": "32px",
+        "count": 1
+      },
+      {
+        "value": "18px",
+        "count": 1
+      },
+      {
+        "value": "8.8px",
+        "count": 1
+      },
+      {
+        "value": "14.4px",
+        "count": 1
+      },
+      {
+        "value": "5.6px",
+        "count": 1
+      },
+      {
+        "value": "8px",
+        "count": 1
+      }
+    ],
+    "breakpointsDetected": [
+      480,
+      1024
+    ],
+    "easingsAndDurations": {
+      "easings": [
+        {
+          "value": "cubic-bezier(0.4, 0, 0.2, 1)",
+          "count": 18
+        },
+        {
+          "value": "cubic-bezier(0.645, 0.045, 0.355, 1), cubic-bezier(0.645, 0.045, 0.355, 1)",
+          "count": 6
+        },
+        {
+          "value": "ease, ease, ease",
+          "count": 3
+        },
+        {
+          "value": "cubic-bezier(0.645, 0.045, 0.355, 1), cubic-bezier(0.645, 0.045, 0.355, 1), cubic-bezier(0.645, 0.045, 0.355, 1)",
+          "count": 3
+        },
+        {
+          "value": "cubic-bezier(0.19, 1, 0.22, 1), cubic-bezier(0.19, 1, 0.22, 1)",
+          "count": 2
+        },
+        {
+          "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+          "count": 1
+        },
+        {
+          "value": "cubic-bezier(0.19, 1, 0.22, 1)",
+          "count": 1
+        },
+        {
+          "value": "cubic-bezier(0.645, 0.045, 0.355, 1)",
+          "count": 1
+        },
+        {
+          "value": "ease",
+          "count": 1
+        }
+      ],
+      "durations": [
+        {
+          "value": "0.35s",
+          "count": 18
+        },
+        {
+          "value": "0.9s, 0.9s",
+          "count": 5
+        },
+        {
+          "value": "0.3s, 0.3s, 0.3s",
+          "count": 3
+        },
+        {
+          "value": "0.78s, 0.28s, 0.28s",
+          "count": 3
+        },
+        {
+          "value": "0.8s, 0.35s",
+          "count": 2
+        },
+        {
+          "value": "0.2s",
+          "count": 1
+        },
+        {
+          "value": "0.45s",
+          "count": 1
+        },
+        {
+          "value": "0.9s",
+          "count": 1
+        },
+        {
+          "value": "0.25s",
+          "count": 1
+        },
+        {
+          "value": "0.5s, 0.35s",
+          "count": 1
+        }
+      ]
+    }
+  },
+  "typography": {
+    "displayFont": "ivystyle-sans",
+    "bodyFont": "ivymode",
+    "monoFont": null,
+    "loadedFontsCount": 3,
+    "licensedHostWarnings": [
+      "Proprietary/licensed font host detected: use.typekit.net (substitute an open-license equivalent)"
+    ],
+    "scale": [
+      {
+        "tag": "h1",
+        "fontFamily": "ivystyle-sans, \"Avenir Next\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "32px",
+        "fontWeight": "400",
+        "lineHeight": "41.6px",
+        "letterSpacing": "normal",
+        "sample": "Agrumea Farm: Sicilian artisan marmalades, spreads and prese"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "ivymode, \"Iowan Old Style\", \"Palatino Linotype\", \"Book Antiqua\", Palatino, serif",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "lineHeight": "16.9px",
+        "letterSpacing": "1.3px",
+        "sample": "Scroll to discover"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "ivystyle-sans, \"Avenir Next\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "18.2px",
+        "letterSpacing": "0.56px",
+        "sample": "Skip to content"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "ivystyle-sans, \"Avenir Next\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "18.2px",
+        "letterSpacing": "normal",
+        "sample": "IT"
+      },
+      {
+        "tag": "button",
+        "fontFamily": "ivystyle-sans, \"Avenir Next\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "20.8px",
+        "letterSpacing": "normal",
+        "sample": "mmeennuucclloossee"
+      },
+      {
+        "tag": "nav",
+        "fontFamily": "ivystyle-sans, \"Avenir Next\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "20.8px",
+        "letterSpacing": "normal",
+        "sample": "IT EN"
+      }
+    ]
+  },
+  "layout": {
+    "heroPattern": "webgl-interactive-hero",
+    "sectionCount": 3,
+    "sections": [
+      {
+        "index": 0,
+        "tag": "header",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 97
+        },
+        "display": "block",
+        "position": "fixed",
+        "heading": ""
+      },
+      {
+        "index": 1,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 900
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "Agrumea Farm: Sicilian artisan marmalades, spreads and preserves"
+      },
+      {
+        "index": 2,
+        "tag": "footer",
+        "id": "",
+        "rect": {
+          "x": 10,
+          "y": 850,
+          "width": 140,
+          "height": 40
+        },
+        "display": "block",
+        "position": "fixed",
+        "heading": ""
+      }
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Agrumea Farm: Sicilian artisan marmalades, spreads and preserves"
+      }
+    ],
+    "landmarks": [
+      {
+        "tag": "header",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "nav",
+        "role": "",
+        "ariaLabel": "Language switcher"
+      },
+      {
+        "tag": "main",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "footer",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "nav",
+        "role": "",
+        "ariaLabel": "Main navigation"
+      }
+    ],
+    "inlineSvgCount": 3
+  },
+  "motion": {
+    "lenisDetected": true,
+    "lenisOptions": null,
+    "pinSpacerCount": 0,
+    "gsapPlugins": [
+      "CustomEase",
+      "ScrollSmoother",
+      "ScrollTrigger"
+    ],
+    "gsapEasings": [
+      "expo",
+      "none",
+      "power4"
+    ],
+    "gsapDurations": [],
+    "scrollTriggerConfigs": [],
+    "gsapCallsCount": 0,
+    "keyframes": [
+      {
+        "name": "fruit-loader-mark-in-95f6f3ed",
+        "body": "@keyframes fruit-loader-mark-in-95f6f3ed { \n  100% { opacity: 1; }\n}"
+      },
+      {
+        "name": "fruit-loader-panel-sweep-95f6f3ed",
+        "body": "@keyframes fruit-loader-panel-sweep-95f6f3ed { \n  0% { animation-timing-function: var(--ease-don-expo); transform: translate3d(0px, 100%, 0px); }\n  50% { animation-timing-function: var(--ease-don-expo); transform: translate3d(0px, -100%, 0px); }\n  100% { transform: translate3d(0px, -205%, 0px); }\n}"
+      },
+      {
+        "name": "fruit-loader-line-sweep-95f6f3ed",
+        "body": "@keyframes fruit-loader-line-sweep-95f6f3ed { \n  0% { animation-timing-function: var(--ease-don-power); left: -100vw; opacity: 0; }\n  12% { animation-timing-function: var(--ease-don-power); opacity: 1; }\n  50% { animation-timing-function: linear; left: 0px; opacity: 1; }\n  100% { left: 0px; opacity: 0; }\n}"
+      },
+      {
+        "name": "fruit-loader-content-hide-95f6f3ed",
+        "body": "@keyframes fruit-loader-content-hide-95f6f3ed { \n  0% { opacity: 1; }\n  49% { opacity: 1; }\n  50% { opacity: 0; }\n  100% { opacity: 0; }\n}"
+      },
+      {
+        "name": "page-panel-cover-e5d52a80",
+        "body": "@keyframes page-panel-cover-e5d52a80 { \n  0% { transform: translateZ(0px); }\n  100% { transform: translate3d(0px, -100%, 0px); }\n}"
+      },
+      {
+        "name": "page-panel-lift-e5d52a80",
+        "body": "@keyframes page-panel-lift-e5d52a80 { \n  0% { transform: translate3d(0px, -100%, 0px); }\n  100% { transform: translate3d(0px, -205%, 0px); }\n}"
+      },
+      {
+        "name": "page-line-sweep-e5d52a80",
+        "body": "@keyframes page-line-sweep-e5d52a80 { \n  0% { animation-timing-function: var(--ease-don-power); left: -100vw; opacity: 0; }\n  12% { animation-timing-function: var(--ease-don-power); opacity: 1; }\n  50% { animation-timing-function: linear; left: 0px; opacity: 1; }\n  100% { left: 0px; opacity: 0; }\n}"
+      }
+    ],
+    "scrollMotionHighlights": [
+      {
+        "scrollPct": 25,
+        "changedCount": 10,
+        "samples": [
+          {
+            "selector": "a.jar-slider__item",
+            "transformBefore": "matrix(0.480481, 0.0819859, -0.0819859, 0.480481, -675.289, -18.9037)",
+            "transformAfter": "matrix(0.480285, 0.114725, -0.114725, 0.480285, 2556.06, -18.9037)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "a.jar-slider__item",
+            "transformBefore": "matrix(0.474378, -0.113036, 0.113036, 0.474378, -343.699, 15.2896)",
+            "transformAfter": "matrix(0.489394, 0.0657986, -0.0657986, 0.489394, -678.192, 15.3428)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "a.jar-slider__item",
+            "transformBefore": "matrix(0.795434, 0.235191, -0.235191, 0.795434, -7.63139, -8.95912)",
+            "transformAfter": "matrix(0.474594, -0.136434, 0.136434, 0.474594, -346.9, -8.5257)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "a.jar-slider__item",
+            "transformBefore": "matrix(1.22747, 0.218758, -0.218758, 1.22747, 367.616, 18.5065)",
+            "transformAfter": "matrix(0.806786, 0.194966, -0.194966, 0.806786, -10.9509, 20.1617)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 50,
+        "changedCount": 10,
+        "samples": [
+          {
+            "selector": "a.jar-slider__item",
+            "transformBefore": "matrix(0.480285, 0.114725, -0.114725, 0.480285, 2556.06, -18.9037)",
+            "transformAfter": "matrix(0.494546, -0.0161346, 0.0161346, 0.494546, 2422.93, -18.9037)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "a.jar-slider__item",
+            "transformBefore": "matrix(0.489394, 0.0657986, -0.0657986, 0.489394, -678.192, 15.3428)",
+            "transformAfter": "matrix(0.472364, 0.147338, -0.147338, 0.472364, 2754.13, 15.3363)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "a.jar-slider__item",
+            "transformBefore": "matrix(0.474594, -0.136434, 0.136434, 0.474594, -346.9, -8.5257)",
+            "transformAfter": "matrix(0.481065, -0.115821, 0.115821, 0.481065, -480.043, -8.56344)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "a.jar-slider__item",
+            "transformBefore": "matrix(0.806786, 0.194966, -0.194966, 0.806786, -10.9509, 20.1617)",
+            "transformAfter": "matrix(0.633326, -0.0205591, 0.0205591, 0.633326, -147.752, 20.2839)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 75,
+        "changedCount": 10,
+        "samples": [
+          {
+            "selector": "a.jar-slider__item",
+            "transformBefore": "matrix(0.494546, -0.0161346, 0.0161346, 0.494546, 2422.93, -18.9037)",
+            "transformAfter": "matrix(0.489681, -0.0722066, 0.0722066, 0.489681, 2366.06, -18.9037)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "a.jar-slider__item",
+            "transformBefore": "matrix(0.472364, 0.147338, -0.147338, 0.472364, 2754.13, 15.3363)",
+            "transformAfter": "matrix(0.470164, 0.154747, -0.154747, 0.470164, 2697.26, 15.337)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "a.jar-slider__item",
+            "transformBefore": "matrix(0.481065, -0.115821, 0.115821, 0.481065, -480.043, -8.56344)",
+            "transformAfter": "matrix(0.488702, -0.078563, 0.078563, 0.488702, -536.944, -8.55999)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "a.jar-slider__item",
+            "transformBefore": "matrix(0.633326, -0.0205591, 0.0205591, 0.633326, -147.752, 20.2839)",
+            "transformAfter": "matrix(0.539291, -0.079451, 0.079451, 0.539291, -205.042, 20.311)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 100,
+        "changedCount": 10,
+        "samples": [
+          {
+            "selector": "a.jar-slider__item",
+            "transformBefore": "matrix(0.489681, -0.0722066, 0.0722066, 0.489681, 2366.06, -18.9037)",
+            "transformAfter": "matrix(0.485665, -0.0956774, 0.0956774, 0.485665, 2339.16, -18.9037)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "a.jar-slider__item",
+            "transformBefore": "matrix(0.470164, 0.154747, -0.154747, 0.470164, 2697.26, 15.337)",
+            "transformAfter": "matrix(0.4712, 0.151641, -0.151641, 0.4712, 2670.36, 15.337)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "a.jar-slider__item",
+            "transformBefore": "matrix(0.488702, -0.078563, 0.078563, 0.488702, -536.944, -8.55999)",
+            "transformAfter": "matrix(0.491724, -0.0568532, 0.0568532, 0.491724, -563.854, -8.56023)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "a.jar-slider__item",
+            "transformBefore": "matrix(0.539291, -0.079451, 0.079451, 0.539291, -205.042, 20.311)",
+            "transformAfter": "matrix(0.493414, -0.0970552, 0.0970552, 0.493414, -232.111, 20.3164)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      }
+    ],
+    "rafSampleCount": 10,
+    "interactions": [
+      {
+        "selector": "a.site-lang-switcher__item",
+        "tag": "a",
+        "text": "IT",
+        "transition": "border-color 0.3s, color 0.3s, background-color 0.3s",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.router-link-active.router-link-exact-active",
+        "tag": "a",
+        "text": "EN",
+        "transition": "border-color 0.3s, color 0.3s, background-color 0.3s",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a",
+        "tag": "a",
+        "text": "",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button.site-menu-toggle",
+        "tag": "button",
+        "text": "mmeennuucclloossee",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.jar-slider__item",
+        "tag": "a",
+        "text": "",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {
+          "transform": {
+            "before": "matrix(0.485099, -0.0985109, 0.0985109, 0.485099, 2332.35, -21.2278)",
+            "after": "matrix(0.485066, -0.0986695, 0.0986695, 0.485066, 2332.07, -21.2853)"
+          }
+        }
+      },
+      {
+        "selector": "a.site-legal__link",
+        "tag": "a",
+        "text": "Privacy & Cookies",
+        "transition": "opacity 0.25s",
+        "cursor": "pointer",
+        "changes": {
+          "opacity": {
+            "before": "0.7",
+            "after": "0.977418"
+          }
+        }
+      }
+    ]
+  },
+  "webgl": {
+    "enginesDetected": [
+      "Three.js"
+    ],
+    "contextsCount": 1,
+    "totalDrawCalls": 519,
+    "customShaderCount": 1,
+    "activeShaderCount": 2,
+    "postProcessingPasses": [],
+    "threeMaterials": [
+      "MeshStandardMaterial",
+      "onBeforeCompile"
+    ],
+    "shaderUniformNames": [],
+    "sampleUniforms": [
+      {
+        "name": "projectionMatrix",
+        "setter": "uniformMatrix4fv",
+        "sampleValue": [
+          false,
+          {
+            "0": 1,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0.9986295104026794,
+            "6": 0.0523359552025795,
+            "7": 0,
+            "8": 0,
+            "9": -0.0523359552025795,
+            "10": 0.9986295104026794,
+            "11": 0,
+            "12": 0,
+            "13": -0.07000000029802322,
+            "14": -5,
+            "15": 1
+          }
+        ]
+      },
+      {
+        "name": "isOrthographic",
+        "setter": "uniform1i",
+        "sampleValue": true
+      },
+      {
+        "name": "spotLights[0].position",
+        "setter": "uniform3f",
+        "sampleValue": [
+          -1,
+          0.5,
+          -4.4
+        ]
+      },
+      {
+        "name": "spotLights[0].direction",
+        "setter": "uniform3f",
+        "sampleValue": [
+          -0.788,
+          0.394,
+          0.473
+        ]
+      },
+      {
+        "name": "spotLights[0].color",
+        "setter": "uniform3f",
+        "sampleValue": [
+          2.9,
+          2.9,
+          2.9
+        ]
+      },
+      {
+        "name": "spotLights[0].distance",
+        "setter": "uniform1f",
+        "sampleValue": 6
+      },
+      {
+        "name": "spotLights[0].decay",
+        "setter": "uniform1f",
+        "sampleValue": 1.2
+      },
+      {
+        "name": "spotLights[0].coneCos",
+        "setter": "uniform1f",
+        "sampleValue": 0.707
+      },
+      {
+        "name": "spotLights[0].penumbraCos",
+        "setter": "uniform1f",
+        "sampleValue": 0.972
+      },
+      {
+        "name": "diffuse",
+        "setter": "uniform3f",
+        "sampleValue": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "emissive",
+        "setter": "uniform3f",
+        "sampleValue": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "roughness",
+        "setter": "uniform1f",
+        "sampleValue": 0.72
+      },
+      {
+        "name": "metalness",
+        "setter": "uniform1f",
+        "sampleValue": 0
+      },
+      {
+        "name": "opacity",
+        "setter": "uniform1f",
+        "sampleValue": 1
+      },
+      {
+        "name": "uGap",
+        "setter": "uniform1f",
+        "sampleValue": 0.09
+      },
+      {
+        "name": "uOffset",
+        "setter": "uniform1f",
+        "sampleValue": -0.484
+      },
+      {
+        "name": "ambientLightColor",
+        "setter": "uniform3fv",
+        "sampleValue": [
+          0.89,
+          0.89,
+          0.89
+        ]
+      },
+      {
+        "name": "map",
+        "setter": "uniform1i",
+        "sampleValue": 0
+      },
+      {
+        "name": "modelViewMatrix",
+        "setter": "uniformMatrix4fv",
+        "sampleValue": [
+          false,
+          {
+            "0": 1,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0.9986295104026794,
+            "6": 0.0523359552025795,
+            "7": 0,
+            "8": 0,
+            "9": -0.0523359552025795,
+            "10": 0.9986295104026794,
+            "11": 0,
+            "12": 0,
+            "13": -0.07000000029802322,
+            "14": -5,
+            "15": 1
+          }
+        ]
+      }
+    ],
+    "sceneSummary": [
+      {
+        "canvasSize": "unknown",
+        "totalMeshes": 1,
+        "totalTriangles": 4096,
+        "lightsCount": 2
+      }
+    ],
+    "gpuStats": {
+      "totalFboPasses": 0,
+      "totalInstancedDraws": 0,
+      "maxInstanceCount": 0,
+      "totalUploadedBufferKb": 92.5,
+      "gpuTexturesCount": 0
+    },
+    "gltfPath": "/tmp/sitecraft-www.agrumeafarm.it-1796670185110/models/scene/scene.gltf"
+  }
+}

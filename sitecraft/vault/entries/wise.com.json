@@ -1,0 +1,1297 @@
+{
+  "slug": "wise.com",
+  "url": "https://wise.com",
+  "hostname": "wise.com",
+  "title": "Wise: The international account | Money without borders | Wise Netherlands",
+  "description": "150+ countries, 40 currencies, one account. Save when you send, spend and manage your money internationally.",
+  "capturedAt": "2026-12-07T14:48:54.079Z",
+  "updatedAt": "2026-12-07T14:51:31.552Z",
+  "captureDirs": [
+    "/tmp/sitecraft-wise.com-1796654896740"
+  ],
+  "thumbnails": {
+    "desktop": "/home/boxd/.sitecraft/vault/thumbs/wise.com-desktop.png",
+    "mobile": "/home/boxd/.sitecraft/vault/thumbs/wise.com-mobile.png"
+  },
+  "category": "fintech",
+  "subcategories": [],
+  "rating": 5,
+  "favorite": true,
+  "mode": "light",
+  "tags": [
+    "banking",
+    "conversion-calculator",
+    "css-motion-transforms",
+    "fintech",
+    "full-bleed-video-hero",
+    "high-trust",
+    "light",
+    "lime-forest",
+    "micro-interactions",
+    "nextjs",
+    "payments",
+    "pill-buttons"
+  ],
+  "vibe": "High-trust global fintech with signature bright lime (#9FE870) on deep forest green (#163300), crisp white surfaces, Wise Sans 800 display headers, and structured multi-section conversion cadence",
+  "strengths": [
+    "12 measured hover/transition states"
+  ],
+  "notes": [
+    "Next.js + React + Radix UI with 180 :root semantic tokens and iconic #9FE870 lime + #163300 forest green + #454745 ink palette",
+    "Wise Sans 800 (88.5px H1, 58px H2) paired with Inter for scannable global money transfer copy",
+    "16 well-paced sections (hero calculator, trust bar, pricing, availability, business, security, flags, account, cards, assets, social trust, mission, app, coverage)"
+  ],
+  "stack": {
+    "libraries": [
+      "CSS / Motion Transforms"
+    ],
+    "frameworkPayloads": [
+      "Next.js (__NEXT_DATA__)",
+      "React (Fiber root)"
+    ],
+    "scrollHeight": 15645,
+    "wordCount": 1865,
+    "canvasCount": 0,
+    "svgCount": 67,
+    "videoCount": 4
+  },
+  "design": {
+    "pageBackground": "#FFFFFF",
+    "pageText": "#454745",
+    "cssVariables": {
+      "--color-content-primary": "#37517e",
+      "--color-content-secondary": "#5d7079",
+      "--color-content-tertiary": "#768e9c",
+      "--color-content-accent": "#0097c7",
+      "--color-content-accent-hover": "#0084b3",
+      "--color-content-accent-active": "#0077a5",
+      "--color-content-positive": "#008026",
+      "--color-content-positive-hover": "#006d13",
+      "--color-content-positive-active": "#006002",
+      "--color-content-negative": "#cf2929",
+      "--color-content-negative-hover": "#b80419",
+      "--color-content-negative-active": "#a7000d",
+      "--color-content-warning": "#9a6500",
+      "--color-content-warning-hover": "#855400",
+      "--color-content-warning-active": "#764700",
+      "--color-interactive-accent": "#00a2dd",
+      "--color-interactive-accent-hover": "#008fc9",
+      "--color-interactive-accent-active": "#0081ba",
+      "--color-interactive-positive": "#2ead4b",
+      "--color-interactive-positive-hover": "#069939",
+      "--color-interactive-positive-active": "#008b2b",
+      "--color-interactive-negative": "#e74848",
+      "--color-interactive-negative-hover": "#d03238",
+      "--color-interactive-negative-active": "#bf1e2c",
+      "--color-interactive-warning": "#df8700",
+      "--color-interactive-warning-hover": "#c97500",
+      "--color-interactive-warning-active": "#b86700",
+      "--color-interactive-secondary": "#c9cbce",
+      "--color-interactive-secondary-hover": "#b5b7ba",
+      "--color-interactive-secondary-active": "#a7a9ab",
+      "--color-background-screen": "#ffffff",
+      "--color-background-elevated": "#ffffff",
+      "--color-background-neutral": "rgba(134,167,189,0.10196)",
+      "--color-background-accent": "rgba(56,200,255,0.10196)",
+      "--color-background-positive": "rgba(54,199,151,0.10196)",
+      "--color-background-negative": "rgba(255,135,135,0.10196)",
+      "--color-background-warning": "rgba(255,172,0,0.10196)",
+      "--color-background-overlay": "rgba(0,0,0,0.10196)",
+      "--color-border-neutral": "rgba(0,0,0,0.10196)",
+      "--color-border-overlay": "rgba(0,0,0,0.10196)",
+      "--color-core-contrast": "#000000",
+      "--padding-x-small": "8px",
+      "--padding-small": "16px",
+      "--padding-medium": "24px",
+      "--padding-large": "32px",
+      "--radius-full": "9999px",
+      "--radius-small": "10px",
+      "--radius-medium": "16px",
+      "--radius-large": "24px",
+      "--radius-xlarge": "32px",
+      "--size-4": "4px",
+      "--size-5": "5px",
+      "--size-8": "8px",
+      "--size-10": "10px",
+      "--size-12": "12px",
+      "--size-14": "14px",
+      "--size-16": "16px",
+      "--size-24": "24px",
+      "--size-32": "32px",
+      "--size-40": "40px",
+      "--size-48": "48px",
+      "--size-52": "52px",
+      "--size-56": "56px",
+      "--size-60": "60px",
+      "--size-64": "64px",
+      "--size-72": "72px",
+      "--size-80": "80px",
+      "--size-88": "88px",
+      "--size-96": "96px",
+      "--size-104": "104px",
+      "--size-112": "112px",
+      "--size-120": "120px",
+      "--size-126": "126px",
+      "--size-128": "128px",
+      "--size-146": "146px",
+      "--size-154": "154px",
+      "--size-160": "160px",
+      "--size-x-small": "24px",
+      "--size-small": "32px",
+      "--size-medium": "40px"
+    },
+    "colors": [
+      {
+        "hex": "#454745",
+        "oklch": "oklch(0.3953 0.0042 145.5)",
+        "roles": [
+          "text"
+        ],
+        "count": 819
+      },
+      {
+        "hex": "#163300",
+        "oklch": "oklch(0.2869 0.0839 135.1)",
+        "roles": [
+          "text",
+          "background"
+        ],
+        "count": 412
+      },
+      {
+        "hex": "#0E0F0C",
+        "oklch": "oklch(0.166 0.0063 122.1)",
+        "roles": [
+          "border",
+          "text",
+          "background"
+        ],
+        "count": 142
+      },
+      {
+        "hex": "#9FE870",
+        "oklch": "oklch(0.857 0.1698 134.6)",
+        "roles": [
+          "background",
+          "border",
+          "text"
+        ],
+        "count": 30
+      },
+      {
+        "hex": "#CF2929",
+        "oklch": "oklch(0.5557 0.2013 26.8)",
+        "roles": [
+          "text"
+        ],
+        "count": 21
+      },
+      {
+        "hex": "#FFFFFF",
+        "oklch": "oklch(1 0 0)",
+        "roles": [
+          "background"
+        ],
+        "count": 17
+      },
+      {
+        "hex": "#054D28",
+        "oklch": "oklch(0.3699 0.0908 153.7)",
+        "roles": [
+          "text"
+        ],
+        "count": 17
+      },
+      {
+        "hex": "#E2F6D5",
+        "oklch": "oklch(0.9497 0.0484 133)",
+        "roles": [
+          "background"
+        ],
+        "count": 15
+      },
+      {
+        "hex": "#E8EBE6",
+        "oklch": "oklch(0.9364 0.0074 132.4)",
+        "roles": [
+          "text"
+        ],
+        "count": 13
+      },
+      {
+        "hex": "#3E3B07",
+        "oklch": "oklch(0.3448 0.0683 106)",
+        "roles": [
+          "background"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#000000",
+        "oklch": "oklch(0 0 0)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#E0F7F7",
+        "oklch": "oklch(0.9594 0.0241 196.8)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#808080",
+        "oklch": "oklch(0.5999 0 0)",
+        "roles": [
+          "text"
+        ],
+        "count": 1
+      }
+    ],
+    "gradients": [],
+    "radii": [
+      {
+        "value": "9999px",
+        "count": 60
+      },
+      {
+        "value": "18.7693px",
+        "count": 29
+      },
+      {
+        "value": "50%",
+        "count": 28
+      },
+      {
+        "value": "1000px",
+        "count": 22
+      },
+      {
+        "value": "2px",
+        "count": 6
+      },
+      {
+        "value": "37.5385px",
+        "count": 6
+      },
+      {
+        "value": "10px",
+        "count": 4
+      },
+      {
+        "value": "28.1539px",
+        "count": 4
+      },
+      {
+        "value": "10px 10px 0px 0px",
+        "count": 3
+      },
+      {
+        "value": "16px",
+        "count": 2
+      },
+      {
+        "value": "32px",
+        "count": 1
+      },
+      {
+        "value": "30px",
+        "count": 1
+      }
+    ],
+    "shadows": [
+      {
+        "value": "rgba(14, 15, 12, 0.12) 0px 0px 0px 1px",
+        "count": 1
+      },
+      {
+        "value": "rgba(0, 0, 0, 0.15) 0px 10px 32px 0px, rgba(0, 0, 0, 0.04) 0px 40px 40px 0px",
+        "count": 1
+      },
+      {
+        "value": "rgba(0, 0, 0, 0.08) 0px 6px 20px 0px",
+        "count": 1
+      },
+      {
+        "value": "rgb(134, 134, 133) 0px 0px 0px 1px inset",
+        "count": 1
+      }
+    ],
+    "spacingScale": [
+      {
+        "value": "12px",
+        "count": 106
+      },
+      {
+        "value": "4px",
+        "count": 63
+      },
+      {
+        "value": "8px",
+        "count": 59
+      },
+      {
+        "value": "9.38462px",
+        "count": 38
+      },
+      {
+        "value": "3px",
+        "count": 31
+      },
+      {
+        "value": "16px",
+        "count": 30
+      },
+      {
+        "value": "37.5385px",
+        "count": 20
+      },
+      {
+        "value": "18.7693px",
+        "count": 14
+      },
+      {
+        "value": "10px",
+        "count": 13
+      },
+      {
+        "value": "14.0769px",
+        "count": 9
+      },
+      {
+        "value": "28.1539px",
+        "count": 8
+      },
+      {
+        "value": "22px",
+        "count": 7
+      },
+      {
+        "value": "24px",
+        "count": 6
+      },
+      {
+        "value": "56.3076px",
+        "count": 4
+      },
+      {
+        "value": "32px",
+        "count": 4
+      },
+      {
+        "value": "20px",
+        "count": 3
+      }
+    ],
+    "breakpointsDetected": [
+      320,
+      374,
+      481,
+      484,
+      575,
+      576,
+      590,
+      600,
+      640,
+      767,
+      768,
+      839
+    ],
+    "easingsAndDurations": {
+      "easings": [
+        {
+          "value": "cubic-bezier(0.8, 0.05, 0.2, 0.95)",
+          "count": 83
+        },
+        {
+          "value": "ease",
+          "count": 27
+        },
+        {
+          "value": "ease, ease-in-out",
+          "count": 24
+        },
+        {
+          "value": "ease-in-out",
+          "count": 6
+        },
+        {
+          "value": "cubic-bezier(0.3, 0, 0.1, 1), cubic-bezier(0.3, 0, 0.1, 1), cubic-bezier(0.3, 0, 0.1, 1), ease",
+          "count": 2
+        },
+        {
+          "value": "ease, ease, ease, cubic-bezier(0.8, 0.05, 0.2, 0.95)",
+          "count": 1
+        },
+        {
+          "value": "ease-in-out, ease-in-out",
+          "count": 1
+        }
+      ],
+      "durations": [
+        {
+          "value": "0.35s",
+          "count": 83
+        },
+        {
+          "value": "0s, 0.15s",
+          "count": 24
+        },
+        {
+          "value": "0.1s",
+          "count": 22
+        },
+        {
+          "value": "0.15s",
+          "count": 6
+        },
+        {
+          "value": "0.2s",
+          "count": 3
+        },
+        {
+          "value": "0.4s, 0.4s, 0.4s, 0.4s",
+          "count": 2
+        },
+        {
+          "value": "0.3s",
+          "count": 2
+        },
+        {
+          "value": "0s, 0s, 0s, 0.35s",
+          "count": 1
+        },
+        {
+          "value": "0.3s, 0.3s",
+          "count": 1
+        }
+      ]
+    }
+  },
+  "typography": {
+    "displayFont": "Wise Sans",
+    "bodyFont": "Wise Sans",
+    "monoFont": null,
+    "loadedFontsCount": 50,
+    "licensedHostWarnings": [],
+    "scale": [
+      {
+        "tag": "h1",
+        "fontFamily": "\"Wise Sans\", Inter, Rubik, \"Noto Sans SC\", \"Zen Kaku Gothic Antique\", \"Noto Sans KR\", \"Noto Sans Thai\", \"Noto Sans Hebrew\", sans-serif",
+        "fontSize": "88.5px",
+        "fontWeight": "800",
+        "lineHeight": "77.4375px",
+        "letterSpacing": "normal",
+        "sample": "Send money globally for less"
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "\"Wise Sans\", Inter, Rubik, \"Noto Sans SC\", \"Zen Kaku Gothic Antique\", \"Noto Sans KR\", \"Noto Sans Thai\", \"Noto Sans Hebrew\", sans-serif",
+        "fontSize": "58px",
+        "fontWeight": "800",
+        "lineHeight": "54.404px",
+        "letterSpacing": "normal",
+        "sample": "Never pay a hidden fee again"
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "Inter, Vazirmatn, \"Noto Sans SC\", \"Zen Kaku Gothic Antique\", \"Noto Sans KR\", \"Noto Sans Thai\", \"Noto Sans Hebrew\", Helvetica, Arial, sans-serif",
+        "fontSize": "44.75px",
+        "fontWeight": "600",
+        "lineHeight": "48.1063px",
+        "letterSpacing": "-1.3425px",
+        "sample": "Do more with Wise in Netherlands"
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "Inter, Vazirmatn, \"Noto Sans SC\", \"Zen Kaku Gothic Antique\", \"Noto Sans KR\", \"Noto Sans Thai\", \"Noto Sans Hebrew\", Helvetica, Arial, sans-serif",
+        "fontSize": "59.25px",
+        "fontWeight": "600",
+        "lineHeight": "62.2717px",
+        "letterSpacing": "-1.7775px",
+        "sample": "Disappoint thieves"
+      },
+      {
+        "tag": "h3",
+        "fontFamily": "Inter, Vazirmatn, \"Noto Sans SC\", \"Zen Kaku Gothic Antique\", \"Noto Sans KR\", \"Noto Sans Thai\", \"Noto Sans Hebrew\", Helvetica, Arial, sans-serif",
+        "fontSize": "24.5px",
+        "fontWeight": "600",
+        "lineHeight": "30.1595px",
+        "letterSpacing": "-0.3675px",
+        "sample": "Receive money fast"
+      },
+      {
+        "tag": "h4",
+        "fontFamily": "Inter, Vazirmatn, \"Noto Sans SC\", \"Zen Kaku Gothic Antique\", \"Noto Sans KR\", \"Noto Sans Thai\", \"Noto Sans Hebrew\", Helvetica, Arial, sans-serif",
+        "fontSize": "20px",
+        "fontWeight": "600",
+        "lineHeight": "28px",
+        "letterSpacing": "-0.1px",
+        "sample": "Trusted by millions moving billions"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Wise Sans\", Inter, Rubik, \"Noto Sans SC\", \"Zen Kaku Gothic Antique\", \"Noto Sans KR\", \"Noto Sans Thai\", \"Noto Sans Hebrew\", sans-serif",
+        "fontSize": "40px",
+        "fontWeight": "800",
+        "lineHeight": "40px",
+        "letterSpacing": "normal",
+        "sample": "Wise Account"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Inter, Vazirmatn, \"Noto Sans SC\", \"Zen Kaku Gothic Antique\", \"Noto Sans KR\", \"Noto Sans Thai\", \"Noto Sans Hebrew\", Helvetica, Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "0.16px",
+        "sample": "The international account for sending, spending and converti"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Inter, Vazirmatn, \"Noto Sans SC\", \"Zen Kaku Gothic Antique\", \"Noto Sans KR\", \"Noto Sans Thai\", \"Noto Sans Hebrew\", Helvetica, Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "600",
+        "lineHeight": "24px",
+        "letterSpacing": "0.16px",
+        "sample": "Explore"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "Inter, Vazirmatn, \"Noto Sans SC\", \"Zen Kaku Gothic Antique\", \"Noto Sans KR\", \"Noto Sans Thai\", \"Noto Sans Hebrew\", Helvetica, Arial, sans-serif",
+        "fontSize": "20px",
+        "fontWeight": "600",
+        "lineHeight": "32px",
+        "letterSpacing": "-0.22px",
+        "sample": "Skip to content"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "Inter, Vazirmatn, \"Noto Sans SC\", \"Zen Kaku Gothic Antique\", \"Noto Sans KR\", \"Noto Sans Thai\", \"Noto Sans Hebrew\", Helvetica, Arial, sans-serif",
+        "fontSize": "18px",
+        "fontWeight": "600",
+        "lineHeight": "26px",
+        "letterSpacing": "-0.108px",
+        "sample": "Personal"
+      },
+      {
+        "tag": "button",
+        "fontFamily": "Inter, Vazirmatn, \"Noto Sans SC\", \"Zen Kaku Gothic Antique\", \"Noto Sans KR\", \"Noto Sans Thai\", \"Noto Sans Hebrew\", Helvetica, Arial, sans-serif",
+        "fontSize": "18px",
+        "fontWeight": "400",
+        "lineHeight": "26px",
+        "letterSpacing": "normal",
+        "sample": "enen"
+      },
+      {
+        "tag": "button",
+        "fontFamily": "Inter, Vazirmatn, \"Noto Sans SC\", \"Zen Kaku Gothic Antique\", \"Noto Sans KR\", \"Noto Sans Thai\", \"Noto Sans Hebrew\", Helvetica, Arial, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "21px",
+        "letterSpacing": "normal",
+        "sample": "1 EUR = 1.0863 USDGuaranteed for 49hGuaranteed for 49h 1 EUR"
+      },
+      {
+        "tag": "nav",
+        "fontFamily": "Inter, Vazirmatn, \"Noto Sans SC\", \"Zen Kaku Gothic Antique\", \"Noto Sans KR\", \"Noto Sans Thai\", \"Noto Sans Hebrew\", Helvetica, Arial, sans-serif",
+        "fontSize": "18px",
+        "fontWeight": "400",
+        "lineHeight": "26px",
+        "letterSpacing": "-0.108px",
+        "sample": "PersonalBusinessPlatformWise AccountThe international accoun"
+      }
+    ]
+  },
+  "layout": {
+    "heroPattern": "full-bleed-video-hero",
+    "sectionCount": 17,
+    "sections": [
+      {
+        "index": 0,
+        "tag": "section",
+        "id": "hero-section",
+        "rect": {
+          "x": 0,
+          "y": 132,
+          "width": 1440,
+          "height": 617
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "Send money globally for less"
+      },
+      {
+        "index": 1,
+        "tag": "section",
+        "id": "protection-section",
+        "rect": {
+          "x": 0,
+          "y": 806,
+          "width": 1440,
+          "height": 176
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": ""
+      },
+      {
+        "index": 2,
+        "tag": "section",
+        "id": "pricing",
+        "rect": {
+          "x": 0,
+          "y": 1038,
+          "width": 1440,
+          "height": 1093
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "Never pay a hidden fee again"
+      },
+      {
+        "index": 3,
+        "tag": "section",
+        "id": "availability-section",
+        "rect": {
+          "x": 0,
+          "y": 2131,
+          "width": 1440,
+          "height": 1001
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "Do more with Wise in Netherlands"
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "id": "business-section",
+        "rect": {
+          "x": 0,
+          "y": 3188,
+          "width": 1440,
+          "height": 577
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "Built for business too"
+      },
+      {
+        "index": 5,
+        "tag": "section",
+        "id": "security-section",
+        "rect": {
+          "x": 0,
+          "y": 3822,
+          "width": 1440,
+          "height": 591
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "Disappoint thieves"
+      },
+      {
+        "index": 6,
+        "tag": "section",
+        "id": "flags-section",
+        "rect": {
+          "x": 0,
+          "y": 4469,
+          "width": 1440,
+          "height": 273
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": ""
+      },
+      {
+        "index": 7,
+        "tag": "section",
+        "id": "account-section",
+        "rect": {
+          "x": 0,
+          "y": 4798,
+          "width": 1440,
+          "height": 747
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "Move your money worldwide"
+      },
+      {
+        "index": 8,
+        "tag": "section",
+        "id": "receive-section",
+        "rect": {
+          "x": 0,
+          "y": 5602,
+          "width": 1440,
+          "height": 747
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "Get paid in different currencies, fast"
+      },
+      {
+        "index": 9,
+        "tag": "section",
+        "id": "card-section",
+        "rect": {
+          "x": 0,
+          "y": 6405,
+          "width": 1440,
+          "height": 369
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "The card that's always got the right currency"
+      },
+      {
+        "index": 10,
+        "tag": "section",
+        "id": "assets-section",
+        "rect": {
+          "x": 0,
+          "y": 6831,
+          "width": 1440,
+          "height": 747
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "Boost your balance day by day"
+      },
+      {
+        "index": 11,
+        "tag": "section",
+        "id": "social-trust-section",
+        "rect": {
+          "x": 0,
+          "y": 7634,
+          "width": 1440,
+          "height": 598
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "For people going places"
+      },
+      {
+        "index": 12,
+        "tag": "section",
+        "id": "mission-section",
+        "rect": {
+          "x": 0,
+          "y": 8289,
+          "width": 1440,
+          "height": 891
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "Meet money without borders"
+      },
+      {
+        "index": 13,
+        "tag": "section",
+        "id": "app-section",
+        "rect": {
+          "x": 0,
+          "y": 9180,
+          "width": 1440,
+          "height": 990
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "Get the app for managing money everywhere"
+      },
+      {
+        "index": 14,
+        "tag": "section",
+        "id": "coverage-section",
+        "rect": {
+          "x": 0,
+          "y": 10170,
+          "width": 1440,
+          "height": 3629
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "Wise works nearly everywhere"
+      },
+      {
+        "index": 15,
+        "tag": "section",
+        "id": "disclaimer-section",
+        "rect": {
+          "x": 0,
+          "y": 13798,
+          "width": 1440,
+          "height": 335
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": ""
+      },
+      {
+        "index": 16,
+        "tag": "footer",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 14133,
+          "width": 1440,
+          "height": 1512
+        },
+        "display": "block",
+        "position": "static",
+        "heading": "Products"
+      }
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Send money globally for less"
+      },
+      {
+        "level": 4,
+        "text": "Trusted by millions moving billions"
+      },
+      {
+        "level": 4,
+        "text": "Regulated"
+      },
+      {
+        "level": 4,
+        "text": "24/7 customer support"
+      },
+      {
+        "level": 2,
+        "text": "Never pay a hidden fee again"
+      },
+      {
+        "level": 2,
+        "text": "Do more with Wise in Netherlands"
+      },
+      {
+        "level": 3,
+        "text": "Receive money fast"
+      },
+      {
+        "level": 3,
+        "text": "Save on spending abroad"
+      },
+      {
+        "level": 3,
+        "text": "Earn returns"
+      },
+      {
+        "level": 2,
+        "text": "Built for business too"
+      },
+      {
+        "level": 2,
+        "text": "Disappoint thieves"
+      },
+      {
+        "level": 2,
+        "text": "Move your money worldwide"
+      },
+      {
+        "level": 2,
+        "text": "Get paid in different currencies, fast"
+      },
+      {
+        "level": 2,
+        "text": "The card that's always got the right currency"
+      },
+      {
+        "level": 2,
+        "text": "Boost your balance day by day"
+      },
+      {
+        "level": 2,
+        "text": "For people going places"
+      },
+      {
+        "level": 4,
+        "text": "\"They make our life split between two continents possible. Transfers are simple and very, very fast.\""
+      },
+      {
+        "level": 4,
+        "text": "\"I use Wise to pay a mortgage in a different country each month. Superb. That simple.\""
+      },
+      {
+        "level": 4,
+        "text": "\"The best money travel buddy! Wise makes finances easier to deal with instantly.\""
+      },
+      {
+        "level": 4,
+        "text": "\"Wise has been a lifesaver for me as a student in a foreign country.\""
+      }
+    ],
+    "landmarks": [
+      {
+        "tag": "nav",
+        "role": "",
+        "ariaLabel": "Main"
+      },
+      {
+        "tag": "main",
+        "role": "main",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "footer",
+        "role": "",
+        "ariaLabel": ""
+      }
+    ],
+    "inlineSvgCount": 40
+  },
+  "motion": {
+    "lenisDetected": false,
+    "lenisOptions": null,
+    "pinSpacerCount": 0,
+    "gsapPlugins": [],
+    "gsapEasings": [],
+    "gsapDurations": [],
+    "scrollTriggerConfigs": [],
+    "gsapCallsCount": 0,
+    "keyframes": [
+      {
+        "name": "rotating",
+        "body": "@-webkit-keyframes rotating { \n  0% { transform: rotate(0deg); }\n  100% { transform: rotate(1turn); }\n}"
+      },
+      {
+        "name": "droppable-fade-in",
+        "body": "@-webkit-keyframes droppable-fade-in { \n  0% { opacity: 0; }\n  100% { opacity: 1; }\n}"
+      },
+      {
+        "name": "droppable-fade-in",
+        "body": "@keyframes droppable-fade-in { \n  0% { opacity: 0; }\n  100% { opacity: 1; }\n}"
+      },
+      {
+        "name": "listSlideOver",
+        "body": "@-webkit-keyframes listSlideOver { \n  0% { transform: translateX(100vw); }\n  100% { transform: translateX(0px); }\n}"
+      },
+      {
+        "name": "listSlideOver",
+        "body": "@keyframes listSlideOver { \n  0% { transform: translateX(100vw); }\n  100% { transform: translateX(0px); }\n}"
+      },
+      {
+        "name": "loaderStroke",
+        "body": "@-webkit-keyframes loaderStroke { \n  30% { stroke-dashoffset: 300; opacity: 0; }\n  40% { stroke-dashoffset: 300; opacity: 1; }\n  70% { stroke-dashoffset: 0; opacity: 1; }\n  100% { stroke-dashoffset: 0; opacity: 0; }\n}"
+      },
+      {
+        "name": "loaderStroke",
+        "body": "@keyframes loaderStroke { \n  30% { stroke-dashoffset: 300; opacity: 0; }\n  40% { stroke-dashoffset: 300; opacity: 1; }\n  70% { stroke-dashoffset: 0; opacity: 1; }\n  100% { stroke-dashoffset: 0; opacity: 0; }\n}"
+      },
+      {
+        "name": "loaderFill",
+        "body": "@-webkit-keyframes loaderFill { \n  0% { opacity: 1; }\n  30% { opacity: 0; }\n  70% { opacity: 0; }\n  100% { opacity: 1; }\n}"
+      },
+      {
+        "name": "loaderFill",
+        "body": "@keyframes loaderFill { \n  0% { opacity: 1; }\n  30% { opacity: 0; }\n  70% { opacity: 0; }\n  100% { opacity: 1; }\n}"
+      },
+      {
+        "name": "rotating",
+        "body": "@keyframes rotating { \n  0% { transform: rotate(0deg); }\n  100% { transform: rotate(1turn); }\n}"
+      },
+      {
+        "name": "cover-fade-in",
+        "body": "@-webkit-keyframes cover-fade-in { \n  0% { opacity: 0; }\n  100% { opacity: 0.7; }\n}"
+      },
+      {
+        "name": "cover-fade-in",
+        "body": "@keyframes cover-fade-in { \n  0% { opacity: 0; }\n  100% { opacity: 0.7; }\n}"
+      },
+      {
+        "name": "process-chase-circle-xxs",
+        "body": "@-webkit-keyframes process-chase-circle-xxs { \n  0% { transform: rotate(0deg); stroke-dashoffset: 93.2478px; stroke-dasharray: 31.4159px; }\n  25% { stroke-dashoffset: 30.4159px; stroke-dasharray: 15.708px; }\n  75% { stroke-dashoffset: 30.4159px; stroke-dasharray: 23.5619px; }\n  100% { transform: rotate(1turn); stroke-dashoffset: 30.4159px; stroke-dasharray: 31.4159px; }\n}"
+      },
+      {
+        "name": "process-chase-circle-xxs",
+        "body": "@keyframes process-chase-circle-xxs { \n  0% { transform: rotate(0deg); stroke-dashoffset: 93.2478px; stroke-dasharray: 31.4159px; }\n  25% { stroke-dashoffset: 30.4159px; stroke-dasharray: 15.708px; }\n  75% { stroke-dashoffset: 30.4159px; stroke-dasharray: 23.5619px; }\n  100% { transform: rotate(1turn); stroke-dashoffset: 30.4159px; stroke-dasharray: 31.4159px; }\n}"
+      },
+      {
+        "name": "process-success-circle-xxs",
+        "body": "@-webkit-keyframes process-success-circle-xxs { \n  0% { transform: rotate(0deg); stroke-dashoffset: 30.4159px; stroke-dasharray: 31.4159px; }\n  100% { transform: rotate(1turn); stroke-dashoffset: 0; stroke-dasharray: 31.4159px; }\n}"
+      },
+      {
+        "name": "process-success-circle-xxs",
+        "body": "@keyframes process-success-circle-xxs { \n  0% { transform: rotate(0deg); stroke-dashoffset: 30.4159px; stroke-dasharray: 31.4159px; }\n  100% { transform: rotate(1turn); stroke-dashoffset: 0; stroke-dasharray: 31.4159px; }\n}"
+      }
+    ],
+    "scrollMotionHighlights": [
+      {
+        "scrollPct": 13,
+        "changedCount": 2,
+        "samples": [
+          {
+            "selector": "div",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 11.8702)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 11.9281)",
+            "opacityBefore": "0.998666",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 33.5578)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 33.6156)",
+            "opacityBefore": "0.00133428",
+            "opacityAfter": "0"
+          }
+        ]
+      },
+      {
+        "scrollPct": 25,
+        "changedCount": 2,
+        "samples": [
+          {
+            "selector": "div",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 11.9281)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -26.7121)",
+            "opacityBefore": "1",
+            "opacityAfter": "0.10916"
+          },
+          {
+            "selector": "div",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 33.6156)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -5.02456)",
+            "opacityBefore": "0",
+            "opacityAfter": "0.89084"
+          }
+        ]
+      },
+      {
+        "scrollPct": 38,
+        "changedCount": 2,
+        "samples": [
+          {
+            "selector": "div",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, -26.7121)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -31.4469)",
+            "opacityBefore": "0.10916",
+            "opacityAfter": "0"
+          },
+          {
+            "selector": "div",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, -5.02456)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -9.75937)",
+            "opacityBefore": "0.89084",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 63,
+        "changedCount": 2,
+        "samples": [
+          {
+            "selector": "div",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, -31.4469)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 11.9281)",
+            "opacityBefore": "0",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, -9.75937)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 33.6156)",
+            "opacityBefore": "1",
+            "opacityAfter": "0"
+          }
+        ]
+      },
+      {
+        "scrollPct": 88,
+        "changedCount": 4,
+        "samples": [
+          {
+            "selector": "div",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 11.9281)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -20.4595)",
+            "opacityBefore": "1",
+            "opacityAfter": "0.253312"
+          },
+          {
+            "selector": "div",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 33.6156)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 1.22802)",
+            "opacityBefore": "0",
+            "opacityAfter": "0.746688"
+          },
+          {
+            "selector": "div",
+            "transformBefore": "none",
+            "transformAfter": "matrix(1, 0, 0, 1, -11.4669, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "0.0446508"
+          },
+          {
+            "selector": "div",
+            "transformBefore": "none",
+            "transformAfter": "matrix(1, 0, 0, 1, -11.4669, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "0.0446508"
+          }
+        ]
+      },
+      {
+        "scrollPct": 100,
+        "changedCount": 4,
+        "samples": [
+          {
+            "selector": "div",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, -20.4595)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -31.4469)",
+            "opacityBefore": "0.253312",
+            "opacityAfter": "0"
+          },
+          {
+            "selector": "div",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 1.22802)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -9.75937)",
+            "opacityBefore": "0.746688",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div",
+            "transformBefore": "matrix(1, 0, 0, 1, -11.4669, 0)",
+            "transformAfter": "none",
+            "opacityBefore": "0.0446508",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div",
+            "transformBefore": "matrix(1, 0, 0, 1, -11.4669, 0)",
+            "transformAfter": "none",
+            "opacityBefore": "0.0446508",
+            "opacityAfter": "1"
+          }
+        ]
+      }
+    ],
+    "rafSampleCount": 3,
+    "interactions": [
+      {
+        "selector": "a.NavigationDesktop_navigation__logo",
+        "tag": "a",
+        "text": "",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a#radix-_R_an6_-trigger-header-personal-tab.wds-Button.wds-Button--medium",
+        "tag": "a",
+        "text": "Personal",
+        "transition": "color 0.35s cubic-bezier(0.8, 0.05, 0.2, 0.95), background-color 0.35s cubic-bezier(0.8, 0.05, 0.2, 0.95), border-color 0.35s cubic-bezier(0.8, 0.05, 0.2, 0.95)",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a#radix-_R_an6_-trigger-header-business-tab.wds-Button.wds-Button--medium",
+        "tag": "a",
+        "text": "Business",
+        "transition": "color 0.35s cubic-bezier(0.8, 0.05, 0.2, 0.95), background-color 0.35s cubic-bezier(0.8, 0.05, 0.2, 0.95), border-color 0.35s cubic-bezier(0.8, 0.05, 0.2, 0.95)",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a#radix-_R_an6_-trigger-header-platform-tab.wds-Button.wds-Button--medium",
+        "tag": "a",
+        "text": "Platform",
+        "transition": "color 0.35s cubic-bezier(0.8, 0.05, 0.2, 0.95), background-color 0.35s cubic-bezier(0.8, 0.05, 0.2, 0.95), border-color 0.35s cubic-bezier(0.8, 0.05, 0.2, 0.95)",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a#header-personal-card-default.SegmentCard_segmentCard",
+        "tag": "a",
+        "text": "Wise AccountThe international account fo",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a#header-personal-send-money.wds-Button.wds-Button--medium",
+        "tag": "a",
+        "text": "Send money",
+        "transition": "color 0.35s cubic-bezier(0.8, 0.05, 0.2, 0.95)",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a#header-personal-send-large-amounts.wds-Button.wds-Button--medium",
+        "tag": "a",
+        "text": "Send large amounts",
+        "transition": "color 0.35s cubic-bezier(0.8, 0.05, 0.2, 0.95)",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a#header-personal-receive-money.wds-Button.wds-Button--medium",
+        "tag": "a",
+        "text": "Receive money",
+        "transition": "color 0.35s cubic-bezier(0.8, 0.05, 0.2, 0.95)",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a#header-personal-get-a-debit-card.wds-Button.wds-Button--medium",
+        "tag": "a",
+        "text": "Get a debit card",
+        "transition": "color 0.35s cubic-bezier(0.8, 0.05, 0.2, 0.95)",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a#header-personal-earn-returns.wds-Button.wds-Button--medium",
+        "tag": "a",
+        "text": "Earn returns with Wise Assets Europe",
+        "transition": "color 0.35s cubic-bezier(0.8, 0.05, 0.2, 0.95)",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a#header-personal-pricing-link.wds-Button.wds-Button--medium",
+        "tag": "a",
+        "text": "Personal pricing",
+        "transition": "color 0.35s cubic-bezier(0.8, 0.05, 0.2, 0.95)",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a#header-business-card.SegmentCard_segmentCard",
+        "tag": "a",
+        "text": "Wise BusinessThe only account your start",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      }
+    ]
+  },
+  "webgl": {
+    "enginesDetected": [],
+    "contextsCount": 0,
+    "totalDrawCalls": 0,
+    "customShaderCount": 0,
+    "activeShaderCount": 0,
+    "postProcessingPasses": [],
+    "threeMaterials": [],
+    "shaderUniformNames": [],
+    "sampleUniforms": [],
+    "sceneSummary": [],
+    "gpuStats": {
+      "totalFboPasses": 0,
+      "totalInstancedDraws": 0,
+      "maxInstanceCount": 0,
+      "totalUploadedBufferKb": 0,
+      "gpuTexturesCount": 0
+    }
+  }
+}

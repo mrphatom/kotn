@@ -1,0 +1,1075 @@
+{
+  "slug": "aqryl.app",
+  "url": "https://aqryl.app/",
+  "hostname": "aqryl.app",
+  "title": "aqryl | Trading Journal & Performance Analytics | aqryl",
+  "description": "aqryl is a trading journal for stocks, forex, crypto, futures, indices, and options. Track every trade, review performance, and manage risk in one focused workspace.",
+  "capturedAt": "2026-12-06T22:16:25.896Z",
+  "updatedAt": "2026-12-06T22:16:25.900Z",
+  "captureDirs": [
+    "/tmp/sitecraft-aqryl.app-1796595368158"
+  ],
+  "thumbnails": {
+    "desktop": "/home/boxd/.sitecraft/vault/thumbs/aqryl.app-desktop.png"
+  },
+  "category": "fintech",
+  "rating": 5,
+  "favorite": true,
+  "mode": "light",
+  "tags": [
+    "analytics",
+    "awwwards",
+    "css-motion-transforms",
+    "dashboard",
+    "fintech",
+    "gradients",
+    "high-budget",
+    "light",
+    "micro-interactions",
+    "structured-product-hero"
+  ],
+  "vibe": "precision institutional trading analytics",
+  "strengths": [
+    "1 layered CSS gradient(s)",
+    "10 measured hover/transition states"
+  ],
+  "notes": [
+    "Awwwards Nominee trading analytics workspace; clean institutional data density, tabular numerals, dark telemetry hierarchy"
+  ],
+  "stack": {
+    "libraries": [
+      "CSS / Motion Transforms"
+    ],
+    "frameworkPayloads": [],
+    "scrollHeight": 9979,
+    "wordCount": 1766,
+    "canvasCount": 0,
+    "svgCount": 92,
+    "videoCount": 0
+  },
+  "design": {
+    "pageBackground": "#FFFFFF",
+    "pageText": "#000000",
+    "cssVariables": {
+      "--background": "#fff",
+      "--foreground": "#000",
+      "--accent": "#06c"
+    },
+    "colors": [
+      {
+        "hex": "#000000",
+        "oklch": "oklch(0 0 0)",
+        "roles": [
+          "text",
+          "border",
+          "background"
+        ],
+        "count": 1063
+      },
+      {
+        "hex": "#0066CC",
+        "oklch": "oklch(0.522 0.1771 255.8)",
+        "roles": [
+          "background",
+          "text",
+          "border"
+        ],
+        "count": 121
+      },
+      {
+        "hex": "#059669",
+        "oklch": "oklch(0.596 0.1274 163.2)",
+        "roles": [
+          "background"
+        ],
+        "count": 54
+      },
+      {
+        "hex": "#15803D",
+        "oklch": "oklch(0.5273 0.1371 150.1)",
+        "roles": [
+          "text"
+        ],
+        "count": 46
+      },
+      {
+        "hex": "#DCFCE7",
+        "oklch": "oklch(0.9624 0.0434 156.7)",
+        "roles": [
+          "background"
+        ],
+        "count": 23
+      },
+      {
+        "hex": "#009966",
+        "oklch": "oklch(0.6031 0.1344 160.9)",
+        "roles": [
+          "text"
+        ],
+        "count": 15
+      },
+      {
+        "hex": "#FFFFFF",
+        "oklch": "oklch(1 0 0)",
+        "roles": [
+          "background",
+          "text"
+        ],
+        "count": 14
+      },
+      {
+        "hex": "#EFEFEF",
+        "oklch": "oklch(0.9521 0 0)",
+        "roles": [
+          "background"
+        ],
+        "count": 14
+      },
+      {
+        "hex": "#E5E5E5",
+        "oklch": "oklch(0.9219 0 0)",
+        "roles": [
+          "background"
+        ],
+        "count": 6
+      },
+      {
+        "hex": "#25D366",
+        "oklch": "oklch(0.761 0.2015 149.7)",
+        "roles": [
+          "text"
+        ],
+        "count": 3
+      },
+      {
+        "hex": "#0A66C2",
+        "oklch": "oklch(0.5156 0.1632 254.7)",
+        "roles": [
+          "text"
+        ],
+        "count": 3
+      },
+      {
+        "hex": "#229ED9",
+        "oklch": "oklch(0.6623 0.1334 235.9)",
+        "roles": [
+          "text"
+        ],
+        "count": 3
+      },
+      {
+        "hex": "#007A55",
+        "oklch": "oklch(0.5128 0.11 163.6)",
+        "roles": [
+          "text"
+        ],
+        "count": 3
+      },
+      {
+        "hex": "#006045",
+        "oklch": "oklch(0.4336 0.0901 165.9)",
+        "roles": [
+          "text"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#9F0712",
+        "oklch": "oklch(0.4446 0.1774 26.8)",
+        "roles": [
+          "text"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#0062C4",
+        "oklch": "oklch(0.5072 0.1716 255.8)",
+        "roles": [
+          "background"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#0064CD",
+        "oklch": "oklch(0.5184 0.1808 256.6)",
+        "roles": [
+          "border"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#C10007",
+        "oklch": "oklch(0.5095 0.2086 28.5)",
+        "roles": [
+          "text"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#00BD7B",
+        "oklch": "oklch(0.7041 0.1606 159.5)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#FF293A",
+        "oklch": "oklch(0.6437 0.242 24.4)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      }
+    ],
+    "gradients": [
+      {
+        "value": "linear-gradient(to right bottom in oklab, rgb(0, 0, 0) 0%, rgb(0, 42, 99) 50%, rgb(0, 102, 204) 100%)",
+        "count": 1
+      }
+    ],
+    "radii": [
+      {
+        "value": "12px",
+        "count": 44
+      },
+      {
+        "value": "3.35544e+07px",
+        "count": 36
+      },
+      {
+        "value": "3px 3px 0px 0px",
+        "count": 27
+      },
+      {
+        "value": "8px",
+        "count": 24
+      },
+      {
+        "value": "0px 3px 3px 0px",
+        "count": 19
+      },
+      {
+        "value": "16px",
+        "count": 18
+      },
+      {
+        "value": "6px",
+        "count": 8
+      },
+      {
+        "value": "24px",
+        "count": 8
+      },
+      {
+        "value": "3px",
+        "count": 8
+      },
+      {
+        "value": "24px 24px 0px 0px",
+        "count": 1
+      },
+      {
+        "value": "3.35544e+07px 0px 0px 3.35544e+07px",
+        "count": 1
+      },
+      {
+        "value": "0px 3.35544e+07px 3.35544e+07px 0px",
+        "count": 1
+      }
+    ],
+    "shadows": [
+      {
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.2) 0px 16px 40px 0px",
+        "count": 2
+      },
+      {
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+        "count": 2
+      },
+      {
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0 0 0 / 0.8) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+        "count": 2
+      },
+      {
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0 0 0 / 0.08) 0px 0px 0px 1px, rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.1) 0px 1px 2px -1px",
+        "count": 1
+      },
+      {
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0 0 0 / 0.65) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+        "count": 1
+      },
+      {
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(37, 211, 102) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+        "count": 1
+      },
+      {
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(10, 102, 194) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+        "count": 1
+      },
+      {
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(34, 158, 217) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+        "count": 1
+      },
+      {
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0 0 0 / 0.08) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+        "count": 1
+      }
+    ],
+    "spacingScale": [
+      {
+        "value": "4px",
+        "count": 107
+      },
+      {
+        "value": "8px",
+        "count": 83
+      },
+      {
+        "value": "16px",
+        "count": 69
+      },
+      {
+        "value": "20px",
+        "count": 54
+      },
+      {
+        "value": "14px",
+        "count": 50
+      },
+      {
+        "value": "12px",
+        "count": 40
+      },
+      {
+        "value": "10px",
+        "count": 34
+      },
+      {
+        "value": "24px",
+        "count": 32
+      },
+      {
+        "value": "6px",
+        "count": 9
+      },
+      {
+        "value": "2px",
+        "count": 8
+      },
+      {
+        "value": "3px",
+        "count": 7
+      },
+      {
+        "value": "32px",
+        "count": 5
+      },
+      {
+        "value": "96px",
+        "count": 4
+      },
+      {
+        "value": "8px 12px",
+        "count": 3
+      },
+      {
+        "value": "4px 8px",
+        "count": 2
+      },
+      {
+        "value": "0px 48px",
+        "count": 2
+      }
+    ],
+    "breakpointsDetected": [
+      1023
+    ],
+    "easingsAndDurations": {
+      "easings": [
+        {
+          "value": "cubic-bezier(0.4, 0, 0.2, 1)",
+          "count": 53
+        },
+        {
+          "value": "cubic-bezier(0, 0, 0.2, 1)",
+          "count": 18
+        }
+      ],
+      "durations": [
+        {
+          "value": "0.15s",
+          "count": 53
+        },
+        {
+          "value": "0.2s",
+          "count": 16
+        },
+        {
+          "value": "0.3s",
+          "count": 2
+        }
+      ]
+    }
+  },
+  "typography": {
+    "displayFont": "Helvetica",
+    "bodyFont": "Geist",
+    "monoFont": "Geist Mono",
+    "loadedFontsCount": 13,
+    "licensedHostWarnings": [],
+    "scale": [
+      {
+        "tag": "h1",
+        "fontFamily": "Helvetica, Arial, sans-serif",
+        "fontSize": "36px",
+        "fontWeight": "400",
+        "lineHeight": "40.32px",
+        "letterSpacing": "-0.9px",
+        "sample": "Your tradesdeserve more than guessing."
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "Helvetica, Arial, sans-serif",
+        "fontSize": "30px",
+        "fontWeight": "400",
+        "lineHeight": "41.25px",
+        "letterSpacing": "-0.75px",
+        "sample": "Everything youneed, all in one workspace."
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "Helvetica, Arial, sans-serif",
+        "fontSize": "24px",
+        "fontWeight": "400",
+        "lineHeight": "33px",
+        "letterSpacing": "-0.6px",
+        "sample": "A public link that still feels on-brand."
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "Helvetica, Arial, sans-serif",
+        "fontSize": "18px",
+        "fontWeight": "400",
+        "lineHeight": "28px",
+        "letterSpacing": "-0.45px",
+        "sample": "Share journal"
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "Helvetica, Arial, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "20px",
+        "letterSpacing": "-0.35px",
+        "sample": "Entry streak"
+      },
+      {
+        "tag": "h3",
+        "fontFamily": "Helvetica, Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "22px",
+        "letterSpacing": "-0.4px",
+        "sample": "Journal that still reads clean months later"
+      },
+      {
+        "tag": "h3",
+        "fontFamily": "Helvetica, Arial, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "20px",
+        "letterSpacing": "-0.35px",
+        "sample": "Cumulative win rate"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Geist, \"Geist Fallback\", Arial, Helvetica, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "19.25px",
+        "letterSpacing": "normal",
+        "sample": "You can now import your Swissquote CFXD statement directly i"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Helvetica, Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "22px",
+        "letterSpacing": "normal",
+        "sample": "Start journaling like a professional."
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Helvetica, Arial, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "22.75px",
+        "letterSpacing": "normal",
+        "sample": "Private by default. Journal, review, and plan at your own pa"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "Geist, \"Geist Fallback\", Arial, Helvetica, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "sample": "Pricing"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "Geist, \"Geist Fallback\", Arial, Helvetica, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "sample": "Get started"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "Helvetica, Arial, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "sample": "Start for free"
+      },
+      {
+        "tag": "button",
+        "fontFamily": "Geist, \"Geist Fallback\", Arial, Helvetica, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "sample": "Features"
+      },
+      {
+        "tag": "button",
+        "fontFamily": "Helvetica, Arial, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "sample": "Download"
+      },
+      {
+        "tag": "nav",
+        "fontFamily": "Geist, \"Geist Fallback\", Arial, Helvetica, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "sample": "FeaturesPricingAboutSupportLog inGet started"
+      }
+    ]
+  },
+  "layout": {
+    "heroPattern": "structured-product-hero",
+    "sectionCount": 3,
+    "sections": [
+      {
+        "index": 0,
+        "tag": "div",
+        "id": "",
+        "rect": {
+          "x": 12,
+          "y": 12,
+          "width": 1416,
+          "height": 9955
+        },
+        "display": "flex",
+        "position": "static",
+        "heading": "Your tradesdeserve more than guessing."
+      },
+      {
+        "index": 1,
+        "tag": "header",
+        "id": "",
+        "rect": {
+          "x": 12,
+          "y": 76,
+          "width": 1416,
+          "height": 64
+        },
+        "display": "flex",
+        "position": "relative",
+        "heading": ""
+      },
+      {
+        "index": 2,
+        "tag": "footer",
+        "id": "",
+        "rect": {
+          "x": 12,
+          "y": 9658,
+          "width": 1416,
+          "height": 309
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": ""
+      }
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Your tradesdeserve more than guessing."
+      },
+      {
+        "level": 2,
+        "text": "Everything youneed, all in one workspace."
+      },
+      {
+        "level": 3,
+        "text": "Journal that still reads clean months later"
+      },
+      {
+        "level": 3,
+        "text": "Calendar built around sessions, not noise"
+      },
+      {
+        "level": 3,
+        "text": "Analytics, month to day"
+      },
+      {
+        "level": 3,
+        "text": "Risk tooling that stays visible, not loud"
+      },
+      {
+        "level": 3,
+        "text": "Explore when you want fresh air"
+      },
+      {
+        "level": 3,
+        "text": "Share a trade only when you choose"
+      },
+      {
+        "level": 2,
+        "text": "A public link that still feels on-brand."
+      },
+      {
+        "level": 2,
+        "text": "Share journal"
+      },
+      {
+        "level": 2,
+        "text": "Their public performance page on Explore."
+      },
+      {
+        "level": 2,
+        "text": "Trading analytics"
+      },
+      {
+        "level": 3,
+        "text": "Cumulative win rate"
+      },
+      {
+        "level": 2,
+        "text": "Entry streak"
+      },
+      {
+        "level": 2,
+        "text": "Weekly rhythm"
+      },
+      {
+        "level": 2,
+        "text": "Long vs short"
+      },
+      {
+        "level": 3,
+        "text": "Trades by time of day (UTC)"
+      },
+      {
+        "level": 3,
+        "text": "Win rate by weekday"
+      },
+      {
+        "level": 3,
+        "text": "Entry and exit windows"
+      },
+      {
+        "level": 3,
+        "text": "Trades by calendar month"
+      }
+    ],
+    "landmarks": [
+      {
+        "tag": "main",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "header",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "nav",
+        "role": "",
+        "ariaLabel": "Main"
+      },
+      {
+        "tag": "section",
+        "role": "",
+        "ariaLabel": "Sign up for aqryl"
+      },
+      {
+        "tag": "footer",
+        "role": "",
+        "ariaLabel": ""
+      }
+    ],
+    "inlineSvgCount": 40
+  },
+  "motion": {
+    "lenisDetected": false,
+    "lenisOptions": null,
+    "pinSpacerCount": 0,
+    "gsapPlugins": [],
+    "gsapEasings": [],
+    "gsapDurations": [
+      1.05,
+      1.25
+    ],
+    "scrollTriggerConfigs": [],
+    "gsapCallsCount": 0,
+    "keyframes": [
+      {
+        "name": "explore-new-posts-drop",
+        "body": "@keyframes explore-new-posts-drop { \n  0% { opacity: 0; transform: translateY(-10px) scale(0.94); }\n  100% { opacity: 1; transform: translateY(0px) scale(1); }\n}"
+      },
+      {
+        "name": "feed-roll-up",
+        "body": "@keyframes feed-roll-up { \n  0% { transform: translateY(0px); }\n  100% { transform: translateY(-50%); }\n}"
+      },
+      {
+        "name": "feed-roll-down",
+        "body": "@keyframes feed-roll-down { \n  0% { transform: translateY(-50%); }\n  100% { transform: translateY(0px); }\n}"
+      },
+      {
+        "name": "feed-heart-pop",
+        "body": "@keyframes feed-heart-pop { \n  0% { transform: scale(1); }\n  30% { transform: scale(1.35); }\n  60% { transform: scale(0.9); }\n  100% { transform: scale(1); }\n}"
+      },
+      {
+        "name": "spin",
+        "body": "@keyframes spin { \n  100% { transform: rotate(360deg); }\n}"
+      },
+      {
+        "name": "pulse",
+        "body": "@keyframes pulse { \n  50% { opacity: 0.5; }\n}"
+      },
+      {
+        "name": "rough-notation-dash",
+        "body": "@keyframes rough-notation-dash { \n  100% { stroke-dashoffset: 0; }\n}"
+      }
+    ],
+    "scrollMotionHighlights": [
+      {
+        "scrollPct": 17,
+        "changedCount": 6,
+        "samples": [
+          {
+            "selector": "div.min-w-0.shrink-0",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 0.001208)",
+            "transformAfter": "none",
+            "opacityBefore": "0.999905",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.min-w-0.shrink-0",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 0.0521638)",
+            "transformAfter": "none",
+            "opacityBefore": "0.996147",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.max-w-md.shrink-0",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 12)",
+            "transformAfter": "none",
+            "opacityBefore": "0",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.isolate.flex",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 12)",
+            "transformAfter": "none",
+            "opacityBefore": "0",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 33,
+        "changedCount": 9,
+        "samples": [
+          {
+            "selector": "div.max-w-md.shrink-0",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 12)",
+            "transformAfter": "none",
+            "opacityBefore": "0",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.isolate.flex",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 12)",
+            "transformAfter": "none",
+            "opacityBefore": "0",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.flex.min-h-0",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 42)",
+            "transformAfter": "none",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.min-h-0.w-full",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 12)",
+            "transformAfter": "none",
+            "opacityBefore": "0",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 50,
+        "changedCount": 1,
+        "samples": [
+          {
+            "selector": "div.sticky.w-full",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 14)",
+            "transformAfter": "none",
+            "opacityBefore": "0",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 83,
+        "changedCount": 2,
+        "samples": [
+          {
+            "selector": "div.max-w-xl",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 14)",
+            "transformAfter": "none",
+            "opacityBefore": "0",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.mt-8.sm:mt-10",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 14)",
+            "transformAfter": "none",
+            "opacityBefore": "0",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 100,
+        "changedCount": 1,
+        "samples": [
+          {
+            "selector": "div.mt-8.space-y-2",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 14)",
+            "transformAfter": "none",
+            "opacityBefore": "0",
+            "opacityAfter": "1"
+          }
+        ]
+      }
+    ],
+    "rafSampleCount": 8,
+    "interactions": [
+      {
+        "selector": "button.shrink-0.inline-flex",
+        "tag": "button",
+        "text": "",
+        "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), outline-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-from 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-via 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-to 0.15s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.15s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.15s cubic-bezier(0.4, 0, 0.2, 1), transform 0.15s cubic-bezier(0.4, 0, 0.2, 1), translate 0.15s cubic-bezier(0.4, 0, 0.2, 1), scale 0.15s cubic-bezier(0.4, 0, 0.2, 1), rotate 0.15s cubic-bezier(0.4, 0, 0.2, 1), filter 0.15s cubic-bezier(0.4, 0, 0.2, 1), -webkit-backdrop-filter 0.15s cubic-bezier(0.4, 0, 0.2, 1), backdrop-filter 0.15s cubic-bezier(0.4, 0, 0.2, 1), display 0.15s cubic-bezier(0.4, 0, 0.2, 1), content-visibility 0.15s cubic-bezier(0.4, 0, 0.2, 1), overlay 0.15s cubic-bezier(0.4, 0, 0.2, 1), pointer-events 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "oklab(0.999994 0.0000455678 0.0000200868 / 0.75)",
+            "after": "rgb(255, 255, 255)"
+          },
+          "backgroundColor": {
+            "before": "rgba(0, 0, 0, 0)",
+            "after": "oklab(0.999994 0.0000455678 0.0000200868 / 0.1)"
+          },
+          "borderColor": {
+            "before": "oklab(0.999994 0.0000455678 0.0000200868 / 0.75)",
+            "after": "rgb(255, 255, 255)"
+          }
+        }
+      },
+      {
+        "selector": "a.inline-flex.shrink-0",
+        "tag": "a",
+        "text": "",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button.rounded-lg.px-3",
+        "tag": "button",
+        "text": "Features",
+        "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), outline-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-from 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-via 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-to 0.15s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.15s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.15s cubic-bezier(0.4, 0, 0.2, 1), transform 0.15s cubic-bezier(0.4, 0, 0.2, 1), translate 0.15s cubic-bezier(0.4, 0, 0.2, 1), scale 0.15s cubic-bezier(0.4, 0, 0.2, 1), rotate 0.15s cubic-bezier(0.4, 0, 0.2, 1), filter 0.15s cubic-bezier(0.4, 0, 0.2, 1), -webkit-backdrop-filter 0.15s cubic-bezier(0.4, 0, 0.2, 1), backdrop-filter 0.15s cubic-bezier(0.4, 0, 0.2, 1), display 0.15s cubic-bezier(0.4, 0, 0.2, 1), content-visibility 0.15s cubic-bezier(0.4, 0, 0.2, 1), overlay 0.15s cubic-bezier(0.4, 0, 0.2, 1), pointer-events 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "default",
+        "changes": {
+          "color": {
+            "before": "oklab(0 0 0 / 0.65)",
+            "after": "rgb(0, 0, 0)"
+          },
+          "backgroundColor": {
+            "before": "rgba(0, 0, 0, 0)",
+            "after": "oklab(0 0 0 / 0.06)"
+          },
+          "borderColor": {
+            "before": "oklab(0 0 0 / 0.65)",
+            "after": "rgb(0, 0, 0)"
+          }
+        }
+      },
+      {
+        "selector": "a.rounded-lg.px-3",
+        "tag": "a",
+        "text": "Pricing",
+        "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), outline-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-from 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-via 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-to 0.15s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.15s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.15s cubic-bezier(0.4, 0, 0.2, 1), transform 0.15s cubic-bezier(0.4, 0, 0.2, 1), translate 0.15s cubic-bezier(0.4, 0, 0.2, 1), scale 0.15s cubic-bezier(0.4, 0, 0.2, 1), rotate 0.15s cubic-bezier(0.4, 0, 0.2, 1), filter 0.15s cubic-bezier(0.4, 0, 0.2, 1), -webkit-backdrop-filter 0.15s cubic-bezier(0.4, 0, 0.2, 1), backdrop-filter 0.15s cubic-bezier(0.4, 0, 0.2, 1), display 0.15s cubic-bezier(0.4, 0, 0.2, 1), content-visibility 0.15s cubic-bezier(0.4, 0, 0.2, 1), overlay 0.15s cubic-bezier(0.4, 0, 0.2, 1), pointer-events 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "oklab(0 0 0 / 0.65)",
+            "after": "rgb(0, 0, 0)"
+          },
+          "backgroundColor": {
+            "before": "rgba(0, 0, 0, 0)",
+            "after": "oklab(0 0 0 / 0.06)"
+          },
+          "borderColor": {
+            "before": "oklab(0 0 0 / 0.65)",
+            "after": "rgb(0, 0, 0)"
+          }
+        }
+      },
+      {
+        "selector": "a.rounded-lg.px-3",
+        "tag": "a",
+        "text": "About",
+        "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), outline-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-from 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-via 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-to 0.15s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.15s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.15s cubic-bezier(0.4, 0, 0.2, 1), transform 0.15s cubic-bezier(0.4, 0, 0.2, 1), translate 0.15s cubic-bezier(0.4, 0, 0.2, 1), scale 0.15s cubic-bezier(0.4, 0, 0.2, 1), rotate 0.15s cubic-bezier(0.4, 0, 0.2, 1), filter 0.15s cubic-bezier(0.4, 0, 0.2, 1), -webkit-backdrop-filter 0.15s cubic-bezier(0.4, 0, 0.2, 1), backdrop-filter 0.15s cubic-bezier(0.4, 0, 0.2, 1), display 0.15s cubic-bezier(0.4, 0, 0.2, 1), content-visibility 0.15s cubic-bezier(0.4, 0, 0.2, 1), overlay 0.15s cubic-bezier(0.4, 0, 0.2, 1), pointer-events 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "oklab(0 0 0 / 0.65)",
+            "after": "rgb(0, 0, 0)"
+          },
+          "backgroundColor": {
+            "before": "rgba(0, 0, 0, 0)",
+            "after": "oklab(0 0 0 / 0.06)"
+          },
+          "borderColor": {
+            "before": "oklab(0 0 0 / 0.65)",
+            "after": "rgb(0, 0, 0)"
+          }
+        }
+      },
+      {
+        "selector": "a.rounded-lg.px-3",
+        "tag": "a",
+        "text": "Support",
+        "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), outline-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-from 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-via 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-to 0.15s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.15s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.15s cubic-bezier(0.4, 0, 0.2, 1), transform 0.15s cubic-bezier(0.4, 0, 0.2, 1), translate 0.15s cubic-bezier(0.4, 0, 0.2, 1), scale 0.15s cubic-bezier(0.4, 0, 0.2, 1), rotate 0.15s cubic-bezier(0.4, 0, 0.2, 1), filter 0.15s cubic-bezier(0.4, 0, 0.2, 1), -webkit-backdrop-filter 0.15s cubic-bezier(0.4, 0, 0.2, 1), backdrop-filter 0.15s cubic-bezier(0.4, 0, 0.2, 1), display 0.15s cubic-bezier(0.4, 0, 0.2, 1), content-visibility 0.15s cubic-bezier(0.4, 0, 0.2, 1), overlay 0.15s cubic-bezier(0.4, 0, 0.2, 1), pointer-events 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "oklab(0 0 0 / 0.65)",
+            "after": "rgb(0, 0, 0)"
+          },
+          "backgroundColor": {
+            "before": "rgba(0, 0, 0, 0)",
+            "after": "oklab(0 0 0 / 0.06)"
+          },
+          "borderColor": {
+            "before": "oklab(0 0 0 / 0.65)",
+            "after": "rgb(0, 0, 0)"
+          }
+        }
+      },
+      {
+        "selector": "a.rounded-lg.px-3",
+        "tag": "a",
+        "text": "Log in",
+        "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), outline-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-from 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-via 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-to 0.15s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.15s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.15s cubic-bezier(0.4, 0, 0.2, 1), transform 0.15s cubic-bezier(0.4, 0, 0.2, 1), translate 0.15s cubic-bezier(0.4, 0, 0.2, 1), scale 0.15s cubic-bezier(0.4, 0, 0.2, 1), rotate 0.15s cubic-bezier(0.4, 0, 0.2, 1), filter 0.15s cubic-bezier(0.4, 0, 0.2, 1), -webkit-backdrop-filter 0.15s cubic-bezier(0.4, 0, 0.2, 1), backdrop-filter 0.15s cubic-bezier(0.4, 0, 0.2, 1), display 0.15s cubic-bezier(0.4, 0, 0.2, 1), content-visibility 0.15s cubic-bezier(0.4, 0, 0.2, 1), overlay 0.15s cubic-bezier(0.4, 0, 0.2, 1), pointer-events 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "oklab(0 0 0 / 0.65)",
+            "after": "rgb(0, 0, 0)"
+          },
+          "backgroundColor": {
+            "before": "rgba(0, 0, 0, 0)",
+            "after": "oklab(0 0 0 / 0.06)"
+          },
+          "borderColor": {
+            "before": "oklab(0 0 0 / 0.65)",
+            "after": "rgb(0, 0, 0)"
+          }
+        }
+      },
+      {
+        "selector": "a.rounded-lg.bg-[#0066cc]",
+        "tag": "a",
+        "text": "Get started",
+        "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), outline-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-from 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-via 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-to 0.15s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.15s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.15s cubic-bezier(0.4, 0, 0.2, 1), transform 0.15s cubic-bezier(0.4, 0, 0.2, 1), translate 0.15s cubic-bezier(0.4, 0, 0.2, 1), scale 0.15s cubic-bezier(0.4, 0, 0.2, 1), rotate 0.15s cubic-bezier(0.4, 0, 0.2, 1), filter 0.15s cubic-bezier(0.4, 0, 0.2, 1), -webkit-backdrop-filter 0.15s cubic-bezier(0.4, 0, 0.2, 1), backdrop-filter 0.15s cubic-bezier(0.4, 0, 0.2, 1), display 0.15s cubic-bezier(0.4, 0, 0.2, 1), content-visibility 0.15s cubic-bezier(0.4, 0, 0.2, 1), overlay 0.15s cubic-bezier(0.4, 0, 0.2, 1), pointer-events 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "pointer",
+        "changes": {
+          "backgroundColor": {
+            "before": "rgb(0, 102, 204)",
+            "after": "rgb(0, 85, 179)"
+          }
+        }
+      },
+      {
+        "selector": "a.inline-flex.cursor-pointer",
+        "tag": "a",
+        "text": "Start for free",
+        "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), outline-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-from 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-via 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-to 0.15s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.15s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.15s cubic-bezier(0.4, 0, 0.2, 1), transform 0.15s cubic-bezier(0.4, 0, 0.2, 1), translate 0.15s cubic-bezier(0.4, 0, 0.2, 1), scale 0.15s cubic-bezier(0.4, 0, 0.2, 1), rotate 0.15s cubic-bezier(0.4, 0, 0.2, 1), filter 0.15s cubic-bezier(0.4, 0, 0.2, 1), -webkit-backdrop-filter 0.15s cubic-bezier(0.4, 0, 0.2, 1), backdrop-filter 0.15s cubic-bezier(0.4, 0, 0.2, 1), display 0.15s cubic-bezier(0.4, 0, 0.2, 1), content-visibility 0.15s cubic-bezier(0.4, 0, 0.2, 1), overlay 0.15s cubic-bezier(0.4, 0, 0.2, 1), pointer-events 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "pointer",
+        "changes": {
+          "backgroundColor": {
+            "before": "rgb(0, 102, 204)",
+            "after": "rgb(0, 85, 179)"
+          }
+        }
+      },
+      {
+        "selector": "a",
+        "tag": "a",
+        "text": "",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      }
+    ]
+  },
+  "webgl": {
+    "enginesDetected": [],
+    "contextsCount": 0,
+    "totalDrawCalls": 0,
+    "customShaderCount": 0,
+    "activeShaderCount": 0,
+    "postProcessingPasses": [],
+    "threeMaterials": [],
+    "shaderUniformNames": [],
+    "sampleUniforms": [],
+    "sceneSummary": [],
+    "gpuStats": {
+      "totalFboPasses": 0,
+      "totalInstancedDraws": 0,
+      "maxInstanceCount": 0,
+      "totalUploadedBufferKb": 0,
+      "gpuTexturesCount": 0
+    }
+  }
+}

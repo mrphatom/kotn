@@ -1,0 +1,746 @@
+{
+  "slug": "henrietta.wearetattoodigital.com",
+  "url": "https://henrietta.wearetattoodigital.com",
+  "hostname": "henrietta.wearetattoodigital.com",
+  "title": "Henrietta Said : Scandalously Spicy",
+  "description": "It’s hard to contain this kind of spiciness. That’s why we’re bringing our scandalously spicy selves to the mainstream with bold wing-flavored peanuts",
+  "capturedAt": "2026-12-07T18:49:34.565Z",
+  "updatedAt": "2026-12-07T18:52:51.045Z",
+  "captureDirs": [
+    "/tmp/sitecraft-henrietta.wearetattoodigital.com-1796669340963"
+  ],
+  "thumbnails": {
+    "desktop": "/home/boxd/.sitecraft/vault/thumbs/henrietta.wearetattoodigital.com-desktop.png"
+  },
+  "category": "food",
+  "subcategories": [
+    "ecommerce"
+  ],
+  "rating": 5,
+  "favorite": true,
+  "mode": "light",
+  "tags": [
+    "cpg-snacks",
+    "css-motion-transforms",
+    "custom-cursor",
+    "dtc",
+    "food",
+    "gsap",
+    "lenis",
+    "lenis-smooth-scroll",
+    "light",
+    "micro-interactions",
+    "monumental-type",
+    "parallax-floating",
+    "scrolltrigger",
+    "splittext",
+    "webgl-interactive-hero",
+    "webgl-three-js"
+  ],
+  "vibe": "Bold, cheeky CPG snack brand powered by Lenis + 30 GSAP/ScrollTrigger parallax animations, monumental 403px Sink display type, kimchi-red/blush/lemon flavor blocking, and custom SVG cursor",
+  "strengths": [
+    "GSAP choreography (CustomEase, ScrollSmoother, ScrollTrigger, SplitText)",
+    "Lenis smooth-scroll inertia",
+    "8 measured hover/transition states"
+  ],
+  "notes": [
+    "Lenis + GSAP choreography (30 runtime calls, 9 ScrollTriggers, SplitText, CustomEase) with 71 floating-peanut parallax nodes across 19,740px scroll, 185 assets, and 11 recovered source maps",
+    "Bold spicy-snack CPG palette: blush #E3A898, kimchi red #D32929, warm stone #EAE6E3, roasted brown #8B231A, lemon #EFC415, flame orange #F45016, and charcoal #2D2A26",
+    "Monumental Sink display typography (403px flavor headlines, 172px hero H1), custom SVG pointer cursor, and /scandal-pages route transition"
+  ],
+  "stack": {
+    "libraries": [
+      "GSAP",
+      "ScrollTrigger",
+      "Lenis",
+      "WebGL / Three.js",
+      "CSS / Motion Transforms"
+    ],
+    "frameworkPayloads": [],
+    "scrollHeight": 19740,
+    "wordCount": 615,
+    "canvasCount": 2,
+    "svgCount": 19,
+    "videoCount": 1
+  },
+  "design": {
+    "pageBackground": "#E3A898",
+    "pageText": "#333333",
+    "cssVariables": {
+      "--body": "#e3a898",
+      "--kimchi-red": "#d32929",
+      "--light-grey": "#eae6e3",
+      "--brown-chicken": "#8b231a",
+      "--orange": "#f45016",
+      "--lemon": "#efc415",
+      "--dark": "#2d2a26",
+      "--white": "#fff",
+      "--black": "#0E0E0E",
+      "--salmon": "#f7894e",
+      "--dark-red": "#761615",
+      "--blush": "#e3a898",
+      "--hst-duration-exit": "0.8s",
+      "--hst-duration-enter": "0.95s",
+      "--hst-easing": "cubic-bezier(0.76, 0, 0.24, 1)",
+      "--hst-scale": "0.9",
+      "--hst-opacity": "0.6",
+      "--hst-bg": "0, 0, 0",
+      "--hst-bg-opacity": "0.4",
+      "--cursor-cdn": "url(\"https://cdn.prod.website-files.com/67795d2b8c4e46abad8a139d/\")"
+    },
+    "colors": [
+      {
+        "hex": "#2D2A26",
+        "oklch": "oklch(0.2868 0.0084 75.2)",
+        "roles": [
+          "text",
+          "background",
+          "border"
+        ],
+        "count": 374
+      },
+      {
+        "hex": "#333333",
+        "oklch": "oklch(0.3211 0 0)",
+        "roles": [
+          "text"
+        ],
+        "count": 282
+      },
+      {
+        "hex": "#EAE6E3",
+        "oklch": "oklch(0.9272 0.0059 59.6)",
+        "roles": [
+          "background",
+          "text"
+        ],
+        "count": 269
+      },
+      {
+        "hex": "#8B231A",
+        "oklch": "oklch(0.4241 0.141 29.3)",
+        "roles": [
+          "background",
+          "text",
+          "border"
+        ],
+        "count": 93
+      },
+      {
+        "hex": "#E3A898",
+        "oklch": "oklch(0.7827 0.0738 35.7)",
+        "roles": [
+          "background",
+          "text"
+        ],
+        "count": 85
+      },
+      {
+        "hex": "#EFC415",
+        "oklch": "oklch(0.8339 0.1676 92.4)",
+        "roles": [
+          "background",
+          "text",
+          "border"
+        ],
+        "count": 34
+      },
+      {
+        "hex": "#D32929",
+        "oklch": "oklch(0.563 0.2049 26.9)",
+        "roles": [
+          "background",
+          "text",
+          "border"
+        ],
+        "count": 32
+      },
+      {
+        "hex": "#F45016",
+        "oklch": "oklch(0.6533 0.2093 37)",
+        "roles": [
+          "background",
+          "text",
+          "border"
+        ],
+        "count": 25
+      },
+      {
+        "hex": "#222222",
+        "oklch": "oklch(0.252 0 0)",
+        "roles": [
+          "text"
+        ],
+        "count": 7
+      },
+      {
+        "hex": "#000000",
+        "oklch": "oklch(0 0 0)",
+        "roles": [
+          "background"
+        ],
+        "count": 5
+      },
+      {
+        "hex": "#FFFFFF",
+        "oklch": "oklch(1 0 0)",
+        "roles": [
+          "text"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#0C0C0C",
+        "oklch": "oklch(0.1543 0 0)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      }
+    ],
+    "gradients": [],
+    "radii": [
+      {
+        "value": "100%",
+        "count": 38
+      },
+      {
+        "value": "5px",
+        "count": 16
+      },
+      {
+        "value": "17.28px",
+        "count": 10
+      },
+      {
+        "value": "0%",
+        "count": 6
+      },
+      {
+        "value": "14.4px",
+        "count": 5
+      },
+      {
+        "value": "5px 5px 0px 0px",
+        "count": 1
+      },
+      {
+        "value": "2.88px",
+        "count": 1
+      }
+    ],
+    "shadows": [
+      {
+        "value": "rgba(139, 35, 26, 0.3) 0px 0px 11px 0px",
+        "count": 8
+      }
+    ],
+    "spacingScale": [
+      {
+        "value": "28.8px",
+        "count": 24
+      },
+      {
+        "value": "14.4px",
+        "count": 23
+      },
+      {
+        "value": "43.2px",
+        "count": 8
+      },
+      {
+        "value": "20px",
+        "count": 6
+      },
+      {
+        "value": "7.2px",
+        "count": 5
+      },
+      {
+        "value": "24px",
+        "count": 5
+      },
+      {
+        "value": "21px",
+        "count": 5
+      },
+      {
+        "value": "3px",
+        "count": 4
+      },
+      {
+        "value": "10px",
+        "count": 4
+      },
+      {
+        "value": "45px",
+        "count": 4
+      },
+      {
+        "value": "57.6px",
+        "count": 4
+      },
+      {
+        "value": "5px",
+        "count": 4
+      },
+      {
+        "value": "4.32px",
+        "count": 4
+      },
+      {
+        "value": "16px",
+        "count": 3
+      },
+      {
+        "value": "65px",
+        "count": 3
+      },
+      {
+        "value": "21.6px",
+        "count": 2
+      }
+    ],
+    "breakpointsDetected": [
+      479,
+      480,
+      767,
+      768,
+      991,
+      992,
+      1024,
+      1200,
+      1400
+    ],
+    "easingsAndDurations": {
+      "easings": [],
+      "durations": []
+    }
+  },
+  "typography": {
+    "displayFont": "Arial",
+    "bodyFont": null,
+    "monoFont": null,
+    "loadedFontsCount": 5,
+    "licensedHostWarnings": [],
+    "scale": [
+      {
+        "tag": "h1",
+        "fontFamily": "Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+        "fontSize": "38px",
+        "fontWeight": "700",
+        "lineHeight": "44px",
+        "letterSpacing": "normal",
+        "sample": "home"
+      },
+      {
+        "tag": "h1",
+        "fontFamily": "Sink, Impact, sans-serif",
+        "fontSize": "172.8px",
+        "fontWeight": "400",
+        "lineHeight": "155.52px",
+        "letterSpacing": "normal",
+        "sample": "scandalously spicy snacks"
+      },
+      {
+        "tag": "h1",
+        "fontFamily": "Sink, Impact, sans-serif",
+        "fontSize": "403.2px",
+        "fontWeight": "900",
+        "lineHeight": "362.88px",
+        "letterSpacing": "4.32px",
+        "sample": "kimchi"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "14px",
+        "letterSpacing": "normal",
+        "sample": "home"
+      },
+      {
+        "tag": "nav",
+        "fontFamily": "Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "sample": "ancho kimchinashville hot chickenoriginal buffalolemon peppe"
+      }
+    ]
+  },
+  "layout": {
+    "heroPattern": "webgl-interactive-hero",
+    "sectionCount": 0,
+    "sections": [],
+    "headings": [
+      {
+        "level": 1,
+        "text": "home"
+      },
+      {
+        "level": 1,
+        "text": "scandal pages"
+      },
+      {
+        "level": 1,
+        "text": "our story"
+      },
+      {
+        "level": 1,
+        "text": "press"
+      },
+      {
+        "level": 1,
+        "text": "contact us"
+      },
+      {
+        "level": 1,
+        "text": "scandalously spicy snacks"
+      },
+      {
+        "level": 1,
+        "text": "kimchi"
+      },
+      {
+        "level": 1,
+        "text": "chicken"
+      },
+      {
+        "level": 1,
+        "text": "buffalo"
+      },
+      {
+        "level": 1,
+        "text": "pepper"
+      },
+      {
+        "level": 1,
+        "text": "7 grams protein"
+      },
+      {
+        "level": 1,
+        "text": "2 grams of fiber"
+      },
+      {
+        "level": 1,
+        "text": "Wing Flavored"
+      },
+      {
+        "level": 1,
+        "text": "Vegan Ingredients"
+      },
+      {
+        "level": 1,
+        "text": "Keto Friendly"
+      },
+      {
+        "level": 1,
+        "text": "XL Virginia Peanuts"
+      },
+      {
+        "level": 1,
+        "text": "Some call us spicy"
+      },
+      {
+        "level": 1,
+        "text": "Don’t Just Take Our Word for It"
+      },
+      {
+        "level": 1,
+        "text": "LR"
+      },
+      {
+        "level": 1,
+        "text": "Lauren Rodriguez"
+      }
+    ],
+    "landmarks": [
+      {
+        "tag": "nav",
+        "role": "",
+        "ariaLabel": ""
+      }
+    ],
+    "inlineSvgCount": 19
+  },
+  "motion": {
+    "lenisDetected": true,
+    "lenisOptions": null,
+    "pinSpacerCount": 0,
+    "gsapPlugins": [
+      "CustomEase",
+      "ScrollSmoother",
+      "ScrollTrigger",
+      "SplitText"
+    ],
+    "gsapEasings": [
+      "expo",
+      "none",
+      "power2.out",
+      "power4"
+    ],
+    "gsapDurations": [
+      1.56,
+      1.6,
+      1.62,
+      1.64,
+      2,
+      2.02,
+      2.31,
+      2.37,
+      3.19,
+      8
+    ],
+    "scrollTriggerConfigs": [],
+    "gsapCallsCount": 30,
+    "keyframes": [
+      {
+        "name": "spin",
+        "body": "@keyframes spin { \n  0% { transform: rotate(0deg); }\n  100% { transform: rotate(360deg); }\n}"
+      },
+      {
+        "name": "hst-bg-dim",
+        "body": "@keyframes hst-bg-dim { \n  0% { background-color: rgba(var(--hst-bg), 0); }\n  100% { background-color: rgba(var(--hst-bg), var(--hst-bg-opacity)); }\n}"
+      },
+      {
+        "name": "hst-exit",
+        "body": "@keyframes hst-exit { \n  0% { transform: scale(1); opacity: 1; }\n  100% { transform: scale(var(--hst-scale)); opacity: var(--hst-opacity); }\n}"
+      },
+      {
+        "name": "hst-enter",
+        "body": "@keyframes hst-enter { \n  0% { clip-path: inset(100% 0% 0%); }\n  100% { clip-path: inset(0%); }\n}"
+      },
+      {
+        "name": "scroll",
+        "body": "@keyframes scroll { \n  0% { transform: translateX(0px); }\n  100% { transform: translateX(calc(-100% - 1rem)); }\n}"
+      }
+    ],
+    "scrollMotionHighlights": [
+      {
+        "scrollPct": 25,
+        "changedCount": 24,
+        "samples": [
+          {
+            "selector": "div.scroll-overlay",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacityBefore": "0.3042",
+            "opacityAfter": "0.32"
+          },
+          {
+            "selector": "div.peanuts-overlay",
+            "transformBefore": "matrix(0.8972, 0, 0, 0.8972, 0, 0)",
+            "transformAfter": "matrix(0.8962, 0, 0, 0.8962, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "img.nut-img.is-15",
+            "transformBefore": "matrix(1.01204, -0.0108105, 0.0108105, 1.01204, 9.27, 6.71)",
+            "transformAfter": "matrix(1.01192, -0.0466945, 0.0466945, 1.01192, 16.06, 17.25)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "img.nut-img.is-14",
+            "transformBefore": "matrix(0.987075, -0.00702902, 0.00702902, 0.987075, 16.88, 5.05)",
+            "transformAfter": "matrix(0.987193, 0.0399259, -0.0399259, 0.987193, 21.22, -0.32)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 50,
+        "changedCount": 71,
+        "samples": [
+          {
+            "selector": "div.scroll-overlay",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacityBefore": "0.32",
+            "opacityAfter": "0.6"
+          },
+          {
+            "selector": "div.peanuts-overlay",
+            "transformBefore": "matrix(0.8962, 0, 0, 0.8962, 0, 0)",
+            "transformAfter": "matrix(0.9, 0, 0, 0.9, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "img.nut-img.is-15",
+            "transformBefore": "matrix(1.01192, -0.0466945, 0.0466945, 1.01192, 16.06, 17.25)",
+            "transformAfter": "matrix(1.00938, -0.0684411, 0.0684411, 1.00938, 4.13, 9.93)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "img.nut-img.is-14",
+            "transformBefore": "matrix(0.987193, 0.0399259, -0.0399259, 0.987193, 21.22, -0.32)",
+            "transformAfter": "matrix(0.989869, 0.0679685, -0.0679685, 0.989869, 4.77, 2.16)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 75,
+        "changedCount": 46,
+        "samples": [
+          {
+            "selector": "img.nut-img.is-15",
+            "transformBefore": "matrix(1.00938, -0.0684411, 0.0684411, 1.00938, 4.13, 9.93)",
+            "transformAfter": "matrix(1.00722, -0.0693363, 0.0693363, 1.00722, 7.22, 7.45)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "img.nut-img.is-14",
+            "transformBefore": "matrix(0.989869, 0.0679685, -0.0679685, 0.989869, 4.77, 2.16)",
+            "transformAfter": "matrix(0.994451, 0.0654064, -0.0654064, 0.994451, -0.4, 9.61)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "img.nut-img.is-13",
+            "transformBefore": "matrix(1.00642, 0.058206, -0.058206, 1.00642, -4.47, 1.97)",
+            "transformAfter": "matrix(1.00961, 0.039862, -0.039862, 1.00961, -0.89, 8.11)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "img.nut-img.is-12",
+            "transformBefore": "matrix(1.00725, 0.00958134, -0.00958134, 1.00725, 7.79, -0.22)",
+            "transformAfter": "matrix(1.01034, -0.026845, 0.026845, 1.01034, 8.3, -8.8)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 100,
+        "changedCount": 19,
+        "samples": [
+          {
+            "selector": "img.nut-img.is-15",
+            "transformBefore": "matrix(1.00722, -0.0693363, 0.0693363, 1.00722, 7.22, 7.45)",
+            "transformAfter": "matrix(1.00705, -0.0688656, 0.0688656, 1.00705, 7.4, 6.97)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "img.nut-img.is-14",
+            "transformBefore": "matrix(0.994451, 0.0654064, -0.0654064, 0.994451, -0.4, 9.61)",
+            "transformAfter": "matrix(0.994922, 0.0643387, -0.0643387, 0.994922, -0.85, 9.81)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "img.nut-img.is-13",
+            "transformBefore": "matrix(1.00961, 0.039862, -0.039862, 1.00961, -0.89, 8.11)",
+            "transformAfter": "matrix(1.00988, 0.0380721, -0.0380721, 1.00988, -0.58, 8.45)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "img.nut-img.is-12",
+            "transformBefore": "matrix(1.01034, -0.026845, 0.026845, 1.01034, 8.3, -8.8)",
+            "transformAfter": "matrix(1.01047, -0.0296193, 0.0296193, 1.01047, 8.19, -9.17)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      }
+    ],
+    "rafSampleCount": 0,
+    "interactions": [
+      {
+        "selector": "a.nav-link-block.w-inline-block",
+        "tag": "a",
+        "text": "home",
+        "transition": "all",
+        "cursor": "url(\"https://cdn.prod.website-files.com/69fc9bd208ea045856fc2c0a/6a3d021ad8e8ec29af3f1ba9_44b276b615acbcb903f0c7600b27caa2_pointer.svg\"), pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.nav-link-block.w-inline-block",
+        "tag": "a",
+        "text": "scandal pages",
+        "transition": "all",
+        "cursor": "url(\"https://cdn.prod.website-files.com/69fc9bd208ea045856fc2c0a/6a3d021ad8e8ec29af3f1ba9_44b276b615acbcb903f0c7600b27caa2_pointer.svg\"), pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.nav-link-block.w-inline-block",
+        "tag": "a",
+        "text": "our story",
+        "transition": "all",
+        "cursor": "url(\"https://cdn.prod.website-files.com/69fc9bd208ea045856fc2c0a/6a3d021ad8e8ec29af3f1ba9_44b276b615acbcb903f0c7600b27caa2_pointer.svg\"), pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.nav-link-block.w-inline-block",
+        "tag": "a",
+        "text": "press",
+        "transition": "all",
+        "cursor": "url(\"https://cdn.prod.website-files.com/69fc9bd208ea045856fc2c0a/6a3d021ad8e8ec29af3f1ba9_44b276b615acbcb903f0c7600b27caa2_pointer.svg\"), pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.nav-link-block.w-inline-block",
+        "tag": "a",
+        "text": "contact us",
+        "transition": "all",
+        "cursor": "url(\"https://cdn.prod.website-files.com/69fc9bd208ea045856fc2c0a/6a3d021ad8e8ec29af3f1ba9_44b276b615acbcb903f0c7600b27caa2_pointer.svg\"), pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.logo-wrapper.w-inline-block",
+        "tag": "a",
+        "text": "",
+        "transition": "all",
+        "cursor": "url(\"https://cdn.prod.website-files.com/69fc9bd208ea045856fc2c0a/6a3d021ad8e8ec29af3f1ba9_44b276b615acbcb903f0c7600b27caa2_pointer.svg\"), pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.header-button.hidden",
+        "tag": "a",
+        "text": "our products",
+        "transition": "all",
+        "cursor": "url(\"https://cdn.prod.website-files.com/69fc9bd208ea045856fc2c0a/6a3d021ad8e8ec29af3f1ba9_44b276b615acbcb903f0c7600b27caa2_pointer.svg\"), pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.search-button.w-inline-block",
+        "tag": "a",
+        "text": "",
+        "transition": "all",
+        "cursor": "url(\"https://cdn.prod.website-files.com/69fc9bd208ea045856fc2c0a/6a3d021ad8e8ec29af3f1ba9_44b276b615acbcb903f0c7600b27caa2_pointer.svg\"), pointer",
+        "changes": {}
+      }
+    ]
+  },
+  "webgl": {
+    "enginesDetected": [],
+    "contextsCount": 0,
+    "totalDrawCalls": 0,
+    "customShaderCount": 0,
+    "activeShaderCount": 0,
+    "postProcessingPasses": [],
+    "threeMaterials": [],
+    "shaderUniformNames": [],
+    "sampleUniforms": [],
+    "sceneSummary": [],
+    "gpuStats": {
+      "totalFboPasses": 0,
+      "totalInstancedDraws": 0,
+      "maxInstanceCount": 0,
+      "totalUploadedBufferKb": 0,
+      "gpuTexturesCount": 0
+    }
+  }
+}

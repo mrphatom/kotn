@@ -1,0 +1,760 @@
+{
+  "slug": "exp.fiddle.digital",
+  "url": "https://exp.fiddle.digital",
+  "hostname": "exp.fiddle.digital",
+  "title": "Fiddle.Digital — Experiments",
+  "description": "Ideas taking shape through code and design.",
+  "capturedAt": "2026-12-07T18:52:07.351Z",
+  "updatedAt": "2026-12-07T18:52:51.076Z",
+  "captureDirs": [
+    "/tmp/sitecraft-exp.fiddle.digital-1796669408680"
+  ],
+  "thumbnails": {
+    "desktop": "/home/boxd/.sitecraft/vault/thumbs/exp.fiddle.digital-desktop.png"
+  },
+  "category": "studio",
+  "subcategories": [
+    "gaming"
+  ],
+  "rating": 5,
+  "favorite": true,
+  "mode": "light",
+  "tags": [
+    "custom-shaders",
+    "gltf-3d",
+    "gradients",
+    "gsap",
+    "instanced-mesh",
+    "light",
+    "micro-interactions",
+    "monospace-hud",
+    "nuxt",
+    "post-processing",
+    "sound-design",
+    "studio",
+    "three-js",
+    "threejs",
+    "webgl",
+    "webgl-interactive-hero",
+    "webgl-lab",
+    "webgl-three-js"
+  ],
+  "vibe": "Experimental Three.js WebGL2 creative lab in Nuxt featuring 58 active custom shaders, 1,301 FBO passes, 1,153 instanced draws, EffectComposer post-processing, and ultra-minimal KHTekaMono HUD chrome",
+  "strengths": [
+    "Three.js 3D scene (58 custom shaders)",
+    "GSAP choreography (SplitText)",
+    "1 layered CSS gradient(s)",
+    "7 measured hover/transition states",
+    "Post-processing: EffectComposer, RenderPass / ShaderPass"
+  ],
+  "notes": [
+    "Nuxt + active Three.js WebGL2 lab: 10,237 draw calls, 29 active programs, 64 captured shaders (60 active, 58 custom), 1,301 FBO passes, 1,153 instanced draws, 68 meshes, EffectComposer + RenderPass/ShaderPass, live scene.gltf exported",
+    "Mathematical 1.333 modular type scale (56 :root CSS vars), KHTekaMono + Manrope UI, soft lilac-mist #DED4E6/#E6DFE4 + #101214 ink, and GSAP SplitText",
+    "Minimal fixed HUD chrome (FD.Exp, Let's talk, SFX toggle) with crisp background-size invert hover transitions"
+  ],
+  "stack": {
+    "libraries": [
+      "WebGL / Three.js",
+      "GSAP",
+      "Three.js"
+    ],
+    "frameworkPayloads": [
+      "Nuxt (__NUXT__)"
+    ],
+    "scrollHeight": 900,
+    "wordCount": 47,
+    "canvasCount": 1,
+    "svgCount": 4,
+    "videoCount": 0
+  },
+  "design": {
+    "pageBackground": "#C8C2CF",
+    "pageText": "#101214",
+    "cssVariables": {
+      "--type-step": "1.333",
+      "--body-font-size": "1rem",
+      "--body-line-height": "1.2",
+      "--line-height-step": "var(--body-line-height) /var(--type-step)",
+      "--p": "1rem",
+      "--m": "calc(var(--p)/var(--type-step))",
+      "--mm": "calc(var(--m)/var(--type-step))",
+      "--h6": "calc(var(--p)*var(--type-step))",
+      "--h5": "calc(var(--h6)*var(--type-step))",
+      "--h4": "calc(var(--h5)*var(--type-step))",
+      "--h3": "calc(var(--h4)*var(--type-step))",
+      "--h2": "calc(var(--h3)*var(--type-step))",
+      "--h1": "calc(var(--h2)*var(--type-step))",
+      "--large": "clamp(var(--p),calc(var(--h1)*var(--type-step)*var(--type-step)),9.3vw)",
+      "--ls-intencity": "-2",
+      "--large-lh": "calc(var(--body-line-height)*pow(var(--line-height-step), 3))",
+      "--h1-lh": "calc(var(--body-line-height)*pow(var(--line-height-step), 3))",
+      "--h2-lh": "calc(var(--body-line-height)*pow(var(--line-height-step), 2))",
+      "--h3-lh": "calc(var(--body-line-height)*pow(var(--line-height-step), 1))",
+      "--h4-lh": "calc(var(--body-line-height)*pow(var(--line-height-step), 1))",
+      "--h5-lh": "calc(var(--body-line-height)*pow(var(--line-height-step), .9))",
+      "--h6-lh": "calc(var(--body-line-height)*pow(var(--line-height-step), .9))",
+      "--c-white": "#fff",
+      "--c-white-rgb": "255,255,255",
+      "--c-black": "#101214",
+      "--c-black-rgb": "16,18,20",
+      "--c-grey-dark": "#544d56",
+      "--c-grey-dark-rgb": "84,77,86",
+      "--c-yellow": "#f4ff1e",
+      "--c-green": "#0f7f69",
+      "--c-blue": "#3687ff",
+      "--c-red": "#ff4f36",
+      "--c-red-rgb": "244,85,36",
+      "--c-berry": "#c8c2cf",
+      "--c-berry-rgb": "200,194,207",
+      "--c-purple": "#a399a8",
+      "--c-purple-rgb": "163,153,168",
+      "--c-grey": "#e6dfe4",
+      "--c-grey-rgb": "230,223,228",
+      "--f-cubic": "cubic-bezier(.22,.31,0,1)",
+      "--f-cubic-in": "cubic-bezier(.69,0,0,1)",
+      "--f-fast": "cubic-bezier(0,.81,.35,1)",
+      "--f-smooth": "cubic-bezier(.5,0,.3,1)",
+      "--f-smooth-alt": "cubic-bezier(.6,0,.05,1)",
+      "--f-8-bounce": "linear(0,1.32 3.8%,1.56 4.9%,1.64 5.7%,1.61 6.4%,1.42 7.4%,.76 10.8%,.6 11.9%,.56 12.8%,.59 13.8%,.98 17.5%,1.17 18.8%,1.22 19.8%,1.2 20.8%,1.04 22.3%,.87 24.7%,.83 26.1%,.85 27.6%,1.01 31.2%,1.08 32.8%,1.09 34.2%,1.05 35.8%,.95 38.5%,.93 40.2%,.94 41.8%,1.01 45.2%,1.04 47.1%,1.03 48.8%,.98 52.4%,.97 54.5%,.98 56.5%,1.01 60.2%,1.015 62.8%,1.01 65.2%,.992 69.2%,.989 72.2%,.995 76.2%,1.003 82.5%,.998 90.5%,1)",
+      "--f-4-bounce": "linear(0,1.35 5%,1.55 7%,1.45 9%,.75 13%,.62 16%,.7 19%,1.15 26%,1.22 30%,1.12 34%,.9 42%,.86 46%,.92 50%,1.05 60%,1.08 66%,1.03 72%,.97 82%,.985 90%,1)",
+      "--f-2-bounce": "linear(0,1.28 7%,1.42 10%,1.18 14%,.78 22%,.72 28%,.86 34%,1.08 48%,1.12 56%,1.04 64%,.97 78%,.985 88%,1)",
+      "--font-jp": "\"JP\",system-ui,-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,Oxygen,Ubuntu,Cantarell,\"Open Sans\",\"Helvetica Neue\",sans-serif",
+      "--font": "\"KHTeka\",system-ui,-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,Oxygen,Ubuntu,Cantarell,\"Open Sans\",\"Helvetica Neue\",sans-serif",
+      "--font-mono": "\"KHTekaMono\",\"KHTeka\",system-ui,-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,Oxygen,Ubuntu,Cantarell,\"Open Sans\",\"Helvetica Neue\",sans-serif",
+      "--progress": "0",
+      "--g-columns": "6",
+      "--columns": "6",
+      "--g-gap": ".2rem",
+      "--g-margin": "calc(var(--g-gap)*2)",
+      "--col": "calc(var(--vw, 1vw)*100/6 - var(--g-margin)*2/6 - var(--g-gap)*5/6)"
+    },
+    "colors": [
+      {
+        "hex": "#101214",
+        "oklch": "oklch(0.1809 0.0052 248.1)",
+        "roles": [
+          "text"
+        ],
+        "count": 111
+      },
+      {
+        "hex": "#596375",
+        "oklch": "oklch(0.4978 0.0314 262.2)",
+        "roles": [
+          "text"
+        ],
+        "count": 3
+      },
+      {
+        "hex": "#FFFFFF",
+        "oklch": "oklch(1 0 0)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#DED4E6",
+        "oklch": "oklch(0.8833 0.0266 310.4)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#E6DFE4",
+        "oklch": "oklch(0.9106 0.0101 335.5)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      }
+    ],
+    "gradients": [
+      {
+        "value": "linear-gradient(0deg, rgb(16, 18, 20))",
+        "count": 1
+      }
+    ],
+    "radii": [
+      {
+        "value": "6px",
+        "count": 2
+      },
+      {
+        "value": "12px",
+        "count": 1
+      }
+    ],
+    "shadows": [
+      {
+        "value": "rgba(16, 18, 20, 0.15) 0px 40px 80px 0px",
+        "count": 1
+      }
+    ],
+    "spacingScale": [
+      {
+        "value": "normal 4px",
+        "count": 2
+      },
+      {
+        "value": "12px",
+        "count": 2
+      },
+      {
+        "value": "36px",
+        "count": 2
+      },
+      {
+        "value": "4px",
+        "count": 1
+      },
+      {
+        "value": "5.62781px",
+        "count": 1
+      },
+      {
+        "value": "16px",
+        "count": 1
+      },
+      {
+        "value": "20px",
+        "count": 1
+      },
+      {
+        "value": "10px",
+        "count": 1
+      }
+    ],
+    "breakpointsDetected": [
+      1024,
+      1025,
+      1600,
+      1920,
+      2560
+    ],
+    "easingsAndDurations": {
+      "easings": [
+        {
+          "value": "cubic-bezier(0.5, 0, 0.3, 1)",
+          "count": 3
+        },
+        {
+          "value": "cubic-bezier(0.22, 0.31, 0, 1)",
+          "count": 2
+        },
+        {
+          "value": "cubic-bezier(0.69, 0, 0, 1), cubic-bezier(0.69, 0, 0, 1)",
+          "count": 1
+        },
+        {
+          "value": "cubic-bezier(0.69, 0, 0, 1)",
+          "count": 1
+        },
+        {
+          "value": "cubic-bezier(0.22, 0.31, 0, 1), cubic-bezier(0.22, 0.31, 0, 1)",
+          "count": 1
+        }
+      ],
+      "durations": [
+        {
+          "value": "0.45s",
+          "count": 3
+        },
+        {
+          "value": "0.3s",
+          "count": 2
+        },
+        {
+          "value": "1.2s, 1.2s",
+          "count": 1
+        },
+        {
+          "value": "0.9s",
+          "count": 1
+        },
+        {
+          "value": "0.15s, 0.15s",
+          "count": 1
+        }
+      ]
+    }
+  },
+  "typography": {
+    "displayFont": null,
+    "bodyFont": null,
+    "monoFont": "KHTekaMono",
+    "loadedFontsCount": 17,
+    "licensedHostWarnings": [],
+    "scale": [
+      {
+        "tag": "a",
+        "fontFamily": "KHTekaMono, KHTeka, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "fontSize": "11.2556px",
+        "fontWeight": "400",
+        "lineHeight": "11.2556px",
+        "letterSpacing": "normal",
+        "sample": "FD.Exp"
+      },
+      {
+        "tag": "button",
+        "fontFamily": "Manrope, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "19.6px",
+        "letterSpacing": "normal",
+        "sample": "Customize Settings"
+      }
+    ]
+  },
+  "layout": {
+    "heroPattern": "webgl-interactive-hero",
+    "sectionCount": 3,
+    "sections": [
+      {
+        "index": 0,
+        "tag": "div",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 900
+        },
+        "display": "block",
+        "position": "fixed",
+        "heading": ""
+      },
+      {
+        "index": 1,
+        "tag": "header",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 65
+        },
+        "display": "block",
+        "position": "fixed",
+        "heading": ""
+      },
+      {
+        "index": 2,
+        "tag": "footer",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 829,
+          "width": 1440,
+          "height": 72
+        },
+        "display": "block",
+        "position": "fixed",
+        "heading": ""
+      }
+    ],
+    "headings": [],
+    "landmarks": [
+      {
+        "tag": "main",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "header",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "main",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "footer",
+        "role": "",
+        "ariaLabel": ""
+      }
+    ],
+    "inlineSvgCount": 4
+  },
+  "motion": {
+    "lenisDetected": false,
+    "lenisOptions": null,
+    "pinSpacerCount": 0,
+    "gsapPlugins": [
+      "SplitText"
+    ],
+    "gsapEasings": [],
+    "gsapDurations": [
+      1.2
+    ],
+    "scrollTriggerConfigs": [],
+    "gsapCallsCount": 0,
+    "keyframes": [
+      {
+        "name": "crossRotate-6ed73f98",
+        "body": "@keyframes crossRotate-6ed73f98 { \n  0% { rotate: 0deg; }\n  100% { rotate: 1turn; }\n}"
+      },
+      {
+        "name": "pixelMotion",
+        "body": "@keyframes pixelMotion { \n  0% { filter: url(\"#p1\"); }\n  33% { filter: url(\"#p2\"); }\n  66% { filter: url(\"#p3\"); }\n}"
+      },
+      {
+        "name": "pixelMotion2x",
+        "body": "@keyframes pixelMotion2x { \n  0% { filter: url(\"#p4\"); }\n  33% { filter: url(\"#p5\"); }\n  66% { filter: url(\"#p6\"); }\n}"
+      },
+      {
+        "name": "crossRotate-6ed73f98",
+        "body": "@keyframes crossRotate-6ed73f98 { \n  0% { rotate: 0deg; }\n  100% { rotate: 1turn; }\n}"
+      },
+      {
+        "name": "pixelMotion",
+        "body": "@keyframes pixelMotion { \n  0% { filter: url(\"#p1\"); }\n  33% { filter: url(\"#p2\"); }\n  66% { filter: url(\"#p3\"); }\n}"
+      },
+      {
+        "name": "pixelMotion2x",
+        "body": "@keyframes pixelMotion2x { \n  0% { filter: url(\"#p4\"); }\n  33% { filter: url(\"#p5\"); }\n  66% { filter: url(\"#p6\"); }\n}"
+      }
+    ],
+    "scrollMotionHighlights": [],
+    "rafSampleCount": 0,
+    "interactions": [
+      {
+        "selector": "a.logo.-nl",
+        "tag": "a",
+        "text": "FD.Exp",
+        "transition": "background-size 0.45s cubic-bezier(0.22, 0.31, 0, 1)",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(16, 18, 20)",
+            "after": "rgb(255, 255, 255)"
+          },
+          "borderColor": {
+            "before": "rgb(16, 18, 20)",
+            "after": "rgb(255, 255, 255)"
+          }
+        }
+      },
+      {
+        "selector": "a.fd_logo.-nl",
+        "tag": "a",
+        "text": "",
+        "transition": "background-size 0.45s cubic-bezier(0.22, 0.31, 0, 1)",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.talk.-nl",
+        "tag": "a",
+        "text": "Let's talk",
+        "transition": "background-size 0.45s cubic-bezier(0.22, 0.31, 0, 1)",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(16, 18, 20)",
+            "after": "rgb(255, 255, 255)"
+          },
+          "borderColor": {
+            "before": "rgb(16, 18, 20)",
+            "after": "rgb(255, 255, 255)"
+          }
+        }
+      },
+      {
+        "selector": "figure.sound.-pm",
+        "tag": "figure",
+        "text": "sfx",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button#fdcm--open-advanced.fdcm--link",
+        "tag": "button",
+        "text": "Customize Settings",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(16, 18, 20)",
+            "after": "rgb(184, 165, 184)"
+          },
+          "borderColor": {
+            "before": "rgb(16, 18, 20)",
+            "after": "rgb(184, 165, 184)"
+          }
+        }
+      },
+      {
+        "selector": "button.accept-all.fdcm--button",
+        "tag": "button",
+        "text": "Accept all",
+        "transition": "background-color 0.3s cubic-bezier(0.22, 0.31, 0, 1)",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button.reject-all.fdcm--button",
+        "tag": "button",
+        "text": "Reject all",
+        "transition": "background-color 0.3s cubic-bezier(0.22, 0.31, 0, 1)",
+        "cursor": "pointer",
+        "changes": {}
+      }
+    ]
+  },
+  "webgl": {
+    "enginesDetected": [
+      "Three.js"
+    ],
+    "contextsCount": 2,
+    "totalDrawCalls": 10256,
+    "customShaderCount": 58,
+    "activeShaderCount": 60,
+    "postProcessingPasses": [
+      "EffectComposer",
+      "RenderPass / ShaderPass"
+    ],
+    "threeMaterials": [
+      "MeshMatcapMaterial",
+      "MeshPhysicalMaterial",
+      "MeshStandardMaterial",
+      "PointsMaterial",
+      "RawShaderMaterial",
+      "ShaderMaterial",
+      "onBeforeCompile"
+    ],
+    "shaderUniformNames": [
+      "uBlurEnabled",
+      "uBlurModulationMax",
+      "uBlurModulationMin",
+      "uBlurModulationStrength",
+      "uBlurRadius",
+      "uBlurSecondaryTimeRatio",
+      "uBlurSpatialFrequencyA",
+      "uBlurSpatialFrequencyB",
+      "uBlurTime",
+      "uBorderRadius",
+      "uBottomRange",
+      "uColor",
+      "uColorBottom",
+      "uColorOval",
+      "uColorTop",
+      "uContentRect",
+      "uDebugMode",
+      "uDispersion",
+      "uDistortion",
+      "uEdgeBlur",
+      "uEdgeBlurOffset",
+      "uEdgeBlurRadius",
+      "uEdgeBlurSamples",
+      "uEdgeOffset",
+      "uExclusionActive",
+      "uExclusionMask",
+      "uFalloff",
+      "uGlassRadius",
+      "uNoise",
+      "uOpacity",
+      "uOvalCenterX",
+      "uOvalCenterY",
+      "uOvalFalloff",
+      "uOvalOpacity",
+      "uOvalRadiusX",
+      "uOvalRadiusY",
+      "uRefraction",
+      "uResolution",
+      "uSdf",
+      "uSdfSpreadWorld",
+      "uSize",
+      "uSquircleExponent",
+      "uTopRange",
+      "uTroikaBlurRadius",
+      "uTroikaClipRect",
+      "uTroikaCurveRadius",
+      "uTroikaEdgeOffset",
+      "uTroikaFillOpacity",
+      "uTroikaOrient",
+      "uTroikaPositionOffset",
+      "uTroikaSDFDebug",
+      "uTroikaSDFExponent",
+      "uTroikaSDFGlyphSize",
+      "uTroikaSDFTexture",
+      "uTroikaSDFTextureSize",
+      "uTroikaStrokeColor",
+      "uTroikaStrokeOpacity",
+      "uTroikaStrokeWidth",
+      "uTroikaTotalBounds",
+      "uTroikaUseGlyphColors"
+    ],
+    "sampleUniforms": [
+      {
+        "name": "uGlyphBounds",
+        "setter": "uniform4f",
+        "sampleValue": [
+          27.883,
+          -45.117,
+          612.117,
+          745.117
+        ]
+      },
+      {
+        "name": "uMaxDistance",
+        "setter": "uniform1f",
+        "sampleValue": 790.234
+      },
+      {
+        "name": "uExponent",
+        "setter": "uniform1f",
+        "sampleValue": 9
+      },
+      {
+        "name": "tex",
+        "setter": "uniform1i",
+        "sampleValue": 0
+      },
+      {
+        "name": "uColorTop",
+        "setter": "uniform3f",
+        "sampleValue": [
+          0.565,
+          0.533,
+          0.631
+        ]
+      },
+      {
+        "name": "uColorBottom",
+        "setter": "uniform3f",
+        "sampleValue": [
+          0.565,
+          0.533,
+          0.631
+        ]
+      },
+      {
+        "name": "projectionMatrix",
+        "setter": "uniformMatrix4fv",
+        "sampleValue": [
+          false,
+          {
+            "0": -0.03295884281396866,
+            "1": -0.02679639868438244,
+            "2": -0.056899115443229675,
+            "3": 0,
+            "4": 0.06523723155260086,
+            "5": 0.11969925463199615,
+            "6": -0.09416056424379349,
+            "7": 0,
+            "8": 0.0031298347748816013,
+            "9": -0.002285310532897711,
+            "10": -0.0007367012440226972,
+            "11": 0,
+            "12": 0.33894214034080505,
+            "13": -2.7217681407928467,
+            "14": -42.24457931518555,
+            "15": 1
+          }
+        ]
+      },
+      {
+        "name": "uColor",
+        "setter": "uniform3f",
+        "sampleValue": [
+          0.366,
+          0.319,
+          0.392
+        ]
+      },
+      {
+        "name": "uOpacity",
+        "setter": "uniform1f",
+        "sampleValue": 0
+      },
+      {
+        "name": "uBlurEnabled",
+        "setter": "uniform1f",
+        "sampleValue": 1
+      },
+      {
+        "name": "uBlurRadius",
+        "setter": "uniform1f",
+        "sampleValue": 0.188
+      },
+      {
+        "name": "uTopRange",
+        "setter": "uniform1f",
+        "sampleValue": 0.29
+      },
+      {
+        "name": "uBottomRange",
+        "setter": "uniform1f",
+        "sampleValue": 0.32
+      },
+      {
+        "name": "uFalloff",
+        "setter": "uniform1f",
+        "sampleValue": 0.2
+      },
+      {
+        "name": "uBlurTime",
+        "setter": "uniform1f",
+        "sampleValue": 3.465
+      },
+      {
+        "name": "uBlurModulationStrength",
+        "setter": "uniform1f",
+        "sampleValue": 0.14
+      },
+      {
+        "name": "uBlurModulationMin",
+        "setter": "uniform1f",
+        "sampleValue": 0.88
+      },
+      {
+        "name": "uBlurModulationMax",
+        "setter": "uniform1f",
+        "sampleValue": 1.12
+      },
+      {
+        "name": "uBlurSpatialFrequencyA",
+        "setter": "uniform2f",
+        "sampleValue": [
+          2.35,
+          1.45
+        ]
+      },
+      {
+        "name": "uBlurSpatialFrequencyB",
+        "setter": "uniform2f",
+        "sampleValue": [
+          -1.1,
+          2.75
+        ]
+      }
+    ],
+    "sceneSummary": [
+      {
+        "canvasSize": "unknown",
+        "totalMeshes": 60,
+        "totalTriangles": 25453,
+        "lightsCount": 4
+      },
+      {
+        "canvasSize": "unknown",
+        "totalMeshes": 8,
+        "totalTriangles": 96,
+        "lightsCount": 1
+      }
+    ],
+    "gpuStats": {
+      "totalFboPasses": 1301,
+      "totalInstancedDraws": 1153,
+      "maxInstanceCount": null,
+      "totalUploadedBufferKb": 1202.6,
+      "gpuTexturesCount": 43
+    },
+    "gltfPath": "/tmp/sitecraft-exp.fiddle.digital-1796669408680/models/scene/scene.gltf"
+  }
+}

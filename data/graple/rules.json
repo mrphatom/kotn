@@ -1,0 +1,1204 @@
+[
+  {
+    "id": "motif-purple-cyan-hero-slop",
+    "title": "Purple/Cyan Glowing Hero + Gradient H1 Slop Combo",
+    "description": "Co-occurrence of bg-clip-text gradient display headline with glowing purple/indigo/cyan radial blur blob behind a centered hero.",
+    "status": "active",
+    "severity": "hard-block",
+    "detector": {
+      "kind": "motif",
+      "spec": {
+        "allOf": [
+          "gradient-text-h1",
+          "glow-blob"
+        ],
+        "message": "Classic AI-slop hero signature: gradient-clipped H1 paired with ambient glowing blur blob.",
+        "fix": "Use a solid high-contrast display color from the site palette and replace blur blobs with real media, crisp geometry, or controlled WebGL lighting."
+      }
+    },
+    "scopes": [
+      "global"
+    ],
+    "sources": [
+      {
+        "name": "graple-core",
+        "origin": "empirical",
+        "ref": "seed-motif-v1"
+      }
+    ],
+    "empiricalLift": 9.5,
+    "whenToApply": "Hero sections on marketing, SaaS, AI, and portfolio sites.",
+    "avoidWhen": "Explicit user brand identity requiring iridescent gradient type.",
+    "updatedAt": "2026-12-26T15:07:29.900Z"
+  },
+  {
+    "id": "motif-eyebrow-pulsing-dot-triple-cards",
+    "title": "Pulsing Eyebrow Pill + Identical 3-Card Icon Grid",
+    "description": "AI template combo: rounded pill badge with pulsing dot above H1 paired with three identical rounded icon cards.",
+    "status": "active",
+    "severity": "hard-block",
+    "detector": {
+      "kind": "motif",
+      "spec": {
+        "allOf": [
+          "eyebrow-pulsing-dot",
+          "generic-3-icon-cards"
+        ],
+        "message": "Overused AI landing-page boilerplate: pulsing status pill paired with symmetric 3-card feature row.",
+        "fix": "Break symmetry with varied visual weights (real product frame, editorial split, interactive preview, or numbered specification rows)."
+      }
+    },
+    "scopes": [
+      "global"
+    ],
+    "sources": [
+      {
+        "name": "graple-core",
+        "origin": "empirical",
+        "ref": "seed-motif-v1"
+      }
+    ],
+    "empiricalLift": 8.2,
+    "updatedAt": "2026-12-26T15:07:29.900Z"
+  },
+  {
+    "id": "css-non-composited-scroll-anim",
+    "title": "Non-Composited Layout Property Animated on Scroll",
+    "description": "Animating top/left/right/bottom/width/height/margin or heavy filter blur directly inside scroll handlers or keyframes causes jank below 60fps.",
+    "status": "active",
+    "severity": "hard-block",
+    "detector": {
+      "kind": "css",
+      "spec": {
+        "regex": "gsap\\.(?:to|from|fromTo)\\s*\\([^;]{0,240}\\b(?:top|left|right|bottom|width|height|marginTop|marginLeft)\\s*:[^;]{0,240}scrollTrigger",
+        "flags": "i",
+        "message": "Non-composited layout property animated during scroll; breaks 60fps GPU compositing.",
+        "fix": "Animate only transform (translate3d/scale/rotate), opacity, or clip-path."
+      }
+    },
+    "scopes": [
+      "global"
+    ],
+    "sources": [
+      {
+        "name": "graple-motion",
+        "origin": "motion-assertion",
+        "ref": "compositor-only"
+      }
+    ],
+    "updatedAt": "2026-12-29T17:30:30.736Z"
+  },
+  {
+    "id": "ast-emoji-ui-icons",
+    "title": "Emoji Used as UI Icon",
+    "description": "Using raw Unicode emojis inside buttons, navbars, badges, or feature card icon slots reads instantly as low-craft AI output.",
+    "status": "active",
+    "severity": "warn",
+    "detector": {
+      "kind": "ast",
+      "spec": {
+        "regex": "<(button|h[1-6]|span|a)[^>]*>[^<]{0,24}[\\u{1F680}\\u{2728}\\u{1F525}\\u{1F4A1}\\u{26A1}\\u{1F3AF}\\u{1F48E}\\u{1F916}\\u{1F6E0}]",
+        "flags": "u",
+        "message": "Raw emoji used as UI icon or decorative chrome.",
+        "fix": "Replace with a crisp Iconify/Lucide vector icon or bespoke SVG mark."
+      }
+    },
+    "scopes": [
+      "global"
+    ],
+    "sources": [
+      {
+        "name": "graple-core",
+        "origin": "skill",
+        "ref": "design-craft-baseline"
+      }
+    ],
+    "updatedAt": "2026-12-26T15:07:29.900Z"
+  },
+  {
+    "id": "ast-hollow-ai-marketing-copy",
+    "title": "Hollow AI Marketing Cliché Copy",
+    "description": "Generic filler phrases that could belong to any startup (\"revolutionize your workflow\", \"unleash the power\", \"next-generation AI-powered\", \"seamless experience\").",
+    "status": "active",
+    "severity": "warn",
+    "detector": {
+      "kind": "ast",
+      "spec": {
+        "regex": "\\b(revolutionize your|unleash the power of|next-generation ai-powered|supercharge your workflow|elevate your experience|cutting-edge solutions|seamless integration at scale|game-changing platform)\\b",
+        "flags": "i",
+        "message": "Generic AI marketing cliché copy detected.",
+        "fix": "Rewrite with concrete domain nouns, measurable facts, or what the product actually does."
+      }
+    },
+    "scopes": [
+      "global"
+    ],
+    "sources": [
+      {
+        "name": "graple-core",
+        "origin": "skill",
+        "ref": "anti-slop-copy"
+      }
+    ],
+    "updatedAt": "2026-12-26T15:07:29.900Z"
+  },
+  {
+    "id": "ast-missing-reduced-motion",
+    "title": "GSAP / ScrollTrigger Without Reduced-Motion Guard",
+    "description": "Heavy scroll-linked or smooth-scroll motion should respect prefers-reduced-motion for accessibility and comfort.",
+    "status": "active",
+    "severity": "warn",
+    "detector": {
+      "kind": "ast",
+      "spec": {
+        "regex": "ScrollTrigger\\.create|gsap\\.(?:to|from|fromTo|timeline)\\s*\\([\\s\\S]{0,400}scrollTrigger",
+        "flags": "i",
+        "message": "ScrollTrigger motion detected without verifying prefers-reduced-motion handling.",
+        "fix": "Wrap GSAP scroll choreography in gsap.matchMedia() checking (prefers-reduced-motion: no-preference).",
+        "excludeIfPresent": "prefers-reduced-motion|gsap\\.matchMedia\\("
+      }
+    },
+    "scopes": [
+      "global"
+    ],
+    "sources": [
+      {
+        "name": "graple-motion",
+        "origin": "motion-assertion",
+        "ref": "reduced-motion"
+      }
+    ],
+    "updatedAt": "2026-12-29T17:30:30.737Z",
+    "staleAfterDays": 365
+  },
+  {
+    "id": "css-gradient-text-h1",
+    "title": "Gradient-Clipped Headline Text",
+    "description": "bg-clip-text text-transparent gradient headlines are heavily overused in AI-generated landing pages; allowed contextually only when matching an intentional brand system.",
+    "status": "active",
+    "severity": "contextual",
+    "detector": {
+      "kind": "css",
+      "spec": {
+        "regex": "(bg-clip-text|background-clip\\s*:\\s*text)[\\s\\S]{0,120}(text-transparent|from-(purple|violet|indigo|fuchsia|pink|cyan))",
+        "flags": "i",
+        "message": "Gradient-clipped headline text detected (contextual AI tell when unprompted).",
+        "fix": "Prefer solid high-contrast display typography unless gradient text is explicitly part of the brand direction."
+      }
+    },
+    "scopes": [
+      "global"
+    ],
+    "sources": [
+      {
+        "name": "graple-core",
+        "origin": "empirical",
+        "ref": "seed-contextual"
+      }
+    ],
+    "whenToApply": "When paired with dark neon hero styling or unprompted SaaS landing pages.",
+    "avoidWhen": "Explicit holographic/editorial brand identity where gradient text is intentional.",
+    "updatedAt": "2026-12-26T15:07:29.900Z"
+  },
+  {
+    "id": "skill-avoid-generic-font-reflex",
+    "title": "Check Generic Font Choice Against Brief",
+    "description": "Ingested from 'antialgorithm' (15 file(s)).",
+    "status": "active",
+    "severity": "contextual",
+    "detector": {
+      "kind": "ast",
+      "spec": {
+        "regex": "font-family\\s*:\\s*['\"]?(Inter|Roboto|Arial|Open Sans)['\"]?",
+        "flags": "i",
+        "message": "Check Generic Font Choice Against Brief (source: antialgorithm)",
+        "fix": "Verify typography matches the vertical using Graple blueprint font pairings from real human references."
+      }
+    },
+    "scopes": [
+      "global"
+    ],
+    "sources": [
+      {
+        "name": "antialgorithm",
+        "origin": "skill",
+        "ref": "/home/boxd/.agents/skills/antialgorithm"
+      },
+      {
+        "name": "taste-skill",
+        "origin": "skill",
+        "ref": "/tmp/graple_repos/taste-skill/skills"
+      },
+      {
+        "name": "impeccable-full",
+        "origin": "skill",
+        "ref": "/home/boxd/.opencode/skills/impeccable"
+      }
+    ],
+    "updatedAt": "2026-12-29T17:11:48.879Z",
+    "humanCleanExamples": []
+  },
+  {
+    "id": "skill-avoid-ai-text-tells",
+    "title": "Avoid Default AI Copy Cadence & Filler",
+    "description": "Ingested from 'antialgorithm' (15 file(s)).",
+    "status": "active",
+    "severity": "warn",
+    "detector": {
+      "kind": "ast",
+      "spec": {
+        "regex": "\\b(delve into|rich tapestry|unlock your potential|seamless experience|in today's fast-paced world|game-changer)\\b",
+        "flags": "i",
+        "message": "Avoid Default AI Copy Cadence & Filler (source: antialgorithm)",
+        "fix": "Replace generic marketing copy with plain, concrete, project-specific statements."
+      }
+    },
+    "scopes": [
+      "global"
+    ],
+    "sources": [
+      {
+        "name": "antialgorithm",
+        "origin": "skill",
+        "ref": "/home/boxd/.agents/skills/antialgorithm"
+      },
+      {
+        "name": "taste-skill",
+        "origin": "skill",
+        "ref": "/tmp/graple_repos/taste-skill/skills"
+      }
+    ],
+    "updatedAt": "2026-12-29T17:01:00.489Z",
+    "humanCleanExamples": []
+  },
+  {
+    "id": "web-sparkle-cta",
+    "title": "Sparkle/Magic-Wand Icon Next to Primary CTA",
+    "description": "Sparkle/Magic-Wand Icon Next to Primary CTA",
+    "status": "active",
+    "severity": "hard-block",
+    "detector": {
+      "kind": "ast",
+      "spec": {
+        "regex": "<(button|a)[^>]*>[\\s\\S]{0,80}(Sparkles|Wand2|✨)[\\s\\S]{0,60}</(button|a)>",
+        "flags": "i",
+        "message": "Sparkle/Magic-Wand Icon Next to Primary CTA"
+      }
+    },
+    "scopes": [
+      "global"
+    ],
+    "sources": [
+      {
+        "name": "web-catcher",
+        "origin": "web",
+        "ref": "cli-stage"
+      }
+    ],
+    "updatedAt": "2026-12-31T02:47:00.120Z"
+  },
+  {
+    "id": "web-italic-serif-one-word",
+    "title": "Mixed Sans + Italic Serif Accent Hack in H1 Headline",
+    "description": "Single Italicized Serif Word Hack in Sans Headline",
+    "status": "active",
+    "severity": "hard-block",
+    "detector": {
+      "kind": "ast",
+      "spec": {
+        "regex": "<h1[^>]*>[\\s\\S]{0,160}<(em|span)[^>]*?(?:class(?:Name)?=\"[^\"]*(?:italic|serif)[^\"]*\"|>)[^>]*>[\\s\\S]{1,40}</\\1>",
+        "flags": "i",
+        "message": "Single Italicized Serif Word Hack in Sans Headline",
+        "fix": "Keep H1 in one unified display typeface instead of italicizing/serifing trailing words as an AI accent hack."
+      }
+    },
+    "scopes": [
+      "global"
+    ],
+    "sources": [
+      {
+        "name": "web-catcher",
+        "origin": "web",
+        "ref": "cli-stage"
+      }
+    ],
+    "updatedAt": "2026-12-31T02:47:00.120Z"
+  },
+  {
+    "id": "web-placeholder-headline",
+    "title": "Unedited LLM Placeholder Copy Left in UI",
+    "description": "Unedited LLM Placeholder Copy Left in UI",
+    "status": "active",
+    "severity": "hard-block",
+    "detector": {
+      "kind": "ast",
+      "spec": {
+        "regex": "\\[(Your Compelling Headline|Insert [^\\]]+|Company Name|Feature Title)\\]|Lorem ipsum dolor sit amet",
+        "flags": "i",
+        "message": "Unedited LLM Placeholder Copy Left in UI"
+      }
+    },
+    "scopes": [
+      "global"
+    ],
+    "sources": [
+      {
+        "name": "web-catcher",
+        "origin": "web",
+        "ref": "cli-stage"
+      }
+    ],
+    "updatedAt": "2026-12-31T02:47:00.120Z"
+  },
+  {
+    "id": "web-trusted-by-marquee",
+    "title": "Generic Trusted-by-Innovative-Teams Logo Marquee",
+    "description": "Generic Trusted-by-Innovative-Teams Logo Marquee",
+    "status": "staging",
+    "severity": "warn",
+    "detector": {
+      "kind": "ast",
+      "spec": {
+        "regex": "Trusted by (innovative|modern|leading|forward-thinking) teams",
+        "flags": "i",
+        "message": "Generic Trusted-by-Innovative-Teams Logo Marquee"
+      }
+    },
+    "scopes": [
+      "global"
+    ],
+    "sources": [
+      {
+        "name": "web-catcher",
+        "origin": "web",
+        "ref": "cli-stage"
+      }
+    ],
+    "updatedAt": "2026-12-26T15:21:12.664Z"
+  },
+  {
+    "id": "web-simple-transparent-pricing",
+    "title": "Boilerplate Simple Transparent Pricing Copy",
+    "description": "Boilerplate Simple Transparent Pricing Copy",
+    "status": "staging",
+    "severity": "warn",
+    "detector": {
+      "kind": "ast",
+      "spec": {
+        "regex": "\\b(Simple, transparent pricing|Built for modern teams|In today's fast-paced digital landscape)\\b",
+        "flags": "i",
+        "message": "Boilerplate Simple Transparent Pricing Copy"
+      }
+    },
+    "scopes": [
+      "global"
+    ],
+    "sources": [
+      {
+        "name": "web-catcher",
+        "origin": "web",
+        "ref": "cli-stage"
+      }
+    ],
+    "updatedAt": "2026-12-26T15:21:12.703Z"
+  },
+  {
+    "id": "vid-aimn-now-in-beta-pill",
+    "title": "Generic \"Now in beta\" Pill Badge",
+    "description": "Generic \"Now in beta\" Pill Badge (trained from @AIMN.DEV 20-signs AI-slop video)",
+    "status": "active",
+    "severity": "warn",
+    "detector": {
+      "kind": "ast",
+      "spec": {
+        "regex": "\\b(now in beta|public beta|v2\\.0 is live|introducing v2)\\b",
+        "flags": "i",
+        "message": "Generic \"Now in beta\" Pill Badge",
+        "fix": "Remove boilerplate launch pills unless genuinely announcing a real release."
+      }
+    },
+    "scopes": [
+      "global"
+    ],
+    "sources": [
+      {
+        "name": "video:aimn-dev",
+        "origin": "empirical",
+        "ref": "0E647666-C0EC-4C04-A53D-FCF74BE3E6CA.mp4"
+      }
+    ],
+    "updatedAt": "2026-12-29T07:13:14.397Z"
+  },
+  {
+    "id": "vid-aimn-left-accent-stripe",
+    "title": "Colored Left Border Stripe Card Cliché (border-l-4)",
+    "description": "Colored Left Border Stripe Card Cliché (border-l-4) (trained from @AIMN.DEV 20-signs AI-slop video)",
+    "status": "active",
+    "severity": "hard-block",
+    "detector": {
+      "kind": "css",
+      "spec": {
+        "regex": "border-l-(4|\\[4px\\]|2)\\s+border-(purple|violet|indigo|blue|emerald|green|cyan)-(400|500|600)",
+        "flags": "i",
+        "message": "Colored Left Border Stripe Card Cliché (border-l-4)",
+        "fix": "Use spacing, weight, or a subtle hairline divider instead of accent left stripes."
+      }
+    },
+    "scopes": [
+      "global"
+    ],
+    "sources": [
+      {
+        "name": "video:aimn-dev",
+        "origin": "empirical",
+        "ref": "0E647666-C0EC-4C04-A53D-FCF74BE3E6CA.mp4"
+      }
+    ],
+    "updatedAt": "2026-12-31T02:47:00.120Z"
+  },
+  {
+    "id": "vid-aimn-blinking-green-dot",
+    "title": "Blinking Green Status Dot Cliché",
+    "description": "Blinking Green Status Dot Cliché (trained from @AIMN.DEV 20-signs AI-slop video)",
+    "status": "active",
+    "severity": "hard-block",
+    "detector": {
+      "kind": "ast",
+      "spec": {
+        "regex": "animate-pulse[\\s\\S]{0,80}bg-(green|emerald)-(400|500)|bg-(green|emerald)-(400|500)[\\s\\S]{0,80}animate-pulse",
+        "flags": "i",
+        "message": "Blinking Green Status Dot Cliché",
+        "fix": "Only pulse live telemetry that actually changes state; remove decorative blinking dots."
+      }
+    },
+    "scopes": [
+      "global"
+    ],
+    "sources": [
+      {
+        "name": "video:aimn-dev",
+        "origin": "empirical",
+        "ref": "0E647666-C0EC-4C04-A53D-FCF74BE3E6CA.mp4"
+      }
+    ],
+    "updatedAt": "2026-12-31T02:47:00.120Z"
+  },
+  {
+    "id": "vid-aimn-made-up-stats",
+    "title": "Made-Up Round Stats Strip (9,991+ / 99.8% / 4.9/5)",
+    "description": "Made-Up Round Stats Strip (9,991+ / 99.8% / 4.9/5) (trained from @AIMN.DEV 20-signs AI-slop video)",
+    "status": "active",
+    "severity": "hard-block",
+    "detector": {
+      "kind": "ast",
+      "spec": {
+        "regex": "(9,99[0-9]\\+|99\\.(8|9)%\\s*uptime|4\\.9\\s*/\\s*5\\s*rating|10,000\\+\\s*happy users)",
+        "flags": "i",
+        "message": "Made-Up Round Stats Strip (9,991+ / 99.8% / 4.9/5)",
+        "fix": "Replace fabricated metrics with real verified figures or omit the stats strip."
+      }
+    },
+    "scopes": [
+      "global"
+    ],
+    "sources": [
+      {
+        "name": "video:aimn-dev",
+        "origin": "empirical",
+        "ref": "0E647666-C0EC-4C04-A53D-FCF74BE3E6CA.mp4"
+      }
+    ],
+    "updatedAt": "2026-12-31T02:47:00.120Z"
+  },
+  {
+    "id": "vid-aimn-dot-separator-spam",
+    "title": "Excessive Middle-Dot (·) Separator Spam",
+    "description": "Excessive Middle-Dot (·) Separator Spam (trained from @AIMN.DEV 20-signs AI-slop video)",
+    "status": "active",
+    "severity": "contextual",
+    "detector": {
+      "kind": "ast",
+      "spec": {
+        "regex": "[^\n]{0,30}·[^\n]{0,30}·[^\n]{0,30}·",
+        "flags": "i",
+        "message": "Excessive Middle-Dot (·) Separator Spam",
+        "fix": "Use clear layout spacing or column hierarchy instead of chaining middle dots everywhere."
+      }
+    },
+    "scopes": [
+      "global"
+    ],
+    "sources": [
+      {
+        "name": "video:aimn-dev",
+        "origin": "empirical",
+        "ref": "0E647666-C0EC-4C04-A53D-FCF74BE3E6CA.mp4"
+      }
+    ],
+    "updatedAt": "2026-12-29T07:13:14.403Z"
+  },
+  {
+    "id": "vid-aimn-fade-everything-in",
+    "title": "Universal Scroll Fade-In Spam",
+    "description": "Universal Scroll Fade-In Spam (trained from @AIMN.DEV 20-signs AI-slop video)",
+    "status": "active",
+    "severity": "contextual",
+    "detector": {
+      "kind": "ast",
+      "spec": {
+        "regex": "whileInView=\\{\\{\\s*opacity:\\s*1",
+        "flags": "i",
+        "message": "Universal Scroll Fade-In Spam",
+        "fix": "Reserve scroll reveals for 1-2 focal beats (rising lines, circle aperture, parallax) instead of fading every block."
+      }
+    },
+    "scopes": [
+      "global"
+    ],
+    "sources": [
+      {
+        "name": "video:aimn-dev",
+        "origin": "empirical",
+        "ref": "0E647666-C0EC-4C04-A53D-FCF74BE3E6CA.mp4"
+      }
+    ],
+    "updatedAt": "2026-12-29T07:13:14.404Z"
+  },
+  {
+    "id": "vid-aimn-cream-bg-reflex",
+    "title": "Lazy Cream Background Reflex (Contextual)",
+    "description": "Lazy Cream Background Reflex (Contextual) (trained from @AIMN.DEV 20-signs AI-slop video)",
+    "status": "demoted",
+    "severity": "contextual",
+    "detector": {
+      "kind": "css",
+      "spec": {
+        "regex": "bg-\\[#(fdf6ec|faf6ef|f7f3eb|f5f0e8)\\]",
+        "flags": "i",
+        "message": "Lazy Cream Background Reflex (Contextual)",
+        "fix": "Use cream only when grounded in the real brand/vertical (e.g. editorial/hospitality), never as an anti-dark-mode reflex."
+      }
+    },
+    "scopes": [
+      "global"
+    ],
+    "sources": [
+      {
+        "name": "video:aimn-dev",
+        "origin": "empirical",
+        "ref": "0E647666-C0EC-4C04-A53D-FCF74BE3E6CA.mp4"
+      }
+    ],
+    "updatedAt": "2026-12-29T07:13:14.405Z"
+  },
+  {
+    "id": "vid-aimn-seamless-buzzword",
+    "title": "Overused \"Seamless\" / \"Thoughtfully crafted\" Copy",
+    "description": "Overused \"Seamless\" / \"Thoughtfully crafted\" Copy (trained from @AIMN.DEV 20-signs AI-slop video)",
+    "status": "active",
+    "severity": "warn",
+    "detector": {
+      "kind": "ast",
+      "spec": {
+        "regex": "\\b(seamless|seamlessly|thoughtfully crafted|built differently|effortless experience)\\b",
+        "flags": "i",
+        "message": "Overused \"Seamless\" / \"Thoughtfully crafted\" Copy",
+        "fix": "Replace hollow adjectives with concrete facts about what the product does."
+      }
+    },
+    "scopes": [
+      "global"
+    ],
+    "sources": [
+      {
+        "name": "video:aimn-dev",
+        "origin": "empirical",
+        "ref": "0E647666-C0EC-4C04-A53D-FCF74BE3E6CA.mp4"
+      }
+    ],
+    "updatedAt": "2026-12-29T07:13:14.407Z"
+  },
+  {
+    "id": "vid-aimn-arrow-every-button",
+    "title": "Arrow Icon Spammed on Every Button",
+    "description": "Arrow Icon Spammed on Every Button (trained from @AIMN.DEV 20-signs AI-slop video)",
+    "status": "active",
+    "severity": "contextual",
+    "detector": {
+      "kind": "ast",
+      "spec": {
+        "regex": "(ArrowRight|ChevronRight|→)[\\s\\S]{0,120}(ArrowRight|ChevronRight|→)[\\s\\S]{0,120}(ArrowRight|ChevronRight|→)",
+        "flags": "i",
+        "message": "Arrow Icon Spammed on Every Button",
+        "fix": "Reserve directional arrows for 1 primary navigation CTA instead of stamping them on every button."
+      }
+    },
+    "scopes": [
+      "global"
+    ],
+    "sources": [
+      {
+        "name": "video:aimn-dev",
+        "origin": "empirical",
+        "ref": "0E647666-C0EC-4C04-A53D-FCF74BE3E6CA.mp4"
+      }
+    ],
+    "updatedAt": "2026-12-29T07:13:14.408Z"
+  },
+  {
+    "id": "vid-aimn-numbered-01-02-03",
+    "title": "Generic 01 / 02 / 03 Step List Reflex",
+    "description": "Generic 01 / 02 / 03 Step List Reflex (trained from @AIMN.DEV 20-signs AI-slop video)",
+    "status": "active",
+    "severity": "contextual",
+    "detector": {
+      "kind": "ast",
+      "spec": {
+        "regex": ">01<[^>]*>[\\s\\S]{0,200}>02<[^>]*>[\\s\\S]{0,200}>03<",
+        "flags": "i",
+        "message": "Generic 01 / 02 / 03 Step List Reflex",
+        "fix": "Use numbered indices only for genuine ordered workflows, not decoration."
+      }
+    },
+    "scopes": [
+      "global"
+    ],
+    "sources": [
+      {
+        "name": "video:aimn-dev",
+        "origin": "empirical",
+        "ref": "0E647666-C0EC-4C04-A53D-FCF74BE3E6CA.mp4"
+      }
+    ],
+    "updatedAt": "2026-12-29T07:13:14.409Z"
+  },
+  {
+    "id": "vid-aimn-fancy-serif-reflex",
+    "title": "Unmotivated Serif Display Reflex (Contextual)",
+    "description": "Unmotivated Serif Display Reflex (Contextual) (trained from @AIMN.DEV 20-signs AI-slop video)",
+    "status": "demoted",
+    "severity": "contextual",
+    "detector": {
+      "kind": "css",
+      "spec": {
+        "regex": "font-family\\s*:\\s*['\"]?(Playfair Display|Cormorant Garamond|DM Serif)['\"]?",
+        "flags": "i",
+        "message": "Unmotivated Serif Display Reflex (Contextual)",
+        "fix": "Pick serif fonts when the vertical/reference calls for editorial voice, never by reflex."
+      }
+    },
+    "scopes": [
+      "global"
+    ],
+    "sources": [
+      {
+        "name": "video:aimn-dev",
+        "origin": "empirical",
+        "ref": "0E647666-C0EC-4C04-A53D-FCF74BE3E6CA.mp4"
+      }
+    ],
+    "updatedAt": "2026-12-29T07:13:14.410Z"
+  },
+  {
+    "id": "vid-aimn-nested-cards",
+    "title": "Card Inside a Card Nesting",
+    "description": "Card Inside a Card Nesting (trained from @AIMN.DEV 20-signs AI-slop video)",
+    "status": "active",
+    "severity": "hard-block",
+    "detector": {
+      "kind": "ast",
+      "spec": {
+        "regex": "rounded-(?:xl|2xl|3xl)[^\\n]{0,160}border[^\\n]{0,120}>[\\s\\S]{0,240}<(?:div|article|section)[^>]{0,160}rounded-(?:xl|2xl|3xl)[^>]{0,160}border",
+        "flags": "i",
+        "message": "Card Inside a Card Nesting",
+        "fix": "Flatten nested bordered cards into spacing, typography, and single-axis dividers."
+      }
+    },
+    "scopes": [
+      "global"
+    ],
+    "sources": [
+      {
+        "name": "video:aimn-dev",
+        "origin": "empirical",
+        "ref": "0E647666-C0EC-4C04-A53D-FCF74BE3E6CA.mp4"
+      }
+    ],
+    "updatedAt": "2026-12-31T02:47:00.120Z"
+  },
+  {
+    "id": "vid-julian-100vh-use-svh",
+    "title": "Use 100svh Instead of 100vh for Mobile Heroes",
+    "description": "Use 100svh Instead of 100vh for Mobile Heroes (trained from user-supplied design polish videos)",
+    "status": "active",
+    "severity": "warn",
+    "detector": {
+      "kind": "css",
+      "spec": {
+        "regex": "(\\bmin-h-screen\\b|height\\s*:\\s*100vh|min-height\\s*:\\s*100vh)",
+        "flags": "i",
+        "excludeIfPresent": "100svh|min-h-\\[100svh\\]",
+        "message": "Use 100svh Instead of 100vh for Mobile Heroes",
+        "fix": "Use 100svh (or min-h-[100svh]) so mobile browser address bars do not clip or jump the hero."
+      }
+    },
+    "scopes": [
+      "global"
+    ],
+    "sources": [
+      {
+        "name": "video:julianames-ai",
+        "origin": "empirical",
+        "ref": "user-video-batch-3"
+      }
+    ],
+    "updatedAt": "2026-12-29T16:51:52.406Z"
+  },
+  {
+    "id": "vid-julian-outline-none-focus",
+    "title": "Removed Focus Ring Without Replacement",
+    "description": "Removed Focus Ring Without Replacement (trained from user-supplied design polish videos)",
+    "status": "active",
+    "severity": "hard-block",
+    "detector": {
+      "kind": "css",
+      "spec": {
+        "regex": "(outline\\s*:\\s*none|outline-none)",
+        "flags": "i",
+        "excludeIfPresent": "focus-visible|focus:ring",
+        "message": "Removed Focus Ring Without Replacement",
+        "fix": "Never strip focus outlines without adding a clear :focus-visible ring for keyboard users."
+      }
+    },
+    "scopes": [
+      "global"
+    ],
+    "sources": [
+      {
+        "name": "video:julianames-ai",
+        "origin": "empirical",
+        "ref": "user-video-batch-3"
+      }
+    ],
+    "updatedAt": "2026-12-29T16:51:52.409Z"
+  },
+  {
+    "id": "vid-julian-thin-small-text",
+    "title": "Thin Font Weight on Small Text (<14px)",
+    "description": "Thin Font Weight on Small Text (<14px) (trained from user-supplied design polish videos)",
+    "status": "active",
+    "severity": "warn",
+    "detector": {
+      "kind": "css",
+      "spec": {
+        "regex": "(font-thin|font-extralight)[\\s\\S]{0,60}(text-xs|text-\\[1[0-3]px\\])|(text-xs|text-\\[1[0-3]px\\])[\\s\\S]{0,60}(font-thin|font-extralight)",
+        "flags": "i",
+        "message": "Thin Font Weight on Small Text (<14px)",
+        "fix": "Thin strokes vanish at small sizes; bump weight to font-normal (400) or font-medium (500)."
+      }
+    },
+    "scopes": [
+      "global"
+    ],
+    "sources": [
+      {
+        "name": "video:julianames-ai",
+        "origin": "empirical",
+        "ref": "user-video-batch-3"
+      }
+    ],
+    "updatedAt": "2026-12-29T16:51:52.412Z"
+  },
+  {
+    "id": "vid-julian-red-only-urgency",
+    "title": "Color-Only Error/Urgency Indicator",
+    "description": "Color-Only Error/Urgency Indicator (trained from user-supplied design polish videos)",
+    "status": "active",
+    "severity": "contextual",
+    "detector": {
+      "kind": "ast",
+      "spec": {
+        "regex": "text-red-(500|600)[^>]*>\\s*[A-Z][a-z]+\\s+\\d",
+        "flags": "i",
+        "message": "Color-Only Error/Urgency Indicator",
+        "fix": "Pair red status text with an explicit word or icon (e.g. \"▲ Past due\") so color-blind users still read urgency."
+      }
+    },
+    "scopes": [
+      "global"
+    ],
+    "sources": [
+      {
+        "name": "video:julianames-ai",
+        "origin": "empirical",
+        "ref": "user-video-batch-3"
+      }
+    ],
+    "updatedAt": "2026-12-29T16:51:52.413Z"
+  },
+  {
+    "id": "vid-lincoln-no-raw-error-text",
+    "title": "Raw Technical Error String Exposed in UI",
+    "description": "Raw Technical Error String Exposed in UI (trained from user-supplied design polish videos)",
+    "status": "active",
+    "severity": "warn",
+    "detector": {
+      "kind": "ast",
+      "spec": {
+        "regex": "(\\{error\\.stack\\}|JSON\\.stringify\\(error\\))",
+        "flags": "i",
+        "message": "Raw Technical Error String Exposed in UI",
+        "fix": "Display a clear, human-readable error message with a recovery action instead of raw stack/JSON."
+      }
+    },
+    "scopes": [
+      "global"
+    ],
+    "sources": [
+      {
+        "name": "video:lincolndevine",
+        "origin": "empirical",
+        "ref": "user-video-batch-3"
+      }
+    ],
+    "updatedAt": "2026-12-29T16:51:52.415Z"
+  },
+  {
+    "id": "skill-avoid-default-inter-purple",
+    "title": "Avoid Unchosen Inter + Purple SaaS Default",
+    "description": "Ingested from 'taste-skill' (118 file(s)).",
+    "status": "active",
+    "severity": "warn",
+    "detector": {
+      "kind": "ast",
+      "spec": {
+        "regex": "from-(purple|violet|indigo)-(500|600)\\s+to-(pink|fuchsia|cyan|blue)-(400|500|600)",
+        "flags": "i",
+        "message": "Avoid Unchosen Inter + Purple SaaS Default (source: taste-skill)",
+        "fix": "Pick a palette grounded in the product vertical or reference vault instead of purple/indigo/cyan gradient defaults."
+      }
+    },
+    "scopes": [
+      "global"
+    ],
+    "sources": [
+      {
+        "name": "taste-skill",
+        "origin": "skill",
+        "ref": "/tmp/graple_repos/taste-skill/skills"
+      }
+    ],
+    "updatedAt": "2026-12-29T17:01:00.477Z"
+  },
+  {
+    "id": "skill-avoid-glassmorphism-spam",
+    "title": "Unmotivated Stacked Glassmorphism",
+    "description": "Ingested from 'taste-skill' (118 file(s)).",
+    "status": "active",
+    "severity": "contextual",
+    "detector": {
+      "kind": "ast",
+      "spec": {
+        "regex": "backdrop-blur-(xl|2xl|3xl)[\\s\\S]{0,80}bg-white\\/(5|10)",
+        "flags": "i",
+        "message": "Unmotivated Stacked Glassmorphism (source: taste-skill)",
+        "fix": "Limit translucency to 1 floating surface (e.g. sticky navbar) instead of blurring every card."
+      }
+    },
+    "scopes": [
+      "global"
+    ],
+    "sources": [
+      {
+        "name": "taste-skill",
+        "origin": "skill",
+        "ref": "/tmp/graple_repos/taste-skill/skills"
+      },
+      {
+        "name": "impeccable-full",
+        "origin": "skill",
+        "ref": "/home/boxd/.opencode/skills/impeccable"
+      }
+    ],
+    "updatedAt": "2026-12-29T17:11:48.873Z",
+    "humanCleanExamples": []
+  },
+  {
+    "id": "skill-avoid-generic-card-grid",
+    "title": "Uniform Rounded Card Grid Reflex",
+    "description": "Ingested from 'taste-skill' (118 file(s)).",
+    "status": "active",
+    "severity": "warn",
+    "detector": {
+      "kind": "ast",
+      "spec": {
+        "regex": "rounded-(?:2xl|3xl)[^\\n]{0,120}>[\\s\\S]{0,200}<(?:div|article|section)[^>]{0,160}rounded-(?:2xl|3xl)",
+        "flags": "i",
+        "message": "Uniform Rounded Card Grid Reflex (source: taste-skill)",
+        "fix": "Avoid nesting rounded cards inside rounded cards; flatten hierarchy with whitespace, typography, and single-axis borders."
+      }
+    },
+    "scopes": [
+      "global"
+    ],
+    "sources": [
+      {
+        "name": "taste-skill",
+        "origin": "skill",
+        "ref": "/tmp/graple_repos/taste-skill/skills"
+      },
+      {
+        "name": "impeccable-full",
+        "origin": "skill",
+        "ref": "/home/boxd/.opencode/skills/impeccable"
+      }
+    ],
+    "updatedAt": "2026-12-29T17:30:30.737Z",
+    "humanCleanExamples": []
+  },
+  {
+    "id": "skill-avoid-fake-glow-shadow",
+    "title": "Avoid Heavy Colored Drop-Shadow Glows",
+    "description": "Ingested from 'taste-skill' (118 file(s)).",
+    "status": "active",
+    "severity": "warn",
+    "detector": {
+      "kind": "ast",
+      "spec": {
+        "regex": "shadow-\\[(0_0_|0px_0px_)[0-9]+px_(rgba\\(|#)|box-shadow\\s*:\\s*0\\s+0\\s+[2-9][0-9]px",
+        "flags": "i",
+        "message": "Avoid Heavy Colored Drop-Shadow Glows (source: taste-skill)",
+        "fix": "Use one restrained depth cue per surface (hairline border or subtle tonal step) instead of neon glows."
+      }
+    },
+    "scopes": [
+      "global"
+    ],
+    "sources": [
+      {
+        "name": "taste-skill",
+        "origin": "skill",
+        "ref": "/tmp/graple_repos/taste-skill/skills"
+      }
+    ],
+    "updatedAt": "2026-12-29T17:01:00.493Z"
+  },
+  {
+    "id": "vid-julian-missing-og-meta",
+    "title": "Missing OG Preview Meta Tags on HTML Document",
+    "description": "Every publishable HTML page needs meta description + og:title + og:image so link previews never look broken (@JULIANAMES.AI #2).",
+    "status": "active",
+    "severity": "warn",
+    "detector": {
+      "kind": "dom",
+      "spec": {
+        "regex": "<!doctype\\s+html>[\\s\\S]{0,600}<head>",
+        "flags": "i",
+        "excludeIfPresent": "property=['\"]og:image['\"]",
+        "message": "Missing OG Preview Meta Tags on HTML Document",
+        "fix": "Add <meta name=\"description\">, <meta property=\"og:title\">, and <meta property=\"og:image\"> inside <head>."
+      }
+    },
+    "scopes": [
+      "global"
+    ],
+    "sources": [
+      {
+        "name": "video:julianames-ai",
+        "origin": "empirical",
+        "ref": "video-deep-rewatch"
+      }
+    ],
+    "updatedAt": "2026-12-29T19:14:45.313Z"
+  },
+  {
+    "id": "vid-lincoln-spinner-galore",
+    "title": "Overuse of Generic Spinning Loaders (animate-spin)",
+    "description": "Use skeleton placeholders or optimistic updates instead of spamming generic spinners (@LINCOLNDEVINE #7).",
+    "status": "active",
+    "severity": "contextual",
+    "detector": {
+      "kind": "ast",
+      "spec": {
+        "regex": "animate-spin[\\s\\S]{0,200}animate-spin[\\s\\S]{0,200}animate-spin",
+        "flags": "i",
+        "message": "Overuse of Generic Spinning Loaders (animate-spin)",
+        "fix": "Replace multiple spinning loaders with layout-matched skeleton placeholders or optimistic UI."
+      }
+    },
+    "scopes": [
+      "global"
+    ],
+    "sources": [
+      {
+        "name": "video:lincolndevine",
+        "origin": "empirical",
+        "ref": "video-deep-rewatch"
+      }
+    ],
+    "updatedAt": "2026-12-29T19:14:45.316Z"
+  },
+  {
+    "id": "vid-julian-missing-slashed-zero",
+    "title": "Code / Telemetry Numbers Without Tabular Slashed Zeros",
+    "description": "Add font-variant-numeric: tabular-nums slashed-zero on monospace code/metric displays so 0 and O never confuse (@JULIANAMES.AI #7).",
+    "status": "active",
+    "severity": "contextual",
+    "detector": {
+      "kind": "css",
+      "spec": {
+        "regex": "font-family\\s*:\\s*[^;]{0,60}mono",
+        "flags": "i",
+        "excludeIfPresent": "tabular-nums|slashed-zero",
+        "message": "Code / Telemetry Numbers Without Tabular Slashed Zeros",
+        "fix": "Pair monospace styles with font-variant-numeric: tabular-nums slashed-zero."
+      }
+    },
+    "scopes": [
+      "global"
+    ],
+    "sources": [
+      {
+        "name": "video:julianames-ai",
+        "origin": "empirical",
+        "ref": "video-deep-rewatch"
+      }
+    ],
+    "updatedAt": "2026-12-29T19:14:45.318Z"
+  },
+  {
+    "id": "imp-bounce-easing",
+    "title": "Overused Bounce/Overshoot Easing on Routine UI",
+    "description": "Avoid springy/overshooting cubic-bezier curves (control point > 1.05) on routine UI transitions (impeccable.style/slop).",
+    "status": "active",
+    "severity": "hard-block",
+    "detector": {
+      "kind": "css",
+      "spec": {
+        "regex": "cubic-bezier\\(\\s*[0-9.]+\\s*,\\s*(?:1\\.[1-9]|[2-9]\\.)[0-9]*\\s*,|cubic-bezier\\([^,]+,[^,]+,[^,]+,\\s*(?:1\\.[1-9]|[2-9]\\.)[0-9]*\\s*\\)",
+        "flags": "i",
+        "message": "Overused Bounce/Overshoot Easing on Routine UI",
+        "fix": "Use strong exponential ease-out curves like cubic-bezier(0.23, 1, 0.32, 1) without overshoot."
+      }
+    },
+    "scopes": [
+      "global"
+    ],
+    "sources": [
+      {
+        "name": "impeccable.style/slop",
+        "origin": "skill",
+        "ref": "pbakaus/impeccable"
+      }
+    ],
+    "updatedAt": "2026-12-31T02:47:00.120Z"
+  },
+  {
+    "id": "imp-hard-offset-shadow",
+    "title": "Hard Offset Shadow Outside Neobrutalism",
+    "description": "Hard zero-blur offset box-shadows (e.g. 4px 4px 0) look dated/cliche outside an intentional neobrutalist system (impeccable craft-floor).",
+    "status": "active",
+    "severity": "contextual",
+    "detector": {
+      "kind": "css",
+      "spec": {
+        "regex": "box-shadow\\s*:\\s*[3-9]px\\s+[3-9]px\\s+0(?:px)?\\b",
+        "flags": "i",
+        "message": "Hard Offset Shadow Outside Neobrutalism",
+        "fix": "Use soft hue-tinted offset shadows or a single crisp hairline border instead."
+      }
+    },
+    "scopes": [
+      "global"
+    ],
+    "sources": [
+      {
+        "name": "impeccable.style/slop",
+        "origin": "skill",
+        "ref": "pbakaus/impeccable"
+      }
+    ],
+    "updatedAt": "2026-12-29T23:33:08.480Z"
+  },
+  {
+    "id": "imp-gray-on-color",
+    "title": "Low-Contrast Neutral Gray Text on Colored Background",
+    "description": "Do not place muted neutral gray text (text-gray-400/500, text-slate-400/500) directly onto saturated colored surfaces (impeccable.style/slop).",
+    "status": "active",
+    "severity": "hard-block",
+    "detector": {
+      "kind": "ast",
+      "spec": {
+        "regex": "bg-(?:indigo|purple|violet|blue|emerald|teal|rose|red|amber|orange)-(?:500|600|700|800)[^>]{0,120}text-(?:gray|slate|zinc)-(?:300|400|500)",
+        "flags": "i",
+        "message": "Low-Contrast Neutral Gray Text on Colored Background",
+        "fix": "Tint secondary text from the surface hue or use high-contrast foreground ink (>=4.5:1)."
+      }
+    },
+    "scopes": [
+      "global"
+    ],
+    "sources": [
+      {
+        "name": "impeccable.style/slop",
+        "origin": "skill",
+        "ref": "pbakaus/impeccable"
+      }
+    ],
+    "updatedAt": "2026-12-31T02:47:00.120Z"
+  },
+  {
+    "id": "imp-system-display-face",
+    "title": "Generic System Display Face (Impact / Arial Black)",
+    "description": "Avoid Impact or Arial Black as an own-world display typeface (impeccable craft-floor).",
+    "status": "active",
+    "severity": "contextual",
+    "detector": {
+      "kind": "css",
+      "spec": {
+        "regex": "font-family\\s*:\\s*['\"]?(?:Impact|Arial Black)['\"]?",
+        "flags": "i",
+        "message": "Generic System Display Face (Impact / Arial Black)",
+        "fix": "Source a real open-license display face (Google Fonts / Fontsource OFL) matched to the vertical."
+      }
+    },
+    "scopes": [
+      "global"
+    ],
+    "sources": [
+      {
+        "name": "impeccable.style/slop",
+        "origin": "skill",
+        "ref": "pbakaus/impeccable"
+      }
+    ],
+    "updatedAt": "2026-12-29T23:33:08.483Z"
+  },
+  {
+    "id": "slop-em-dash-overuse",
+    "title": "Em-Dash (—) Overuse in UI Copy",
+    "description": "AI-generated landing pages spam em dashes (—) in headlines, buttons, subcopy, and feature rows.",
+    "status": "active",
+    "severity": "hard-block",
+    "detector": {
+      "kind": "ast",
+      "spec": {
+        "regex": "—[sS]{0,180}—[sS]{0,180}—",
+        "flags": "i",
+        "message": "Repeated em-dash (—) cadence detected in UI copy.",
+        "fix": "Replace stacked em dashes with plain periods, commas, or tighter copy."
+      }
+    },
+    "scopes": [
+      "global"
+    ],
+    "sources": [
+      {
+        "name": "user-direction",
+        "origin": "empirical",
+        "ref": "em-dash-rule"
+      }
+    ],
+    "updatedAt": "2026-12-31T02:47:00.120Z"
+  }
+]

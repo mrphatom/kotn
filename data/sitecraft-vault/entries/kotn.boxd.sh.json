@@ -1,0 +1,798 @@
+{
+  "slug": "kotn.boxd.sh",
+  "url": "https://kotn.boxd.sh/",
+  "hostname": "kotn.boxd.sh",
+  "title": "Caliber Lifestyle & Estates — Lifestyle, well placed. Abuja",
+  "description": "Caliber Lifestyle & Estates sells lifestyle and estates in Abuja, Nigeria. Explore homes shared by Caliber in Life Camp, Katampe Extension, Jabi and Maitama, then talk to Caliber on WhatsApp.",
+  "capturedAt": "2026-12-22T15:26:47.592Z",
+  "updatedAt": "2026-12-22T15:26:47.592Z",
+  "captureDirs": [
+    "/tmp/sitecraft-kotn.boxd.sh-1797953201977"
+  ],
+  "thumbnails": {},
+  "category": "general",
+  "subcategories": [],
+  "rating": 3,
+  "favorite": false,
+  "mode": "dark",
+  "tags": [
+    "dark",
+    "gradients",
+    "webgl-kinetic-display"
+  ],
+  "vibe": "",
+  "strengths": [
+    "8 layered CSS gradient(s)"
+  ],
+  "notes": [],
+  "stack": {
+    "libraries": [],
+    "frameworkPayloads": [],
+    "scrollHeight": 18328,
+    "wordCount": 1119,
+    "canvasCount": 1,
+    "svgCount": 6,
+    "videoCount": 0
+  },
+  "design": {
+    "pageBackground": "#111110",
+    "pageText": "#111110",
+    "cssVariables": {
+      "--ink": "#111110",
+      "--ink-2": "#1a1a18",
+      "--ink-soft": "#4b463d",
+      "--paper": "#eae6de",
+      "--paper-2": "#e2ddd1",
+      "--sand": "#dcd5c9",
+      "--cream": "#f5f1e8",
+      "--tan": "#c2ae8e",
+      "--tan-2": "#a08a63",
+      "--teal": "#2c7684",
+      "--teal-bright": "#4699aa",
+      "--teal-deep": "#1c5561",
+      "--teal-ink": "#164852",
+      "--forest": "#173230",
+      "--line": "rgba(17, 17, 16, .16)",
+      "--line-soft": "rgba(17, 17, 16, .1)",
+      "--line-light": "rgba(234, 230, 222, .2)",
+      "--serif": "\"Instrument Serif\", \"Iowan Old Style\", Georgia, serif",
+      "--sans": "\"Inter Tight\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+      "--mono": "\"Geist Mono\", ui-monospace, \"SFMono-Regular\", Menlo, monospace",
+      "--ease": "cubic-bezier(.16, 1, .3, 1)",
+      "--pad": "clamp(20px, 4vw, 64px)",
+      "--header-h": "76px"
+    },
+    "colors": [
+      {
+        "hex": "#111110",
+        "oklch": "oklch(0.1772 0.002 106.6)",
+        "roles": [
+          "text",
+          "background",
+          "border"
+        ],
+        "count": 293
+      },
+      {
+        "hex": "#EAE6DE",
+        "oklch": "oklch(0.9258 0.0116 84.6)",
+        "roles": [
+          "text",
+          "border",
+          "background"
+        ],
+        "count": 229
+      },
+      {
+        "hex": "#4B463D",
+        "oklch": "oklch(0.3962 0.0162 82.3)",
+        "roles": [
+          "text"
+        ],
+        "count": 106
+      },
+      {
+        "hex": "#F5F1E8",
+        "oklch": "oklch(0.9588 0.0127 86.8)",
+        "roles": [
+          "text",
+          "border",
+          "background"
+        ],
+        "count": 75
+      },
+      {
+        "hex": "#C2AE8E",
+        "oklch": "oklch(0.7597 0.0495 79.5)",
+        "roles": [
+          "text",
+          "background"
+        ],
+        "count": 16
+      },
+      {
+        "hex": "#1C5561",
+        "oklch": "oklch(0.4182 0.0611 214.3)",
+        "roles": [
+          "background",
+          "text"
+        ],
+        "count": 15
+      },
+      {
+        "hex": "#2C7684",
+        "oklch": "oklch(0.5261 0.0748 212.3)",
+        "roles": [
+          "background",
+          "border"
+        ],
+        "count": 12
+      },
+      {
+        "hex": "#FFFFFF",
+        "oklch": "oklch(1 0 0)",
+        "roles": [
+          "text"
+        ],
+        "count": 11
+      },
+      {
+        "hex": "#1B1C1A",
+        "oklch": "oklch(0.2246 0.0041 128.7)",
+        "roles": [
+          "background"
+        ],
+        "count": 9
+      },
+      {
+        "hex": "#0F0F0E",
+        "oklch": "oklch(0.168 0.002 106.6)",
+        "roles": [
+          "background"
+        ],
+        "count": 5
+      },
+      {
+        "hex": "#D5CFC0",
+        "oklch": "oklch(0.8552 0.0214 88.7)",
+        "roles": [
+          "background"
+        ],
+        "count": 5
+      },
+      {
+        "hex": "#C8C0B0",
+        "oklch": "oklch(0.8099 0.0238 84.6)",
+        "roles": [
+          "background"
+        ],
+        "count": 4
+      },
+      {
+        "hex": "#164852",
+        "oklch": "oklch(0.3733 0.0546 213.5)",
+        "roles": [
+          "text"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#E9E4D8",
+        "oklch": "oklch(0.9195 0.0169 88)",
+        "roles": [
+          "background"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#DCD5C9",
+        "oklch": "oklch(0.8753 0.018 81.3)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#0B0B0A",
+        "oklch": "oklch(0.1491 0.0021 106.7)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      }
+    ],
+    "gradients": [
+      {
+        "value": "linear-gradient(90deg, rgb(44, 118, 132), rgb(124, 192, 202))",
+        "count": 3
+      },
+      {
+        "value": "linear-gradient(rgba(10, 10, 9, 0.8), rgba(10, 10, 9, 0.3) 24%, rgba(10, 10, 9, 0.08) 46%, rgba(10, 10, 9, 0.52) 74%, rgba(10, 10, 9, 0.9)), radial-gradient(120% 85% at 72% 28%, rgba(0, 0, 0, 0) 42%, rgba(10, 10, 9, 0.38",
+        "count": 1
+      },
+      {
+        "value": "linear-gradient(rgba(10, 10, 9, 0.72), rgba(10, 10, 9, 0.38) 40%, rgba(10, 10, 9, 0.82)), radial-gradient(90% 80% at 30% 45%, rgba(10, 10, 9, 0.28) 0%, rgba(0, 0, 0, 0) 70%)",
+        "count": 1
+      },
+      {
+        "value": "linear-gradient(rgba(10, 10, 9, 0.8), rgba(10, 10, 9, 0.3) 28%, rgba(10, 10, 9, 0.1) 48%, rgba(10, 10, 9, 0.72) 82%, rgba(10, 10, 9, 0.92)), radial-gradient(90% 80% at 80% 40%, rgba(0, 0, 0, 0) 40%, rgba(10, 10, 9, 0.3) ",
+        "count": 1
+      },
+      {
+        "value": "linear-gradient(90deg, rgb(28, 85, 97), rgb(70, 153, 170))",
+        "count": 1
+      },
+      {
+        "value": "linear-gradient(90deg, rgb(23, 50, 48), rgb(44, 118, 132))",
+        "count": 1
+      },
+      {
+        "value": "radial-gradient(120% 100% at 50% 45%, rgba(0, 0, 0, 0) 56%, rgba(24, 44, 42, 0.2) 100%), linear-gradient(rgba(233, 228, 216, 0.72) 0%, rgba(0, 0, 0, 0) 15%, rgba(0, 0, 0, 0) 82%, rgba(233, 228, 216, 0.78) 100%)",
+        "count": 1
+      },
+      {
+        "value": "radial-gradient(60% 70% at 86% 16%, rgba(44, 118, 132, 0.3) 0%, rgba(0, 0, 0, 0) 62%), none",
+        "count": 1
+      }
+    ],
+    "radii": [
+      {
+        "value": "999px",
+        "count": 46
+      },
+      {
+        "value": "50%",
+        "count": 25
+      },
+      {
+        "value": "2px",
+        "count": 9
+      },
+      {
+        "value": "10px",
+        "count": 8
+      },
+      {
+        "value": "22px",
+        "count": 1
+      },
+      {
+        "value": "12px",
+        "count": 1
+      },
+      {
+        "value": "20px",
+        "count": 1
+      }
+    ],
+    "shadows": [
+      {
+        "value": "rgba(10, 25, 24, 0.4) 0px 3px 12px 0px",
+        "count": 4
+      },
+      {
+        "value": "rgba(20, 40, 38, 0.14) 0px 8px 24px 0px",
+        "count": 4
+      },
+      {
+        "value": "rgba(20, 40, 38, 0.08) 0px 6px 20px 0px",
+        "count": 4
+      },
+      {
+        "value": "rgba(20, 40, 38, 0.12) 0px 8px 24px 0px",
+        "count": 1
+      },
+      {
+        "value": "rgba(20, 40, 38, 0.16) 0px 30px 80px 0px",
+        "count": 1
+      },
+      {
+        "value": "rgba(20, 40, 38, 0.16) 0px 14px 40px 0px",
+        "count": 1
+      }
+    ],
+    "spacingScale": [
+      {
+        "value": "12px",
+        "count": 35
+      },
+      {
+        "value": "8px",
+        "count": 33
+      },
+      {
+        "value": "14px",
+        "count": 22
+      },
+      {
+        "value": "11px",
+        "count": 19
+      },
+      {
+        "value": "10px",
+        "count": 18
+      },
+      {
+        "value": "7px",
+        "count": 18
+      },
+      {
+        "value": "16px",
+        "count": 17
+      },
+      {
+        "value": "3px",
+        "count": 15
+      },
+      {
+        "value": "6px",
+        "count": 13
+      },
+      {
+        "value": "2px",
+        "count": 12
+      },
+      {
+        "value": "18px",
+        "count": 8
+      },
+      {
+        "value": "22px",
+        "count": 8
+      },
+      {
+        "value": "20px",
+        "count": 7
+      },
+      {
+        "value": "7.5px",
+        "count": 6
+      },
+      {
+        "value": "15px",
+        "count": 5
+      },
+      {
+        "value": "158.4px",
+        "count": 5
+      }
+    ],
+    "breakpointsDetected": [
+      420,
+      640,
+      760,
+      900,
+      901,
+      1024,
+      1240
+    ],
+    "easingsAndDurations": {
+      "easings": [
+        {
+          "value": "cubic-bezier(0.16, 1, 0.3, 1), cubic-bezier(0.16, 1, 0.3, 1)",
+          "count": 43
+        },
+        {
+          "value": "ease",
+          "count": 35
+        },
+        {
+          "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+          "count": 23
+        },
+        {
+          "value": "cubic-bezier(0.16, 1, 0.3, 1), ease",
+          "count": 14
+        },
+        {
+          "value": "ease, ease",
+          "count": 10
+        },
+        {
+          "value": "ease, ease, ease",
+          "count": 7
+        },
+        {
+          "value": "ease, cubic-bezier(0.16, 1, 0.3, 1)",
+          "count": 6
+        },
+        {
+          "value": "cubic-bezier(0.16, 1, 0.3, 1), cubic-bezier(0.16, 1, 0.3, 1), cubic-bezier(0.16, 1, 0.3, 1), cubic-bezier(0.16, 1, 0.3, 1)",
+          "count": 5
+        },
+        {
+          "value": "cubic-bezier(0.16, 1, 0.3, 1), ease, ease, cubic-bezier(0.16, 1, 0.3, 1)",
+          "count": 5
+        },
+        {
+          "value": "cubic-bezier(0.16, 1, 0.3, 1), ease, ease, ease",
+          "count": 5
+        }
+      ],
+      "durations": [
+        {
+          "value": "0.3s",
+          "count": 35
+        },
+        {
+          "value": "0.9s, 0.9s",
+          "count": 27
+        },
+        {
+          "value": "0.3s, 0.3s",
+          "count": 15
+        },
+        {
+          "value": "0.35s, 0.35s, 0.35s, 0.35s",
+          "count": 9
+        },
+        {
+          "value": "0.3s, 0.3s, 0.3s",
+          "count": 7
+        },
+        {
+          "value": "1.3s, 0.6s",
+          "count": 5
+        },
+        {
+          "value": "0.45s, 0.3s",
+          "count": 5
+        },
+        {
+          "value": "1.1s, 2.6s",
+          "count": 5
+        },
+        {
+          "value": "1.35s",
+          "count": 5
+        },
+        {
+          "value": "0.3s, 0.35s",
+          "count": 5
+        }
+      ]
+    }
+  },
+  "typography": {
+    "displayFont": "Instrument Serif",
+    "bodyFont": "Geist Mono",
+    "monoFont": "Geist Mono",
+    "loadedFontsCount": 5,
+    "licensedHostWarnings": [],
+    "scale": [
+      {
+        "tag": "h1",
+        "fontFamily": "\"Instrument Serif\", \"Iowan Old Style\", Georgia, serif",
+        "fontSize": "135.36px",
+        "fontWeight": "400",
+        "lineHeight": "116.41px",
+        "letterSpacing": "-2.97792px",
+        "sample": "Lifestyle, well placed."
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "\"Instrument Serif\", \"Iowan Old Style\", Georgia, serif",
+        "fontSize": "97.92px",
+        "fontWeight": "400",
+        "lineHeight": "90.0864px",
+        "letterSpacing": "-1.9584px",
+        "sample": "Selectedhomes."
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "\"Instrument Serif\", \"Iowan Old Style\", Georgia, serif",
+        "fontSize": "86.4px",
+        "fontWeight": "400",
+        "lineHeight": "79.488px",
+        "letterSpacing": "-1.296px",
+        "sample": "The homes,up close."
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "\"Instrument Serif\", \"Iowan Old Style\", Georgia, serif",
+        "fontSize": "64px",
+        "fontWeight": "400",
+        "lineHeight": "60.16px",
+        "letterSpacing": "-0.96px",
+        "sample": "Four areas.One guide."
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "\"Instrument Serif\", \"Iowan Old Style\", Georgia, serif",
+        "fontSize": "44.8px",
+        "fontWeight": "400",
+        "lineHeight": "45.696px",
+        "letterSpacing": "-0.448px",
+        "sample": "Four-bedroom terrace house"
+      },
+      {
+        "tag": "h3",
+        "fontFamily": "\"Inter Tight\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+        "fontSize": "18.72px",
+        "fontWeight": "700",
+        "lineHeight": "28.08px",
+        "letterSpacing": "normal",
+        "sample": "Four-bedroom terrace house"
+      },
+      {
+        "tag": "h3",
+        "fontFamily": "\"Instrument Serif\", \"Iowan Old Style\", Georgia, serif",
+        "fontSize": "37.44px",
+        "fontWeight": "400",
+        "lineHeight": "39.312px",
+        "letterSpacing": "normal",
+        "sample": "Four-bedroom terrace house"
+      },
+      {
+        "tag": "h3",
+        "fontFamily": "\"Instrument Serif\", \"Iowan Old Style\", Georgia, serif",
+        "fontSize": "48.96px",
+        "fontWeight": "400",
+        "lineHeight": "46.512px",
+        "letterSpacing": "-0.4896px",
+        "sample": "Life Camp"
+      },
+      {
+        "tag": "h3",
+        "fontFamily": "\"Instrument Serif\", \"Iowan Old Style\", Georgia, serif",
+        "fontSize": "28.8px",
+        "fontWeight": "400",
+        "lineHeight": "31.104px",
+        "letterSpacing": "normal",
+        "sample": "Tell us what matters"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Geist Mono\", ui-monospace, SFMono-Regular, Menlo, monospace",
+        "fontSize": "10.5px",
+        "fontWeight": "400",
+        "lineHeight": "14.7px",
+        "letterSpacing": "1.47px",
+        "sample": "Menu · Caliber Lifestyle & Estates"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Instrument Serif\", \"Iowan Old Style\", Georgia, serif",
+        "fontSize": "28.8px",
+        "fontWeight": "400",
+        "lineHeight": "31.68px",
+        "letterSpacing": "normal",
+        "sample": "We sell lifestyle & estates."
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Inter Tight\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+        "fontSize": "14.5px",
+        "fontWeight": "400",
+        "lineHeight": "22.91px",
+        "letterSpacing": "normal",
+        "sample": "Caliber Lifestyle & Estates helps you find a home that fits "
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Instrument Serif\", \"Iowan Old Style\", Georgia, serif",
+        "fontSize": "95.04px",
+        "fontWeight": "400",
+        "lineHeight": "91.2384px",
+        "letterSpacing": "-1.71072px",
+        "sample": "We sell lifestyle and estates."
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Instrument Serif\", \"Iowan Old Style\", Georgia, serif",
+        "fontSize": "50.4px",
+        "fontWeight": "400",
+        "lineHeight": "57.456px",
+        "letterSpacing": "-0.4032px",
+        "sample": "The right home isn’t only a place to live. It’s a feeling yo"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Inter Tight\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+        "fontSize": "15.5px",
+        "fontWeight": "400",
+        "lineHeight": "24.8px",
+        "letterSpacing": "normal",
+        "sample": "Homes and estate opportunities shared by Caliber. Availabili"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "\"Inter Tight\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "lineHeight": "19.5px",
+        "letterSpacing": "normal",
+        "sample": "Skip to content"
+      }
+    ]
+  },
+  "layout": {
+    "heroPattern": "webgl-kinetic-display",
+    "sectionCount": 11,
+    "sections": [
+      {
+        "index": 0,
+        "tag": "header",
+        "id": "site-header",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 77
+        },
+        "display": "block",
+        "position": "fixed",
+        "heading": ""
+      },
+      {
+        "index": 1,
+        "tag": "section",
+        "id": "top",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 900
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "Lifestyle, well placed."
+      },
+      {
+        "index": 2,
+        "tag": "section",
+        "id": "statement",
+        "rect": {
+          "x": 0,
+          "y": 900,
+          "width": 1440,
+          "height": 2700
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": ""
+      },
+      {
+        "index": 3,
+        "tag": "section",
+        "id": "homes",
+        "rect": {
+          "x": 0,
+          "y": 3600,
+          "width": 1440,
+          "height": 2453
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "Selectedhomes."
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "id": "closer",
+        "rect": {
+          "x": 0,
+          "y": 6053,
+          "width": 1440,
+          "height": 5040
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "The homes,up close."
+      },
+      {
+        "index": 5,
+        "tag": "section",
+        "id": "measured",
+        "rect": {
+          "x": 0,
+          "y": 11093,
+          "width": 1440,
+          "height": 1419
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "Prices,in plain sight."
+      },
+      {
+        "index": 6,
+        "tag": "section",
+        "id": "explore",
+        "rect": {
+          "x": 0,
+          "y": 12512,
+          "width": 1440,
+          "height": 2520
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "Four areas.One guide."
+      },
+      {
+        "index": 7,
+        "tag": "section",
+        "id": "approach",
+        "rect": {
+          "x": 0,
+          "y": 15032,
+          "width": 1440,
+          "height": 1067
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "Good moves startwith good people."
+      },
+      {
+        "index": 8,
+        "tag": "section",
+        "id": "questions",
+        "rect": {
+          "x": 0,
+          "y": 16099,
+          "width": 1440,
+          "height": 873
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "Questions,answered."
+      },
+      {
+        "index": 9,
+        "tag": "section",
+        "id": "contact",
+        "rect": {
+          "x": 0,
+          "y": 16972,
+          "width": 1440,
+          "height": 969
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "Let’s findyour place."
+      },
+      {
+        "index": 10,
+        "tag": "footer",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 17940,
+          "width": 1440,
+          "height": 388
+        },
+        "display": "block",
+        "position": "static",
+        "heading": ""
+      }
+    ],
+    "headings": [],
+    "landmarks": [],
+    "inlineSvgCount": 0
+  },
+  "motion": {
+    "lenisDetected": false,
+    "lenisOptions": null,
+    "pinSpacerCount": 0,
+    "gsapPlugins": [],
+    "gsapEasings": [],
+    "gsapDurations": [],
+    "scrollTriggerConfigs": [],
+    "gsapCallsCount": 0,
+    "keyframes": [],
+    "scrollMotionHighlights": [],
+    "rafSampleCount": 0,
+    "interactions": []
+  },
+  "webgl": {
+    "enginesDetected": [],
+    "contextsCount": 0,
+    "totalDrawCalls": 0,
+    "customShaderCount": 0,
+    "activeShaderCount": 0,
+    "postProcessingPasses": [],
+    "threeMaterials": [],
+    "shaderUniformNames": [],
+    "sampleUniforms": [],
+    "sceneSummary": []
+  }
+}

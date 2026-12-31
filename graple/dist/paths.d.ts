@@ -1,0 +1,10 @@
+export declare const GRAPLE_ROOT: string;
+export declare const GRAPLE_RULES_PATH: string;
+export declare const GRAPLE_CONFLICTS_PATH: string;
+export declare const GRAPLE_SLOP_CORPUS_DIR: string;
+export declare const GRAPLE_BENCHMARK_DIR: string;
+export declare const GRAPLE_MODE_PATH: string;
+export declare const SITECRAFT_VAULT_ROOT: string;
+export declare const SITECRAFT_VAULT_ENTRIES_DIR: string;
+export declare const SITECRAFT_VAULT_INDEX_PATH: string;
+export declare const SITECRAFT_VAULT_PREFS_PATH: string;

@@ -1,0 +1,626 @@
+{
+  "slug": "carnilove.ashfall.studio",
+  "url": "https://carnilove.ashfall.studio",
+  "hostname": "carnilove.ashfall.studio",
+  "title": "Carnilove | Home",
+  "description": "",
+  "capturedAt": "2026-12-07T18:24:26.783Z",
+  "updatedAt": "2026-12-07T18:28:36.940Z",
+  "captureDirs": [
+    "/tmp/sitecraft-carnilove.ashfall.studio-1796667776226"
+  ],
+  "thumbnails": {
+    "desktop": "/home/boxd/.sitecraft/vault/thumbs/carnilove.ashfall.studio-desktop.png",
+    "mobile": "/home/boxd/.sitecraft/vault/thumbs/carnilove.ashfall.studio-mobile.png"
+  },
+  "category": "ecommerce",
+  "subcategories": [
+    "food",
+    "studio"
+  ],
+  "rating": 4,
+  "favorite": false,
+  "mode": "dark",
+  "tags": [
+    "astro",
+    "condensed-display",
+    "css-motion-transforms",
+    "dark",
+    "dtc",
+    "ecommerce",
+    "gltf-3d",
+    "gsap",
+    "micro-interactions",
+    "pet-food",
+    "splittext",
+    "three-js",
+    "threejs",
+    "webgl",
+    "webgl-interactive-hero",
+    "webgl-three-js"
+  ],
+  "vibe": "Awwwards-grade Astro + Three.js 3D packaging showcase for DTC pet food with burgundy (#4A002A), warm cream (#F6E1CE), crimson (#F00037), 97px TTBluescreens condensed type, and full GSAP choreography",
+  "strengths": [
+    "Three.js 3D scene (0 custom shaders)",
+    "GSAP choreography (CustomEase, Draggable, MotionPathPlugin, Observer, ScrollSmoother, ScrollTrigger, SplitText)",
+    "2 measured hover/transition states"
+  ],
+  "notes": [
+    "Astro + active Three.js WebGL2 scene (555 draw calls, live 8,064-tri scene.gltf exported) paired with full GSAP suite (CustomEase, Draggable, MotionPathPlugin, Observer, ScrollSmoother, ScrollTrigger, SplitText)",
+    "Bold high-contrast pet-food DTC palette: deep burgundy (#4A002A, #74003D), warm cream (#F6E1CE, #FFF3E4), and vivid crimson (#F00037)",
+    "TTBluescreens 97.2px condensed uppercase display paired with Matter body copy and layered foreground/midground/background parallax packaging reveals"
+  ],
+  "stack": {
+    "libraries": [
+      "WebGL / Three.js",
+      "CSS / Motion Transforms",
+      "GSAP",
+      "Three.js"
+    ],
+    "frameworkPayloads": [
+      "Astro (astro-island)"
+    ],
+    "scrollHeight": 900,
+    "wordCount": 358,
+    "canvasCount": 1,
+    "svgCount": 158,
+    "videoCount": 2
+  },
+  "design": {
+    "pageBackground": "#74003D",
+    "pageText": "#F6E1CE",
+    "cssVariables": {
+      "--size": "375",
+      "--margin": "2rem",
+      "--gutter": "1rem",
+      "--header-height": "6.5rem",
+      "--vw": "100vw",
+      "--vh": "calc(var(--vh-initial,1vh)*100)",
+      "--vh-dynamic": "calc(var(--vh-initial-dynamic,1vh)*100)",
+      "--column": "calc((var(--vw) - var(--margin)*2)/12)",
+      "--global-header-text": "var(--color-purple-dark)",
+      "--global-header-bg": "var(--color-beige-light)",
+      "--font-body": "var(--font-multilingual)",
+      "--font-spark": "var(--font-multilingual-bold)",
+      "--font-heading": "var(--font-multilingual-bold)"
+    },
+    "colors": [
+      {
+        "hex": "#4A002A",
+        "oklch": "oklch(0.2679 0.1105 353.5)",
+        "roles": [
+          "text",
+          "background",
+          "border"
+        ],
+        "count": 343
+      },
+      {
+        "hex": "#F6E1CE",
+        "oklch": "oklch(0.9217 0.0343 64.5)",
+        "roles": [
+          "text",
+          "background",
+          "border"
+        ],
+        "count": 263
+      },
+      {
+        "hex": "#F00037",
+        "oklch": "oklch(0.6032 0.243 22)",
+        "roles": [
+          "background",
+          "text",
+          "border"
+        ],
+        "count": 50
+      },
+      {
+        "hex": "#FFF3E4",
+        "oklch": "oklch(0.9695 0.0237 73.6)",
+        "roles": [
+          "text",
+          "background"
+        ],
+        "count": 14
+      },
+      {
+        "hex": "#74003D",
+        "oklch": "oklch(0.363 0.1477 358.4)",
+        "roles": [
+          "background"
+        ],
+        "count": 5
+      },
+      {
+        "hex": "#000000",
+        "oklch": "oklch(0 0 0)",
+        "roles": [
+          "background"
+        ],
+        "count": 4
+      }
+    ],
+    "gradients": [],
+    "radii": [
+      {
+        "value": "3.35544e+07px",
+        "count": 8
+      }
+    ],
+    "shadows": [],
+    "spacingScale": [
+      {
+        "value": "18px",
+        "count": 26
+      },
+      {
+        "value": "9px",
+        "count": 11
+      },
+      {
+        "value": "36px",
+        "count": 7
+      },
+      {
+        "value": "normal 9px",
+        "count": 5
+      },
+      {
+        "value": "7.2px",
+        "count": 5
+      },
+      {
+        "value": "9.9px",
+        "count": 5
+      },
+      {
+        "value": "180px",
+        "count": 3
+      },
+      {
+        "value": "normal 18px",
+        "count": 2
+      },
+      {
+        "value": "14.4px",
+        "count": 2
+      },
+      {
+        "value": "normal 108px",
+        "count": 2
+      },
+      {
+        "value": "144px",
+        "count": 1
+      },
+      {
+        "value": "900px",
+        "count": 1
+      },
+      {
+        "value": "661.5px",
+        "count": 1
+      },
+      {
+        "value": "72px",
+        "count": 1
+      },
+      {
+        "value": "231px",
+        "count": 1
+      },
+      {
+        "value": "360.875px",
+        "count": 1
+      }
+    ],
+    "breakpointsDetected": [
+      768,
+      1024,
+      1032
+    ],
+    "easingsAndDurations": {
+      "easings": [
+        {
+          "value": "cubic-bezier(0.23, 1, 0.32, 1)",
+          "count": 23
+        },
+        {
+          "value": "cubic-bezier(0, 0, 0.01, 1), linear",
+          "count": 7
+        },
+        {
+          "value": "cubic-bezier(0.25, 0.46, 0.45, 0.9)",
+          "count": 2
+        }
+      ],
+      "durations": [
+        {
+          "value": "0.33s",
+          "count": 16
+        },
+        {
+          "value": "0.33s, 0s",
+          "count": 7
+        },
+        {
+          "value": "0.7s",
+          "count": 7
+        },
+        {
+          "value": "0.15s",
+          "count": 2
+        }
+      ]
+    }
+  },
+  "typography": {
+    "displayFont": null,
+    "bodyFont": "Matter",
+    "monoFont": null,
+    "loadedFontsCount": 5,
+    "licensedHostWarnings": [],
+    "scale": [
+      {
+        "tag": "h3",
+        "fontFamily": "TTBluescreens, sans-serif",
+        "fontSize": "97.2px",
+        "fontWeight": "400",
+        "lineHeight": "78.732px",
+        "letterSpacing": "-0.972px",
+        "sample": "PURE PRESENCEIN MOTIONPURE PRESENCEIN MOTION"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Matter, sans-serif",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "-0.15px",
+        "sample": "Rotate your device to portrait mode."
+      },
+      {
+        "tag": "a",
+        "fontFamily": "TTBluescreens, sans-serif",
+        "fontSize": "18px",
+        "fontWeight": "400",
+        "lineHeight": "21.6px",
+        "letterSpacing": "0.18px",
+        "sample": "Mission"
+      }
+    ]
+  },
+  "layout": {
+    "heroPattern": "webgl-interactive-hero",
+    "sectionCount": 3,
+    "sections": [
+      {
+        "index": 0,
+        "tag": "header",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 72
+        },
+        "display": "block",
+        "position": "fixed",
+        "heading": ""
+      },
+      {
+        "index": 1,
+        "tag": "div",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 10931
+        },
+        "display": "block",
+        "position": "static",
+        "heading": "PURE PRESENCEIN MOTIONPURE PRESENCEIN MOTION"
+      },
+      {
+        "index": 2,
+        "tag": "footer",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 10931,
+          "width": 1440,
+          "height": 916
+        },
+        "display": "flex",
+        "position": "static",
+        "heading": ""
+      }
+    ],
+    "headings": [
+      {
+        "level": 3,
+        "text": "PURE PRESENCEIN MOTIONPURE PRESENCEIN MOTION"
+      },
+      {
+        "level": 3,
+        "text": "SHARPENED BYNATURAL ENERGYSHARPENED BYNATURAL ENERGY"
+      },
+      {
+        "level": 3,
+        "text": "free to befiercely alivefree to befiercely alive"
+      }
+    ],
+    "landmarks": [
+      {
+        "tag": "header",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "main",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "footer",
+        "role": "",
+        "ariaLabel": ""
+      }
+    ],
+    "inlineSvgCount": 40
+  },
+  "motion": {
+    "lenisDetected": false,
+    "lenisOptions": null,
+    "pinSpacerCount": 0,
+    "gsapPlugins": [
+      "CustomEase",
+      "Draggable",
+      "MotionPathPlugin",
+      "Observer",
+      "ScrollSmoother",
+      "ScrollTrigger",
+      "SplitText"
+    ],
+    "gsapEasings": [
+      "elastic.out(0.75, 0.35)",
+      "expo",
+      "expo.out",
+      "none",
+      "power2.out",
+      "power4"
+    ],
+    "gsapDurations": [
+      1,
+      1.2,
+      1.3,
+      1.4
+    ],
+    "scrollTriggerConfigs": [],
+    "gsapCallsCount": 0,
+    "keyframes": [],
+    "scrollMotionHighlights": [
+      {
+        "scrollPct": 13,
+        "changedCount": 18,
+        "samples": [
+          {
+            "selector": "c-content.content.content-large",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, -613.066)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -694.782)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.background.absolute-full",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 122.549)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 48.9132)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.midground.absolute-full",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 81.7002)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 32.6088)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.packaging-button-icon.w-48",
+            "transformBefore": "matrix(0.9567, 0, 0, 0.9567, 0, 0)",
+            "transformAfter": "matrix(0.9999, 0, 0, 0.9999, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 25,
+        "changedCount": 4,
+        "samples": [
+          {
+            "selector": "div.packaging-button-icon.w-48",
+            "transformBefore": "matrix(0.9999, 0, 0, 0.9999, 0, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.packaging-button-bg.absolute-full",
+            "transformBefore": "matrix(0.9986, 0, 0, 1, 0, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.packaging-button-icon.w-48",
+            "transformBefore": "matrix(0.9999, 0, 0, 0.9999, 0, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.packaging-button-bg.absolute-full",
+            "transformBefore": "matrix(0.9986, 0, 0, 1, 0, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      }
+    ],
+    "rafSampleCount": 0,
+    "interactions": [
+      {
+        "selector": "a.packaging-button-left.group",
+        "tag": "a",
+        "text": "Explore dog foodExplore dog food",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.packaging-button-right.group",
+        "tag": "a",
+        "text": "Explore cat foodExplore cat food",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      }
+    ]
+  },
+  "webgl": {
+    "enginesDetected": [
+      "Three.js"
+    ],
+    "contextsCount": 1,
+    "totalDrawCalls": 555,
+    "customShaderCount": 0,
+    "activeShaderCount": 2,
+    "postProcessingPasses": [],
+    "threeMaterials": [],
+    "shaderUniformNames": [],
+    "sampleUniforms": [
+      {
+        "name": "projectionMatrix",
+        "setter": "uniformMatrix4fv",
+        "sampleValue": [
+          false,
+          {
+            "0": 111.32360076904297,
+            "1": -215.42295837402344,
+            "2": 314.2126770019531,
+            "3": 0,
+            "4": 163.37318420410156,
+            "5": 322.7196960449219,
+            "6": 163.37322998046875,
+            "7": 0,
+            "8": -344.15966796875,
+            "9": 83.51380920410156,
+            "10": 179.19036865234375,
+            "11": 0,
+            "12": 0,
+            "13": 0,
+            "14": -10,
+            "15": 1
+          }
+        ]
+      },
+      {
+        "name": "isOrthographic",
+        "setter": "uniform1i",
+        "sampleValue": true
+      },
+      {
+        "name": "diffuse",
+        "setter": "uniform3f",
+        "sampleValue": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "emissive",
+        "setter": "uniform3f",
+        "sampleValue": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "roughness",
+        "setter": "uniform1f",
+        "sampleValue": 1
+      },
+      {
+        "name": "metalness",
+        "setter": "uniform1f",
+        "sampleValue": 0
+      },
+      {
+        "name": "opacity",
+        "setter": "uniform1f",
+        "sampleValue": 1
+      },
+      {
+        "name": "ambientLightColor",
+        "setter": "uniform3fv",
+        "sampleValue": [
+          3.05,
+          3.05,
+          3.05
+        ]
+      },
+      {
+        "name": "map",
+        "setter": "uniform1i",
+        "sampleValue": 0
+      },
+      {
+        "name": "modelViewMatrix",
+        "setter": "uniformMatrix4fv",
+        "sampleValue": [
+          false,
+          {
+            "0": 111.32360076904297,
+            "1": -215.42295837402344,
+            "2": 314.2126770019531,
+            "3": 0,
+            "4": 163.37318420410156,
+            "5": 322.7196960449219,
+            "6": 163.37322998046875,
+            "7": 0,
+            "8": -344.15966796875,
+            "9": 83.51380920410156,
+            "10": 179.19036865234375,
+            "11": 0,
+            "12": 0,
+            "13": 0,
+            "14": -10,
+            "15": 1
+          }
+        ]
+      }
+    ],
+    "sceneSummary": [
+      {
+        "canvasSize": "unknown",
+        "totalMeshes": 1,
+        "totalTriangles": 8064,
+        "lightsCount": 1
+      }
+    ],
+    "gpuStats": {
+      "totalFboPasses": 0,
+      "totalInstancedDraws": 0,
+      "maxInstanceCount": 0,
+      "totalUploadedBufferKb": 179.3,
+      "gpuTexturesCount": 0
+    },
+    "gltfPath": "/tmp/sitecraft-carnilove.ashfall.studio-1796667776226/models/scene/scene.gltf"
+  }
+}

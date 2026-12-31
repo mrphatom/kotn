@@ -1,0 +1,267 @@
+{
+  "slug": "nocturnaldream.com",
+  "url": "https://www.nocturnaldream.com",
+  "hostname": "www.nocturnaldream.com",
+  "title": "NOCTURNAL — Do you remember your last dream?",
+  "description": "NOCTURNAL — Do you remember your last dream?",
+  "capturedAt": "2026-12-07T19:02:37.521Z",
+  "updatedAt": "2026-12-07T19:02:37.521Z",
+  "captureDirs": [
+    "/tmp/sitecraft-session-pw_7ffba549"
+  ],
+  "thumbnails": {
+    "desktop": "/home/boxd/.sitecraft/vault/thumbs/nocturnaldream.com-desktop.png"
+  },
+  "category": "gaming",
+  "subcategories": [
+    "studio",
+    "editorial"
+  ],
+  "rating": 5,
+  "favorite": true,
+  "mode": "dark",
+  "tags": [
+    "3d-world",
+    "atmospheric",
+    "custom-shaders",
+    "dark",
+    "dark-mode",
+    "full-viewport",
+    "gaming",
+    "gltf-3d",
+    "interactive-story",
+    "three-js",
+    "threejs",
+    "webgl",
+    "webgl-interactive-hero",
+    "webgl-three-js"
+  ],
+  "vibe": "Atmospheric interactive 3D dreamworld in Three.js with 218 active WebGL2 programs, 272 active shaders, 6 scene graphs, translucent dark glass HUD, and moonlight/cyan (#E6ECF0 / #9BE7FF) luminescence",
+  "strengths": [
+    "WebGL 3D scene (272 custom shaders)"
+  ],
+  "notes": [
+    "Immersive interactive 3D WebGL2 dreamworld in Three.js: 2 active WebGL2 contexts (3,678 draw calls), 218 active programs, 272 active shaders, 6 scene graphs, 4 canvases, and live scene.gltf exported",
+    "Nocturnal atmospheric palette: translucent dark glass HUD over moonlight mist (#E6ECF0), slate (#98A4AD), and bioluminescent cyan (#9BE7FF) accents",
+    "Full-viewport 1440x900 interactive canvas experience with 50 inline HUD SVGs and minimal SF Pro / Inter UI chrome"
+  ],
+  "stack": {
+    "libraries": [
+      "WebGL / Three.js",
+      "Three.js"
+    ],
+    "frameworkPayloads": [],
+    "scrollHeight": 900,
+    "wordCount": 100,
+    "canvasCount": 4,
+    "svgCount": 50,
+    "videoCount": 0
+  },
+  "design": {
+    "pageBackground": "#020203",
+    "pageText": "#CFD8DE",
+    "cssVariables": {
+      "--k": "1"
+    },
+    "colors": [
+      {
+        "hex": "#E6ECF0",
+        "oklch": "oklch(0.9397 0.0084 236.6)",
+        "roles": [
+          "observed"
+        ],
+        "count": 223
+      },
+      {
+        "hex": "#98A4AD",
+        "oklch": "oklch(0.712 0.0189 240.1)",
+        "roles": [
+          "observed"
+        ],
+        "count": 199
+      },
+      {
+        "hex": "#000000",
+        "oklch": "oklch(0 0 0)",
+        "roles": [
+          "observed"
+        ],
+        "count": 58
+      },
+      {
+        "hex": "#CFD8DE",
+        "oklch": "oklch(0.8771 0.0128 236.6)",
+        "roles": [
+          "observed"
+        ],
+        "count": 53
+      },
+      {
+        "hex": "#9D968E",
+        "oklch": "oklch(0.6767 0.0142 71.3)",
+        "roles": [
+          "observed"
+        ],
+        "count": 44
+      },
+      {
+        "hex": "#5F6B74",
+        "oklch": "oklch(0.5208 0.0204 240.3)",
+        "roles": [
+          "observed"
+        ],
+        "count": 41
+      },
+      {
+        "hex": "#FFFFFF",
+        "oklch": "oklch(1 0 0)",
+        "roles": [
+          "observed"
+        ],
+        "count": 18
+      },
+      {
+        "hex": "#9BE7FF",
+        "oklch": "oklch(0.8866 0.0817 219.8)",
+        "roles": [
+          "observed"
+        ],
+        "count": 17
+      },
+      {
+        "hex": "#000000",
+        "oklch": "oklch(0 0 0)",
+        "roles": [
+          "observed"
+        ],
+        "count": 17
+      },
+      {
+        "hex": "#EFEFEF",
+        "oklch": "oklch(0.9521 0 0)",
+        "roles": [
+          "observed"
+        ],
+        "count": 14
+      },
+      {
+        "hex": "#F1E8D0",
+        "oklch": "oklch(0.9318 0.0332 89.9)",
+        "roles": [
+          "observed"
+        ],
+        "count": 10
+      },
+      {
+        "hex": "#1B2027",
+        "oklch": "oklch(0.2416 0.0153 256.8)",
+        "roles": [
+          "observed"
+        ],
+        "count": 9
+      }
+    ],
+    "gradients": [],
+    "radii": [],
+    "shadows": [],
+    "spacingScale": [],
+    "breakpointsDetected": [],
+    "easingsAndDurations": {
+      "easings": [],
+      "durations": []
+    }
+  },
+  "typography": {
+    "displayFont": null,
+    "bodyFont": null,
+    "monoFont": null,
+    "loadedFontsCount": 1,
+    "licensedHostWarnings": [],
+    "scale": [
+      {
+        "tag": "h3",
+        "fontFamily": "-apple-system",
+        "fontSize": "17px",
+        "fontWeight": "600",
+        "lineHeight": "22.95px",
+        "letterSpacing": "normal",
+        "sample": "Птах"
+      }
+    ]
+  },
+  "layout": {
+    "heroPattern": "webgl-interactive-hero",
+    "sectionCount": 0,
+    "sections": [],
+    "headings": [
+      {
+        "text": "Птах"
+      }
+    ],
+    "landmarks": [],
+    "inlineSvgCount": 0
+  },
+  "motion": {
+    "lenisDetected": false,
+    "lenisOptions": null,
+    "pinSpacerCount": 0,
+    "gsapPlugins": [],
+    "gsapEasings": [],
+    "gsapDurations": [],
+    "scrollTriggerConfigs": [],
+    "gsapCallsCount": 0,
+    "keyframes": [],
+    "scrollMotionHighlights": [],
+    "rafSampleCount": 0,
+    "interactions": []
+  },
+  "webgl": {
+    "enginesDetected": [],
+    "contextsCount": 2,
+    "totalDrawCalls": 3678,
+    "customShaderCount": 272,
+    "activeShaderCount": 272,
+    "postProcessingPasses": [],
+    "threeMaterials": [],
+    "shaderUniformNames": [],
+    "sampleUniforms": [],
+    "sceneSummary": [
+      {
+        "canvasSize": "unknown",
+        "totalMeshes": 60,
+        "totalTriangles": 57028,
+        "lightsCount": 0
+      },
+      {
+        "canvasSize": "unknown",
+        "totalMeshes": 1,
+        "totalTriangles": 2,
+        "lightsCount": 0
+      },
+      {
+        "canvasSize": "unknown",
+        "totalMeshes": 0,
+        "totalTriangles": 0,
+        "lightsCount": 0
+      },
+      {
+        "canvasSize": "unknown",
+        "totalMeshes": 60,
+        "totalTriangles": 62567,
+        "lightsCount": 7
+      },
+      {
+        "canvasSize": "unknown",
+        "totalMeshes": 60,
+        "totalTriangles": 2586304,
+        "lightsCount": 3
+      },
+      {
+        "canvasSize": "unknown",
+        "totalMeshes": 60,
+        "totalTriangles": 712827,
+        "lightsCount": 1
+      }
+    ]
+  }
+}

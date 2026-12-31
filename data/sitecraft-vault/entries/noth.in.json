@@ -1,0 +1,919 @@
+{
+  "slug": "noth.in",
+  "url": "https://www.noth.in",
+  "hostname": "www.noth.in",
+  "title": "Nothin' | Home",
+  "description": "Nothin' A protean augmented-creative studio in Paris. Branding, editorial, art direction & AI for fashion & luxury strategists who refuse the generic.",
+  "capturedAt": "2026-12-07T18:59:51.979Z",
+  "updatedAt": "2026-12-07T19:02:28.599Z",
+  "captureDirs": [
+    "/tmp/sitecraft-www.noth.in-1796669944378"
+  ],
+  "thumbnails": {
+    "desktop": "/home/boxd/.sitecraft/vault/thumbs/noth.in-desktop.png"
+  },
+  "category": "studio",
+  "subcategories": [
+    "ai",
+    "editorial"
+  ],
+  "rating": 5,
+  "favorite": true,
+  "mode": "light",
+  "tags": [
+    "css-motion-transforms",
+    "custom-shaders",
+    "gradients",
+    "gsap",
+    "lenis",
+    "lenis-smooth-scroll",
+    "light",
+    "micro-interactions",
+    "monochrome",
+    "paris-agency",
+    "post-processing",
+    "pp-neue-montreal",
+    "scroll-choreography",
+    "scrolltrigger",
+    "studio",
+    "three-js",
+    "threejs",
+    "webgl",
+    "webgl-interactive-hero",
+    "webgl-three-js"
+  ],
+  "vibe": "Ultra-minimal Parisian creative studio powered by Lenis + 250 runtime GSAP calls + Three.js ShaderPass post-processing, stark #FFF/#000 polarity, PP Neue Montreal + IBM Plex Mono, and scroll-scrubbed video scaling",
+  "strengths": [
+    "Three.js 3D scene (16 custom shaders)",
+    "GSAP choreography (ScrollSmoother, ScrollTrigger)",
+    "Lenis smooth-scroll inertia",
+    "1 layered CSS gradient(s)",
+    "4 measured hover/transition states",
+    "Post-processing: RenderPass / ShaderPass"
+  ],
+  "notes": [
+    "Parisian creative studio with Lenis + 250 runtime GSAP calls + ScrollTrigger (scrub: 1.5/3) + 1 pin spacer + Three.js WebGL2 + RenderPass/ShaderPass post-processing",
+    "Stark Parisian editorial monochrome (#FFFFFF / #000000 / #8E8E8E) with PP Neue Montreal (72px H2, 12.6px micro-H1) and IBM Plex Mono 10.8px project indices",
+    "Scroll-scrubbed parallax work cards, full-bleed video zoom-out (1.095 -> 0.35), line-by-line text reveals, and /works route transition"
+  ],
+  "stack": {
+    "libraries": [
+      "GSAP",
+      "ScrollTrigger",
+      "Lenis",
+      "WebGL / Three.js",
+      "CSS / Motion Transforms",
+      "Three.js"
+    ],
+    "frameworkPayloads": [],
+    "scrollHeight": 12052,
+    "wordCount": 711,
+    "canvasCount": 1,
+    "svgCount": 23,
+    "videoCount": 4
+  },
+  "design": {
+    "pageBackground": "#FFFFFF",
+    "pageText": "#000000",
+    "cssVariables": {
+      "--white": "white",
+      "--black": "black",
+      "--color-neutral-300<deleted|variable-1d6890ef-448c-9061-c4bf-c4a137eac590>": "#e3e1de",
+      "--transparent": "#0000",
+      "--color-success<deleted|variable-9f54a720-69d3-aab8-4e89-4762934afb98>": "#0ba954",
+      "--nw-bottom": "51px"
+    },
+    "colors": [
+      {
+        "hex": "#FFFFFF",
+        "oklch": "oklch(1 0 0)",
+        "roles": [
+          "background",
+          "text",
+          "border"
+        ],
+        "count": 980
+      },
+      {
+        "hex": "#000000",
+        "oklch": "oklch(0 0 0)",
+        "roles": [
+          "text",
+          "background",
+          "border"
+        ],
+        "count": 117
+      },
+      {
+        "hex": "#8E8E8E",
+        "oklch": "oklch(0.6467 0 0)",
+        "roles": [
+          "text"
+        ],
+        "count": 21
+      },
+      {
+        "hex": "#9A9A94",
+        "oklch": "oklch(0.6844 0.0086 106.6)",
+        "roles": [
+          "text"
+        ],
+        "count": 1
+      }
+    ],
+    "gradients": [
+      {
+        "value": "linear-gradient(0deg, rgb(0, 0, 0), rgba(0, 0, 0, 0))",
+        "count": 2
+      }
+    ],
+    "radii": [
+      {
+        "value": "3.6px",
+        "count": 11
+      },
+      {
+        "value": "100px",
+        "count": 7
+      },
+      {
+        "value": "90px",
+        "count": 6
+      },
+      {
+        "value": "50%",
+        "count": 6
+      },
+      {
+        "value": "10px",
+        "count": 3
+      },
+      {
+        "value": "16px",
+        "count": 1
+      }
+    ],
+    "shadows": [],
+    "spacingScale": [
+      {
+        "value": "14.4px",
+        "count": 21
+      },
+      {
+        "value": "18px",
+        "count": 15
+      },
+      {
+        "value": "10.8px",
+        "count": 14
+      },
+      {
+        "value": "21.6px",
+        "count": 11
+      },
+      {
+        "value": "12.6px",
+        "count": 9
+      },
+      {
+        "value": "16px",
+        "count": 8
+      },
+      {
+        "value": "135px",
+        "count": 6
+      },
+      {
+        "value": "78.3px",
+        "count": 6
+      },
+      {
+        "value": "3.6px",
+        "count": 4
+      },
+      {
+        "value": "9px",
+        "count": 4
+      },
+      {
+        "value": "20px",
+        "count": 4
+      },
+      {
+        "value": "normal 8px",
+        "count": 3
+      },
+      {
+        "value": "1.44px",
+        "count": 2
+      },
+      {
+        "value": "19.8px",
+        "count": 2
+      },
+      {
+        "value": "27px",
+        "count": 2
+      },
+      {
+        "value": "1px",
+        "count": 2
+      }
+    ],
+    "breakpointsDetected": [
+      479,
+      720,
+      767,
+      768,
+      991,
+      992
+    ],
+    "easingsAndDurations": {
+      "easings": [
+        {
+          "value": "ease",
+          "count": 51
+        },
+        {
+          "value": "ease, ease",
+          "count": 2
+        },
+        {
+          "value": "ease, cubic-bezier(0.22, 1, 0.36, 1)",
+          "count": 1
+        },
+        {
+          "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+          "count": 1
+        }
+      ],
+      "durations": [
+        {
+          "value": "0.3s",
+          "count": 44
+        },
+        {
+          "value": "0.4s",
+          "count": 7
+        },
+        {
+          "value": "0.25s, 0.25s",
+          "count": 2
+        },
+        {
+          "value": "0.4s, 0.5s",
+          "count": 1
+        },
+        {
+          "value": "0.5s",
+          "count": 1
+        }
+      ]
+    }
+  },
+  "typography": {
+    "displayFont": "Ppneuemontreal",
+    "bodyFont": "Ppneuemontreal",
+    "monoFont": "IBM Plex Mono",
+    "loadedFontsCount": 14,
+    "licensedHostWarnings": [],
+    "scale": [
+      {
+        "tag": "h1",
+        "fontFamily": "Ppneuemontreal, Arial, sans-serif",
+        "fontSize": "12.6px",
+        "fontWeight": "500",
+        "lineHeight": "12.6px",
+        "letterSpacing": "-0.126px",
+        "sample": "Creative studio in Paris"
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "Ppneuemontreal, Arial, sans-serif",
+        "fontSize": "72px",
+        "fontWeight": "500",
+        "lineHeight": "72px",
+        "letterSpacing": "-0.72px",
+        "sample": "Most brands produce content.We prefer ideas."
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "Ppneuemontreal, Arial, sans-serif",
+        "fontSize": "36px",
+        "fontWeight": "500",
+        "lineHeight": "39.6px",
+        "letterSpacing": "-0.36px",
+        "sample": "Good brands communicate. Great brands surprise."
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "\"IBM Plex Mono\", sans-serif",
+        "fontSize": "10.8px",
+        "fontWeight": "500",
+        "lineHeight": "10.8px",
+        "letterSpacing": "0.324px",
+        "sample": "Utopia"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Ppneuemontreal, Arial, sans-serif",
+        "fontSize": "10.8px",
+        "fontWeight": "500",
+        "lineHeight": "15.12px",
+        "letterSpacing": "1.12px",
+        "sample": "Let’s chat"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Ppneuemontreal, Arial, sans-serif",
+        "fontSize": "22.5px",
+        "fontWeight": "500",
+        "lineHeight": "22.5px",
+        "letterSpacing": "normal",
+        "sample": "Where taste meets meaning."
+      },
+      {
+        "tag": "a",
+        "fontFamily": "Ppneuemontreal, Arial, sans-serif",
+        "fontSize": "10.8px",
+        "fontWeight": "700",
+        "lineHeight": "10.8px",
+        "letterSpacing": "0.324px",
+        "sample": "works"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "Ppneuemontreal, Arial, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "lineHeight": "15.4px",
+        "letterSpacing": "normal",
+        "sample": "works"
+      },
+      {
+        "tag": "button",
+        "fontFamily": "Ppneuemontreal, \"PP Neue Montreal\", \"Neue Montreal\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "12px",
+        "fontWeight": "500",
+        "lineHeight": "12px",
+        "letterSpacing": "0.96px",
+        "sample": "Decline"
+      },
+      {
+        "tag": "button",
+        "fontFamily": "Ppneuemontreal, Arial, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "lineHeight": "15.4px",
+        "letterSpacing": "normal",
+        "sample": "ASK US"
+      },
+      {
+        "tag": "button",
+        "fontFamily": "Ppneuemontreal, Arial, sans-serif",
+        "fontSize": "12px",
+        "fontWeight": "500",
+        "lineHeight": "12px",
+        "letterSpacing": "0.96px",
+        "sample": "Close"
+      },
+      {
+        "tag": "nav",
+        "fontFamily": "Ppneuemontreal, Arial, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "lineHeight": "15.4px",
+        "letterSpacing": "normal",
+        "sample": "menuworksSTUDIOawardsmethodcontact"
+      }
+    ]
+  },
+  "layout": {
+    "heroPattern": "webgl-interactive-hero",
+    "sectionCount": 1,
+    "sections": [
+      {
+        "index": 0,
+        "tag": "footer",
+        "id": "footer",
+        "rect": {
+          "x": 0,
+          "y": 11152,
+          "width": 1440,
+          "height": 900
+        },
+        "display": "flex",
+        "position": "relative",
+        "heading": "Let’s start from nothin’"
+      }
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Creative studio in Paris"
+      },
+      {
+        "level": 2,
+        "text": "Most brands produce content.We prefer ideas."
+      },
+      {
+        "level": 2,
+        "text": "Good brands communicate. Great brands surprise."
+      },
+      {
+        "level": 2,
+        "text": "Utopia"
+      },
+      {
+        "level": 2,
+        "text": "Aurbse"
+      },
+      {
+        "level": 2,
+        "text": "In_Cognita"
+      },
+      {
+        "level": 2,
+        "text": "Lgm"
+      },
+      {
+        "level": 2,
+        "text": "Haptify"
+      },
+      {
+        "level": 2,
+        "text": "Forms follow perspective."
+      },
+      {
+        "level": 2,
+        "text": "founders & management"
+      },
+      {
+        "level": 2,
+        "text": "creative partners"
+      },
+      {
+        "level": 2,
+        "text": "Let’s start from nothin’"
+      },
+      {
+        "level": 2,
+        "text": "©2026 — Founded by Sara Guedj & Pierre Patrault — +33 1 89 48 02 99"
+      },
+      {
+        "level": 2,
+        "text": "Site by Pierre Patrault & Thomas Carré"
+      },
+      {
+        "level": 2,
+        "text": "Visuals by Guillaume Perrette"
+      }
+    ],
+    "landmarks": [
+      {
+        "tag": "nav",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "footer",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "section",
+        "role": "dialog",
+        "ariaLabel": "AI ASSISTANT"
+      }
+    ],
+    "inlineSvgCount": 23
+  },
+  "motion": {
+    "lenisDetected": true,
+    "lenisOptions": null,
+    "pinSpacerCount": 1,
+    "gsapPlugins": [
+      "ScrollSmoother",
+      "ScrollTrigger"
+    ],
+    "gsapEasings": [
+      "back.out(0.9)",
+      "back.out(1.2)",
+      "back.out(1.8)",
+      "cubic-bezier(.22,1,.36,1)",
+      "elastic.out(1, 0.35)",
+      "elastic.out(1, 0.8)",
+      "expo",
+      "none",
+      "power1.out",
+      "power2.in",
+      "power2.inOut",
+      "power2.out",
+      "power3.in",
+      "power3.inOut",
+      "power3.out",
+      "power4",
+      "power4.inOut",
+      "power4.out"
+    ],
+    "gsapDurations": [
+      1,
+      1.2,
+      1.4,
+      1.5,
+      1.8,
+      2
+    ],
+    "scrollTriggerConfigs": [
+      "scrollTrigger:{trigger:r,start:\"top 95%\",toggleActions:\"play none none none\"}",
+      "scrollTrigger:{trigger:t,start:\"top 95%\",toggleActions:\"play none none none\"}",
+      "scrollTrigger:{trigger:r,start:\"top top\",end:\"bottom bottom\",scrub:3,invalidateOnRefresh:!0}",
+      "scrollTrigger:{trigger:n,start:\"top 88%\",toggleActions:\"play none none none\"}",
+      "scrollTrigger:{trigger:n,start:\"top bottom\",end:\"bottom top\",scrub:1.5}",
+      "scrollTrigger:{trigger:n,start:\"top bottom\",end:\"bottom center\",scrub:3}",
+      "scrollTrigger:{trigger:t,start:\"top 88%\",toggleActions:\"play none none none\"}",
+      "scrollTrigger:{trigger:e,start:\"top bottom\",end:\"bottom top\",scrub:h}",
+      "scrollTrigger:{trigger:e,start:\"top top\",end:\"center 30%\",scrub:2}",
+      "scrollTrigger:{trigger:e,start:\"top top\",end:\"center center\",scrub:2}",
+      "scrollTrigger:{trigger:e,start:\"top top\",end:\"bottom top\",scrub:1.5}",
+      "scrollTrigger:{trigger:e,start:\"top top\",end:\"bottom top\",scrub:3}"
+    ],
+    "gsapCallsCount": 250,
+    "keyframes": [
+      {
+        "name": "spin",
+        "body": "@keyframes spin { \n  0% { transform: rotate(0deg); }\n  100% { transform: rotate(360deg); }\n}"
+      },
+      {
+        "name": "nwdot",
+        "body": "@keyframes nwdot { \n  50% { opacity: 1; }\n}"
+      }
+    ],
+    "scrollMotionHighlights": [
+      {
+        "scrollPct": 25,
+        "changedCount": 18,
+        "samples": [
+          {
+            "selector": "div.line-child",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 0.000910766)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.line-child",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 0.0194573)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.line-child",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 21.8594)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.line-child",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 21.8594)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 50,
+        "changedCount": 18,
+        "samples": [
+          {
+            "selector": "div#w-node-_4052a9ed-bc85-74d6-2f8d-4f251e3cf60d-78a9d1a3.work_item.w-dyn-item",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 80)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "img.img-work",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, -43.4487)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -173.784)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div#w-node-_4052a9ed-bc85-74d6-2f8d-4f251e3cf60d-78a9d1a3.work_item.w-dyn-item",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -150)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "img.img-work",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, -27.3837)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -109.528)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 75,
+        "changedCount": 35,
+        "samples": [
+          {
+            "selector": "img.musee-bg",
+            "transformBefore": "matrix(1.568, 0, 0, 1.568, 0, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.video-w",
+            "transformBefore": "matrix(1.0955, 0, 0, 1.0955, 0, 0)",
+            "transformAfter": "matrix(0.35, 0, 0, 0.35, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.line-child",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 30.375)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.line-child",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 30.375)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 100,
+        "changedCount": 8,
+        "samples": [
+          {
+            "selector": "img.image",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, -16.7248)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -17.0712)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.img-block-right-w",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, -59.915)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -60)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "img.image",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 40.6525)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 41.4944)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.merguez",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 100)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -283.113)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      }
+    ],
+    "rafSampleCount": 2,
+    "interactions": [
+      {
+        "selector": "a.btn.black-blend",
+        "tag": "a",
+        "text": "book a call",
+        "transition": "border-color 0.4s",
+        "cursor": "pointer",
+        "changes": {
+          "borderColor": {
+            "before": "rgba(255, 255, 255, 0.4)",
+            "after": "rgba(255, 255, 255, 0.94)"
+          }
+        }
+      },
+      {
+        "selector": "a",
+        "tag": "a",
+        "text": "Privacy policy",
+        "transition": "opacity 0.3s",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button.ncb-btn.ncb-no",
+        "tag": "button",
+        "text": "Decline",
+        "transition": "background 0.25s, color 0.25s",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button.ncb-btn.ncb-ok",
+        "tag": "button",
+        "text": "Accept",
+        "transition": "background 0.25s, color 0.25s",
+        "cursor": "pointer",
+        "changes": {}
+      }
+    ]
+  },
+  "webgl": {
+    "enginesDetected": [
+      "Three.js"
+    ],
+    "contextsCount": 1,
+    "totalDrawCalls": 3229,
+    "customShaderCount": 16,
+    "activeShaderCount": 16,
+    "postProcessingPasses": [
+      "RenderPass / ShaderPass"
+    ],
+    "threeMaterials": [
+      "MeshMatcapMaterial",
+      "MeshPhysicalMaterial",
+      "MeshStandardMaterial",
+      "PointsMaterial",
+      "RawShaderMaterial",
+      "ShaderMaterial",
+      "onBeforeCompile"
+    ],
+    "shaderUniformNames": [
+      "uAspectRatio",
+      "uBaseImageAspect",
+      "uBaseTexture",
+      "uColor",
+      "uCurl",
+      "uCurlStrength",
+      "uDissipation",
+      "uDivergence",
+      "uDt",
+      "uDye",
+      "uEdgeSoftness",
+      "uEdgeWidth",
+      "uPlaneAspect",
+      "uPoint",
+      "uPressure",
+      "uRadius",
+      "uRevealImageAspect",
+      "uRevealSize",
+      "uRevealTexture",
+      "uSource",
+      "uTarget",
+      "uTexelSize",
+      "uVelocity"
+    ],
+    "sampleUniforms": [
+      {
+        "name": "uTexelSize",
+        "setter": "uniform2f",
+        "sampleValue": [
+          0.004,
+          0.004
+        ]
+      },
+      {
+        "name": "uVelocity",
+        "setter": "uniform1i",
+        "sampleValue": 0
+      },
+      {
+        "name": "uTexelSize",
+        "setter": "uniform2f",
+        "sampleValue": [
+          0.004,
+          0.004
+        ]
+      },
+      {
+        "name": "uCurlStrength",
+        "setter": "uniform1f",
+        "sampleValue": 0
+      },
+      {
+        "name": "uDt",
+        "setter": "uniform1f",
+        "sampleValue": 0.016
+      },
+      {
+        "name": "uVelocity",
+        "setter": "uniform1i",
+        "sampleValue": 0
+      },
+      {
+        "name": "uCurl",
+        "setter": "uniform1i",
+        "sampleValue": 1
+      },
+      {
+        "name": "uTexelSize",
+        "setter": "uniform2f",
+        "sampleValue": [
+          0.002,
+          0.002
+        ]
+      },
+      {
+        "name": "uDt",
+        "setter": "uniform1f",
+        "sampleValue": 1
+      },
+      {
+        "name": "uDissipation",
+        "setter": "uniform1f",
+        "sampleValue": 0.986
+      },
+      {
+        "name": "uVelocity",
+        "setter": "uniform1i",
+        "sampleValue": 0
+      },
+      {
+        "name": "uSource",
+        "setter": "uniform1i",
+        "sampleValue": 1
+      },
+      {
+        "name": "uTexelSize",
+        "setter": "uniform2f",
+        "sampleValue": [
+          0.004,
+          0.004
+        ]
+      },
+      {
+        "name": "uVelocity",
+        "setter": "uniform1i",
+        "sampleValue": 0
+      },
+      {
+        "name": "uTexelSize",
+        "setter": "uniform2f",
+        "sampleValue": [
+          0.004,
+          0.004
+        ]
+      },
+      {
+        "name": "uPressure",
+        "setter": "uniform1i",
+        "sampleValue": 0
+      },
+      {
+        "name": "uDivergence",
+        "setter": "uniform1i",
+        "sampleValue": 1
+      },
+      {
+        "name": "uTexelSize",
+        "setter": "uniform2f",
+        "sampleValue": [
+          0.004,
+          0.004
+        ]
+      },
+      {
+        "name": "uPressure",
+        "setter": "uniform1i",
+        "sampleValue": 0
+      },
+      {
+        "name": "uVelocity",
+        "setter": "uniform1i",
+        "sampleValue": 1
+      }
+    ],
+    "sceneSummary": [
+      {
+        "canvasSize": "unknown",
+        "totalMeshes": 1,
+        "totalTriangles": 2,
+        "lightsCount": 0
+      },
+      {
+        "canvasSize": "unknown",
+        "totalMeshes": 1,
+        "totalTriangles": 2,
+        "lightsCount": 0
+      }
+    ],
+    "gpuStats": {
+      "totalFboPasses": 3247,
+      "totalInstancedDraws": 0,
+      "maxInstanceCount": 0,
+      "totalUploadedBufferKb": 0.3,
+      "gpuTexturesCount": 8
+    },
+    "gltfPath": "/tmp/sitecraft-www.noth.in-1796669944378/models/scene/scene.gltf"
+  }
+}

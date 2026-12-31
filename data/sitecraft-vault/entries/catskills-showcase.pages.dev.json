@@ -1,0 +1,1394 @@
+{
+  "slug": "catskills-showcase.pages.dev",
+  "url": "https://catskills-showcase.pages.dev",
+  "hostname": "catskills-showcase.pages.dev",
+  "title": "CatSkills Showcase",
+  "description": "",
+  "capturedAt": "2026-12-08T08:37:47.132Z",
+  "updatedAt": "2026-12-08T08:38:07.436Z",
+  "captureDirs": [
+    "/tmp/sitecraft-catskills-showcase.pages.dev-1796719022623"
+  ],
+  "thumbnails": {
+    "desktop": "/home/boxd/.sitecraft/vault/thumbs/catskills-showcase.pages.dev-desktop.png"
+  },
+  "category": "ecommerce",
+  "subcategories": [
+    "climate"
+  ],
+  "rating": 5,
+  "favorite": true,
+  "mode": "light",
+  "tags": [
+    "botanical-green",
+    "cart-drawer",
+    "conversion-cadence",
+    "css-motion-transforms",
+    "dtc-storefront",
+    "ecommerce",
+    "gsap",
+    "instrument-serif",
+    "light",
+    "micro-interactions",
+    "product-hotspot",
+    "scroll-choreography",
+    "scrolltrigger",
+    "webgl-kinetic-display",
+    "webgl-three-js"
+  ],
+  "vibe": "Warm botanical editorial DTC storefront powered by GSAP + ScrollTrigger, pairing Instrument Serif 106px headlines and Instrument Sans with deep forest (#223A28), sage cream (#EAEFD1), and olive (#6D910A) surfaces across 16 conversion sections",
+  "strengths": [
+    "GSAP choreography (ScrollSmoother, ScrollTrigger, SplitText)",
+    "9 measured hover/transition states"
+  ],
+  "notes": [
+    "Editorial botanical DTC pet-care storefront with 112 :root design tokens (forest #223A28, olive #6D910A, sage cream #EAEFD1/#F1F4E2, honey #976603/#FFF6D9)",
+    "Instrument Serif (106px H1, 82px H2 at tight -3.3 to -4.2px tracking) paired with Instrument Sans body copy and crisp pill CTAs",
+    "GSAP + ScrollTrigger across 16 high-converting DTC sections (hero, routine problem, timeline, honest comparison, 30-day guarantee, product hotspot, transition guide, pricing, FAQ) + slide-out cart drawer"
+  ],
+  "stack": {
+    "libraries": [
+      "GSAP",
+      "ScrollTrigger",
+      "WebGL / Three.js",
+      "CSS / Motion Transforms"
+    ],
+    "frameworkPayloads": [],
+    "scrollHeight": 20206,
+    "wordCount": 726,
+    "canvasCount": 1,
+    "svgCount": 93,
+    "videoCount": 0
+  },
+  "design": {
+    "pageBackground": "#EAEFD1",
+    "pageText": "#223A28",
+    "cssVariables": {
+      "--palette-white": "#ffffff",
+      "--palette-gray": "#8A958C",
+      "--palette-green-100": "#f1f4e2",
+      "--palette-green-200": "#f4ffd8",
+      "--palette-green-300": "#eaefd1",
+      "--palette-green-500": "#6D910A",
+      "--palette-green-800": "#32573B",
+      "--palette-green-900": "#223a28",
+      "--palette-orange-100": "#fff6d9",
+      "--palette-orange-500": "#976603",
+      "--color-text": "var(--color-text-primary)",
+      "--color-text-primary": "var(--palette-green-900)",
+      "--color-text-inverse": "var(--palette-green-100)",
+      "--color-text-secondary": "var(--palette-green-300)",
+      "--color-text-brand": "var(--palette-green-500)",
+      "--color-text-on-brand": "var(--palette-white)",
+      "--color-text-heading": "var(--color-text-primary)",
+      "--color-primary": "var(--palette-green-900)",
+      "--color-bg": "var(--palette-green-300)",
+      "--color-bg-light": "var(--palette-green-100)",
+      "--color-surface": "var(--palette-white)",
+      "--color-text-muted": "var(--palette-gray)",
+      "--color-accent": "var(--palette-green-500)",
+      "--color-accent-hover": "var(--palette-green-300)",
+      "--color-border": "#e0ddd8",
+      "--color-error": "#c0392b",
+      "--color-success": "#27ae60",
+      "--color-badge": "var(--palette-green-500)",
+      "--button-bg": "var(--palette-green-500)",
+      "--button-bg-hover": "var(--palette-green-800)",
+      "--button-bg-active": "var(--palette-green-900)",
+      "--button-text": "var(--palette-white)",
+      "--button-text-primary": "var(--palette-green-900)",
+      "--button-border": "var(--palette-green-500)",
+      "--button-bg-secondary": "var(--palette-white)",
+      "--button-text-secondary": "var(--palette-green-500)",
+      "--button-border-secondary": "var(--palette-green-500)",
+      "--button-bg-disabled": "var(--palette-gray)",
+      "--button-text-disabled": "var(--palette-white)",
+      "--button-bg-on-dark": "var(--palette-white)",
+      "--button-text-on-dark": "var(--palette-green-900)",
+      "--button-min-height": "2.75rem",
+      "--button-border-width": "2px",
+      "--button-disabled-opacity": ".5",
+      "--font-display": "\"Instrument Serif\", Georgia, serif",
+      "--font-body": "\"Instrument Sans\", system-ui, sans-serif",
+      "--heading-l": "clamp(3.625rem, 2.563rem + 4.53vw, 8rem)",
+      "--heading-m": "clamp(3.25rem, 2.582rem + 2.85vw, 6rem)",
+      "--heading-s": "clamp(1.875rem, 1.647rem + .97vw, 2.8125rem)",
+      "--heading-xs": "clamp(1.75rem, 1.689rem + .26vw, 2rem)",
+      "--heading-xxs": "clamp(1.25rem, 1.22rem + .13vw, 1.375rem)",
+      "--text-scale-xl": "clamp(2.625rem, 2.473rem + .65vw, 3.25rem)",
+      "--text-scale-l": "clamp(1.375rem, 1.284rem + .39vw, 1.75rem)",
+      "--text-scale-m": "clamp(1.25rem, 1.22rem + .13vw, 1.375rem)",
+      "--text-scale-s": "1.125rem",
+      "--text-scale-xs": ".875rem",
+      "--number-xl": "clamp(2.8125rem, 2.509rem + 1.29vw, 4.0625rem)",
+      "--text-xs": ".75rem",
+      "--text-sm": ".875rem",
+      "--text-base": "1rem",
+      "--text-lg": "1.125rem",
+      "--text-xl": "1.25rem",
+      "--text-2xl": "1.5rem",
+      "--text-3xl": "2rem",
+      "--text-4xl": "3rem",
+      "--text-5xl": "3.25rem",
+      "--text-6xl": "4.5rem",
+      "--space-1": ".25rem",
+      "--space-2": ".5rem",
+      "--space-2-1": ".625rem",
+      "--space-3": ".75rem",
+      "--space-4": "1rem",
+      "--space-5": "1.25rem",
+      "--space-6": "1.5rem",
+      "--space-7": "1.875rem",
+      "--space-8": "2rem",
+      "--space-10": "2.5rem",
+      "--space-12": "3rem",
+      "--space-15": "3.75rem",
+      "--space-16": "4rem"
+    },
+    "colors": [
+      {
+        "hex": "#223A28",
+        "oklch": "oklch(0.3227 0.0439 151.2)",
+        "roles": [
+          "text",
+          "background"
+        ],
+        "count": 760
+      },
+      {
+        "hex": "#EAEFD1",
+        "oklch": "oklch(0.9405 0.0399 114.9)",
+        "roles": [
+          "background",
+          "text"
+        ],
+        "count": 88
+      },
+      {
+        "hex": "#FFFFFF",
+        "oklch": "oklch(1 0 0)",
+        "roles": [
+          "text",
+          "background"
+        ],
+        "count": 81
+      },
+      {
+        "hex": "#6D910A",
+        "oklch": "oklch(0.6073 0.1506 125.4)",
+        "roles": [
+          "background",
+          "text",
+          "border"
+        ],
+        "count": 51
+      },
+      {
+        "hex": "#F1F4E2",
+        "oklch": "oklch(0.96 0.0239 114.5)",
+        "roles": [
+          "background",
+          "text"
+        ],
+        "count": 15
+      },
+      {
+        "hex": "#000000",
+        "oklch": "oklch(0 0 0)",
+        "roles": [
+          "text",
+          "background"
+        ],
+        "count": 14
+      },
+      {
+        "hex": "#976603",
+        "oklch": "oklch(0.5485 0.1145 75.7)",
+        "roles": [
+          "text"
+        ],
+        "count": 10
+      },
+      {
+        "hex": "#E9EED0",
+        "oklch": "oklch(0.9374 0.0399 114.9)",
+        "roles": [
+          "text"
+        ],
+        "count": 9
+      },
+      {
+        "hex": "#EBEED1",
+        "oklch": "oklch(0.9392 0.0383 111.9)",
+        "roles": [
+          "text"
+        ],
+        "count": 8
+      },
+      {
+        "hex": "#AC8535",
+        "oklch": "oklch(0.639 0.1077 82.4)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#7C9C22",
+        "oklch": "oklch(0.6461 0.1472 123.8)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#213A28",
+        "oklch": "oklch(0.3221 0.0447 152.2)",
+        "roles": [
+          "border"
+        ],
+        "count": 1
+      }
+    ],
+    "gradients": [],
+    "radii": [
+      {
+        "value": "50%",
+        "count": 16
+      },
+      {
+        "value": "9999px",
+        "count": 16
+      },
+      {
+        "value": "99px",
+        "count": 7
+      },
+      {
+        "value": "10px",
+        "count": 5
+      },
+      {
+        "value": "40px",
+        "count": 4
+      },
+      {
+        "value": "0px 0px 16px 16px",
+        "count": 1
+      },
+      {
+        "value": "12px",
+        "count": 1
+      }
+    ],
+    "shadows": [
+      {
+        "value": "rgb(34, 58, 40) 0px 2px 0px 0px",
+        "count": 2
+      }
+    ],
+    "spacingScale": [
+      {
+        "value": "24px",
+        "count": 44
+      },
+      {
+        "value": "16px",
+        "count": 28
+      },
+      {
+        "value": "40px",
+        "count": 26
+      },
+      {
+        "value": "20px",
+        "count": 25
+      },
+      {
+        "value": "30px",
+        "count": 21
+      },
+      {
+        "value": "32px",
+        "count": 19
+      },
+      {
+        "value": "32.496px",
+        "count": 17
+      },
+      {
+        "value": "12px",
+        "count": 16
+      },
+      {
+        "value": "8px",
+        "count": 14
+      },
+      {
+        "value": "52.496px",
+        "count": 13
+      },
+      {
+        "value": "36px",
+        "count": 10
+      },
+      {
+        "value": "4px",
+        "count": 9
+      },
+      {
+        "value": "135.168px",
+        "count": 8
+      },
+      {
+        "value": "67.584px",
+        "count": 5
+      },
+      {
+        "value": "26px",
+        "count": 5
+      },
+      {
+        "value": "7.692px",
+        "count": 4
+      }
+    ],
+    "breakpointsDetected": [
+      374,
+      375,
+      479,
+      767,
+      768,
+      899,
+      929,
+      991,
+      1023,
+      1279,
+      1280,
+      1439
+    ],
+    "easingsAndDurations": {
+      "easings": [
+        {
+          "value": "ease",
+          "count": 58
+        },
+        {
+          "value": "ease, ease",
+          "count": 17
+        },
+        {
+          "value": "ease, ease, ease",
+          "count": 9
+        },
+        {
+          "value": "ease, cubic-bezier(0.33, 0, 0.66, 1)",
+          "count": 6
+        },
+        {
+          "value": "cubic-bezier(0.19, 1, 0.22, 1), cubic-bezier(0.19, 1, 0.22, 1), cubic-bezier(0.19, 1, 0.22, 1)",
+          "count": 5
+        },
+        {
+          "value": "cubic-bezier(0.34, 1.2, 0.64, 1)",
+          "count": 3
+        },
+        {
+          "value": "cubic-bezier(0.33, 0, 0.66, 1), cubic-bezier(0.33, 0, 0.66, 1)",
+          "count": 2
+        },
+        {
+          "value": "cubic-bezier(0.34, 1.3, 0.64, 1)",
+          "count": 2
+        }
+      ],
+      "durations": [
+        {
+          "value": "0.25s",
+          "count": 55
+        },
+        {
+          "value": "0.15s, 0.15s, 0.15s",
+          "count": 9
+        },
+        {
+          "value": "0.25s, 0.25s",
+          "count": 9
+        },
+        {
+          "value": "0.15s, 0.15s",
+          "count": 7
+        },
+        {
+          "value": "0.28s, 0.28s",
+          "count": 6
+        },
+        {
+          "value": "0.3s, 0.8s, 0.8s",
+          "count": 5
+        },
+        {
+          "value": "0.38s",
+          "count": 3
+        },
+        {
+          "value": "1s, 1s",
+          "count": 2
+        },
+        {
+          "value": "0.6s",
+          "count": 2
+        },
+        {
+          "value": "0.3s",
+          "count": 2
+        }
+      ]
+    }
+  },
+  "typography": {
+    "displayFont": "Instrument Serif",
+    "bodyFont": "Instrument Sans",
+    "monoFont": null,
+    "loadedFontsCount": 4,
+    "licensedHostWarnings": [],
+    "scale": [
+      {
+        "tag": "h1",
+        "fontFamily": "\"Instrument Serif\", Georgia, serif",
+        "fontSize": "106.24px",
+        "fontWeight": "400",
+        "lineHeight": "93.4912px",
+        "letterSpacing": "-4.2496px",
+        "sample": "Stop dumping and replacing your entire litter box"
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "\"Instrument Serif\", Georgia, serif",
+        "fontSize": "40.32px",
+        "fontWeight": "400",
+        "lineHeight": "48.384px",
+        "letterSpacing": "-0.8064px",
+        "sample": "Cart"
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "\"Instrument Serif\", Georgia, serif",
+        "fontSize": "82.352px",
+        "fontWeight": "400",
+        "lineHeight": "72.4698px",
+        "letterSpacing": "-3.29408px",
+        "sample": "Your currentroutine"
+      },
+      {
+        "tag": "h3",
+        "fontFamily": "\"Instrument Serif\", Georgia, serif",
+        "fontSize": "22px",
+        "fontWeight": "400",
+        "lineHeight": "22px",
+        "letterSpacing": "-0.44px",
+        "sample": "30 Day Guarantee"
+      },
+      {
+        "tag": "h3",
+        "fontFamily": "\"Instrument Serif\", Georgia, serif",
+        "fontSize": "40.32px",
+        "fontWeight": "400",
+        "lineHeight": "48.384px",
+        "letterSpacing": "-0.8064px",
+        "sample": "That isn't cleaning. That's damage control. Your cat noticed"
+      },
+      {
+        "tag": "h3",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "21.392px",
+        "fontWeight": "400",
+        "lineHeight": "29.9488px",
+        "letterSpacing": "-0.42784px",
+        "sample": "Noticeably less dust while pouring. Some settling from trans"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "18px",
+        "fontWeight": "400",
+        "lineHeight": "25.2px",
+        "letterSpacing": "0.42784px",
+        "sample": "Your cat won't thank you. But you'll know. Plant-based litte"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "19.2px",
+        "letterSpacing": "0.42784px",
+        "sample": "Your cart is empty"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "15.2px",
+        "fontWeight": "400",
+        "lineHeight": "18.24px",
+        "letterSpacing": "0.42784px",
+        "sample": "Choose a bag and it will appear here."
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "19px",
+        "fontWeight": "700",
+        "lineHeight": "26.6px",
+        "letterSpacing": "-0.38px",
+        "sample": "Free shipping, every order. Cancel or pause anytime."
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Instrument Serif\", Georgia, serif",
+        "fontSize": "38px",
+        "fontWeight": "500",
+        "lineHeight": "36.1px",
+        "letterSpacing": "-1.14px",
+        "sample": "Total"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "21.392px",
+        "fontWeight": "400",
+        "lineHeight": "25.6704px",
+        "letterSpacing": "0.42784px",
+        "sample": "Unscented • Low dust • Clean clumps"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "21.392px",
+        "fontWeight": "400",
+        "lineHeight": "25.6704px",
+        "letterSpacing": "0.42784px",
+        "sample": "Skip to content"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "18px",
+        "fontWeight": "400",
+        "lineHeight": "21.6px",
+        "letterSpacing": "0.42784px",
+        "sample": "Timeline"
+      },
+      {
+        "tag": "button",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "21.392px",
+        "fontWeight": "400",
+        "lineHeight": "25.6704px",
+        "letterSpacing": "normal",
+        "sample": "Open cart"
+      },
+      {
+        "tag": "button",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "32px",
+        "fontWeight": "400",
+        "lineHeight": "32px",
+        "letterSpacing": "normal",
+        "sample": "×"
+      }
+    ]
+  },
+  "layout": {
+    "heroPattern": "webgl-kinetic-display",
+    "sectionCount": 32,
+    "sections": [
+      {
+        "index": 0,
+        "tag": "header",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 107
+        },
+        "display": "block",
+        "position": "fixed",
+        "heading": ""
+      },
+      {
+        "index": 1,
+        "tag": "section",
+        "id": "hero",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 1613
+        },
+        "display": "flex",
+        "position": "relative",
+        "heading": "Stop dumping and replacing your entire litter box"
+      },
+      {
+        "index": 2,
+        "tag": "section",
+        "id": "current-routine",
+        "rect": {
+          "x": 0,
+          "y": 1613,
+          "width": 1440,
+          "height": 1331
+        },
+        "display": "block",
+        "position": "static",
+        "heading": "Your currentroutine"
+      },
+      {
+        "index": 3,
+        "tag": "footer",
+        "id": "",
+        "rect": {
+          "x": 32,
+          "y": 2553,
+          "width": 1375,
+          "height": 323
+        },
+        "display": "flex",
+        "position": "static",
+        "heading": "That isn't cleaning. That's damage control. Your cat noticed first. They just di"
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "id": "testimonials",
+        "rect": {
+          "x": 0,
+          "y": 2944,
+          "width": 1440,
+          "height": 911
+        },
+        "display": "block",
+        "position": "static",
+        "heading": "Your apartment has taste. Your cat's bathroom should, too"
+      },
+      {
+        "index": 5,
+        "tag": "header",
+        "id": "",
+        "rect": {
+          "x": 382,
+          "y": 3245,
+          "width": 675,
+          "height": 276
+        },
+        "display": "flex",
+        "position": "relative",
+        "heading": "Your apartment has taste. Your cat's bathroom should, too"
+      },
+      {
+        "index": 6,
+        "tag": "section",
+        "id": "timeline",
+        "rect": {
+          "x": 0,
+          "y": 3855,
+          "width": 1440,
+          "height": 2634
+        },
+        "display": "block",
+        "position": "static",
+        "heading": "What you'll actually notice"
+      },
+      {
+        "index": 7,
+        "tag": "header",
+        "id": "",
+        "rect": {
+          "x": 32,
+          "y": 3990,
+          "width": 1375,
+          "height": 145
+        },
+        "display": "grid",
+        "position": "static",
+        "heading": "What you'll actually notice"
+      },
+      {
+        "index": 8,
+        "tag": "footer",
+        "id": "",
+        "rect": {
+          "x": 32,
+          "y": 6099,
+          "width": 1375,
+          "height": 323
+        },
+        "display": "flex",
+        "position": "static",
+        "heading": ""
+      },
+      {
+        "index": 9,
+        "tag": "section",
+        "id": "comparison",
+        "rect": {
+          "x": 0,
+          "y": 6490,
+          "width": 1440,
+          "height": 1608
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "Honest Comparison"
+      },
+      {
+        "index": 10,
+        "tag": "header",
+        "id": "",
+        "rect": {
+          "x": 475,
+          "y": 6557,
+          "width": 489,
+          "height": 118
+        },
+        "display": "flex",
+        "position": "static",
+        "heading": "Honest Comparison"
+      },
+      {
+        "index": 11,
+        "tag": "footer",
+        "id": "",
+        "rect": {
+          "x": 32,
+          "y": 7525,
+          "width": 1375,
+          "height": 437
+        },
+        "display": "flex",
+        "position": "static",
+        "heading": "We refund you. Keep the remaining litter. Trying it should not feel risky."
+      },
+      {
+        "index": 12,
+        "tag": "section",
+        "id": "guarantee",
+        "rect": {
+          "x": 0,
+          "y": 8097,
+          "width": 1440,
+          "height": 1416
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "30-Day Clean Routine Guarantee"
+      },
+      {
+        "index": 13,
+        "tag": "header",
+        "id": "",
+        "rect": {
+          "x": 467,
+          "y": 8232,
+          "width": 506,
+          "height": 191
+        },
+        "display": "flex",
+        "position": "static",
+        "heading": "30-Day Clean Routine Guarantee"
+      },
+      {
+        "index": 14,
+        "tag": "footer",
+        "id": "",
+        "rect": {
+          "x": 140,
+          "y": 9324,
+          "width": 357,
+          "height": 66
+        },
+        "display": "flex",
+        "position": "static",
+        "heading": ""
+      },
+      {
+        "index": 15,
+        "tag": "footer",
+        "id": "",
+        "rect": {
+          "x": 577,
+          "y": 8879,
+          "width": 286,
+          "height": 66
+        },
+        "display": "flex",
+        "position": "static",
+        "heading": ""
+      },
+      {
+        "index": 16,
+        "tag": "footer",
+        "id": "",
+        "rect": {
+          "x": 979,
+          "y": 9336,
+          "width": 322,
+          "height": 66
+        },
+        "display": "flex",
+        "position": "static",
+        "heading": ""
+      },
+      {
+        "index": 17,
+        "tag": "section",
+        "id": "philosophy",
+        "rect": {
+          "x": 0,
+          "y": 9513,
+          "width": 1440,
+          "height": 1037
+        },
+        "display": "block",
+        "position": "static",
+        "heading": "The philosophy"
+      },
+      {
+        "index": 18,
+        "tag": "section",
+        "id": "product-hotspot",
+        "rect": {
+          "x": 0,
+          "y": 10550,
+          "width": 1440,
+          "height": 1164
+        },
+        "display": "block",
+        "position": "static",
+        "heading": "Cats experience the world nose-first. Perfume hides odor. Absorption solves it."
+      },
+      {
+        "index": 19,
+        "tag": "section",
+        "id": "reviews",
+        "rect": {
+          "x": 0,
+          "y": 11714,
+          "width": 1440,
+          "height": 1135
+        },
+        "display": "block",
+        "position": "static",
+        "heading": "Cat parents, meet your people"
+      }
+    ],
+    "headings": [
+      {
+        "level": 2,
+        "text": "Cart"
+      },
+      {
+        "level": 1,
+        "text": "Stop dumping and replacing your entire litter box"
+      },
+      {
+        "level": 3,
+        "text": "30 Day Guarantee"
+      },
+      {
+        "level": 3,
+        "text": "Sustainable"
+      },
+      {
+        "level": 2,
+        "text": "Your currentroutine"
+      },
+      {
+        "level": 3,
+        "text": "That isn't cleaning. That's damage control. Your cat noticed first. They just didn't file a complaint."
+      },
+      {
+        "level": 2,
+        "text": "Your apartment has taste. Your cat's bathroom should, too"
+      },
+      {
+        "level": 2,
+        "text": "What you'll actually notice"
+      },
+      {
+        "level": 3,
+        "text": "Noticeably less dust while pouring. Some settling from transit is normal - it clears fast."
+      },
+      {
+        "level": 3,
+        "text": "Clumps lift cleanly when scooped."
+      },
+      {
+        "level": 3,
+        "text": "You're topping up instead of replacing the entire box."
+      },
+      {
+        "level": 3,
+        "text": "Noticeably less dust while pouring. Some settling from transit is normal - it clears fast."
+      },
+      {
+        "level": 2,
+        "text": "Honest Comparison"
+      },
+      {
+        "level": 3,
+        "text": "Routine Problem"
+      },
+      {
+        "level": 3,
+        "text": "Typical Clay Litter"
+      },
+      {
+        "level": 3,
+        "text": "Catskills"
+      },
+      {
+        "level": 3,
+        "text": "We refund you. Keep the remaining litter. Trying it should not feel risky."
+      },
+      {
+        "level": 2,
+        "text": "30-Day Clean Routine Guarantee"
+      },
+      {
+        "level": 2,
+        "text": "The philosophy"
+      },
+      {
+        "level": 2,
+        "text": "Cats experience the world nose-first. Perfume hides odor. Absorption solves it."
+      }
+    ],
+    "landmarks": [
+      {
+        "tag": "header",
+        "role": "banner",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "nav",
+        "role": "",
+        "ariaLabel": "Main navigation"
+      },
+      {
+        "tag": "main",
+        "role": "main",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "footer",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "header",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "header",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "footer",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "header",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "footer",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "header",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "footer",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "footer",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "footer",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "header",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "header",
+        "role": "",
+        "ariaLabel": ""
+      }
+    ],
+    "inlineSvgCount": 40
+  },
+  "motion": {
+    "lenisDetected": false,
+    "lenisOptions": null,
+    "pinSpacerCount": 1,
+    "gsapPlugins": [
+      "ScrollSmoother",
+      "ScrollTrigger",
+      "SplitText"
+    ],
+    "gsapEasings": [
+      "back.out(1.4)",
+      "elastic.out(1, 0.45)",
+      "expo",
+      "none",
+      "power1.easeInOut",
+      "power2.inOut",
+      "power2.out",
+      "power3.easeOut",
+      "power3.out",
+      "power4"
+    ],
+    "gsapDurations": [
+      1,
+      2.4
+    ],
+    "scrollTriggerConfigs": [
+      "scrollTrigger:{trigger:r,start:\"top 85%\",toggleActions:\"play none none none\"}",
+      "scrollTrigger:{trigger:r,start:\"top 30%\",end:\"top top\",scrub:!0}",
+      "scrollTrigger:{trigger:r,start:\"top 50%\",end:\"top 0%\",scrub:!0}"
+    ],
+    "gsapCallsCount": 0,
+    "keyframes": [
+      {
+        "name": "wiggle",
+        "body": "@keyframes wiggle { \n  0% { transform: translateY(1px); }\n  20% { transform: translate(-1px, -1px); }\n  32% { transform: translate(0px); }\n  48% { transform: translate(0px); }\n  64% { transform: translate(1px); }\n  80% { transform: translateY(-1px); }\n  100% { transform: translate(0px); }\n}"
+      },
+      {
+        "name": "hero-image-jiggle",
+        "body": "@keyframes hero-image-jiggle { \n  0% { transform: rotate(0deg) translateY(0px); }\n  20% { transform: rotate(2deg) translateY(-8px); }\n  40% { transform: rotate(-0.8deg) translateY(7px); }\n  60% { transform: rotate(0.5deg) translateY(-6px); }\n  80% { transform: rotate(-0.3deg) translateY(5px); }\n  100% { transform: rotate(0deg) translateY(0px); }\n}"
+      },
+      {
+        "name": "hotspot-pulse",
+        "body": "@keyframes hotspot-pulse { \n  0% { transform: translate(-50%, -50%) scale(1); opacity: 0.5; }\n  75% { transform: translate(-50%, -50%) scale(1.5); opacity: 0; }\n  100% { transform: translate(-50%, -50%) scale(1.5); opacity: 0; }\n}"
+      }
+    ],
+    "scrollMotionHighlights": [
+      {
+        "scrollPct": 25,
+        "changedCount": 31,
+        "samples": [
+          {
+            "selector": "header.site-header.is-hidden",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, -0.263682)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -106.594)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div#smooth-content",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, -277.408)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -4827)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "img.hero__main-image.hero__main-image--jiggle",
+            "transformBefore": "matrix(0.9997, 0, 0, 0.9997, 0, 1.8375)",
+            "transformAfter": "matrix(0.999904, -0.013889, 0.013889, 0.999904, 0.0969106, 6.97685)",
+            "opacityBefore": "0.9694",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.hero__secondary-image.hero__secondary-image--1",
+            "transformBefore": "matrix(1, 0, 0, 1, -50.3984, -46.6865)",
+            "transformAfter": "matrix(1, 0, 0, 1, -50.3984, 51.645)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 50,
+        "changedCount": 20,
+        "samples": [
+          {
+            "selector": "div#smooth-content",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, -4827)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -9653)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "img.hero__main-image.hero__main-image--jiggle",
+            "transformBefore": "matrix(0.999904, -0.013889, 0.013889, 0.999904, 0.0969106, 6.97685)",
+            "transformAfter": "matrix(0.999904, -0.01383, 0.01383, 0.999904, 0.0957632, 6.92362)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.notice-timeline__sticky",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 652.002)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 925)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "ul#swiper-wrapper-9bc6c53ea94be29f.notice-timeline__cards.swiper-wrapper",
+            "transformBefore": "matrix(1, 0, 0, 1, -652.002, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, -925, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 75,
+        "changedCount": 17,
+        "samples": [
+          {
+            "selector": "div#smooth-content",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, -9653)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -14480)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "img.hero__main-image.hero__main-image--jiggle",
+            "transformBefore": "matrix(0.999904, -0.01383, 0.01383, 0.999904, 0.0957632, 6.92362)",
+            "transformAfter": "matrix(0.999983, 0.00576429, -0.00576429, 0.999983, 0.0248021, -4.30264)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.philosophy__card",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 15.7447)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 25.2082)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "button.product-hotspot__trigger",
+            "transformBefore": "matrix(1, 0, 0, 1, -40, -10)",
+            "transformAfter": "matrix(1, 0, 0, 1, -40, -40)",
+            "opacityBefore": "0",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 100,
+        "changedCount": 11,
+        "samples": [
+          {
+            "selector": "div#smooth-content",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, -14480)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -19306)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "img.hero__main-image.hero__main-image--jiggle",
+            "transformBefore": "matrix(0.999983, 0.00576429, -0.00576429, 0.999983, 0.0248021, -4.30264)",
+            "transformAfter": "matrix(1, 4.45902e-05, -4.45902e-05, 1, 4.55681e-07, -0.0102193)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "p.text-s.pricing__intro",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 40)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacityBefore": "0",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.pricing-plan__anim-wrap",
+            "transformBefore": "matrix(0.984808, -0.173648, 0.173648, 0.984808, 150, -100)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacityBefore": "0",
+            "opacityAfter": "1"
+          }
+        ]
+      }
+    ],
+    "rafSampleCount": 18,
+    "interactions": [
+      {
+        "selector": "a.site-header__logo",
+        "tag": "a",
+        "text": "Catskills",
+        "transition": "color 0.25s",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(34, 58, 40)",
+            "after": "rgb(106, 141, 11)"
+          },
+          "borderColor": {
+            "before": "rgb(34, 58, 40)",
+            "after": "rgb(106, 141, 11)"
+          }
+        }
+      },
+      {
+        "selector": "a.site-header__nav-link",
+        "tag": "a",
+        "text": "Timeline",
+        "transition": "color 0.25s",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(34, 58, 40)",
+            "after": "rgb(56, 84, 31)"
+          },
+          "borderColor": {
+            "before": "rgb(34, 58, 40)",
+            "after": "rgb(56, 84, 31)"
+          }
+        }
+      },
+      {
+        "selector": "a.site-header__nav-link",
+        "tag": "a",
+        "text": "Comparison",
+        "transition": "color 0.25s",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(34, 58, 40)",
+            "after": "rgb(109, 145, 10)"
+          },
+          "borderColor": {
+            "before": "rgb(34, 58, 40)",
+            "after": "rgb(109, 145, 10)"
+          }
+        }
+      },
+      {
+        "selector": "a.site-header__nav-link",
+        "tag": "a",
+        "text": "Philosophy",
+        "transition": "color 0.25s",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(34, 58, 40)",
+            "after": "rgb(109, 145, 10)"
+          },
+          "borderColor": {
+            "before": "rgb(34, 58, 40)",
+            "after": "rgb(109, 145, 10)"
+          }
+        }
+      },
+      {
+        "selector": "a.site-header__nav-link",
+        "tag": "a",
+        "text": "Routine",
+        "transition": "color 0.25s",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(34, 58, 40)",
+            "after": "rgb(109, 145, 10)"
+          },
+          "borderColor": {
+            "before": "rgb(34, 58, 40)",
+            "after": "rgb(109, 145, 10)"
+          }
+        }
+      },
+      {
+        "selector": "a.site-header__nav-link",
+        "tag": "a",
+        "text": "Reviews",
+        "transition": "color 0.25s",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(34, 58, 40)",
+            "after": "rgb(100, 135, 13)"
+          },
+          "borderColor": {
+            "before": "rgb(34, 58, 40)",
+            "after": "rgb(100, 135, 13)"
+          }
+        }
+      },
+      {
+        "selector": "a.site-header__nav-link",
+        "tag": "a",
+        "text": "FAQ",
+        "transition": "color 0.25s",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(34, 58, 40)",
+            "after": "rgb(109, 145, 10)"
+          },
+          "borderColor": {
+            "before": "rgb(34, 58, 40)",
+            "after": "rgb(109, 145, 10)"
+          }
+        }
+      },
+      {
+        "selector": "button.site-header__cart",
+        "tag": "button",
+        "text": "Open cart",
+        "transition": "background-color 0.25s",
+        "cursor": "pointer",
+        "changes": {
+          "backgroundColor": {
+            "before": "rgba(0, 0, 0, 0)",
+            "after": "rgb(34, 58, 40)"
+          }
+        }
+      },
+      {
+        "selector": "a.btn.btn--primary",
+        "tag": "a",
+        "text": "Shop Catskills",
+        "transition": "background 0.15s, color 0.15s, transform 0.15s",
+        "cursor": "pointer",
+        "changes": {}
+      }
+    ]
+  },
+  "webgl": {
+    "enginesDetected": [],
+    "contextsCount": 0,
+    "totalDrawCalls": 0,
+    "customShaderCount": 0,
+    "activeShaderCount": 0,
+    "postProcessingPasses": [],
+    "threeMaterials": [],
+    "shaderUniformNames": [],
+    "sampleUniforms": [],
+    "sceneSummary": [],
+    "gpuStats": {
+      "totalFboPasses": 0,
+      "totalInstancedDraws": 0,
+      "maxInstanceCount": 0,
+      "totalUploadedBufferKb": 0,
+      "gpuTexturesCount": 0
+    }
+  }
+}

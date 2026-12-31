@@ -1,0 +1,1192 @@
+{
+  "slug": "justxpend.ai",
+  "url": "https://justxpend.ai",
+  "hostname": "justxpend.ai",
+  "title": "Xpend | USDT that pays for real life.",
+  "description": "Xpend turns USDT into Naira for real life in Nigeria. Spend, ask in chat, and share with Communities. Transfers, bills, food, flights and gifts on X. You approve before anything moves.",
+  "capturedAt": "2026-12-07T14:50:23.742Z",
+  "updatedAt": "2026-12-07T14:51:31.566Z",
+  "captureDirs": [
+    "/tmp/sitecraft-justxpend.ai-1796654973984"
+  ],
+  "thumbnails": {
+    "desktop": "/home/boxd/.sitecraft/vault/thumbs/justxpend.ai-desktop.png",
+    "mobile": "/home/boxd/.sitecraft/vault/thumbs/justxpend.ai-mobile.png"
+  },
+  "category": "fintech",
+  "subcategories": [
+    "ai",
+    "web3"
+  ],
+  "rating": 4,
+  "favorite": false,
+  "mode": "light",
+  "tags": [
+    "ai-agent",
+    "consumer-wallet",
+    "css-motion-transforms",
+    "fintech",
+    "floating-cards",
+    "gradients",
+    "light",
+    "micro-interactions",
+    "monospace-labels",
+    "oversized-editorial-type",
+    "payments",
+    "ticker",
+    "usdt"
+  ],
+  "vibe": "Crisp consumer crypto-to-fiat fintech with royal cobalt (#034DBC), deep navy ink (#1C3F69), warm sand (#FCF5EB) and mint-gray (#EBF1F0) surfaces, gold (#E5BE01) accents, and floating UI card motion",
+  "strengths": [
+    "6 layered CSS gradient(s)",
+    "12 measured hover/transition states"
+  ],
+  "notes": [
+    "USDT-to-Naira consumer wallet + AI chat agent with cobalt #034DBC primary, #1C3F69 ink, #E5BE01 gold accent, and soft #FCF5EB/#EBF1F0 surfaces",
+    "Pairs baseNeue display headings (72px H1) with creato body and JetBrains Mono 11px uppercase micro-labels",
+    "Scroll-linked parallax floating cards + continuous hero-ticker-scroll marquee and crisp 16-24px card radii"
+  ],
+  "stack": {
+    "libraries": [
+      "CSS / Motion Transforms"
+    ],
+    "frameworkPayloads": [],
+    "scrollHeight": 12442,
+    "wordCount": 1628,
+    "canvasCount": 0,
+    "svgCount": 90,
+    "videoCount": 0
+  },
+  "design": {
+    "pageBackground": "#FFFFFF",
+    "pageText": "#1C3F69",
+    "cssVariables": {
+      "--primary": "#034dbc",
+      "--primary-active": "#023a91",
+      "--primary-disabled": "#a3bfdf",
+      "--accent-gold": "#e5be01",
+      "--canvas": "#fff",
+      "--surface-soft": "#fcf5eb",
+      "--surface-strong": "#ebf1f0",
+      "--surface-sky": "#c1e1f0",
+      "--surface-dark": "#0a0b0d",
+      "--surface-dark-elevated": "#16181c",
+      "--hairline": "#dee1e6",
+      "--hairline-soft": "#eef0f3",
+      "--hairline-dark": "#1f2329",
+      "--ink": "#1c3f69",
+      "--body": "#5b6573",
+      "--muted": "#7c828a",
+      "--muted-soft": "#a8acb3",
+      "--on-primary": "#fff",
+      "--on-dark": "#fff",
+      "--on-dark-soft": "#a8acb3",
+      "--semantic-up": "#12d75c",
+      "--semantic-up-deep": "#0a7e37",
+      "--semantic-down": "#cd0a1f",
+      "--radius-md": "12px",
+      "--radius-lg": "16px",
+      "--radius-xl": "24px",
+      "--radius-pill": "100px",
+      "--shadow-soft": "0 4px 12px #1c3f690f",
+      "--shadow-lift": "0 18px 48px -16px #1c3f6938",
+      "--shadow-glow-primary": "0 0 0 1px #034dbc1f,0 24px 64px -20px #034dbc73"
+    },
+    "colors": [
+      {
+        "hex": "#1C3F69",
+        "oklch": "oklch(0.3645 0.0834 254.5)",
+        "roles": [
+          "text",
+          "border"
+        ],
+        "count": 404
+      },
+      {
+        "hex": "#FFFFFF",
+        "oklch": "oklch(1 0 0)",
+        "roles": [
+          "background",
+          "text",
+          "border"
+        ],
+        "count": 305
+      },
+      {
+        "hex": "#034DBC",
+        "oklch": "oklch(0.4563 0.1864 260.3)",
+        "roles": [
+          "text",
+          "background"
+        ],
+        "count": 259
+      },
+      {
+        "hex": "#5B6573",
+        "oklch": "oklch(0.5033 0.0255 256.8)",
+        "roles": [
+          "text"
+        ],
+        "count": 69
+      },
+      {
+        "hex": "#7C828A",
+        "oklch": "oklch(0.6042 0.0141 255.5)",
+        "roles": [
+          "text"
+        ],
+        "count": 35
+      },
+      {
+        "hex": "#EBF1F0",
+        "oklch": "oklch(0.9533 0.0065 185.3)",
+        "roles": [
+          "background"
+        ],
+        "count": 34
+      },
+      {
+        "hex": "#E5BE01",
+        "oklch": "oklch(0.8118 0.1663 93.9)",
+        "roles": [
+          "text",
+          "background"
+        ],
+        "count": 26
+      },
+      {
+        "hex": "#12D75C",
+        "oklch": "oklch(0.7682 0.217 148.4)",
+        "roles": [
+          "background",
+          "text"
+        ],
+        "count": 22
+      },
+      {
+        "hex": "#16181C",
+        "oklch": "oklch(0.2086 0.0085 264.4)",
+        "roles": [
+          "background"
+        ],
+        "count": 22
+      },
+      {
+        "hex": "#DEE1E6",
+        "oklch": "oklch(0.9089 0.0075 260.7)",
+        "roles": [
+          "border"
+        ],
+        "count": 19
+      },
+      {
+        "hex": "#0A0B0D",
+        "oklch": "oklch(0.1493 0.0046 264.5)",
+        "roles": [
+          "background"
+        ],
+        "count": 17
+      },
+      {
+        "hex": "#A8ACB3",
+        "oklch": "oklch(0.7434 0.011 261.8)",
+        "roles": [
+          "text"
+        ],
+        "count": 13
+      },
+      {
+        "hex": "#C1E1F0",
+        "oklch": "oklch(0.8912 0.0396 227.8)",
+        "roles": [
+          "text",
+          "background"
+        ],
+        "count": 10
+      },
+      {
+        "hex": "#FCF5EB",
+        "oklch": "oklch(0.9729 0.0152 77.1)",
+        "roles": [
+          "background"
+        ],
+        "count": 7
+      },
+      {
+        "hex": "#1F2329",
+        "oklch": "oklch(0.2547 0.0128 258.4)",
+        "roles": [
+          "border"
+        ],
+        "count": 6
+      },
+      {
+        "hex": "#0A7E37",
+        "oklch": "oklch(0.5192 0.1421 149.3)",
+        "roles": [
+          "text"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#FBF4EB",
+        "oklch": "oklch(0.9701 0.0141 74.4)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#1D3B6C",
+        "oklch": "oklch(0.3571 0.0925 259.7)",
+        "roles": [
+          "border"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#EEF0F3",
+        "oklch": "oklch(0.9545 0.0046 258.3)",
+        "roles": [
+          "border"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#090B0D",
+        "oklch": "oklch(0.1482 0.0055 247.8)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      }
+    ],
+    "gradients": [
+      {
+        "value": "linear-gradient(to right, oklab(0.149338 -0.000437617 -0.0045895 / 0.85) 0%, oklab(0.149338 -0.000437617 -0.0045895 / 0.55) 50%, oklab(0.149338 -0.000437617 -0.0045895 / 0.3) 100%)",
+        "count": 1
+      },
+      {
+        "value": "linear-gradient(to top, oklab(0.149338 -0.000437617 -0.0045895 / 0.9) 0%, rgba(0, 0, 0, 0) 50%, oklab(0.149338 -0.000437617 -0.0045895 / 0.25) 100%)",
+        "count": 1
+      },
+      {
+        "value": "linear-gradient(to top, oklab(0.149338 -0.000437617 -0.0045895 / 0.85) 0%, oklab(0.149338 -0.000437617 -0.0045895 / 0.15) 50%, rgba(0, 0, 0, 0) 100%)",
+        "count": 1
+      },
+      {
+        "value": "linear-gradient(to top, oklab(0.149338 -0.000437617 -0.0045895 / 0.8) 0%, rgba(0, 0, 0, 0) 50%, rgba(0, 0, 0, 0) 100%)",
+        "count": 1
+      },
+      {
+        "value": "linear-gradient(to top, oklab(0.149338 -0.000437617 -0.0045895 / 0.85) 0%, oklab(0.149338 -0.000437617 -0.0045895 / 0.2) 50%, rgba(0, 0, 0, 0) 100%)",
+        "count": 1
+      },
+      {
+        "value": "linear-gradient(to right, rgb(3, 77, 188) 0%, oklab(0.456288 -0.031327 -0.183757 / 0.7) 50%, rgba(0, 0, 0, 0) 100%)",
+        "count": 1
+      }
+    ],
+    "radii": [
+      {
+        "value": "3.35544e+07px",
+        "count": 88
+      },
+      {
+        "value": "16px",
+        "count": 27
+      },
+      {
+        "value": "20px",
+        "count": 25
+      },
+      {
+        "value": "100px",
+        "count": 21
+      },
+      {
+        "value": "24px",
+        "count": 11
+      },
+      {
+        "value": "21.6px",
+        "count": 1
+      },
+      {
+        "value": "12px",
+        "count": 1
+      },
+      {
+        "value": "32px",
+        "count": 1
+      }
+    ],
+    "shadows": [
+      {
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(28, 63, 105, 0.12) 0px 18px 48px 0px",
+        "count": 16
+      },
+      {
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(28, 63, 105, 0.12) 0px 24px 64px 0px",
+        "count": 4
+      },
+      {
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(28, 63, 105, 0.06) 0px 4px 12px 0px",
+        "count": 4
+      },
+      {
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(28, 63, 105, 0.22) 0px 16px 40px -12px",
+        "count": 3
+      },
+      {
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.999994 0.0000455678 0.0000200868 / 0.2) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+        "count": 2
+      },
+      {
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(28, 63, 105, 0.35) 0px 10px 30px -12px, rgba(255, 255, 255, 0.6) 0px 1px 0px 0px inset",
+        "count": 1
+      },
+      {
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(3, 77, 188, 0.7) 0px 6px 16px -6px",
+        "count": 1
+      },
+      {
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.999994 0.0000455678 0.0000200868 / 0.25) 0px 0px 0px 1px, rgba(0, 0, 0, 0.55) 0px 24px 48px -20px",
+        "count": 1
+      },
+      {
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.4) 0px 16px 40px -16px",
+        "count": 1
+      },
+      {
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(10, 11, 13, 0.28) 0px 24px 64px 0px",
+        "count": 1
+      }
+    ],
+    "spacingScale": [
+      {
+        "value": "24px",
+        "count": 86
+      },
+      {
+        "value": "8px",
+        "count": 51
+      },
+      {
+        "value": "16px",
+        "count": 30
+      },
+      {
+        "value": "12px",
+        "count": 26
+      },
+      {
+        "value": "40px",
+        "count": 22
+      },
+      {
+        "value": "20px",
+        "count": 20
+      },
+      {
+        "value": "32px",
+        "count": 19
+      },
+      {
+        "value": "10px",
+        "count": 17
+      },
+      {
+        "value": "14px",
+        "count": 16
+      },
+      {
+        "value": "80px",
+        "count": 10
+      },
+      {
+        "value": "64px",
+        "count": 8
+      },
+      {
+        "value": "28px",
+        "count": 8
+      },
+      {
+        "value": "2px",
+        "count": 8
+      },
+      {
+        "value": "112px",
+        "count": 7
+      },
+      {
+        "value": "6px",
+        "count": 6
+      },
+      {
+        "value": "48px",
+        "count": 4
+      }
+    ],
+    "breakpointsDetected": [
+      390,
+      768,
+      1024,
+      1440
+    ],
+    "easingsAndDurations": {
+      "easings": [
+        {
+          "value": "cubic-bezier(0.4, 0, 0.2, 1)",
+          "count": 73
+        },
+        {
+          "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+          "count": 14
+        }
+      ],
+      "durations": [
+        {
+          "value": "0.15s",
+          "count": 43
+        },
+        {
+          "value": "0.2s",
+          "count": 40
+        },
+        {
+          "value": "0.3s",
+          "count": 4
+        }
+      ]
+    }
+  },
+  "typography": {
+    "displayFont": "baseNeue",
+    "bodyFont": "creato",
+    "monoFont": "JetBrains Mono",
+    "loadedFontsCount": 41,
+    "licensedHostWarnings": [],
+    "scale": [
+      {
+        "tag": "h1",
+        "fontFamily": "baseNeue, \"baseNeue Fallback\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+        "fontSize": "72px",
+        "fontWeight": "400",
+        "lineHeight": "73.44px",
+        "letterSpacing": "-0.72px",
+        "sample": "USDT that pays for real life."
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "baseNeue, \"baseNeue Fallback\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+        "fontSize": "52px",
+        "fontWeight": "400",
+        "lineHeight": "55.12px",
+        "letterSpacing": "-0.52px",
+        "sample": "Crypto that keeps up with real life."
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "baseNeue, \"baseNeue Fallback\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+        "fontSize": "40px",
+        "fontWeight": "400",
+        "lineHeight": "44px",
+        "letterSpacing": "-0.4px",
+        "sample": "Useful extras on the same balance."
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "baseNeue, \"baseNeue Fallback\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+        "fontSize": "48px",
+        "fontWeight": "400",
+        "lineHeight": "51.84px",
+        "letterSpacing": "-0.48px",
+        "sample": "Built so you can approve with confidence"
+      },
+      {
+        "tag": "h3",
+        "fontFamily": "baseNeue, \"baseNeue Fallback\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+        "fontSize": "20px",
+        "fontWeight": "400",
+        "lineHeight": "28px",
+        "letterSpacing": "-0.2px",
+        "sample": "Spend in Naira"
+      },
+      {
+        "tag": "h3",
+        "fontFamily": "baseNeue, \"baseNeue Fallback\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+        "fontSize": "30px",
+        "fontWeight": "400",
+        "lineHeight": "41.25px",
+        "letterSpacing": "-0.3px",
+        "sample": "Naira from your USDT balance"
+      },
+      {
+        "tag": "h3",
+        "fontFamily": "baseNeue, \"baseNeue Fallback\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+        "fontSize": "36px",
+        "fontWeight": "400",
+        "lineHeight": "39.6px",
+        "letterSpacing": "-0.36px",
+        "sample": "Naira out. USDT clear. Approve first."
+      },
+      {
+        "tag": "h4",
+        "fontFamily": "\"JetBrains Mono\", \"JetBrains Mono Fallback\", ui-monospace, SFMono-Regular, \"SF Mono\", Menlo, Consolas, monospace",
+        "fontSize": "11px",
+        "fontWeight": "400",
+        "lineHeight": "16.5px",
+        "letterSpacing": "1.32px",
+        "sample": "Product"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "creato, \"creato Fallback\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+        "fontSize": "12px",
+        "fontWeight": "400",
+        "lineHeight": "18px",
+        "letterSpacing": "normal",
+        "sample": "Live in Nigeria·USDT in · Naira out · approve before anythin"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "creato, \"creato Fallback\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+        "fontSize": "13px",
+        "fontWeight": "500",
+        "lineHeight": "19.5px",
+        "letterSpacing": "normal",
+        "sample": "Wallet · AI agent · live in Nigeria"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "creato, \"creato Fallback\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+        "fontSize": "20px",
+        "fontWeight": "400",
+        "lineHeight": "32.5px",
+        "letterSpacing": "normal",
+        "sample": "Fund once. Spend in Naira, ask in chat, share with your peop"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "creato, \"creato Fallback\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "sample": "Wallet funded"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"JetBrains Mono\", \"JetBrains Mono Fallback\", ui-monospace, SFMono-Regular, \"SF Mono\", Menlo, Consolas, monospace",
+        "fontSize": "11px",
+        "fontWeight": "400",
+        "lineHeight": "16.5px",
+        "letterSpacing": "1.32px",
+        "sample": "USDT · ready to spend"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "creato, \"creato Fallback\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+        "fontSize": "12px",
+        "fontWeight": "600",
+        "lineHeight": "18px",
+        "letterSpacing": "normal",
+        "sample": "Download free ›"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "creato, \"creato Fallback\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "sample": "xpend"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "creato, \"creato Fallback\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+        "fontSize": "14.5px",
+        "fontWeight": "500",
+        "lineHeight": "21.75px",
+        "letterSpacing": "normal",
+        "sample": "How it works"
+      }
+    ]
+  },
+  "layout": {
+    "heroPattern": "oversized-editorial-type",
+    "sectionCount": 2,
+    "sections": [
+      {
+        "index": 0,
+        "tag": "header",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 48,
+          "width": 1440,
+          "height": 60
+        },
+        "display": "block",
+        "position": "sticky",
+        "heading": ""
+      },
+      {
+        "index": 1,
+        "tag": "footer",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 11960,
+          "width": 1440,
+          "height": 482
+        },
+        "display": "block",
+        "position": "static",
+        "heading": ""
+      }
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "USDT that pays for real life."
+      },
+      {
+        "level": 2,
+        "text": "Crypto that keeps up with real life."
+      },
+      {
+        "level": 3,
+        "text": "Spend in Naira"
+      },
+      {
+        "level": 3,
+        "text": "Ask in chat"
+      },
+      {
+        "level": 3,
+        "text": "Money with people"
+      },
+      {
+        "level": 3,
+        "text": "You stay in control"
+      },
+      {
+        "level": 2,
+        "text": "Spend. Ask. Share."
+      },
+      {
+        "level": 3,
+        "text": "Naira from your USDT balance"
+      },
+      {
+        "level": 2,
+        "text": "Spend, Ask and Share, on your screen."
+      },
+      {
+        "level": 3,
+        "text": "Naira out. USDT clear. Approve first."
+      },
+      {
+        "level": 3,
+        "text": "Order food in a sentence."
+      },
+      {
+        "level": 3,
+        "text": "Gift money where the conversation is."
+      },
+      {
+        "level": 3,
+        "text": "Give your group chat a financial brain."
+      },
+      {
+        "level": 2,
+        "text": "Download once. Live on USDT."
+      },
+      {
+        "level": 2,
+        "text": "Useful extras on the same balance."
+      },
+      {
+        "level": 2,
+        "text": "Built so you can approve with confidence"
+      },
+      {
+        "level": 3,
+        "text": "Lost your phone? Block and recover from any device."
+      },
+      {
+        "level": 2,
+        "text": "Spend. Ask. Share. In their words."
+      },
+      {
+        "level": 2,
+        "text": "Questions, answered."
+      },
+      {
+        "level": 2,
+        "text": "Still deciding?"
+      }
+    ],
+    "landmarks": [
+      {
+        "tag": "aside",
+        "role": "",
+        "ariaLabel": "Product status"
+      },
+      {
+        "tag": "header",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "nav",
+        "role": "",
+        "ariaLabel": "Primary"
+      },
+      {
+        "tag": "footer",
+        "role": "",
+        "ariaLabel": ""
+      }
+    ],
+    "inlineSvgCount": 40
+  },
+  "motion": {
+    "lenisDetected": false,
+    "lenisOptions": null,
+    "pinSpacerCount": 0,
+    "gsapPlugins": [],
+    "gsapEasings": [],
+    "gsapDurations": [
+      1,
+      4.5
+    ],
+    "scrollTriggerConfigs": [],
+    "gsapCallsCount": 0,
+    "keyframes": [
+      {
+        "name": "hero-ticker-scroll",
+        "body": "@keyframes hero-ticker-scroll { \n  0% { transform: translate(0px); }\n  100% { transform: translate(-50%); }\n}"
+      },
+      {
+        "name": "xpend-float",
+        "body": "@keyframes xpend-float { \n  0%, 100% { transform: translateY(0px); }\n  50% { transform: translateY(-10px); }\n}"
+      },
+      {
+        "name": "xpend-pulse-dot",
+        "body": "@keyframes xpend-pulse-dot { \n  0%, 100% { opacity: 1; transform: scale(1); }\n  50% { opacity: 0.65; transform: scale(1.35); }\n}"
+      },
+      {
+        "name": "xpend-shimmer",
+        "body": "@keyframes xpend-shimmer { \n  0% { background-position: 200% 0px; }\n  100% { background-position: -200% 0px; }\n}"
+      },
+      {
+        "name": "xpend-scroll-cue",
+        "body": "@keyframes xpend-scroll-cue { \n  0%, 100% { opacity: 0.35; transform: translateY(0px); }\n  50% { opacity: 0.9; transform: translateY(8px); }\n}"
+      },
+      {
+        "name": "spin",
+        "body": "@keyframes spin { \n  100% { transform: rotate(360deg); }\n}"
+      },
+      {
+        "name": "pulse",
+        "body": "@keyframes pulse { \n  50% { opacity: 0.5; }\n}"
+      }
+    ],
+    "scrollMotionHighlights": [
+      {
+        "scrollPct": 13,
+        "changedCount": 13,
+        "samples": [
+          {
+            "selector": "div.absolute.inset-0",
+            "transformBefore": "matrix(1.04, 0, 0, 1.04, 0, 0)",
+            "transformAfter": "matrix(1.08, 0, 0, 1.08, 0, 90)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.lg:absolute.lg:right-10",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, -0.523272)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -1.43906)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.lg:absolute.lg:right-[68px]",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, -1.84302)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -3.1735)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.lg:absolute.lg:right-14",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, -3.63941)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -4.83424)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 25,
+        "changedCount": 8,
+        "samples": [
+          {
+            "selector": "div.lg:absolute.lg:right-10",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, -1.43906)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -0.0025554)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.lg:absolute.lg:right-[68px]",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, -3.1735)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -0.319407)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.lg:absolute.lg:right-14",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, -4.83424)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -1.45052)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.hero-ticker-track.flex",
+            "transformBefore": "matrix(1, 0, 0, 1, -417.908, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, -451.798, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 38,
+        "changedCount": 10,
+        "samples": [
+          {
+            "selector": "div.lg:absolute.lg:right-10",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, -0.0025554)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -4.61406)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.lg:absolute.lg:right-[68px]",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, -0.319407)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -2.88796)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.lg:absolute.lg:right-14",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, -1.45052)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -1.21238)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.hero-ticker-track.flex",
+            "transformBefore": "matrix(1, 0, 0, 1, -451.798, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, -513.916, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 50,
+        "changedCount": 9,
+        "samples": [
+          {
+            "selector": "div.lg:absolute.lg:right-10",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, -4.61406)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -2.4253)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.lg:absolute.lg:right-[68px]",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, -2.88796)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -4.21402)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.lg:absolute.lg:right-14",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, -1.21238)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -5.50772)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.hero-ticker-track.flex",
+            "transformBefore": "matrix(1, 0, 0, 1, -513.916, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, -598.626, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 63,
+        "changedCount": 5,
+        "samples": [
+          {
+            "selector": "div.lg:absolute.lg:right-10",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, -2.4253)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -4.4059)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.lg:absolute.lg:right-[68px]",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, -4.21402)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -2.6426)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.lg:absolute.lg:right-14",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, -5.50772)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -1.03314)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.hero-ticker-track.flex",
+            "transformBefore": "matrix(1, 0, 0, 1, -598.626, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, -701.695, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 75,
+        "changedCount": 9,
+        "samples": [
+          {
+            "selector": "div.lg:absolute.lg:right-10",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, -4.4059)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -0.829548)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.lg:absolute.lg:right-[68px]",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, -2.6426)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -2.34769)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.lg:absolute.lg:right-14",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, -1.03314)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -4.1447)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.hero-ticker-track.flex",
+            "transformBefore": "matrix(1, 0, 0, 1, -701.695, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, -806.877, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 88,
+        "changedCount": 5,
+        "samples": [
+          {
+            "selector": "div.lg:absolute.lg:right-10",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, -0.829548)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -0.0232414)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.lg:absolute.lg:right-[68px]",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, -2.34769)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -0.210902)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.lg:absolute.lg:right-14",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, -4.1447)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -1.20517)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.hero-ticker-track.flex",
+            "transformBefore": "matrix(1, 0, 0, 1, -806.877, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, -835.824, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 100,
+        "changedCount": 5,
+        "samples": [
+          {
+            "selector": "div.lg:absolute.lg:right-10",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, -0.0232414)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -1.39349)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.lg:absolute.lg:right-[68px]",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, -0.210902)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -0.294473)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.lg:absolute.lg:right-14",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, -1.20517)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, -0.0053459)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.hero-ticker-track.flex",
+            "transformBefore": "matrix(1, 0, 0, 1, -835.824, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, -863.352, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      }
+    ],
+    "rafSampleCount": 4,
+    "interactions": [
+      {
+        "selector": "a.shrink-0.font-semibold",
+        "tag": "a",
+        "text": "Download free ›",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.inline-flex.shrink-0",
+        "tag": "a",
+        "text": "xpend",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button.inline-flex.items-center",
+        "tag": "button",
+        "text": "Product",
+        "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), outline-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-from 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-via 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-to 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "default",
+        "changes": {}
+      },
+      {
+        "selector": "a.rounded-full.px-3.5",
+        "tag": "a",
+        "text": "How it works",
+        "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), outline-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-from 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-via 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-to 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.rounded-full.px-3.5",
+        "tag": "a",
+        "text": "FAQ",
+        "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), outline-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-from 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-via 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-to 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button.inline-flex.items-center",
+        "tag": "button",
+        "text": "Download",
+        "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), outline-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-from 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-via 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-to 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "default",
+        "changes": {}
+      },
+      {
+        "selector": "a.hidden.lg:inline-flex",
+        "tag": "a",
+        "text": "For business",
+        "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), outline-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-from 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-via 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-to 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.inline-flex.items-center",
+        "tag": "a",
+        "text": "Get started›",
+        "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), outline-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-from 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-via 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-to 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.inline-flex.rounded-lg",
+        "tag": "a",
+        "text": "Download on theApp Store",
+        "transition": "opacity 0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.inline-flex.rounded-lg",
+        "tag": "a",
+        "text": "Get it onGoogle Play",
+        "transition": "opacity 0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.inline-flex.items-center",
+        "tag": "a",
+        "text": "See how it works",
+        "transition": "transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.2s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.2s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.2s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s cubic-bezier(0.22, 1, 0.36, 1)",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button.absolute.inset-0",
+        "tag": "button",
+        "text": "",
+        "transition": "all",
+        "cursor": "default",
+        "changes": {}
+      }
+    ]
+  },
+  "webgl": {
+    "enginesDetected": [],
+    "contextsCount": 0,
+    "totalDrawCalls": 0,
+    "customShaderCount": 0,
+    "activeShaderCount": 0,
+    "postProcessingPasses": [],
+    "threeMaterials": [],
+    "shaderUniformNames": [],
+    "sampleUniforms": [],
+    "sceneSummary": [],
+    "gpuStats": {
+      "totalFboPasses": 0,
+      "totalInstancedDraws": 0,
+      "maxInstanceCount": 0,
+      "totalUploadedBufferKb": 0,
+      "gpuTexturesCount": 0
+    }
+  }
+}

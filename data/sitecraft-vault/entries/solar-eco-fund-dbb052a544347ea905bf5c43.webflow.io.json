@@ -1,0 +1,839 @@
+{
+  "slug": "solar-eco-fund-dbb052a544347ea905bf5c43.webflow.io",
+  "url": "https://solar-eco-fund-dbb052a544347ea905bf5c43.webflow.io",
+  "hostname": "solar-eco-fund-dbb052a544347ea905bf5c43.webflow.io",
+  "title": "Copy of Solar Eco Fund",
+  "description": "",
+  "capturedAt": "2026-12-06T21:10:42.508Z",
+  "updatedAt": "2026-12-06T22:04:40.906Z",
+  "captureDirs": [
+    "/tmp/sitecraft-solar-eco-fund-dbb052a544347ea905bf5c43.webflow.io-1796591431142"
+  ],
+  "thumbnails": {
+    "desktop": "/home/boxd/.sitecraft/vault/thumbs/solar-eco-fund-dbb052a544347ea905bf5c43.webflow.io-desktop.png"
+  },
+  "category": "climate",
+  "rating": 5,
+  "favorite": true,
+  "mode": "light",
+  "tags": [
+    "css-motion-transforms",
+    "framed-layout",
+    "gradients",
+    "light",
+    "micro-interactions",
+    "rounded-bordered-sections",
+    "structured-product-hero",
+    "webflow"
+  ],
+  "vibe": "Crisp rounded bordered parent section boxes framing editorial content",
+  "strengths": [
+    "3 layered CSS gradient(s)",
+    "7 measured hover/transition states"
+  ],
+  "notes": [],
+  "stack": {
+    "libraries": [
+      "CSS / Motion Transforms"
+    ],
+    "frameworkPayloads": [],
+    "scrollHeight": 5390,
+    "wordCount": 368,
+    "canvasCount": 0,
+    "svgCount": 16,
+    "videoCount": 0
+  },
+  "design": {
+    "pageBackground": "#F5F5F5",
+    "pageText": "#212121",
+    "cssVariables": {},
+    "colors": [
+      {
+        "hex": "#212121",
+        "oklch": "oklch(0.2478 0 0)",
+        "roles": [
+          "text",
+          "border",
+          "background"
+        ],
+        "count": 290
+      },
+      {
+        "hex": "#616161",
+        "oklch": "oklch(0.4926 0 0)",
+        "roles": [
+          "text"
+        ],
+        "count": 210
+      },
+      {
+        "hex": "#0000EE",
+        "oklch": "oklch(0.429 0.2973 264.1)",
+        "roles": [
+          "text"
+        ],
+        "count": 48
+      },
+      {
+        "hex": "#FFFFFF",
+        "oklch": "oklch(1 0 0)",
+        "roles": [
+          "background",
+          "text"
+        ],
+        "count": 35
+      },
+      {
+        "hex": "#333333",
+        "oklch": "oklch(0.3211 0 0)",
+        "roles": [
+          "text"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#9E9E9E",
+        "oklch": "oklch(0.6993 0 0)",
+        "roles": [
+          "text"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#F5F5F5",
+        "oklch": "oklch(0.9702 0 0)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#7E00F1",
+        "oklch": "oklch(0.5144 0.2812 295.8)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#DCC1FE",
+        "oklch": "oklch(0.8539 0.088 304.8)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#F4C9FF",
+        "oklch": "oklch(0.8898 0.0859 319.3)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#C9FFEF",
+        "oklch": "oklch(0.9586 0.0587 175)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#7300EB",
+        "oklch": "oklch(0.4959 0.2755 293.1)",
+        "roles": [
+          "text"
+        ],
+        "count": 1
+      }
+    ],
+    "gradients": [
+      {
+        "value": "linear-gradient(90deg, rgb(98, 0, 226), rgb(171, 102, 255))",
+        "count": 4
+      },
+      {
+        "value": "linear-gradient(90deg, rgb(255, 255, 255) 34%, rgba(255, 255, 255, 0))",
+        "count": 1
+      },
+      {
+        "value": "linear-gradient(270deg, rgb(255, 255, 255) 34%, rgba(255, 255, 255, 0))",
+        "count": 1
+      }
+    ],
+    "radii": [
+      {
+        "value": "60px",
+        "count": 60
+      },
+      {
+        "value": "100px",
+        "count": 9
+      },
+      {
+        "value": "0px 0px 60px 60px",
+        "count": 3
+      },
+      {
+        "value": "0px 0px 50px 50px",
+        "count": 1
+      },
+      {
+        "value": "50px",
+        "count": 1
+      },
+      {
+        "value": "60px 60px 0px 0px",
+        "count": 1
+      }
+    ],
+    "shadows": [],
+    "spacingScale": [
+      {
+        "value": "40px",
+        "count": 27
+      },
+      {
+        "value": "24px",
+        "count": 8
+      },
+      {
+        "value": "16px",
+        "count": 6
+      },
+      {
+        "value": "15px",
+        "count": 4
+      },
+      {
+        "value": "20px",
+        "count": 2
+      },
+      {
+        "value": "80px",
+        "count": 2
+      },
+      {
+        "value": "120px",
+        "count": 2
+      },
+      {
+        "value": "25px",
+        "count": 2
+      },
+      {
+        "value": "121px",
+        "count": 2
+      },
+      {
+        "value": "70px",
+        "count": 1
+      },
+      {
+        "value": "219px",
+        "count": 1
+      },
+      {
+        "value": "0px 32px",
+        "count": 1
+      },
+      {
+        "value": "14.7px",
+        "count": 1
+      },
+      {
+        "value": "64px",
+        "count": 1
+      }
+    ],
+    "breakpointsDetected": [
+      479,
+      480,
+      767,
+      768,
+      991,
+      992
+    ],
+    "easingsAndDurations": {
+      "easings": [
+        {
+          "value": "ease, ease, ease",
+          "count": 4
+        },
+        {
+          "value": "ease, ease",
+          "count": 3
+        },
+        {
+          "value": "ease",
+          "count": 2
+        }
+      ],
+      "durations": [
+        {
+          "value": "0.2s, 0.2s, 0.2s",
+          "count": 4
+        },
+        {
+          "value": "0.2s, 0.2s",
+          "count": 3
+        },
+        {
+          "value": "0.2s",
+          "count": 2
+        }
+      ]
+    }
+  },
+  "typography": {
+    "displayFont": "Opensaucetwo",
+    "bodyFont": "Opensaucetwo",
+    "monoFont": null,
+    "loadedFontsCount": 13,
+    "licensedHostWarnings": [],
+    "scale": [
+      {
+        "tag": "h1",
+        "fontFamily": "Opensaucetwo, sans-serif",
+        "fontSize": "60px",
+        "fontWeight": "600",
+        "lineHeight": "72px",
+        "letterSpacing": "normal",
+        "sample": "A leading venture capital firm in the Solana ecosystem"
+      },
+      {
+        "tag": "h1",
+        "fontFamily": "Opensaucetwo, sans-serif",
+        "fontSize": "38px",
+        "fontWeight": "700",
+        "lineHeight": "44px",
+        "letterSpacing": "normal",
+        "sample": "Interpretation and Definitions"
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "Opensaucetwo, sans-serif",
+        "fontSize": "48px",
+        "fontWeight": "600",
+        "lineHeight": "57px",
+        "letterSpacing": "normal",
+        "sample": "We invest across all sectors, including DeFi, NFTs, Gaming, "
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "Opensaucetwo, sans-serif",
+        "fontSize": "32px",
+        "fontWeight": "700",
+        "lineHeight": "36px",
+        "letterSpacing": "normal",
+        "sample": "Interpretation"
+      },
+      {
+        "tag": "h3",
+        "fontFamily": "Opensaucetwo, sans-serif",
+        "fontSize": "34px",
+        "fontWeight": "600",
+        "lineHeight": "40px",
+        "letterSpacing": "normal",
+        "sample": "Collaborations"
+      },
+      {
+        "tag": "h3",
+        "fontFamily": "Opensaucetwo, sans-serif",
+        "fontSize": "24px",
+        "fontWeight": "700",
+        "lineHeight": "30px",
+        "letterSpacing": "normal",
+        "sample": "Personal Data"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Opensaucetwo, sans-serif",
+        "fontSize": "20px",
+        "fontWeight": "400",
+        "lineHeight": "32px",
+        "letterSpacing": "normal",
+        "sample": "We are one of the most active funds within the Solana commun"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Opensaucetwo, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "sample": "- Transactions per second"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "Opensaucetwo, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "25.6px",
+        "letterSpacing": "normal",
+        "sample": "Portfolio"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "Opensaucetwo, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "19.6px",
+        "letterSpacing": "normal",
+        "sample": "Get in touch"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "Opensaucetwo, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "sample": "See our entire portfolio"
+      },
+      {
+        "tag": "nav",
+        "fontFamily": "Opensaucetwo, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "sample": "PortfolioAbout usWhat we doNewsGet in touch"
+      }
+    ]
+  },
+  "layout": {
+    "heroPattern": "structured-product-hero",
+    "sectionCount": 9,
+    "sections": [
+      {
+        "index": 0,
+        "tag": "header",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 108
+        },
+        "display": "block",
+        "position": "static",
+        "heading": ""
+      },
+      {
+        "index": 1,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 108,
+          "width": 1440,
+          "height": 869
+        },
+        "display": "block",
+        "position": "static",
+        "heading": "A leading venture capital firm in the Solana ecosystem"
+      },
+      {
+        "index": 2,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 1096,
+          "width": 1440,
+          "height": 943
+        },
+        "display": "block",
+        "position": "static",
+        "heading": "We invest across all sectors, including DeFi, NFTs, Gaming, and Web3"
+      },
+      {
+        "index": 3,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 2039,
+          "width": 1440,
+          "height": 991
+        },
+        "display": "block",
+        "position": "static",
+        "heading": "Our team has decade of experience in crypto"
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 3031,
+          "width": 1440,
+          "height": 1210
+        },
+        "display": "block",
+        "position": "static",
+        "heading": "We help projects succeed"
+      },
+      {
+        "index": 5,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 4261,
+          "width": 1440,
+          "height": 845
+        },
+        "display": "block",
+        "position": "static",
+        "heading": "Get more out of Solar.Subscribe to our newsletter"
+      },
+      {
+        "index": 6,
+        "tag": "div",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "display": "none",
+        "position": "fixed",
+        "heading": "Privacy Policy"
+      },
+      {
+        "index": 7,
+        "tag": "div",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "display": "none",
+        "position": "fixed",
+        "heading": "Terms and Conditions"
+      },
+      {
+        "index": 8,
+        "tag": "footer",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 5226,
+          "width": 1440,
+          "height": 164
+        },
+        "display": "block",
+        "position": "static",
+        "heading": ""
+      }
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "A leading venture capital firm in the Solana ecosystem"
+      },
+      {
+        "level": 2,
+        "text": "We invest across all sectors, including DeFi, NFTs, Gaming, and Web3"
+      },
+      {
+        "level": 2,
+        "text": "Our team has decade of experience in crypto"
+      },
+      {
+        "level": 2,
+        "text": "We help projects succeed"
+      },
+      {
+        "level": 3,
+        "text": "Collaborations"
+      },
+      {
+        "level": 3,
+        "text": "Founder-first"
+      },
+      {
+        "level": 3,
+        "text": "Strategic advice"
+      },
+      {
+        "level": 1,
+        "text": "Get more out of Solar.Subscribe to our newsletter"
+      },
+      {
+        "level": 1,
+        "text": "Privacy Policy"
+      },
+      {
+        "level": 1,
+        "text": "Interpretation and Definitions"
+      },
+      {
+        "level": 2,
+        "text": "Interpretation"
+      },
+      {
+        "level": 2,
+        "text": "Definitions"
+      },
+      {
+        "level": 1,
+        "text": "Collecting and Using Your Personal Data"
+      },
+      {
+        "level": 2,
+        "text": "Types of Data Collected"
+      },
+      {
+        "level": 3,
+        "text": "Personal Data"
+      },
+      {
+        "level": 3,
+        "text": "Usage Data"
+      },
+      {
+        "level": 3,
+        "text": "Tracking Technologies and Cookies"
+      },
+      {
+        "level": 2,
+        "text": "Use of Your Personal Data"
+      },
+      {
+        "level": 2,
+        "text": "Retention of Your Personal Data"
+      },
+      {
+        "level": 2,
+        "text": "Transfer of Your Personal Data"
+      }
+    ],
+    "landmarks": [
+      {
+        "tag": "header",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "div",
+        "role": "banner",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "nav",
+        "role": "navigation",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "main",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "footer",
+        "role": "",
+        "ariaLabel": ""
+      }
+    ],
+    "inlineSvgCount": 16
+  },
+  "motion": {
+    "lenisDetected": false,
+    "lenisOptions": null,
+    "pinSpacerCount": 0,
+    "gsapPlugins": [],
+    "gsapEasings": [],
+    "gsapDurations": [],
+    "scrollTriggerConfigs": [],
+    "gsapCallsCount": 0,
+    "keyframes": [],
+    "scrollMotionHighlights": [
+      {
+        "scrollPct": 25,
+        "changedCount": 1,
+        "samples": [
+          {
+            "selector": "div.brands-loop",
+            "transformBefore": "matrix(1, 0, 0, 1, -97.7455, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, -242.791, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 50,
+        "changedCount": 1,
+        "samples": [
+          {
+            "selector": "div.brands-loop",
+            "transformBefore": "matrix(1, 0, 0, 1, -242.791, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, -353.142, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 75,
+        "changedCount": 1,
+        "samples": [
+          {
+            "selector": "div.brands-loop",
+            "transformBefore": "matrix(1, 0, 0, 1, -353.142, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, -428.822, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 100,
+        "changedCount": 1,
+        "samples": [
+          {
+            "selector": "div.brands-loop",
+            "transformBefore": "matrix(1, 0, 0, 1, -428.822, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, -493.481, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      }
+    ],
+    "rafSampleCount": 1,
+    "interactions": [
+      {
+        "selector": "a.brand.w-nav-brand",
+        "tag": "a",
+        "text": "",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.nav-link.w-nav-link",
+        "tag": "a",
+        "text": "Portfolio",
+        "transition": "opacity 0.2s, box-shadow 0.2s, color 0.2s",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(33, 33, 33)",
+            "after": "rgb(126, 0, 241)"
+          },
+          "borderColor": {
+            "before": "rgb(33, 33, 33)",
+            "after": "rgb(126, 0, 241)"
+          },
+          "boxShadow": {
+            "before": "none",
+            "after": "rgb(126, 0, 241) 0px 1px 0px 0px"
+          }
+        }
+      },
+      {
+        "selector": "a.nav-link.w-nav-link",
+        "tag": "a",
+        "text": "About us",
+        "transition": "opacity 0.2s, box-shadow 0.2s, color 0.2s",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(33, 33, 33)",
+            "after": "rgb(126, 0, 241)"
+          },
+          "borderColor": {
+            "before": "rgb(33, 33, 33)",
+            "after": "rgb(126, 0, 241)"
+          },
+          "boxShadow": {
+            "before": "none",
+            "after": "rgb(126, 0, 241) 0px 1px 0px 0px"
+          }
+        }
+      },
+      {
+        "selector": "a.nav-link.w-nav-link",
+        "tag": "a",
+        "text": "What we do",
+        "transition": "opacity 0.2s, box-shadow 0.2s, color 0.2s",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(33, 33, 33)",
+            "after": "rgb(126, 0, 241)"
+          },
+          "borderColor": {
+            "before": "rgb(33, 33, 33)",
+            "after": "rgb(126, 0, 241)"
+          },
+          "boxShadow": {
+            "before": "none",
+            "after": "rgb(126, 0, 241) 0px 1px 0px 0px"
+          }
+        }
+      },
+      {
+        "selector": "a.nav-link.w-nav-link",
+        "tag": "a",
+        "text": "News",
+        "transition": "opacity 0.2s, box-shadow 0.2s, color 0.2s",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(33, 33, 33)",
+            "after": "rgb(126, 0, 241)"
+          },
+          "borderColor": {
+            "before": "rgb(33, 33, 33)",
+            "after": "rgb(126, 0, 241)"
+          },
+          "boxShadow": {
+            "before": "none",
+            "after": "rgb(126, 0, 241) 0px 1px 0px 0px"
+          }
+        }
+      },
+      {
+        "selector": "a.button-menu.w-button",
+        "tag": "a",
+        "text": "Get in touch",
+        "transition": "color 0.2s, background-color 0.2s",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.button-gradient.w-button",
+        "tag": "a",
+        "text": "Get in touch",
+        "transition": "color 0.2s, background-color 0.2s",
+        "cursor": "pointer",
+        "changes": {}
+      }
+    ]
+  },
+  "webgl": {
+    "enginesDetected": [],
+    "contextsCount": 0,
+    "totalDrawCalls": 0,
+    "customShaderCount": 0,
+    "activeShaderCount": 0,
+    "postProcessingPasses": [],
+    "threeMaterials": [],
+    "shaderUniformNames": [],
+    "sampleUniforms": [],
+    "sceneSummary": []
+  },
+  "subcategories": [
+    "editorial"
+  ]
+}

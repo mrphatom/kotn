@@ -1,0 +1,1057 @@
+{
+  "slug": "lemfi.com--en-gb",
+  "url": "https://lemfi.com/en-gb",
+  "hostname": "lemfi.com",
+  "title": "LemFi: Send. Save. Grow. Built for people going places",
+  "description": "Ambition has no passport. Send money home, buy eSIM data and, in the UK, save and access credit (subject to eligibility). One app for life across borders.",
+  "capturedAt": "2026-12-07T14:48:16.727Z",
+  "updatedAt": "2026-12-07T14:51:31.545Z",
+  "captureDirs": [
+    "/tmp/sitecraft-lemfi.com-1796654865366"
+  ],
+  "thumbnails": {
+    "desktop": "/home/boxd/.sitecraft/vault/thumbs/lemfi.com--en-gb-desktop.png",
+    "mobile": "/home/boxd/.sitecraft/vault/thumbs/lemfi.com--en-gb-mobile.png"
+  },
+  "category": "fintech",
+  "subcategories": [],
+  "rating": 5,
+  "favorite": true,
+  "mode": "light",
+  "tags": [
+    "css-motion-transforms",
+    "custom-shaders",
+    "editorial-display",
+    "fintech",
+    "gradients",
+    "high-contrast",
+    "light",
+    "micro-interactions",
+    "nuxt",
+    "payments",
+    "pill-buttons",
+    "raw-webgl-custom-renderer",
+    "remittance",
+    "webgl",
+    "webgl-kinetic-display",
+    "webgl-three-js"
+  ],
+  "vibe": "Warm editorial neo-banking with bold condensed display type (Inline Eighty), cream/charcoal surfaces (#F5F5EE / #212120), lime/mint accents (#5CC38F, #C3F98A), and playful card micro-interactions",
+  "strengths": [
+    "Raw WebGL / Custom Renderer 3D scene (2 custom shaders)",
+    "2 layered CSS gradient(s)",
+    "11 measured hover/transition states"
+  ],
+  "notes": [
+    "Nuxt app with 180 :root CSS tokens and warm off-white #F5F5EE + charcoal #212120 + mint #5CC38F / lime #C3F98A palette",
+    "Display typography pairs Inline Eighty (100px H1) with Lab Grotesque body copy",
+    "Playful CSS keyframe micro-interactions (card peek, charm swing, conversion shimmer, tap hint) and tactile -2px hover lift on pill CTAs"
+  ],
+  "stack": {
+    "libraries": [
+      "WebGL / Three.js",
+      "CSS / Motion Transforms",
+      "Raw WebGL / Custom Renderer"
+    ],
+    "frameworkPayloads": [
+      "Nuxt (__NUXT__)"
+    ],
+    "scrollHeight": 1656,
+    "wordCount": 544,
+    "canvasCount": 1,
+    "svgCount": 29,
+    "videoCount": 1
+  },
+  "design": {
+    "pageBackground": "#FFFFFF",
+    "pageText": "#000000",
+    "cssVariables": {
+      "--primary": "#5cc38f",
+      "--rgb-primary": "92,195,143",
+      "--primary-100": "#00a55e",
+      "--rgb-primary-100": "0,165,94",
+      "--primary-200": "#c3eaec",
+      "--rgb-primary-200": "195,234,236",
+      "--primary-300": "#b8f2dd",
+      "--rgb-primary-300": "184,242,221",
+      "--primary-400": "#f0f7f1",
+      "--rgb-primary-400": "240,247,241",
+      "--primary-500": "#f1fcf4",
+      "--rgb-primary-500": "241,252,244",
+      "--primary-600": "#f5f7f5",
+      "--rgb-primary-600": "245,247,245",
+      "--primary-700": "#ebfaf1",
+      "--rgb-primary-700": "235,250,241",
+      "--primary-800": "#004f2d",
+      "--rgb-primary-800": "0,79,45",
+      "--primary-900": "#5ac692",
+      "--rgb-primary-900": "90,198,146",
+      "--white": "#fff",
+      "--rgb-white": "255,255,255",
+      "--pale": "#f2f2f2",
+      "--rgb-pale": "242,242,242",
+      "--black": "#000",
+      "--rgb-black": "0,0,0",
+      "--green-100": "#00a55e",
+      "--rgb-green-100": "0,165,94",
+      "--green-200": "#c3eaec",
+      "--rgb-green-200": "195,234,236",
+      "--green-300": "#b8f2dd",
+      "--rgb-green-300": "184,242,221",
+      "--green-400": "#f0f7f1",
+      "--rgb-green-400": "240,247,241",
+      "--green-500": "#f1fcf4",
+      "--rgb-green-500": "241,252,244",
+      "--green-600": "#f5f7f5",
+      "--rgb-green-600": "245,247,245",
+      "--green-700": "#ebfaf1",
+      "--rgb-green-700": "235,250,241",
+      "--green-800": "#004f2d",
+      "--rgb-green-800": "0,79,45",
+      "--green-900": "#5ac692",
+      "--rgb-green-900": "90,198,146",
+      "--green-1000": "#d3f898",
+      "--rgb-green-1000": "211,248,152",
+      "--green-1100": "#006646",
+      "--rgb-green-1100": "0,102,70",
+      "--green-1200": "#1f5b3e",
+      "--rgb-green-1200": "31,91,62",
+      "--purple-100": "#7276bb",
+      "--rgb-purple-100": "114,118,187",
+      "--purple-200": "#decef9",
+      "--rgb-purple-200": "222,206,249",
+      "--purple-300": "#c8a1ff",
+      "--rgb-purple-300": "200,161,255",
+      "--purple-400": "#ddc1ff",
+      "--rgb-purple-400": "221,193,255",
+      "--purple-500": "#e6e7ff",
+      "--rgb-purple-500": "230,231,255",
+      "--purple-600": "#5053a2",
+      "--rgb-purple-600": "80,83,162",
+      "--purple-700": "#beb9ff",
+      "--rgb-purple-700": "190,185,255",
+      "--purple-800": "#0a25af",
+      "--rgb-purple-800": "10,37,175",
+      "--purple-900": "#6750a3",
+      "--rgb-purple-900": "103,80,163",
+      "--purple-1000": "#f6f5ff",
+      "--rgb-purple-1000": "246,245,255",
+      "--purple-1100": "#ebdfff",
+      "--rgb-purple-1100": "235,223,255",
+      "--purple-1200": "#6466b5",
+      "--rgb-purple-1200": "100,102,181",
+      "--purple-1300": "#4e52a2",
+      "--rgb-purple-1300": "78,82,162",
+      "--blue-100": "#7276bd",
+      "--rgb-blue-100": "114,118,189",
+      "--blue-200": "#ecf5fe",
+      "--rgb-blue-200": "236,245,254"
+    },
+    "colors": [
+      {
+        "hex": "#212120",
+        "oklch": "oklch(0.2474 0.0019 106.5)",
+        "roles": [
+          "background",
+          "text",
+          "border"
+        ],
+        "count": 218
+      },
+      {
+        "hex": "#F5F5EE",
+        "oklch": "oklch(0.9682 0.0092 106.6)",
+        "roles": [
+          "text",
+          "border",
+          "background"
+        ],
+        "count": 151
+      },
+      {
+        "hex": "#000000",
+        "oklch": "oklch(0 0 0)",
+        "roles": [
+          "text",
+          "border",
+          "background"
+        ],
+        "count": 57
+      },
+      {
+        "hex": "#FFFFFF",
+        "oklch": "oklch(1 0 0)",
+        "roles": [
+          "background",
+          "text",
+          "border"
+        ],
+        "count": 37
+      },
+      {
+        "hex": "#D7D7D1",
+        "oklch": "oklch(0.8775 0.0081 106.6)",
+        "roles": [
+          "text"
+        ],
+        "count": 21
+      },
+      {
+        "hex": "#545452",
+        "oklch": "oklch(0.4452 0.0032 106.5)",
+        "roles": [
+          "text"
+        ],
+        "count": 10
+      },
+      {
+        "hex": "#C3F98A",
+        "oklch": "oklch(0.9207 0.151 130.1)",
+        "roles": [
+          "background",
+          "text"
+        ],
+        "count": 9
+      },
+      {
+        "hex": "#C3BAF4",
+        "oklch": "oklch(0.8162 0.0813 291.6)",
+        "roles": [
+          "background",
+          "text"
+        ],
+        "count": 4
+      },
+      {
+        "hex": "#1A1919",
+        "oklch": "oklch(0.2145 0.0016 17.3)",
+        "roles": [
+          "background"
+        ],
+        "count": 3
+      },
+      {
+        "hex": "#E7E4E0",
+        "oklch": "oklch(0.9201 0.0063 75.4)",
+        "roles": [
+          "border"
+        ],
+        "count": 3
+      },
+      {
+        "hex": "#79F5F8",
+        "oklch": "oklch(0.9004 0.111 197.5)",
+        "roles": [
+          "background"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#FC9592",
+        "oklch": "oklch(0.7768 0.1246 22.1)",
+        "roles": [
+          "background"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#E3FFC5",
+        "oklch": "oklch(0.9654 0.081 128.8)",
+        "roles": [
+          "background"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#E5E2DE",
+        "oklch": "oklch(0.914 0.0063 75.4)",
+        "roles": [
+          "background"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#8F8D8B",
+        "oklch": "oklch(0.6445 0.0038 67.8)",
+        "roles": [
+          "border"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#FFB176",
+        "oklch": "oklch(0.8227 0.1183 57.3)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#5D198E",
+        "oklch": "oklch(0.3907 0.1773 305.6)",
+        "roles": [
+          "text"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#AF9DF5",
+        "oklch": "oklch(0.7456 0.1257 292.5)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#F2A76C",
+        "oklch": "oklch(0.7888 0.1164 58.2)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      }
+    ],
+    "gradients": [
+      {
+        "value": "linear-gradient(160deg, rgb(58, 58, 56), rgb(28, 28, 27))",
+        "count": 4
+      },
+      {
+        "value": "linear-gradient(rgba(0, 0, 0, 0) 45%, rgba(0, 0, 0, 0.55))",
+        "count": 4
+      }
+    ],
+    "radii": [
+      {
+        "value": "50%",
+        "count": 16
+      },
+      {
+        "value": "100px",
+        "count": 13
+      },
+      {
+        "value": "30.528px",
+        "count": 10
+      },
+      {
+        "value": "30.24px",
+        "count": 6
+      },
+      {
+        "value": "22.8114px",
+        "count": 5
+      },
+      {
+        "value": "20px",
+        "count": 3
+      },
+      {
+        "value": "26.64px",
+        "count": 3
+      },
+      {
+        "value": "12px",
+        "count": 2
+      },
+      {
+        "value": "31.104px",
+        "count": 2
+      },
+      {
+        "value": "35.4434px",
+        "count": 2
+      },
+      {
+        "value": "37.449px",
+        "count": 1
+      },
+      {
+        "value": "5px",
+        "count": 1
+      }
+    ],
+    "shadows": [
+      {
+        "value": "rgba(255, 255, 255, 0.15) 2.7px 2.7px 0px 0px",
+        "count": 3
+      },
+      {
+        "value": "rgba(33, 33, 32, 0.12) 0px 0px 0px 1px inset",
+        "count": 2
+      },
+      {
+        "value": "rgba(0, 0, 0, 0.15) 2px 2px 0px 0px",
+        "count": 1
+      },
+      {
+        "value": "rgba(0, 0, 0, 0.25) 0px 8px 4px 0px",
+        "count": 1
+      },
+      {
+        "value": "rgba(255, 255, 255, 0.4) 0px 0px 0px 1px",
+        "count": 1
+      }
+    ],
+    "spacingScale": [
+      {
+        "value": "28.512px",
+        "count": 26
+      },
+      {
+        "value": "72px",
+        "count": 9
+      },
+      {
+        "value": "14.6718px",
+        "count": 8
+      },
+      {
+        "value": "6px",
+        "count": 6
+      },
+      {
+        "value": "10px",
+        "count": 6
+      },
+      {
+        "value": "21.6px",
+        "count": 5
+      },
+      {
+        "value": "9.7812px",
+        "count": 5
+      },
+      {
+        "value": "28.8px",
+        "count": 5
+      },
+      {
+        "value": "9.28781px",
+        "count": 4
+      },
+      {
+        "value": "20px",
+        "count": 4
+      },
+      {
+        "value": "16.704px",
+        "count": 3
+      },
+      {
+        "value": "6.19187px",
+        "count": 3
+      },
+      {
+        "value": "3.09594px",
+        "count": 3
+      },
+      {
+        "value": "17px",
+        "count": 3
+      },
+      {
+        "value": "5px",
+        "count": 3
+      },
+      {
+        "value": "24.3px",
+        "count": 3
+      }
+    ],
+    "breakpointsDetected": [
+      575,
+      576,
+      767,
+      768,
+      991,
+      992,
+      1199,
+      1200,
+      1400
+    ],
+    "easingsAndDurations": {
+      "easings": [
+        {
+          "value": "ease",
+          "count": 58
+        },
+        {
+          "value": "ease, ease",
+          "count": 9
+        },
+        {
+          "value": "ease, ease, ease",
+          "count": 7
+        },
+        {
+          "value": "cubic-bezier(0.4, 0.2, 0.2, 1)",
+          "count": 3
+        },
+        {
+          "value": "ease, ease, cubic-bezier(0.22, 0.8, 0.24, 1)",
+          "count": 1
+        },
+        {
+          "value": "cubic-bezier(0.45, 0, 0.55, 1), ease",
+          "count": 1
+        }
+      ],
+      "durations": [
+        {
+          "value": "0.2s",
+          "count": 24
+        },
+        {
+          "value": "0.4s",
+          "count": 13
+        },
+        {
+          "value": "0.25s",
+          "count": 8
+        },
+        {
+          "value": "0.3s",
+          "count": 7
+        },
+        {
+          "value": "0.2s, 0.2s, 0.2s",
+          "count": 7
+        },
+        {
+          "value": "0.6s",
+          "count": 7
+        },
+        {
+          "value": "0.2s, 0.2s",
+          "count": 5
+        },
+        {
+          "value": "0.12s",
+          "count": 2
+        },
+        {
+          "value": "0.15s, 0.15s",
+          "count": 2
+        },
+        {
+          "value": "0.3s, 0.3s, 0.4s",
+          "count": 1
+        }
+      ]
+    }
+  },
+  "typography": {
+    "displayFont": "Inline Eighty",
+    "bodyFont": "Lab Grotesque",
+    "monoFont": null,
+    "loadedFontsCount": 9,
+    "licensedHostWarnings": [],
+    "scale": [
+      {
+        "tag": "h1",
+        "fontFamily": "\"Inline Eighty\", sans-serif",
+        "fontSize": "99.936px",
+        "fontWeight": "400",
+        "lineHeight": "74.952px",
+        "letterSpacing": "normal",
+        "sample": "send. save. grow."
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "\"Inline Eighty\", sans-serif",
+        "fontSize": "91.728px",
+        "fontWeight": "400",
+        "lineHeight": "68.796px",
+        "letterSpacing": "normal",
+        "sample": "Ambition has no passport"
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "\"Inline Eighty\", sans-serif",
+        "fontSize": "99.936px",
+        "fontWeight": "400",
+        "lineHeight": "74.952px",
+        "letterSpacing": "normal",
+        "sample": "Made for you"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Lab Grotesque\", sans-serif",
+        "fontSize": "26.64px",
+        "fontWeight": "400",
+        "lineHeight": "29.304px",
+        "letterSpacing": "normal",
+        "sample": "Built for people going places."
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Lab Grotesque\", sans-serif",
+        "fontSize": "26.64px",
+        "fontWeight": "500",
+        "lineHeight": "31.968px",
+        "letterSpacing": "normal",
+        "sample": "Send, Save, Grow with LemFi."
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Lab Grotesque\", sans-serif",
+        "fontSize": "16.6608px",
+        "fontWeight": "400",
+        "lineHeight": "24.1582px",
+        "letterSpacing": "normal",
+        "sample": "Built for people going places. Between homes. Between curren"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Lab Grotesque\", sans-serif",
+        "fontSize": "22.4021px",
+        "fontWeight": "400",
+        "lineHeight": "29.1227px",
+        "letterSpacing": "normal",
+        "sample": "LemFi Cash"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Lab Grotesque\", sans-serif",
+        "fontSize": "41.7949px",
+        "fontWeight": "400",
+        "lineHeight": "50.1539px",
+        "letterSpacing": "-0.835898px",
+        "sample": "£50 for you£50 for them"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Lab Grotesque\", sans-serif",
+        "fontSize": "21.6px",
+        "fontWeight": "700",
+        "lineHeight": "25.92px",
+        "letterSpacing": "normal",
+        "sample": "Share £50. Earn £50."
+      },
+      {
+        "tag": "a",
+        "fontFamily": "\"Lab Grotesque\", sans-serif",
+        "fontSize": "17.28px",
+        "fontWeight": "700",
+        "lineHeight": "20.736px",
+        "letterSpacing": "-0.2px",
+        "sample": "Download appDownload"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "\"Lab Grotesque\", sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "16.8px",
+        "letterSpacing": "-0.2px",
+        "sample": "Send at this rate"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "\"Lab Grotesque\", sans-serif",
+        "fontSize": "16.6344px",
+        "fontWeight": "400",
+        "lineHeight": "16.6344px",
+        "letterSpacing": "normal",
+        "sample": "SendTransfer in minutes"
+      },
+      {
+        "tag": "button",
+        "fontFamily": "\"Lab Grotesque\", sans-serif",
+        "fontSize": "13.392px",
+        "fontWeight": "500",
+        "lineHeight": "16.0704px",
+        "letterSpacing": "-0.2px",
+        "sample": "EN"
+      },
+      {
+        "tag": "button",
+        "fontFamily": "\"Lab Grotesque\", sans-serif",
+        "fontSize": "13.3333px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "sample": "CreditSend now, pay later"
+      },
+      {
+        "tag": "button",
+        "fontFamily": "\"Lab Grotesque\", sans-serif",
+        "fontSize": "13px",
+        "fontWeight": "700",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "sample": "GBP"
+      },
+      {
+        "tag": "nav",
+        "fontFamily": "\"Lab Grotesque\", sans-serif",
+        "fontSize": "16.6344px",
+        "fontWeight": "400",
+        "lineHeight": "16.6344px",
+        "letterSpacing": "normal",
+        "sample": "ENDownload appDownload"
+      }
+    ]
+  },
+  "layout": {
+    "heroPattern": "webgl-kinetic-display",
+    "sectionCount": 3,
+    "sections": [
+      {
+        "index": 0,
+        "tag": "header",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 99
+        },
+        "display": "block",
+        "position": "fixed",
+        "heading": ""
+      },
+      {
+        "index": 1,
+        "tag": "div",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 900
+        },
+        "display": "block",
+        "position": "static",
+        "heading": "send. save. grow."
+      },
+      {
+        "index": 2,
+        "tag": "footer",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 900,
+          "width": 1440,
+          "height": 756
+        },
+        "display": "block",
+        "position": "static",
+        "heading": "Products"
+      }
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "send. save. grow."
+      },
+      {
+        "level": 2,
+        "text": "Ambition has no passport"
+      },
+      {
+        "level": 2,
+        "text": "Made for you"
+      },
+      {
+        "level": 2,
+        "text": "Invite andearn £50"
+      },
+      {
+        "level": 2,
+        "text": "Why LemFi"
+      },
+      {
+        "level": 2,
+        "text": "People in motion"
+      },
+      {
+        "level": 2,
+        "text": "People in motion"
+      },
+      {
+        "level": 2,
+        "text": "People in motion"
+      },
+      {
+        "level": 2,
+        "text": "People in motion"
+      },
+      {
+        "level": 2,
+        "text": "FAQs"
+      },
+      {
+        "level": 2,
+        "text": "Products"
+      },
+      {
+        "level": 2,
+        "text": "LemFi"
+      },
+      {
+        "level": 2,
+        "text": "Rewards"
+      },
+      {
+        "level": 2,
+        "text": "Resources"
+      },
+      {
+        "level": 2,
+        "text": "Help"
+      },
+      {
+        "level": 2,
+        "text": "Choose your cookies"
+      }
+    ],
+    "landmarks": [
+      {
+        "tag": "header",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "nav",
+        "role": "",
+        "ariaLabel": "Main"
+      },
+      {
+        "tag": "main",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "footer",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "nav",
+        "role": "",
+        "ariaLabel": "Main"
+      }
+    ],
+    "inlineSvgCount": 29
+  },
+  "motion": {
+    "lenisDetected": false,
+    "lenisOptions": null,
+    "pinSpacerCount": 0,
+    "gsapPlugins": [],
+    "gsapEasings": [
+      "expo.in",
+      "expo.inOut",
+      "expo.out",
+      "none",
+      "power2.in",
+      "power2.out",
+      "power3.out",
+      "power4.out"
+    ],
+    "gsapDurations": [],
+    "scrollTriggerConfigs": [],
+    "gsapCallsCount": 0,
+    "keyframes": [
+      {
+        "name": "phone-demo-shine",
+        "body": "@keyframes phone-demo-shine { \n  0% { background-position: 100% 0px; }\n  100% { background-position: 0px 0px; }\n}"
+      },
+      {
+        "name": "molecule-splash-screen-autohide",
+        "body": "@keyframes molecule-splash-screen-autohide { \n  100% { opacity: 0; pointer-events: none; visibility: hidden; }\n}"
+      },
+      {
+        "name": "pages-home-locale-reveal-failsafe",
+        "body": "@keyframes pages-home-locale-reveal-failsafe { \n  100% { opacity: 1; }\n}"
+      },
+      {
+        "name": "pages-home-hero-card-peek",
+        "body": "@keyframes pages-home-hero-card-peek { \n  40% { top: -8px; }\n}"
+      },
+      {
+        "name": "pages-home-hero-charm-swing",
+        "body": "@keyframes pages-home-hero-charm-swing { \n  15% { rotate: 14deg; }\n  35% { rotate: -10deg; }\n  55% { rotate: 6deg; }\n  75% { rotate: -3deg; }\n  100% { rotate: 0deg; }\n}"
+      },
+      {
+        "name": "pages-product-conversion-shimmer",
+        "body": "@keyframes pages-product-conversion-shimmer { \n  0% { background-position: 200% 0px; }\n  100% { background-position: -200% 0px; }\n}"
+      },
+      {
+        "name": "mol-faq-rise",
+        "body": "@keyframes mol-faq-rise { \n  0% { opacity: 0; transform: translateY(32px); }\n  100% { opacity: 1; transform: none; }\n}"
+      },
+      {
+        "name": "mol-back-to-top-launch",
+        "body": "@keyframes mol-back-to-top-launch { \n  45% { opacity: 0; transform: translateY(-160%); }\n  46% { opacity: 0; transform: translateY(160%); }\n  100% { opacity: 1; transform: translateY(0px); }\n}"
+      },
+      {
+        "name": "pages-product-moneybox-shimmer",
+        "body": "@keyframes pages-product-moneybox-shimmer { \n  0% { background-position: 200% 0px; }\n  100% { background-position: -200% 0px; }\n}"
+      },
+      {
+        "name": "pp-moneybox-caret",
+        "body": "@keyframes pp-moneybox-caret { \n  50% { opacity: 0; }\n}"
+      },
+      {
+        "name": "pp-moneybox-demo",
+        "body": "@keyframes pp-moneybox-demo { \n  50% { background-color: var(--v2-color-border-weak,#e7e4e0); }\n}"
+      },
+      {
+        "name": "mol-tap-hint",
+        "body": "@keyframes mol-tap-hint { \n  0% { box-shadow: rgba(18, 18, 18, 0.55) 0px 0px; }\n  60%, 100% { box-shadow: rgba(18, 18, 18, 0) 0px 0px 0px 12px; }\n}"
+      },
+      {
+        "name": "molecule-splash-screen-autohide",
+        "body": "@keyframes molecule-splash-screen-autohide { \n  100% { opacity: 0; pointer-events: none; visibility: hidden; }\n}"
+      },
+      {
+        "name": "pages-home-hero-card-peek",
+        "body": "@keyframes pages-home-hero-card-peek { \n  40% { top: -8px; }\n}"
+      },
+      {
+        "name": "pages-home-hero-charm-swing",
+        "body": "@keyframes pages-home-hero-charm-swing { \n  15% { rotate: 14deg; }\n  35% { rotate: -10deg; }\n  55% { rotate: 6deg; }\n  75% { rotate: -3deg; }\n  100% { rotate: 0deg; }\n}"
+      },
+      {
+        "name": "pages-home-locale-reveal-failsafe",
+        "body": "@keyframes pages-home-locale-reveal-failsafe { \n  100% { opacity: 1; }\n}"
+      }
+    ],
+    "scrollMotionHighlights": [],
+    "rafSampleCount": 8,
+    "interactions": [
+      {
+        "selector": "a.router-link-active.router-link-exact-active",
+        "tag": "a",
+        "text": "",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button.v2-button.v2-button--variant-outlined",
+        "tag": "button",
+        "text": "EN",
+        "transition": "transform 0.2s, background-color 0.2s, box-shadow 0.2s",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.v2-button.v2-button--variant-flat",
+        "tag": "a",
+        "text": "Download appDownload",
+        "transition": "transform 0.2s, background-color 0.2s, box-shadow 0.2s",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button.layout-header__content__menu",
+        "tag": "button",
+        "text": "",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button.pages-home-ambition-video__open",
+        "tag": "button",
+        "text": "",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button.pages-home-ambition-video__hold",
+        "tag": "button",
+        "text": "",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button.mol-cookie-banner__manage",
+        "tag": "button",
+        "text": "Learn more and manage",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button.v2-button.v2-button--variant-flat",
+        "tag": "button",
+        "text": "Accept all",
+        "transition": "transform 0.2s, background-color 0.2s, box-shadow 0.2s",
+        "cursor": "pointer",
+        "changes": {
+          "backgroundColor": {
+            "before": "rgb(33, 33, 32)",
+            "after": "rgb(0, 0, 0)"
+          },
+          "transform": {
+            "before": "none",
+            "after": "matrix(1, 0, 0, 1, 0, -2)"
+          }
+        }
+      },
+      {
+        "selector": "button.v2-button.v2-button--variant-outlined",
+        "tag": "button",
+        "text": "Reject non-essential cookies",
+        "transition": "transform 0.2s, background-color 0.2s, box-shadow 0.2s",
+        "cursor": "pointer",
+        "changes": {
+          "transform": {
+            "before": "none",
+            "after": "matrix(1, 0, 0, 1, 0, -2)"
+          }
+        }
+      },
+      {
+        "selector": "button.mol-back-to-top.mol-back-to-top--down",
+        "tag": "button",
+        "text": "",
+        "transition": "transform 0.25s, opacity 0.25s",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button.mol-back-to-top.mol-back-to-top--raised",
+        "tag": "button",
+        "text": "",
+        "transition": "transform 0.25s, opacity 0.25s",
+        "cursor": "pointer",
+        "changes": {}
+      }
+    ]
+  },
+  "webgl": {
+    "enginesDetected": [
+      "Raw WebGL / Custom Renderer"
+    ],
+    "contextsCount": 1,
+    "totalDrawCalls": 0,
+    "customShaderCount": 2,
+    "activeShaderCount": 0,
+    "postProcessingPasses": [],
+    "threeMaterials": [],
+    "shaderUniformNames": [],
+    "sampleUniforms": [
+      {
+        "name": "image",
+        "setter": "uniform1i",
+        "sampleValue": 0
+      }
+    ],
+    "sceneSummary": [],
+    "gpuStats": {
+      "totalFboPasses": 0,
+      "totalInstancedDraws": 0,
+      "maxInstanceCount": 0,
+      "totalUploadedBufferKb": 0,
+      "gpuTexturesCount": 0
+    }
+  }
+}

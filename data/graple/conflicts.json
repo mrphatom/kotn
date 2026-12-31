@@ -1,0 +1,92 @@
+[
+  {
+    "id": "conflict-1798298472536-web-sparkle-cta",
+    "ruleId": "web-sparkle-cta",
+    "existingSource": "staging-policy",
+    "incomingSource": "web-catcher",
+    "resolution": "staged",
+    "reason": "Web-sourced rule placed in staging pending human-vs-slop calibration.",
+    "timestamp": "2026-12-26T15:21:12.535Z"
+  },
+  {
+    "id": "conflict-1798298472582-web-italic-serif-one-word",
+    "ruleId": "web-italic-serif-one-word",
+    "existingSource": "staging-policy",
+    "incomingSource": "web-catcher",
+    "resolution": "staged",
+    "reason": "Web-sourced rule placed in staging pending human-vs-slop calibration.",
+    "timestamp": "2026-12-26T15:21:12.581Z"
+  },
+  {
+    "id": "conflict-1798298472625-web-placeholder-headline",
+    "ruleId": "web-placeholder-headline",
+    "existingSource": "staging-policy",
+    "incomingSource": "web-catcher",
+    "resolution": "staged",
+    "reason": "Web-sourced rule placed in staging pending human-vs-slop calibration.",
+    "timestamp": "2026-12-26T15:21:12.624Z"
+  },
+  {
+    "id": "conflict-1798298472665-web-trusted-by-marquee",
+    "ruleId": "web-trusted-by-marquee",
+    "existingSource": "staging-policy",
+    "incomingSource": "web-catcher",
+    "resolution": "staged",
+    "reason": "Web-sourced rule placed in staging pending human-vs-slop calibration.",
+    "timestamp": "2026-12-26T15:21:12.664Z"
+  },
+  {
+    "id": "conflict-1798298472705-web-simple-transparent-pricing",
+    "ruleId": "web-simple-transparent-pricing",
+    "existingSource": "staging-policy",
+    "incomingSource": "web-catcher",
+    "resolution": "staged",
+    "reason": "Web-sourced rule placed in staging pending human-vs-slop calibration.",
+    "timestamp": "2026-12-26T15:21:12.703Z"
+  },
+  {
+    "id": "conflict-1798563660487-skill-avoid-generic-font-reflex",
+    "ruleId": "skill-avoid-generic-font-reflex",
+    "existingSource": "antialgorithm",
+    "incomingSource": "taste-skill",
+    "resolution": "merged-sources",
+    "reason": "Merged provenance from taste-skill into existing rule 'skill-avoid-generic-font-reflex'.",
+    "timestamp": "2026-12-29T17:01:00.487Z"
+  },
+  {
+    "id": "conflict-1798563660490-skill-avoid-ai-text-tells",
+    "ruleId": "skill-avoid-ai-text-tells",
+    "existingSource": "antialgorithm",
+    "incomingSource": "taste-skill",
+    "resolution": "merged-sources",
+    "reason": "Merged provenance from taste-skill into existing rule 'skill-avoid-ai-text-tells'.",
+    "timestamp": "2026-12-29T17:01:00.489Z"
+  },
+  {
+    "id": "conflict-1798564308875-skill-avoid-glassmorphism-spam",
+    "ruleId": "skill-avoid-glassmorphism-spam",
+    "existingSource": "taste-skill",
+    "incomingSource": "impeccable-full",
+    "resolution": "merged-sources",
+    "reason": "Merged provenance from impeccable-full into existing rule 'skill-avoid-glassmorphism-spam'.",
+    "timestamp": "2026-12-29T17:11:48.873Z"
+  },
+  {
+    "id": "conflict-1798564308877-skill-avoid-generic-card-grid",
+    "ruleId": "skill-avoid-generic-card-grid",
+    "existingSource": "taste-skill",
+    "incomingSource": "impeccable-full",
+    "resolution": "merged-sources",
+    "reason": "Merged provenance from impeccable-full into existing rule 'skill-avoid-generic-card-grid'.",
+    "timestamp": "2026-12-29T17:11:48.876Z"
+  },
+  {
+    "id": "conflict-1798564308880-skill-avoid-generic-font-reflex",
+    "ruleId": "skill-avoid-generic-font-reflex",
+    "existingSource": "antialgorithm, taste-skill",
+    "incomingSource": "impeccable-full",
+    "resolution": "merged-sources",
+    "reason": "Merged provenance from impeccable-full into existing rule 'skill-avoid-generic-font-reflex'.",
+    "timestamp": "2026-12-29T17:11:48.879Z"
+  }
+]

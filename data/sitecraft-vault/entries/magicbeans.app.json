@@ -1,0 +1,751 @@
+{
+  "slug": "magicbeans.app",
+  "url": "https://magicbeans.app",
+  "hostname": "magicbeans.app",
+  "title": "Run your startup finances from Notion - Magic Beans",
+  "description": "Create invoices, track expenses and get complete financial reports of your business powered by Notion.",
+  "capturedAt": "2026-12-07T15:14:05.693Z",
+  "updatedAt": "2026-12-07T15:14:22.973Z",
+  "captureDirs": [
+    "/tmp/sitecraft-magicbeans.app-1796656363058"
+  ],
+  "thumbnails": {
+    "desktop": "/home/boxd/.sitecraft/vault/thumbs/magicbeans.app-desktop.png",
+    "mobile": "/home/boxd/.sitecraft/vault/thumbs/magicbeans.app-mobile.png"
+  },
+  "category": "fintech",
+  "subcategories": [
+    "saas"
+  ],
+  "rating": 4,
+  "favorite": false,
+  "mode": "light",
+  "tags": [
+    "css-motion-transforms",
+    "fintech",
+    "handwritten-accent",
+    "invoicing",
+    "light",
+    "micro-interactions",
+    "nextjs",
+    "notion-aesthetic",
+    "startup-finance",
+    "video-demos",
+    "warm-paper",
+    "webgl-kinetic-display",
+    "webgl-three-js"
+  ],
+  "vibe": "Playful Notion-native startup finance aesthetic in Next.js pairing warm paper (#FAF9F7), charcoal ink (#1A1A19), Inter + Roboto Mono + Caveat signature typography, and 5 product demo videos",
+  "strengths": [
+    "4 measured hover/transition states"
+  ],
+  "notes": [
+    "Next.js Notion-powered startup finance & invoicing tool with warm paper #FAF9F7 + charcoal #1A1A19 + emerald #44C67F / orange #FF5310 / blue #0098F1 accents",
+    "Clean Inter 600 (64px H1, 40px H2) paired with Roboto Mono financial data and Caveat handwritten signature font",
+    "5 embedded product demo videos, /pricing route transition, and playful floating/rotating icon keyframes"
+  ],
+  "stack": {
+    "libraries": [
+      "WebGL / Three.js",
+      "CSS / Motion Transforms"
+    ],
+    "frameworkPayloads": [
+      "Next.js (__NEXT_DATA__)",
+      "React (Fiber root)"
+    ],
+    "scrollHeight": 6581,
+    "wordCount": 436,
+    "canvasCount": 1,
+    "svgCount": 45,
+    "videoCount": 5
+  },
+  "design": {
+    "pageBackground": "#FFFFFF",
+    "pageText": "#1A1A19",
+    "cssVariables": {
+      "--font-inter": "'__Inter_f367f3', '__Inter_Fallback_f367f3', sans-serif",
+      "--font-roboto-mono": "'__Roboto_Mono_4c3c58', '__Roboto_Mono_Fallback_4c3c58'",
+      "--font-signature": "'__Caveat_97f5e1', '__Caveat_Fallback_97f5e1', cursive"
+    },
+    "colors": [
+      {
+        "hex": "#1A1A19",
+        "oklch": "oklch(0.2174 0.0019 106.6)",
+        "roles": [
+          "text",
+          "background"
+        ],
+        "count": 504
+      },
+      {
+        "hex": "#333331",
+        "oklch": "oklch(0.3204 0.0035 106.6)",
+        "roles": [
+          "text"
+        ],
+        "count": 36
+      },
+      {
+        "hex": "#FFFFFF",
+        "oklch": "oklch(1 0 0)",
+        "roles": [
+          "background",
+          "text"
+        ],
+        "count": 17
+      },
+      {
+        "hex": "#000000",
+        "oklch": "oklch(0 0 0)",
+        "roles": [
+          "background",
+          "border",
+          "text"
+        ],
+        "count": 16
+      },
+      {
+        "hex": "#FAF9F7",
+        "oklch": "oklch(0.9823 0.0029 84.6)",
+        "roles": [
+          "background"
+        ],
+        "count": 6
+      },
+      {
+        "hex": "#44C67F",
+        "oklch": "oklch(0.7379 0.1536 155.4)",
+        "roles": [
+          "text"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#EAF7F0",
+        "oklch": "oklch(0.9645 0.0165 162.8)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#FF5310",
+        "oklch": "oklch(0.6741 0.218 37.4)",
+        "roles": [
+          "text"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#0098F1",
+        "oklch": "oklch(0.6584 0.1684 245.8)",
+        "roles": [
+          "text"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#F0F0F0",
+        "oklch": "oklch(0.9551 0 0)",
+        "roles": [
+          "border"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#FAFAFA",
+        "oklch": "oklch(0.9851 0 0)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#4281DB",
+        "oklch": "oklch(0.606 0.1519 257.6)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#3E76C6",
+        "oklch": "oklch(0.5674 0.1376 257.6)",
+        "roles": [
+          "border"
+        ],
+        "count": 1
+      }
+    ],
+    "gradients": [],
+    "radii": [
+      {
+        "value": "8px",
+        "count": 6
+      },
+      {
+        "value": "16px",
+        "count": 6
+      },
+      {
+        "value": "9999px",
+        "count": 5
+      },
+      {
+        "value": "12px",
+        "count": 5
+      }
+    ],
+    "shadows": [
+      {
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.01) 0px 94px 38px 0px, rgba(0, 0, 0, 0.02) 0px 53px 32px 0px, rgba(0, 0, 0, 0.03) 0px 24px 24px 0px, rgba(0, 0, 0, 0.04) 0px 6px 13px 0px, rgba(0, 0, 0, 0.04) 0px 0px 0px 0px",
+        "count": 5
+      }
+    ],
+    "spacingScale": [
+      {
+        "value": "8px",
+        "count": 18
+      },
+      {
+        "value": "32px",
+        "count": 11
+      },
+      {
+        "value": "24px",
+        "count": 11
+      },
+      {
+        "value": "12px",
+        "count": 5
+      },
+      {
+        "value": "16px",
+        "count": 4
+      },
+      {
+        "value": "40px",
+        "count": 4
+      },
+      {
+        "value": "20px",
+        "count": 3
+      },
+      {
+        "value": "140px",
+        "count": 3
+      },
+      {
+        "value": "30px",
+        "count": 3
+      },
+      {
+        "value": "6px",
+        "count": 2
+      },
+      {
+        "value": "80px",
+        "count": 1
+      },
+      {
+        "value": "4px",
+        "count": 1
+      },
+      {
+        "value": "200px",
+        "count": 1
+      },
+      {
+        "value": "120px",
+        "count": 1
+      }
+    ],
+    "breakpointsDetected": [
+      530,
+      600,
+      640,
+      768,
+      893,
+      1024,
+      1280
+    ],
+    "easingsAndDurations": {
+      "easings": [
+        {
+          "value": "cubic-bezier(0.4, 0, 0.2, 1)",
+          "count": 32
+        }
+      ],
+      "durations": [
+        {
+          "value": "0.15s",
+          "count": 15
+        },
+        {
+          "value": "0.5s",
+          "count": 10
+        },
+        {
+          "value": "1s",
+          "count": 4
+        },
+        {
+          "value": "0.3s",
+          "count": 3
+        }
+      ]
+    }
+  },
+  "typography": {
+    "displayFont": "__Inter_f367f3",
+    "bodyFont": "__Inter_f367f3",
+    "monoFont": "__Roboto_Mono_4c3c58",
+    "loadedFontsCount": 20,
+    "licensedHostWarnings": [],
+    "scale": [
+      {
+        "tag": "h1",
+        "fontFamily": "__Inter_f367f3, __Inter_Fallback_f367f3, sans-serif",
+        "fontSize": "64px",
+        "fontWeight": "600",
+        "lineHeight": "64px",
+        "letterSpacing": "normal",
+        "sample": "Your finances &invoices powered by Notion"
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "__Inter_f367f3, __Inter_Fallback_f367f3, sans-serif",
+        "fontSize": "40px",
+        "fontWeight": "600",
+        "lineHeight": "48px",
+        "letterSpacing": "normal",
+        "sample": "Beautiful invoices using your Notion data"
+      },
+      {
+        "tag": "h3",
+        "fontFamily": "__Inter_f367f3, __Inter_Fallback_f367f3, sans-serif",
+        "fontSize": "40px",
+        "fontWeight": "600",
+        "lineHeight": "48px",
+        "letterSpacing": "normal",
+        "sample": "The toolkit for those who run their business on Notion"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "__Inter_f367f3, __Inter_Fallback_f367f3, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "500",
+        "lineHeight": "25.5px",
+        "letterSpacing": "normal",
+        "sample": "Connect your Notion to generate beautiful invoices you can f"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "__Inter_f367f3, __Inter_Fallback_f367f3, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "sample": "Your projects and clients are already on Notion, you can now"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "__Inter_f367f3, __Inter_Fallback_f367f3, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "sample": "Pricing"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "__Inter_f367f3, __Inter_Fallback_f367f3, sans-serif",
+        "fontSize": "13px",
+        "fontWeight": "500",
+        "lineHeight": "19.5px",
+        "letterSpacing": "normal",
+        "sample": "Community"
+      },
+      {
+        "tag": "button",
+        "fontFamily": "__Inter_f367f3, __Inter_Fallback_f367f3, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "600",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "sample": "Log in to get started"
+      },
+      {
+        "tag": "nav",
+        "fontFamily": "__Inter_f367f3, __Inter_Fallback_f367f3, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "sample": "PricingTwitter"
+      }
+    ]
+  },
+  "layout": {
+    "heroPattern": "webgl-kinetic-display",
+    "sectionCount": 2,
+    "sections": [
+      {
+        "index": 0,
+        "tag": "header",
+        "id": "",
+        "rect": {
+          "x": 80,
+          "y": 72,
+          "width": 1280,
+          "height": 36
+        },
+        "display": "flex",
+        "position": "static",
+        "heading": ""
+      },
+      {
+        "index": 1,
+        "tag": "footer",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 5781,
+          "width": 1440,
+          "height": 800
+        },
+        "display": "flex",
+        "position": "relative",
+        "heading": ""
+      }
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Your finances &invoices powered by Notion"
+      },
+      {
+        "level": 5,
+        "text": "Invoices"
+      },
+      {
+        "level": 2,
+        "text": "Beautiful invoices using your Notion data"
+      },
+      {
+        "level": 5,
+        "text": "Custom templatessoon"
+      },
+      {
+        "level": 5,
+        "text": "PDF export"
+      },
+      {
+        "level": 5,
+        "text": "Custom status"
+      },
+      {
+        "level": 5,
+        "text": "Finances"
+      },
+      {
+        "level": 2,
+        "text": "Simple finances for your business that just works"
+      },
+      {
+        "level": 5,
+        "text": "Bank connection"
+      },
+      {
+        "level": 5,
+        "text": "Runway"
+      },
+      {
+        "level": 5,
+        "text": "Updated balance"
+      },
+      {
+        "level": 5,
+        "text": "Essential reports"
+      },
+      {
+        "level": 5,
+        "text": "Profit & Loss"
+      },
+      {
+        "level": 5,
+        "text": "Expense tracking"
+      },
+      {
+        "level": 5,
+        "text": "Privacy"
+      },
+      {
+        "level": 2,
+        "text": "Your finances. Your data. No one will follow you."
+      },
+      {
+        "level": 5,
+        "text": "Anonymous"
+      },
+      {
+        "level": 5,
+        "text": "Headless"
+      },
+      {
+        "level": 5,
+        "text": "No Lock-In"
+      },
+      {
+        "level": 5,
+        "text": "Secure"
+      }
+    ],
+    "landmarks": [
+      {
+        "tag": "header",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "nav",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "footer",
+        "role": "",
+        "ariaLabel": ""
+      }
+    ],
+    "inlineSvgCount": 40
+  },
+  "motion": {
+    "lenisDetected": false,
+    "lenisOptions": null,
+    "pinSpacerCount": 0,
+    "gsapPlugins": [],
+    "gsapEasings": [],
+    "gsapDurations": [
+      1,
+      5.2,
+      6
+    ],
+    "scrollTriggerConfigs": [],
+    "gsapCallsCount": 0,
+    "keyframes": [
+      {
+        "name": "pulseButtonSmall",
+        "body": "@keyframes pulseButtonSmall { \n  0% { opacity: 0.3; transform: scale(1); }\n  50% { opacity: 0.1; transform: scale(2); }\n  100% { opacity: 0.3; transform: scale(1); }\n}"
+      },
+      {
+        "name": "pulseButton",
+        "body": "@keyframes pulseButton { \n  0% { opacity: 1; transform: scale(1); }\n  100% { opacity: 0; transform: scale(2); }\n}"
+      },
+      {
+        "name": "appearFromTop",
+        "body": "@keyframes appearFromTop { \n  0% { opacity: 0; transform: translateY(-10px); }\n  100% { opacity: 1; transform: translateY(0px); }\n}"
+      },
+      {
+        "name": "appear",
+        "body": "@keyframes appear { \n  0% { opacity: 0; transform: scale(0.8); }\n  100% { opacity: 1; transform: scale(1); }\n}"
+      },
+      {
+        "name": "floating",
+        "body": "@keyframes floating { \n  0% { transform: translateY(0px); }\n  100% { transform: translateY(6px); }\n}"
+      },
+      {
+        "name": "rotating",
+        "body": "@keyframes rotating { \n  0% { transform: rotate(0deg); }\n  100% { transform: rotate(6deg); }\n}"
+      },
+      {
+        "name": "iconFloating",
+        "body": "@keyframes iconFloating { \n  0% { transform: translateY(-4px); }\n  100% { transform: translateY(4px); }\n}"
+      },
+      {
+        "name": "iconRotating",
+        "body": "@keyframes iconRotating { \n  0% { transform: rotate(-6deg); }\n  100% { transform: rotate(6deg); }\n}"
+      },
+      {
+        "name": "ping",
+        "body": "@keyframes ping { \n  75%, 100% { transform: scale(2); opacity: 0; }\n}"
+      },
+      {
+        "name": "radioButtonAppear",
+        "body": "@keyframes radioButtonAppear { \n  0% { transform: scale(0); opacity: 0; }\n  100% { transform: scale(1); opacity: 1; }\n}"
+      },
+      {
+        "name": "enter",
+        "body": "@keyframes enter { \n  0% { opacity: var(--tw-enter-opacity,1); transform: translate3d(var(--tw-enter-translate-x,0),var(--tw-enter-translate-y,0),0) scale3d(var(--tw-enter-scale,1),var(--tw-enter-scale,1),var(--tw-enter-scale,1)) rotate(var(--tw-enter-rotate,0)); }\n  0% { opacity: 0; }\n  100% { opacity: 1; }\n}"
+      },
+      {
+        "name": "exit",
+        "body": "@keyframes exit { \n  100% { opacity: var(--tw-exit-opacity,1); transform: translate3d(var(--tw-exit-translate-x,0),var(--tw-exit-translate-y,0),0) scale3d(var(--tw-exit-scale,1),var(--tw-exit-scale,1),var(--tw-exit-scale,1)) rotate(var(--tw-exit-rotate,0)); }\n  0% { opacity: 1; }\n  100% { opacity: 0; }\n}"
+      },
+      {
+        "name": "loading",
+        "body": "@keyframes loading { \n  0% { transform: rotate(0deg); }\n  100% { transform: rotate(1turn); }\n}"
+      },
+      {
+        "name": "pulse",
+        "body": "@keyframes pulse { \n  50% { opacity: 0.5; }\n}"
+      },
+      {
+        "name": "dropDownOpen",
+        "body": "@keyframes dropDownOpen { \n  0% { opacity: 0; transform: scale(0.95); }\n  100% { opacity: 1; }\n}"
+      },
+      {
+        "name": "slideUp",
+        "body": "@keyframes slideUp { \n  0% { height: var(--radix-collapsible-content-height); }\n  100% { height: 0px; }\n}"
+      }
+    ],
+    "scrollMotionHighlights": [
+      {
+        "scrollPct": 13,
+        "changedCount": 1,
+        "samples": [
+          {
+            "selector": "span",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 0)",
+            "transformAfter": "matrix(-0.999445, -0.033312, 0.033312, -0.999445, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 25,
+        "changedCount": 3,
+        "samples": [
+          {
+            "selector": "p.ml-auto.mr-[6px]",
+            "transformBefore": "none",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 10.2391)",
+            "opacityBefore": "1",
+            "opacityAfter": "0.0399475"
+          },
+          {
+            "selector": "span",
+            "transformBefore": "matrix(-0.999445, -0.033312, 0.033312, -0.999445, 0, 0)",
+            "transformAfter": "matrix(-1, 0, 0, -1, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "svg",
+            "transformBefore": "none",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 21.3126)",
+            "opacityBefore": "1",
+            "opacityAfter": "0.0416729"
+          }
+        ]
+      },
+      {
+        "scrollPct": 38,
+        "changedCount": 1,
+        "samples": [
+          {
+            "selector": "span",
+            "transformBefore": "matrix(-1, 0, 0, -1, 0, 0)",
+            "transformAfter": "matrix(0.801957, -0.597381, 0.597381, 0.801957, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 50,
+        "changedCount": 1,
+        "samples": [
+          {
+            "selector": "span",
+            "transformBefore": "matrix(0.801957, -0.597381, 0.597381, 0.801957, 0, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 75,
+        "changedCount": 1,
+        "samples": [
+          {
+            "selector": "span",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 0)",
+            "transformAfter": "matrix(-0.957804, 0.287421, -0.287421, -0.957804, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      },
+      {
+        "scrollPct": 88,
+        "changedCount": 1,
+        "samples": [
+          {
+            "selector": "span",
+            "transformBefore": "matrix(-0.957804, 0.287421, -0.287421, -0.957804, 0, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      }
+    ],
+    "rafSampleCount": 2,
+    "interactions": [
+      {
+        "selector": "a",
+        "tag": "a",
+        "text": "",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.group.relative",
+        "tag": "a",
+        "text": "Pricing",
+        "transition": "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.group.relative",
+        "tag": "a",
+        "text": "Twitter",
+        "transition": "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button.flex.h-[48px]",
+        "tag": "button",
+        "text": "Log in to get started",
+        "transition": "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+        "cursor": "pointer",
+        "changes": {}
+      }
+    ]
+  },
+  "webgl": {
+    "enginesDetected": [],
+    "contextsCount": 0,
+    "totalDrawCalls": 0,
+    "customShaderCount": 0,
+    "activeShaderCount": 0,
+    "postProcessingPasses": [],
+    "threeMaterials": [],
+    "shaderUniformNames": [],
+    "sampleUniforms": [],
+    "sceneSummary": [],
+    "gpuStats": {
+      "totalFboPasses": 0,
+      "totalInstancedDraws": 0,
+      "maxInstanceCount": 0,
+      "totalUploadedBufferKb": 0,
+      "gpuTexturesCount": 0
+    }
+  }
+}

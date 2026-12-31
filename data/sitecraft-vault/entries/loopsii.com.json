@@ -1,0 +1,1295 @@
+{
+  "slug": "loopsii.com",
+  "url": "https://loopsii.com",
+  "hostname": "loopsii.com",
+  "title": "Loopsii: the all-in-one app for freelancers",
+  "description": "Loopsii is the all-in-one app for freelancers: CRM, project management, time tracking, AI notes from client calls and dictation. 14-day free trial, no card needed.",
+  "capturedAt": "2026-12-06T19:59:33.583Z",
+  "updatedAt": "2026-12-06T22:04:40.908Z",
+  "captureDirs": [
+    "/home/boxd/loopsii-capture"
+  ],
+  "thumbnails": {
+    "desktop": "/home/boxd/.sitecraft/vault/thumbs/loopsii.com-desktop.png",
+    "mobile": "/home/boxd/.sitecraft/vault/thumbs/loopsii.com-mobile.png"
+  },
+  "category": "saas",
+  "rating": 5,
+  "favorite": true,
+  "mode": "light",
+  "tags": [
+    "captured-reference",
+    "css-motion-transforms",
+    "custom-shaders",
+    "gsap",
+    "interactive-showcase",
+    "lenis",
+    "lenis-smooth-scroll",
+    "light",
+    "loopsii",
+    "micro-interactions",
+    "three-js",
+    "webgl",
+    "webgl-interactive-hero",
+    "webgl-three-js"
+  ],
+  "vibe": "High-craft interactive studio reference captured via SiteCraft",
+  "strengths": [
+    "WebGL 3D scene (48 custom shaders)",
+    "GSAP choreography (CustomEase, ScrollSmoother, ScrollTrigger)",
+    "Lenis smooth-scroll inertia",
+    "7 measured hover/transition states"
+  ],
+  "notes": [],
+  "stack": {
+    "libraries": [
+      "Lenis",
+      "WebGL / Three.js",
+      "CSS / Motion Transforms",
+      "GSAP",
+      "Three.js"
+    ],
+    "frameworkPayloads": [],
+    "scrollHeight": 23868,
+    "wordCount": 1521,
+    "canvasCount": 6,
+    "svgCount": 132,
+    "videoCount": 0
+  },
+  "design": {
+    "pageBackground": "#C4F041",
+    "pageText": null,
+    "cssVariables": {
+      "--font-title": "\"Saans VF-1156b2189454d62c\",\"Saans VF-1156b2189454d62c fallback: Arial\",sans-serif",
+      "--font-hand": "\"Caveat VF-0210161fb4759c28\",\"Caveat VF-0210161fb4759c28 fallback: Arial\",sans-serif",
+      "--font-mono": "\"Geist Mono-c001706f58ecc7d6\",\"Geist Mono-c001706f58ecc7d6 fallback: Courier New\",ui-monospace,SFMono-Regular,Menlo,monospace",
+      "--font-body": "var(--font-title)",
+      "--dw": "1920",
+      "--dh": "900",
+      "--to-vh": "var(--dh) * 100vh",
+      "--screen-h": "100lvh",
+      "--size-unit": "16",
+      "--hand-scale": "1.5",
+      "--size-container-ideal": "1920",
+      "--size-container-min": "1200px",
+      "--size-container-max": "2560px",
+      "--size-container": "clamp(var(--size-container-min), 100vw, var(--size-container-max))",
+      "--size-font": "calc(var(--size-container) / (var(--size-container-ideal) / var(--size-unit)))",
+      "--spacing-head": "min(calc(var(--size-font) / var(--size-unit)), calc(var(--screen-h) / 1080))",
+      "--ease": ".8s cubic-bezier(.84, 0, .16, 1)",
+      "--fast-ease": ".6s cubic-bezier(.84, 0, .16, 1)",
+      "--smooth": "cubic-bezier(.76, 0, .24, 1)",
+      "--color-ease": ".4s ease-out",
+      "--multiplier": ".2",
+      "--color-grey": "#f0f0f0",
+      "--color-dark-grey": "#c5c5c5",
+      "--color-black": "#000",
+      "--color-white": "#fff",
+      "--color-main": "#c4f041",
+      "--color-lime-light": "#e0f661",
+      "--color-coral": "#fa8e66",
+      "--color-apricot": "#f3bd77",
+      "--color-sky": "#bce6fa",
+      "--color-steel": "#9ec3d5",
+      "--color-sage": "#aac2aa"
+    },
+    "colors": [
+      {
+        "hex": "#000000",
+        "oklch": "oklch(0 0 0)",
+        "roles": [
+          "text",
+          "background",
+          "border"
+        ],
+        "count": 876
+      },
+      {
+        "hex": "#FFFFFF",
+        "oklch": "oklch(1 0 0)",
+        "roles": [
+          "text",
+          "background",
+          "border"
+        ],
+        "count": 116
+      },
+      {
+        "hex": "#F0F0F0",
+        "oklch": "oklch(0.9551 0 0)",
+        "roles": [
+          "background",
+          "text"
+        ],
+        "count": 37
+      },
+      {
+        "hex": "#C4F041",
+        "oklch": "oklch(0.8938 0.1976 123)",
+        "roles": [
+          "background",
+          "border"
+        ],
+        "count": 22
+      },
+      {
+        "hex": "#BCE6FA",
+        "oklch": "oklch(0.9016 0.0515 228.4)",
+        "roles": [
+          "background",
+          "border"
+        ],
+        "count": 20
+      },
+      {
+        "hex": "#9E9E96",
+        "oklch": "oklch(0.6969 0.0115 106.7)",
+        "roles": [
+          "text"
+        ],
+        "count": 20
+      },
+      {
+        "hex": "#1C1C1A",
+        "oklch": "oklch(0.2257 0.0038 106.7)",
+        "roles": [
+          "text",
+          "background",
+          "border"
+        ],
+        "count": 20
+      },
+      {
+        "hex": "#AAC2AA",
+        "oklch": "oklch(0.7892 0.0425 145.2)",
+        "roles": [
+          "background",
+          "border"
+        ],
+        "count": 19
+      },
+      {
+        "hex": "#F3BD77",
+        "oklch": "oklch(0.8323 0.1074 72.7)",
+        "roles": [
+          "background",
+          "border"
+        ],
+        "count": 19
+      },
+      {
+        "hex": "#73736E",
+        "oklch": "oklch(0.554 0.0076 106.6)",
+        "roles": [
+          "text"
+        ],
+        "count": 13
+      },
+      {
+        "hex": "#E2F298",
+        "oklch": "oklch(0.9291 0.1147 116.9)",
+        "roles": [
+          "background"
+        ],
+        "count": 12
+      },
+      {
+        "hex": "#9EC3D5",
+        "oklch": "oklch(0.7962 0.0471 229)",
+        "roles": [
+          "background"
+        ],
+        "count": 8
+      },
+      {
+        "hex": "#E8E8E3",
+        "oklch": "oklch(0.9296 0.0067 106.5)",
+        "roles": [
+          "border",
+          "background"
+        ],
+        "count": 8
+      },
+      {
+        "hex": "#F6D0C7",
+        "oklch": "oklch(0.8875 0.0448 33.5)",
+        "roles": [
+          "background"
+        ],
+        "count": 6
+      },
+      {
+        "hex": "#0F6E57",
+        "oklch": "oklch(0.4812 0.09 171)",
+        "roles": [
+          "text"
+        ],
+        "count": 5
+      },
+      {
+        "hex": "#E0F661",
+        "oklch": "oklch(0.9291 0.1728 117)",
+        "roles": [
+          "background"
+        ],
+        "count": 4
+      },
+      {
+        "hex": "#EFEFEC",
+        "oklch": "oklch(0.9513 0.004 106.5)",
+        "roles": [
+          "background"
+        ],
+        "count": 4
+      },
+      {
+        "hex": "#E7E7E7",
+        "oklch": "oklch(0.928 0 0)",
+        "roles": [
+          "border"
+        ],
+        "count": 3
+      },
+      {
+        "hex": "#F6F6F4",
+        "oklch": "oklch(0.9726 0.0026 106.4)",
+        "roles": [
+          "background"
+        ],
+        "count": 3
+      },
+      {
+        "hex": "#D0E5F2",
+        "oklch": "oklch(0.9103 0.0286 234.9)",
+        "roles": [
+          "background"
+        ],
+        "count": 3
+      }
+    ],
+    "gradients": [],
+    "radii": [
+      {
+        "value": "3.35544e+07px",
+        "count": 74
+      },
+      {
+        "value": "15px",
+        "count": 28
+      },
+      {
+        "value": "7.5px",
+        "count": 25
+      },
+      {
+        "value": "3px 3px 0px 0px",
+        "count": 8
+      },
+      {
+        "value": "0px 15px 15px",
+        "count": 8
+      },
+      {
+        "value": "21.7053px",
+        "count": 6
+      },
+      {
+        "value": "29.6476px",
+        "count": 6
+      },
+      {
+        "value": "32.5099px",
+        "count": 6
+      },
+      {
+        "value": "17.0054px",
+        "count": 6
+      },
+      {
+        "value": "23.4282px",
+        "count": 6
+      },
+      {
+        "value": "30.3411px",
+        "count": 6
+      },
+      {
+        "value": "32.7025px",
+        "count": 6
+      }
+    ],
+    "shadows": [
+      {
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 4px 90px 0px",
+        "count": 1
+      }
+    ],
+    "spacingScale": [
+      {
+        "value": "7.5px",
+        "count": 41
+      },
+      {
+        "value": "11.25px",
+        "count": 36
+      },
+      {
+        "value": "15px",
+        "count": 31
+      },
+      {
+        "value": "22.5px",
+        "count": 20
+      },
+      {
+        "value": "3px",
+        "count": 20
+      },
+      {
+        "value": "3.75px",
+        "count": 15
+      },
+      {
+        "value": "4.5px",
+        "count": 14
+      },
+      {
+        "value": "12px",
+        "count": 13
+      },
+      {
+        "value": "30px",
+        "count": 11
+      },
+      {
+        "value": "5.25px",
+        "count": 8
+      },
+      {
+        "value": "9px",
+        "count": 6
+      },
+      {
+        "value": "6px",
+        "count": 5
+      },
+      {
+        "value": "2.25px",
+        "count": 5
+      },
+      {
+        "value": "13.5px",
+        "count": 4
+      },
+      {
+        "value": "15px normal",
+        "count": 4
+      },
+      {
+        "value": "45px",
+        "count": 2
+      }
+    ],
+    "breakpointsDetected": [
+      390,
+      768,
+      1024,
+      1440,
+      1920
+    ],
+    "easingsAndDurations": {
+      "easings": [
+        {
+          "value": "ease, ease, cubic-bezier(0.76, 0, 0.24, 1)",
+          "count": 1
+        },
+        {
+          "value": "ease",
+          "count": 1
+        }
+      ],
+      "durations": [
+        {
+          "value": "0.5s, 0.5s, 0.9s",
+          "count": 1
+        },
+        {
+          "value": "0.6s",
+          "count": 1
+        }
+      ]
+    }
+  },
+  "typography": {
+    "displayFont": "Saans VF-1156b2189454d62c",
+    "bodyFont": "Saans VF-1156b2189454d62c",
+    "monoFont": "Geist Mono-c001706f58ecc7d6",
+    "loadedFontsCount": 8,
+    "licensedHostWarnings": [],
+    "scale": [
+      {
+        "tag": "h1",
+        "fontFamily": "\"Saans VF-1156b2189454d62c\", \"Saans VF-1156b2189454d62c fallback: Arial\", sans-serif",
+        "fontSize": "12px",
+        "fontWeight": "400",
+        "lineHeight": "12px",
+        "letterSpacing": "normal",
+        "sample": "Loopsii, the all-in-one app for freelancers"
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "\"Saans VF-1156b2189454d62c\", \"Saans VF-1156b2189454d62c fallback: Arial\", sans-serif",
+        "fontSize": "21px",
+        "fontWeight": "400",
+        "lineHeight": "29.4px",
+        "letterSpacing": "-0.63px",
+        "sample": "The all-in-one app for freelancers. Like a personal manager,"
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "\"Saans VF-1156b2189454d62c\", \"Saans VF-1156b2189454d62c fallback: Arial\", sans-serif",
+        "fontSize": "40.5px",
+        "fontWeight": "400",
+        "lineHeight": "44.55px",
+        "letterSpacing": "normal",
+        "sample": "Loopsii helps freelance designers and developers manage thei"
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "\"Saans VF-1156b2189454d62c\", \"Saans VF-1156b2189454d62c fallback: Arial\", sans-serif",
+        "fontSize": "25.5px",
+        "fontWeight": "400",
+        "lineHeight": "25.5px",
+        "letterSpacing": "-0.51px",
+        "sample": "That's why Loopsii exists"
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "\"Saans VF-1156b2189454d62c\", \"Saans VF-1156b2189454d62c fallback: Arial\", sans-serif",
+        "fontSize": "55.5px",
+        "fontWeight": "400",
+        "lineHeight": "55.5px",
+        "letterSpacing": "-1.11px",
+        "sample": "Your workflow shouldn’t cost this much"
+      },
+      {
+        "tag": "h3",
+        "fontFamily": "\"Saans VF-1156b2189454d62c\", \"Saans VF-1156b2189454d62c fallback: Arial\", sans-serif",
+        "fontSize": "40.5px",
+        "fontWeight": "400",
+        "lineHeight": "44.55px",
+        "letterSpacing": "normal",
+        "sample": "Move in without leaving anything behind"
+      },
+      {
+        "tag": "h3",
+        "fontFamily": "\"Saans VF-1156b2189454d62c\", \"Saans VF-1156b2189454d62c fallback: Arial\", sans-serif",
+        "fontSize": "25.5px",
+        "fontWeight": "400",
+        "lineHeight": "28.05px",
+        "letterSpacing": "normal",
+        "sample": "Know where your money stands"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Saans VF-1156b2189454d62c\", \"Saans VF-1156b2189454d62c fallback: Arial\", sans-serif",
+        "fontSize": "55.5px",
+        "fontWeight": "400",
+        "lineHeight": "55.5px",
+        "letterSpacing": "-1.11px",
+        "sample": "Start your loop here"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Caveat VF-0210161fb4759c28\", \"Caveat VF-0210161fb4759c28 fallback: Arial\", sans-serif",
+        "fontSize": "24.75px",
+        "fontWeight": "400",
+        "lineHeight": "24.75px",
+        "letterSpacing": "normal",
+        "sample": "One account, all your clients, one simple workflow"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Saans VF-1156b2189454d62c\", \"Saans VF-1156b2189454d62c fallback: Arial\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "22.4px",
+        "letterSpacing": "normal",
+        "sample": "© Loopsii 2026"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Saans VF-1156b2189454d62c\", \"Saans VF-1156b2189454d62c fallback: Arial\", sans-serif",
+        "fontSize": "21px",
+        "fontWeight": "400",
+        "lineHeight": "29.4px",
+        "letterSpacing": "-0.63px",
+        "sample": "Every project follows a familiar loop. Loopsii keeps it movi"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Saans VF-1156b2189454d62c\", \"Saans VF-1156b2189454d62c fallback: Arial\", sans-serif",
+        "fontSize": "123.533px",
+        "fontWeight": "400",
+        "lineHeight": "123.533px",
+        "letterSpacing": "-2.47065px",
+        "sample": "That's why Loopsii exists"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "\"Saans VF-1156b2189454d62c\", \"Saans VF-1156b2189454d62c fallback: Arial\", sans-serif",
+        "fontSize": "12px",
+        "fontWeight": "400",
+        "lineHeight": "15.6px",
+        "letterSpacing": "-0.36px",
+        "sample": "Why Loopsii"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "\"Saans VF-1156b2189454d62c\", \"Saans VF-1156b2189454d62c fallback: Arial\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "22.4px",
+        "letterSpacing": "normal",
+        "sample": "LinkedIn"
+      },
+      {
+        "tag": "button",
+        "fontFamily": "\"Saans VF-1156b2189454d62c\", \"Saans VF-1156b2189454d62c fallback: Arial\", sans-serif",
+        "fontSize": "25.5px",
+        "fontWeight": "400",
+        "lineHeight": "33.15px",
+        "letterSpacing": "-0.51px",
+        "sample": "Monthly"
+      },
+      {
+        "tag": "nav",
+        "fontFamily": "\"Saans VF-1156b2189454d62c\", \"Saans VF-1156b2189454d62c fallback: Arial\", sans-serif",
+        "fontSize": "12px",
+        "fontWeight": "400",
+        "lineHeight": "12px",
+        "letterSpacing": "normal",
+        "sample": "Why LoopsiiFeaturesPricing"
+      }
+    ]
+  },
+  "layout": {
+    "heroPattern": "webgl-interactive-hero",
+    "sectionCount": 17,
+    "sections": [
+      {
+        "index": 0,
+        "tag": "header",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 872
+        },
+        "display": "block",
+        "position": "static",
+        "heading": "Loopsii, the all-in-one app for freelancers"
+      },
+      {
+        "index": 1,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 872,
+          "width": 1440,
+          "height": 2250
+        },
+        "display": "flex",
+        "position": "relative",
+        "heading": "Loopsii helps freelance designers and developers manage their entire workflow in"
+      },
+      {
+        "index": 2,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 2222,
+          "width": 1440,
+          "height": 2700
+        },
+        "display": "flex",
+        "position": "relative",
+        "heading": ""
+      },
+      {
+        "index": 3,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 4022,
+          "width": 1440,
+          "height": 2414
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": ""
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "display": "none",
+        "position": "relative",
+        "heading": "That's why Loopsii exists"
+      },
+      {
+        "index": 5,
+        "tag": "header",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "display": "flex",
+        "position": "absolute",
+        "heading": ""
+      },
+      {
+        "index": 6,
+        "tag": "section",
+        "id": "why-loopsii",
+        "rect": {
+          "x": 0,
+          "y": 6436,
+          "width": 1440,
+          "height": 2268
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "Your workflow shouldn’t cost this much"
+      },
+      {
+        "index": 7,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 8705,
+          "width": 1440,
+          "height": 3089
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "Everything around your work, handled"
+      },
+      {
+        "index": 8,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 11793,
+          "width": 1440,
+          "height": 759
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "Go back to doing the work"
+      },
+      {
+        "index": 9,
+        "tag": "section",
+        "id": "features",
+        "rect": {
+          "x": 0,
+          "y": 12552,
+          "width": 1440,
+          "height": 2862
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "Everything you need, at every project stage."
+      },
+      {
+        "index": 10,
+        "tag": "section",
+        "id": "testimonials",
+        "rect": {
+          "x": 0,
+          "y": 15414,
+          "width": 1440,
+          "height": 724
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "Heard from the early ones."
+      },
+      {
+        "index": 11,
+        "tag": "section",
+        "id": "pricing",
+        "rect": {
+          "x": 0,
+          "y": 16138,
+          "width": 1440,
+          "height": 833
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "One Plan. Everything included."
+      },
+      {
+        "index": 12,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 17015,
+          "width": 1440,
+          "height": 3600
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "No fake launch dates. Just the actual plan."
+      },
+      {
+        "index": 13,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 20832,
+          "width": 1440,
+          "height": 759
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "Ready for an easier way to work?"
+      },
+      {
+        "index": 14,
+        "tag": "section",
+        "id": "faq",
+        "rect": {
+          "x": 0,
+          "y": 21591,
+          "width": 1440,
+          "height": 822
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "Good questions, straight answers."
+      },
+      {
+        "index": 15,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 22413,
+          "width": 1440,
+          "height": 555
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": "Shipped weekly, shaped by you"
+      },
+      {
+        "index": 16,
+        "tag": "section",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 22968,
+          "width": 1440,
+          "height": 900
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": ""
+      }
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Loopsii, the all-in-one app for freelancers"
+      },
+      {
+        "level": 2,
+        "text": "The all-in-one app for freelancers. Like a personal manager, it keeps your clients, calls, tasks and hours connected."
+      },
+      {
+        "level": 2,
+        "text": "Loopsii helps freelance designers and developers manage their entire workflow in one app. There’s less to organize and more time to do the w"
+      },
+      {
+        "level": 2,
+        "text": "That's why Loopsii exists"
+      },
+      {
+        "level": 2,
+        "text": "Your workflow shouldn’t cost this much"
+      },
+      {
+        "level": 3,
+        "text": "Move in without leaving anything behind"
+      },
+      {
+        "level": 2,
+        "text": "Everything around your work, handled"
+      },
+      {
+        "level": 3,
+        "text": "Know where your money stands"
+      },
+      {
+        "level": 3,
+        "text": "Keep clients in the loop"
+      },
+      {
+        "level": 3,
+        "text": "Know when you can take on more"
+      },
+      {
+        "level": 3,
+        "text": "Make sure extra work gets counted"
+      },
+      {
+        "level": 3,
+        "text": "Put your AI to work"
+      },
+      {
+        "level": 3,
+        "text": "Talk instead of typing"
+      },
+      {
+        "level": 2,
+        "text": "Go back to doing the work"
+      },
+      {
+        "level": 2,
+        "text": "Everything you need, at every project stage."
+      },
+      {
+        "level": 3,
+        "text": "Turn a conversation into a project"
+      },
+      {
+        "level": 3,
+        "text": "Clients & projects"
+      },
+      {
+        "level": 3,
+        "text": "Proposal builder"
+      },
+      {
+        "level": 3,
+        "text": "Agreements"
+      },
+      {
+        "level": 3,
+        "text": "Client portal"
+      }
+    ],
+    "landmarks": [
+      {
+        "tag": "nav",
+        "role": "",
+        "ariaLabel": "Sections"
+      },
+      {
+        "tag": "main",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "header",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "aside",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "nav",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "header",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "section",
+        "role": "",
+        "ariaLabel": "Testimonials"
+      }
+    ],
+    "inlineSvgCount": 40
+  },
+  "motion": {
+    "lenisDetected": true,
+    "lenisOptions": null,
+    "pinSpacerCount": 0,
+    "gsapPlugins": [
+      "CustomEase",
+      "ScrollSmoother",
+      "ScrollTrigger"
+    ],
+    "gsapEasings": [],
+    "gsapDurations": [
+      1,
+      1.1,
+      1.4,
+      1.9
+    ],
+    "scrollTriggerConfigs": [],
+    "gsapCallsCount": 0,
+    "keyframes": [
+      {
+        "name": "dash-cta-pulse",
+        "body": "@keyframes dash-cta-pulse { \n  0% { border-radius: calc(20 * var(--spacing)); opacity: 1; inset: 0px; }\n  90% { inset: calc(-24 * var(--spacing)); border-radius: calc(44 * var(--spacing)); opacity: 0; }\n  100% { border-radius: calc(20 * var(--spacing)); opacity: 0; inset: 0px; }\n}"
+      }
+    ],
+    "scrollMotionHighlights": [
+      {
+        "scrollPct": 8,
+        "changedCount": 119,
+        "samples": [
+          {
+            "selector": "div.btn_arrow-icon.aspect-square",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, -900)",
+            "transformAfter": "matrix(0.7868, 0, 0, 0.7868, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "header",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 168)",
+            "transformAfter": "none",
+            "opacityBefore": "0",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.hero.h-(--screen-h)",
+            "transformBefore": "matrix(1, 0, 0, 1, 0, 264)",
+            "transformAfter": "none",
+            "opacityBefore": "0",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.hero_top.grid",
+            "transformBefore": "matrix(1, 0, 0, 1, -466, 0)",
+            "transformAfter": "none",
+            "opacityBefore": "1",
+            "opacityAfter": "1",
+            "clipPathBefore": "inset(0px 0px 1458.75px)",
+            "clipPathAfter": "none"
+          }
+        ]
+      },
+      {
+        "scrollPct": 100,
+        "changedCount": 95,
+        "samples": [
+          {
+            "selector": "div.nav_body.pointer-events-auto",
+            "transformBefore": "matrix(0.7868, 0, 0, 0.7868, 0, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 27)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.nav_bar.w-full",
+            "transformBefore": "none",
+            "transformAfter": "none",
+            "opacityBefore": "1",
+            "opacityAfter": "0"
+          },
+          {
+            "selector": "div.btn_arrow-icon.aspect-square",
+            "transformBefore": "none",
+            "transformAfter": "matrix(0.7868, 0, 0, 0.7868, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.nav_line.nav_line-y",
+            "transformBefore": "none",
+            "transformAfter": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      }
+    ],
+    "rafSampleCount": 14,
+    "interactions": [
+      {
+        "selector": "a.btn.flex",
+        "tag": "a",
+        "text": "Sign up for free",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a",
+        "tag": "a",
+        "text": "LinkedIn",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a",
+        "tag": "a",
+        "text": "Instagram",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.go",
+        "tag": "a",
+        "text": "Privacy Policy",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.go",
+        "tag": "a",
+        "text": "Terms & Conditions",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.go.underline",
+        "tag": "a",
+        "text": "Privacy Policy",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button.cookies_ok.flex",
+        "tag": "button",
+        "text": "OK",
+        "transition": "background-color 0.3s, color 0.3s",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(0, 0, 0)",
+            "after": "rgb(247, 247, 247)"
+          },
+          "backgroundColor": {
+            "before": "rgba(0, 0, 0, 0)",
+            "after": "rgba(0, 0, 0, 0.97)"
+          }
+        }
+      }
+    ]
+  },
+  "webgl": {
+    "enginesDetected": [],
+    "contextsCount": 4,
+    "totalDrawCalls": 2226,
+    "customShaderCount": 48,
+    "activeShaderCount": 46,
+    "postProcessingPasses": [],
+    "threeMaterials": [],
+    "shaderUniformNames": [],
+    "sampleUniforms": [
+      {
+        "name": "modelMatrix",
+        "setter": "uniformMatrix4fv",
+        "sampleValue": [
+          false,
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            -200.625,
+            823.875,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "name": "viewMatrix",
+        "setter": "uniformMatrix4fv",
+        "sampleValue": [
+          false,
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            -1200,
+            1
+          ]
+        ]
+      },
+      {
+        "name": "projectionMatrix",
+        "setter": "uniformMatrix4fv",
+        "sampleValue": [
+          false,
+          [
+            1.6666666666666663,
+            0,
+            0,
+            0,
+            0,
+            2.666666666666666,
+            0,
+            0,
+            0,
+            0,
+            -1.0006668889629875,
+            -1,
+            0,
+            0,
+            -2.0006668889629875,
+            0
+          ]
+        ]
+      },
+      {
+        "name": "uSize",
+        "setter": "uniform2fv",
+        "sampleValue": [
+          401.25,
+          397.5
+        ]
+      },
+      {
+        "name": "uCorner",
+        "setter": "uniform2fv",
+        "sampleValue": [
+          -1,
+          1
+        ]
+      },
+      {
+        "name": "uFront",
+        "setter": "uniform1f",
+        "sampleValue": 0
+      },
+      {
+        "name": "uRadius",
+        "setter": "uniform1f",
+        "sampleValue": 48
+      },
+      {
+        "name": "uFlap",
+        "setter": "uniform1f",
+        "sampleValue": 3.142
+      },
+      {
+        "name": "uTension",
+        "setter": "uniform1f",
+        "sampleValue": 0
+      },
+      {
+        "name": "uWave",
+        "setter": "uniform1f",
+        "sampleValue": 0
+      },
+      {
+        "name": "uWaveTime",
+        "setter": "uniform1f",
+        "sampleValue": 373.032
+      },
+      {
+        "name": "uArc",
+        "setter": "uniform1f",
+        "sampleValue": 0
+      },
+      {
+        "name": "uCornerRadius",
+        "setter": "uniform1f",
+        "sampleValue": 15
+      },
+      {
+        "name": "uBack",
+        "setter": "uniform3fv",
+        "sampleValue": [
+          0.738,
+          0.904,
+          0.245
+        ]
+      },
+      {
+        "name": "uLight",
+        "setter": "uniform3fv",
+        "sampleValue": [
+          -0.35,
+          0.55,
+          1
+        ]
+      },
+      {
+        "name": "uAmbient",
+        "setter": "uniform1f",
+        "sampleValue": 0.7
+      },
+      {
+        "name": "uWrap",
+        "setter": "uniform1f",
+        "sampleValue": 0.48
+      },
+      {
+        "name": "uSheen",
+        "setter": "uniform1f",
+        "sampleValue": 0.05
+      },
+      {
+        "name": "uGrain",
+        "setter": "uniform1f",
+        "sampleValue": 0
+      },
+      {
+        "name": "uAlpha",
+        "setter": "uniform1f",
+        "sampleValue": 1
+      }
+    ],
+    "sceneSummary": []
+  },
+  "subcategories": [
+    "studio"
+  ]
+}

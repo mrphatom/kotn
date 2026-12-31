@@ -1,0 +1,424 @@
+{
+  "slug": "wise.design",
+  "url": "https://wise.design",
+  "hostname": "wise.design",
+  "title": "Wise Design | Building a System for a Borderless World",
+  "description": "A unified system of foundations, components, and patterns built to make global money fair and accessible - for everyone, everywhere. Discover inspiration from the design team.",
+  "capturedAt": "2026-12-07T14:49:33.974Z",
+  "updatedAt": "2026-12-07T14:51:31.560Z",
+  "captureDirs": [
+    "/tmp/sitecraft-wise.design-1796654941729"
+  ],
+  "thumbnails": {
+    "desktop": "/home/boxd/.sitecraft/vault/thumbs/wise.design-desktop.png",
+    "mobile": "/home/boxd/.sitecraft/vault/thumbs/wise.design-mobile.png"
+  },
+  "category": "fintech",
+  "subcategories": [
+    "studio"
+  ],
+  "rating": 5,
+  "favorite": true,
+  "mode": "light",
+  "tags": [
+    "brand-showcase",
+    "css-motion-transforms",
+    "design-system",
+    "fintech",
+    "full-bleed-video-hero",
+    "full-viewport",
+    "kinetic-motion",
+    "light",
+    "micro-interactions",
+    "pill-nav",
+    "video-grid"
+  ],
+  "vibe": "Full-viewport interactive design system showcase with kinetic horizontal rails, 13 embedded motion videos, rounded 64px media cards, and Wise forest/lime (#163300 / #9FE870) brand tokens",
+  "strengths": [
+    "6 measured hover/transition states"
+  ],
+  "notes": [
+    "Single-viewport 900px interactive canvas with 13 embedded motion videos and 64px rounded media containers",
+    "Smooth route transition (/ -> /direction) with crisp pill nav hover states (#223D0D -> #0D1F00)",
+    "Vertical text rotator animation and horizontal scroll-linked card track using backIn/backOut easing"
+  ],
+  "stack": {
+    "libraries": [
+      "CSS / Motion Transforms"
+    ],
+    "frameworkPayloads": [],
+    "scrollHeight": 900,
+    "wordCount": 7,
+    "canvasCount": 0,
+    "svgCount": 1,
+    "videoCount": 13
+  },
+  "design": {
+    "pageBackground": "#FFFFFF",
+    "pageText": "#000000",
+    "cssVariables": {},
+    "colors": [
+      {
+        "hex": "#000000",
+        "oklch": "oklch(0 0 0)",
+        "roles": [
+          "text",
+          "background"
+        ],
+        "count": 173
+      },
+      {
+        "hex": "#F0F0F0",
+        "oklch": "oklch(0.9551 0 0)",
+        "roles": [
+          "background"
+        ],
+        "count": 29
+      },
+      {
+        "hex": "#F5F5F5",
+        "oklch": "oklch(0.9702 0 0)",
+        "roles": [
+          "background"
+        ],
+        "count": 12
+      },
+      {
+        "hex": "#163300",
+        "oklch": "oklch(0.2869 0.0839 135.1)",
+        "roles": [
+          "background",
+          "text"
+        ],
+        "count": 3
+      },
+      {
+        "hex": "#FFFFFF",
+        "oklch": "oklch(1 0 0)",
+        "roles": [
+          "background"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#9FE870",
+        "oklch": "oklch(0.857 0.1698 134.6)",
+        "roles": [
+          "text"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#1F2937",
+        "oklch": "oklch(0.2781 0.0296 256.8)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#E2F6D5",
+        "oklch": "oklch(0.9497 0.0484 133)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#223D0D",
+        "oklch": "oklch(0.3267 0.0801 134.3)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      }
+    ],
+    "gradients": [],
+    "radii": [
+      {
+        "value": "64px",
+        "count": 29
+      },
+      {
+        "value": "294.118px",
+        "count": 3
+      },
+      {
+        "value": "999px",
+        "count": 2
+      },
+      {
+        "value": "6.67px",
+        "count": 2
+      },
+      {
+        "value": "14px",
+        "count": 1
+      },
+      {
+        "value": "50px",
+        "count": 1
+      }
+    ],
+    "shadows": [
+      {
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0 0 0 / 0.04) 0px 10px 15px -3px, oklab(0 0 0 / 0.04) 0px 4px 6px -4px",
+        "count": 29
+      },
+      {
+        "value": "rgba(0, 0, 0, 0.25) 0px 20px 40px -12px, rgba(0, 0, 0, 0.15) 0px 8px 16px -8px",
+        "count": 1
+      }
+    ],
+    "spacingScale": [
+      {
+        "value": "4px",
+        "count": 3
+      },
+      {
+        "value": "32px",
+        "count": 2
+      },
+      {
+        "value": "6.667px",
+        "count": 2
+      },
+      {
+        "value": "5px",
+        "count": 2
+      },
+      {
+        "value": "23px",
+        "count": 2
+      },
+      {
+        "value": "150px",
+        "count": 1
+      },
+      {
+        "value": "100px",
+        "count": 1
+      },
+      {
+        "value": "3px",
+        "count": 1
+      },
+      {
+        "value": "16px",
+        "count": 1
+      }
+    ],
+    "breakpointsDetected": [
+      390,
+      768,
+      1024,
+      1440
+    ],
+    "easingsAndDurations": {
+      "easings": [
+        {
+          "value": "ease-out",
+          "count": 1
+        }
+      ],
+      "durations": [
+        {
+          "value": "0.6s",
+          "count": 1
+        }
+      ]
+    }
+  },
+  "typography": {
+    "displayFont": null,
+    "bodyFont": "Inter:Regular",
+    "monoFont": null,
+    "loadedFontsCount": 26,
+    "licensedHostWarnings": [],
+    "scale": [
+      {
+        "tag": "p",
+        "fontFamily": "\"Inter:Regular\", sans-serif",
+        "fontSize": "12px",
+        "fontWeight": "400",
+        "lineHeight": "18px",
+        "letterSpacing": "normal",
+        "sample": "Instagram"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "\"Inter:Semi Bold\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "600",
+        "lineHeight": "24px",
+        "letterSpacing": "-0.176px",
+        "sample": "Inspiration"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "\"Inter:Regular\", sans-serif",
+        "fontSize": "12px",
+        "fontWeight": "400",
+        "lineHeight": "0px",
+        "letterSpacing": "normal",
+        "sample": "Instagram"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "sample": "Inspiration"
+      }
+    ]
+  },
+  "layout": {
+    "heroPattern": "full-bleed-video-hero",
+    "sectionCount": 0,
+    "sections": [],
+    "headings": [],
+    "landmarks": [],
+    "inlineSvgCount": 1
+  },
+  "motion": {
+    "lenisDetected": false,
+    "lenisOptions": null,
+    "pinSpacerCount": 0,
+    "gsapPlugins": [],
+    "gsapEasings": [
+      "backIn",
+      "backInOut",
+      "backOut"
+    ],
+    "gsapDurations": [
+      0.5,
+      1
+    ],
+    "scrollTriggerConfigs": [],
+    "gsapCallsCount": 0,
+    "keyframes": [
+      {
+        "name": "vertical-text-rotator-slide",
+        "body": "@keyframes vertical-text-rotator-slide { \n  0% { transform: translate3d(0px, 0px, 0px); }\n  100% { transform: translate3d(0px, -100%, 0px); }\n}"
+      }
+    ],
+    "scrollMotionHighlights": [
+      {
+        "scrollPct": 13,
+        "changedCount": 30,
+        "samples": [
+          {
+            "selector": "div.flex-shrink-0.relative",
+            "transformBefore": "matrix(1, 0, 0, 1, 296.864, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, 320, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.flex-shrink-0.relative",
+            "transformBefore": "matrix(1, 0, 0, 1, 296.864, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, 320, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.flex-shrink-0.relative",
+            "transformBefore": "matrix(1, 0, 0, 1, 296.864, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, 320, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          },
+          {
+            "selector": "div.flex-shrink-0.relative",
+            "transformBefore": "matrix(1, 0, 0, 1, 296.864, 0)",
+            "transformAfter": "matrix(1, 0, 0, 1, 320, 0)",
+            "opacityBefore": "1",
+            "opacityAfter": "1"
+          }
+        ]
+      }
+    ],
+    "rafSampleCount": 2,
+    "interactions": [
+      {
+        "selector": "a.css-y54o5a.css-8p2bmm",
+        "tag": "a",
+        "text": "Instagram",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.css-y54o5a.css-8p2bmm",
+        "tag": "a",
+        "text": "Careers",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.css-on1h95.css-60ha2z",
+        "tag": "a",
+        "text": "",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.css-pygvzv.css-tvna3",
+        "tag": "a",
+        "text": "Inspiration",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {
+          "backgroundColor": {
+            "before": "rgb(34, 61, 13)",
+            "after": "rgb(13, 31, 0)"
+          }
+        }
+      },
+      {
+        "selector": "a.css-pygvzv.css-tvna3",
+        "tag": "a",
+        "text": "Direction",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {
+          "backgroundColor": {
+            "before": "rgba(0, 0, 0, 0)",
+            "after": "rgba(62, 59, 7, 0.14)"
+          }
+        }
+      },
+      {
+        "selector": "button.content-stretch.cursor-pointer",
+        "tag": "button",
+        "text": "",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      }
+    ]
+  },
+  "webgl": {
+    "enginesDetected": [],
+    "contextsCount": 0,
+    "totalDrawCalls": 0,
+    "customShaderCount": 0,
+    "activeShaderCount": 0,
+    "postProcessingPasses": [],
+    "threeMaterials": [],
+    "shaderUniformNames": [],
+    "sampleUniforms": [],
+    "sceneSummary": [],
+    "gpuStats": {
+      "totalFboPasses": 0,
+      "totalInstancedDraws": 0,
+      "maxInstanceCount": 0,
+      "totalUploadedBufferKb": 0,
+      "gpuTexturesCount": 0
+    }
+  }
+}

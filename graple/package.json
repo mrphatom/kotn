@@ -1,0 +1,26 @@
+{
+  "name": "graple-engine",
+  "version": "0.1.0",
+  "description": "Graple Engine — contrastive AI-slop killer, scroll-coupling analyzer, precedence rule ledger, and OpenCode design-studio plugin paired with SiteCraft",
+  "type": "module",
+  "main": "dist/cli.js",
+  "bin": {
+    "graple": "./dist/cli.js",
+    "graple-mcp": "./dist/mcp.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "tsx --test tests/*.test.ts",
+    "dev:cli": "tsx src/cli.ts",
+    "dev:mcp": "tsx src/mcp.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}

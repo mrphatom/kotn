@@ -1,0 +1,872 @@
+{
+  "slug": "frantz-lamothe.com",
+  "url": "https://frantz-lamothe.com",
+  "hostname": "frantz-lamothe.com",
+  "title": "Frantz Lamothe | Paintings and painted jackets",
+  "description": "Walk through a round gallery of paintings by Frantz Lamothe, self-taught painter, born 1961 in Port-au-Prince. He lives and works in Paris.",
+  "capturedAt": "2026-12-07T18:44:26.164Z",
+  "updatedAt": "2026-12-07T18:52:36.330Z",
+  "captureDirs": [
+    "/tmp/sitecraft-frantz-lamothe.com-1796669051871"
+  ],
+  "thumbnails": {
+    "desktop": "/home/boxd/.sitecraft/vault/thumbs/frantz-lamothe.com-desktop.png"
+  },
+  "category": "portfolio",
+  "subcategories": [
+    "ecommerce"
+  ],
+  "rating": 5,
+  "favorite": true,
+  "mode": "light",
+  "tags": [
+    "art-ecommerce",
+    "artist-gallery",
+    "gallery-walk",
+    "inter",
+    "light",
+    "micro-interactions",
+    "minimal-museum",
+    "portfolio",
+    "raw-webgl-custom-renderer",
+    "warm-paper",
+    "webgl",
+    "webgl-kinetic-display",
+    "webgl-three-js"
+  ],
+  "vibe": "Museum-grade minimalist artist portfolio & shop pairing gallery paper (#F7F7F4), charcoal ink (#18181B), 2px crisp frames, Inter 88px display type, and an interactive scroll-to-walk gallery room",
+  "strengths": [
+    "Raw WebGL / Custom Renderer 3D scene (0 custom shaders)",
+    "12 measured hover/transition states"
+  ],
+  "notes": [
+    "Interactive virtual gallery walk-through (scroll/swipe to walk the room, click paintings) with gallery paper #F7F7F4, crisp #18181B ink, red-dot sold indicator #D92D20, and 2px gallery frame radii",
+    "Clean Inter typographic hierarchy (88px H1 at -3.08px tracking, 12px uppercase tracked nav) with 37 :root tokens including realistic --fl-hang drop shadow",
+    "Seamless /work/ route transition and list-view/gallery-view toggle with 38 localized art assets"
+  ],
+  "stack": {
+    "libraries": [
+      "WebGL / Three.js",
+      "Raw WebGL / Custom Renderer"
+    ],
+    "frameworkPayloads": [],
+    "scrollHeight": 5470,
+    "wordCount": 183,
+    "canvasCount": 1,
+    "svgCount": 4,
+    "videoCount": 0
+  },
+  "design": {
+    "pageBackground": "#F7F7F4",
+    "pageText": "#18181B",
+    "cssVariables": {
+      "--fl-paper": "#f7f7f4",
+      "--fl-ink": "#18181b",
+      "--fl-faint": "#6b6b74",
+      "--fl-line": "rgba(24,24,27,.1)",
+      "--fl-secondary": "#f4f4f5",
+      "--fl-muted-text": "#71717a",
+      "--fl-border": "#e4e4e7",
+      "--fl-font-sans": "\"Inter\",ui-sans-serif,system-ui,-apple-system,\"Segoe UI\",sans-serif",
+      "--fl-radius": "2px",
+      "--fl-max": "1536px",
+      "--fl-px": "24px",
+      "--fl-header-h": "64px",
+      "--fl-hang": "0 1px 2px rgba(24,24,27,.08),0 26px 44px -24px rgba(24,24,27,.38)",
+      "--fl-font-display": "var(--fl-font-sans)",
+      "--fl-t-h1": "clamp(2.5rem,6.4vw,5.5rem)",
+      "--fl-t-h2": "clamp(1.5rem,2.4vw,2rem)",
+      "--fl-t-h3": "clamp(1.25rem,1.7vw,1.5rem)",
+      "--fl-t-h4": "1rem",
+      "--fl-t-lead": "clamp(1.375rem,2.6vw,2.125rem)",
+      "--fl-t-title": "1.125rem",
+      "--fl-t-body": "1rem",
+      "--fl-t-body-s": ".9375rem",
+      "--fl-t-small": ".8125rem",
+      "--fl-t-label": ".75rem",
+      "--fl-ls-label": ".14em",
+      "--fl-cur-in": "url(../cursor/punkt-in.svg) 16 16,url(../cursor/punkt-in.png) 16 16,zoom-in",
+      "--fl-cur-out": "url(../cursor/punkt-out.svg) 16 16,url(../cursor/punkt-out.png) 16 16,zoom-out",
+      "--fl-bw": "25vw",
+      "--fl-be": "80px",
+      "--fl-edge": "url(data:image/webp;base64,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)",
+      "--lb-col": "clamp(260px,25vw,360px)",
+      "--lb-px": "clamp(24px,3vw,56px)",
+      "--lb-py": "clamp(28px,5vh,64px)",
+      "--ipt": "clamp(76px,12vh,120px)",
+      "--ipx": "clamp(20px,2vw,32px)",
+      "--ib": "64px",
+      "--kreis": "12px"
+    },
+    "colors": [
+      {
+        "hex": "#18181B",
+        "oklch": "oklch(0.2103 0.0059 285.9)",
+        "roles": [
+          "text",
+          "background",
+          "border"
+        ],
+        "count": 274
+      },
+      {
+        "hex": "#F9F9F7",
+        "oklch": "oklch(0.9816 0.0026 106.4)",
+        "roles": [
+          "background",
+          "text",
+          "border"
+        ],
+        "count": 36
+      },
+      {
+        "hex": "#6B6B74",
+        "oklch": "oklch(0.5309 0.0139 285.9)",
+        "roles": [
+          "text"
+        ],
+        "count": 28
+      },
+      {
+        "hex": "#71717A",
+        "oklch": "oklch(0.5517 0.0138 285.9)",
+        "roles": [
+          "text"
+        ],
+        "count": 26
+      },
+      {
+        "hex": "#D92D20",
+        "oklch": "oklch(0.5758 0.2088 29.5)",
+        "roles": [
+          "background"
+        ],
+        "count": 10
+      },
+      {
+        "hex": "#F7F7F4",
+        "oklch": "oklch(0.9753 0.004 106.5)",
+        "roles": [
+          "background",
+          "text"
+        ],
+        "count": 7
+      },
+      {
+        "hex": "#000000",
+        "oklch": "oklch(0 0 0)",
+        "roles": [
+          "text"
+        ],
+        "count": 5
+      },
+      {
+        "hex": "#FFFFFF",
+        "oklch": "oklch(1 0 0)",
+        "roles": [
+          "background"
+        ],
+        "count": 3
+      },
+      {
+        "hex": "#F2B705",
+        "oklch": "oklch(0.8114 0.1656 85)",
+        "roles": [
+          "background"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#3F3F46",
+        "oklch": "oklch(0.3703 0.0119 285.8)",
+        "roles": [
+          "text"
+        ],
+        "count": 2
+      },
+      {
+        "hex": "#5C5A55",
+        "oklch": "oklch(0.4678 0.0083 88.7)",
+        "roles": [
+          "text"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#121214",
+        "oklch": "oklch(0.1831 0.004 286)",
+        "roles": [
+          "background"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#767676",
+        "oklch": "oklch(0.5658 0 0)",
+        "roles": [
+          "border"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#4A4A52",
+        "oklch": "oklch(0.4121 0.0132 285.8)",
+        "roles": [
+          "text"
+        ],
+        "count": 1
+      },
+      {
+        "hex": "#55555C",
+        "oklch": "oklch(0.452 0.0113 285.9)",
+        "roles": [
+          "text"
+        ],
+        "count": 1
+      }
+    ],
+    "gradients": [],
+    "radii": [
+      {
+        "value": "2px",
+        "count": 34
+      },
+      {
+        "value": "50%",
+        "count": 16
+      }
+    ],
+    "shadows": [
+      {
+        "value": "rgb(154, 116, 0) 0px 0px 0px 1px inset",
+        "count": 2
+      },
+      {
+        "value": "rgba(0, 0, 0, 0.28) 0px 30px 80px 0px",
+        "count": 1
+      },
+      {
+        "value": "rgba(24, 24, 27, 0.1) 0px 2px 4px 0px, rgba(24, 24, 27, 0.55) 0px 40px 70px -30px",
+        "count": 1
+      }
+    ],
+    "spacingScale": [
+      {
+        "value": "6px",
+        "count": 20
+      },
+      {
+        "value": "1px",
+        "count": 11
+      },
+      {
+        "value": "20px",
+        "count": 10
+      },
+      {
+        "value": "8px",
+        "count": 10
+      },
+      {
+        "value": "16px",
+        "count": 6
+      },
+      {
+        "value": "32px",
+        "count": 5
+      },
+      {
+        "value": "14px",
+        "count": 5
+      },
+      {
+        "value": "12px",
+        "count": 4
+      },
+      {
+        "value": "9px",
+        "count": 4
+      },
+      {
+        "value": "18px",
+        "count": 3
+      },
+      {
+        "value": "11px",
+        "count": 3
+      },
+      {
+        "value": "2px",
+        "count": 2
+      },
+      {
+        "value": "22px",
+        "count": 1
+      },
+      {
+        "value": "1.68px",
+        "count": 1
+      },
+      {
+        "value": "128px",
+        "count": 1
+      },
+      {
+        "value": "16px 32px",
+        "count": 1
+      }
+    ],
+    "breakpointsDetected": [
+      359,
+      380,
+      399,
+      400,
+      520,
+      559,
+      560,
+      599,
+      600,
+      639,
+      640,
+      699
+    ],
+    "easingsAndDurations": {
+      "easings": [
+        {
+          "value": "ease",
+          "count": 24
+        },
+        {
+          "value": "ease, ease, ease, ease",
+          "count": 14
+        },
+        {
+          "value": "ease, ease",
+          "count": 7
+        },
+        {
+          "value": "cubic-bezier(0.2, 0.7, 0.2, 1)",
+          "count": 4
+        },
+        {
+          "value": "ease, ease, ease",
+          "count": 4
+        }
+      ],
+      "durations": [
+        {
+          "value": "0.2s",
+          "count": 14
+        },
+        {
+          "value": "0.2s, 0.2s, 0.2s, 0.12s",
+          "count": 14
+        },
+        {
+          "value": "0.2s, 0.2s",
+          "count": 7
+        },
+        {
+          "value": "0.25s",
+          "count": 5
+        },
+        {
+          "value": "0.2s, 0.2s, 0.2s",
+          "count": 4
+        },
+        {
+          "value": "0.35s",
+          "count": 3
+        },
+        {
+          "value": "0.48s",
+          "count": 2
+        },
+        {
+          "value": "0.3s",
+          "count": 2
+        },
+        {
+          "value": "0.8s",
+          "count": 1
+        },
+        {
+          "value": "0.5s",
+          "count": 1
+        }
+      ]
+    }
+  },
+  "typography": {
+    "displayFont": "Inter",
+    "bodyFont": "Inter",
+    "monoFont": null,
+    "loadedFontsCount": 2,
+    "licensedHostWarnings": [],
+    "scale": [
+      {
+        "tag": "h1",
+        "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+        "fontSize": "88px",
+        "fontWeight": "500",
+        "lineHeight": "88px",
+        "letterSpacing": "-3.08px",
+        "sample": "Frantz Lamothe"
+      },
+      {
+        "tag": "h2",
+        "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+        "fontSize": "32px",
+        "fontWeight": "500",
+        "lineHeight": "35.84px",
+        "letterSpacing": "-0.8px",
+        "sample": "Work details"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "25.6px",
+        "letterSpacing": "normal",
+        "sample": "Scroll to walk the roomSwipe to walk Click a paintingTap a p"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+        "fontSize": "24px",
+        "fontWeight": "500",
+        "lineHeight": "30px",
+        "letterSpacing": "-0.36px",
+        "sample": "Turn your phone sideways"
+      },
+      {
+        "tag": "p",
+        "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+        "fontSize": "12px",
+        "fontWeight": "500",
+        "lineHeight": "19.2px",
+        "letterSpacing": "1.68px",
+        "sample": "The gallery opens wider in landscape"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "lineHeight": "20.8px",
+        "letterSpacing": "1.3px",
+        "sample": "Skip to content"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+        "fontSize": "15px",
+        "fontWeight": "500",
+        "lineHeight": "24px",
+        "letterSpacing": "-0.3px",
+        "sample": "FRANTZ LAMOTHE"
+      },
+      {
+        "tag": "a",
+        "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+        "fontSize": "12px",
+        "fontWeight": "500",
+        "lineHeight": "19.2px",
+        "letterSpacing": "1.2px",
+        "sample": "Gallery"
+      },
+      {
+        "tag": "button",
+        "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+        "fontSize": "12px",
+        "fontWeight": "500",
+        "lineHeight": "19.2px",
+        "letterSpacing": "1.68px",
+        "sample": "List view"
+      },
+      {
+        "tag": "button",
+        "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "25.6px",
+        "letterSpacing": "normal",
+        "sample": "WOW Sold Paintings"
+      },
+      {
+        "tag": "nav",
+        "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "25.6px",
+        "letterSpacing": "normal",
+        "sample": "GalleryWorkShopArtistProjectsContact"
+      }
+    ]
+  },
+  "layout": {
+    "heroPattern": "webgl-kinetic-display",
+    "sectionCount": 4,
+    "sections": [
+      {
+        "index": 0,
+        "tag": "header",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 65
+        },
+        "display": "block",
+        "position": "sticky",
+        "heading": ""
+      },
+      {
+        "index": 1,
+        "tag": "div",
+        "id": "rg",
+        "rect": {
+          "x": 0,
+          "y": 65,
+          "width": 1440,
+          "height": 5005
+        },
+        "display": "block",
+        "position": "static",
+        "heading": "Frantz Lamothe"
+      },
+      {
+        "index": 2,
+        "tag": "div",
+        "id": "fl-enq",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "display": "none",
+        "position": "fixed",
+        "heading": ""
+      },
+      {
+        "index": 3,
+        "tag": "footer",
+        "id": "",
+        "rect": {
+          "x": 0,
+          "y": 5070,
+          "width": 1440,
+          "height": 400
+        },
+        "display": "block",
+        "position": "relative",
+        "heading": ""
+      }
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Frantz Lamothe"
+      },
+      {
+        "level": 2,
+        "text": "Work details"
+      },
+      {
+        "level": 2,
+        "text": "Your enquiry has been received."
+      }
+    ],
+    "landmarks": [
+      {
+        "tag": "header",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "nav",
+        "role": "",
+        "ariaLabel": "Main"
+      },
+      {
+        "tag": "main",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "nav",
+        "role": "",
+        "ariaLabel": "Map of the gallery"
+      },
+      {
+        "tag": "footer",
+        "role": "",
+        "ariaLabel": ""
+      },
+      {
+        "tag": "aside",
+        "role": "",
+        "ariaLabel": ""
+      }
+    ],
+    "inlineSvgCount": 4
+  },
+  "motion": {
+    "lenisDetected": false,
+    "lenisOptions": null,
+    "pinSpacerCount": 0,
+    "gsapPlugins": [],
+    "gsapEasings": [],
+    "gsapDurations": [],
+    "scrollTriggerConfigs": [],
+    "gsapCallsCount": 0,
+    "keyframes": [
+      {
+        "name": "fl-vto",
+        "body": "@keyframes fl-vto { \n  100% { opacity: 0; }\n}"
+      },
+      {
+        "name": "fl-vti",
+        "body": "@keyframes fl-vti { \n  0% { opacity: 0; }\n}"
+      },
+      {
+        "name": "fl-rg-turn",
+        "body": "@keyframes fl-rg-turn { \n  0%, 18% { transform: rotate(0deg); }\n  58%, 100% { transform: rotate(-90deg); }\n}"
+      },
+      {
+        "name": "fl-lb-in",
+        "body": "@keyframes fl-lb-in { \n  0% { opacity: 0; transform: translateY(-10px); }\n  100% { opacity: 1; transform: none; }\n}"
+      },
+      {
+        "name": "fl-lbb-in",
+        "body": "@keyframes fl-lbb-in { \n  0% { opacity: 0; transform: translateY(8px); }\n  100% { opacity: 1; transform: none; }\n}"
+      },
+      {
+        "name": "fl-lbb-swap",
+        "body": "@keyframes fl-lbb-swap { \n  0% { opacity: 0; }\n  100% { opacity: 1; }\n}"
+      },
+      {
+        "name": "fl-vtb-open",
+        "body": "@keyframes fl-vtb-open { \n  0% { clip-path: inset(0 calc(100% + var(--fl-bw) / 2) 0 0); }\n  100% { clip-path: inset(0 calc(var(--fl-bw) / -2) 0 0); }\n}"
+      },
+      {
+        "name": "fl-vtb-run",
+        "body": "@keyframes fl-vtb-run { \n  0% { transform: none; }\n  100% { transform: translateX(calc(100vw + var(--fl-bw))); }\n}"
+      },
+      {
+        "name": "fl-404-hang",
+        "body": "@keyframes fl-404-hang { \n  0% { transform: none; }\n  35% { transform: translateY(3px); }\n  100% { transform: none; }\n}"
+      },
+      {
+        "name": "fl-pin-in",
+        "body": "@keyframes fl-pin-in { \n  0% { transform: scale(0.3); opacity: 0; }\n}"
+      },
+      {
+        "name": "fl-rl-c",
+        "body": "@keyframes fl-rl-c { \n  100% { --c: .4; }\n}"
+      },
+      {
+        "name": "fl-roomload-in",
+        "body": "@keyframes fl-roomload-in { \n  100% { opacity: 1; }\n}"
+      }
+    ],
+    "scrollMotionHighlights": [],
+    "rafSampleCount": 0,
+    "interactions": [
+      {
+        "selector": "a.fl-skip",
+        "tag": "a",
+        "text": "Skip to content",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a.fl-wordmark",
+        "tag": "a",
+        "text": "FRANTZ LAMOTHE",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a",
+        "tag": "a",
+        "text": "Gallery",
+        "transition": "color 0.2s",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "a",
+        "tag": "a",
+        "text": "Work",
+        "transition": "color 0.2s",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(113, 113, 122)",
+            "after": "rgb(24, 24, 27)"
+          },
+          "borderColor": {
+            "before": "rgb(113, 113, 122)",
+            "after": "rgb(24, 24, 27)"
+          }
+        }
+      },
+      {
+        "selector": "a",
+        "tag": "a",
+        "text": "Shop",
+        "transition": "color 0.2s",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(113, 113, 122)",
+            "after": "rgb(24, 24, 27)"
+          },
+          "borderColor": {
+            "before": "rgb(113, 113, 122)",
+            "after": "rgb(24, 24, 27)"
+          }
+        }
+      },
+      {
+        "selector": "a",
+        "tag": "a",
+        "text": "Artist",
+        "transition": "color 0.2s",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(113, 113, 122)",
+            "after": "rgb(24, 24, 27)"
+          },
+          "borderColor": {
+            "before": "rgb(113, 113, 122)",
+            "after": "rgb(24, 24, 27)"
+          }
+        }
+      },
+      {
+        "selector": "a",
+        "tag": "a",
+        "text": "Projects",
+        "transition": "color 0.2s",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(113, 113, 122)",
+            "after": "rgb(24, 24, 27)"
+          },
+          "borderColor": {
+            "before": "rgb(113, 113, 122)",
+            "after": "rgb(24, 24, 27)"
+          }
+        }
+      },
+      {
+        "selector": "a",
+        "tag": "a",
+        "text": "Contact",
+        "transition": "color 0.2s",
+        "cursor": "pointer",
+        "changes": {
+          "color": {
+            "before": "rgb(113, 113, 122)",
+            "after": "rgb(24, 24, 27)"
+          },
+          "borderColor": {
+            "before": "rgb(113, 113, 122)",
+            "after": "rgb(24, 24, 27)"
+          }
+        }
+      },
+      {
+        "selector": "button.fl-rg__mode",
+        "tag": "button",
+        "text": "Enter gallery",
+        "transition": "border-color 0.25s",
+        "cursor": "pointer",
+        "changes": {
+          "borderColor": {
+            "before": "rgba(24, 24, 27, 0.1)",
+            "after": "rgba(24, 24, 27, 1)"
+          }
+        }
+      },
+      {
+        "selector": "button.fl-rg__item",
+        "tag": "button",
+        "text": "WOW Sold Paintings",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button.fl-rg__item",
+        "tag": "button",
+        "text": "The Duck Cartoon Adventures",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      },
+      {
+        "selector": "button.fl-rg__item",
+        "tag": "button",
+        "text": "Mickey and Friend Cartoon Adventures",
+        "transition": "all",
+        "cursor": "pointer",
+        "changes": {}
+      }
+    ]
+  },
+  "webgl": {
+    "enginesDetected": [
+      "Raw WebGL / Custom Renderer"
+    ],
+    "contextsCount": 2,
+    "totalDrawCalls": 0,
+    "customShaderCount": 0,
+    "activeShaderCount": 0,
+    "postProcessingPasses": [],
+    "threeMaterials": [
+      "MeshMatcapMaterial",
+      "MeshPhysicalMaterial",
+      "MeshStandardMaterial",
+      "PointsMaterial",
+      "RawShaderMaterial",
+      "ShaderMaterial",
+      "onBeforeCompile"
+    ],
+    "shaderUniformNames": [
+      "uBase",
+      "uBlur",
+      "uCool",
+      "uCut",
+      "uDim",
+      "uIa",
+      "uPool",
+      "uRefl",
+      "uRes",
+      "uSpot",
+      "uSpotC",
+      "uSpotR",
+      "uTint",
+      "uVp",
+      "uWarm"
+    ],
+    "sampleUniforms": [],
+    "sceneSummary": [],
+    "gpuStats": {
+      "totalFboPasses": 0,
+      "totalInstancedDraws": 0,
+      "maxInstanceCount": 0,
+      "totalUploadedBufferKb": 0,
+      "gpuTexturesCount": 0
+    }
+  }
+}
